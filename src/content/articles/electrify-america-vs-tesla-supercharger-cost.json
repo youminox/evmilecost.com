@@ -1,0 +1,265 @@
+{
+  "slug": "electrify-america-vs-tesla-supercharger-cost",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/electrify-america-vs-tesla-supercharger-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "electrify america vs tesla supercharger cost",
+  "title": "Electrify America vs. Tesla Supercharger: Cost & Membership Math",
+  "seoTitle": "Electrify America vs. Tesla Supercharger: Cost & Break-Even",
+  "metaDescription": "Electrify America vs. Tesla Supercharger cost: $0.42 Pass+ ($7/mo) vs. $0.38 Tesla ($12.99/mo), 150 kWh break-even math & calculator CTA.",
+  "excerpt": "Compare Electrify America Pass+ ($7.00/mo, $0.42/kWh) against Tesla Supercharger Non-Tesla Membership ($12.99/mo, $0.38/kWh) across 94% DCFC wall-to-wheel losses. See the exact 149.8 kWh monthly cross-over threshold, idle fee penalties, and NACS-to-CCS1 adapter rules.",
+  "quickAnswer": "At 1,000 miles per month in a 3.6 mi/kWh electric SUV (295.51 billed kWh at 94% DCFC efficiency), Tesla Supercharger Membership ($12.99/mo + $0.38/kWh) costs $125.28/month ($0.125/mi), beating Electrify America Pass+ ($7.00/mo + $0.42/kWh) at $131.11/month ($0.131/mi) by $5.83/month. However, between 50.0 and 149.8 billed kWh/month, EA Pass+ wins because its $7.00 fee undercuts Tesla's $12.99 subscription—while non-members pay less on Tesla ($0.52 vs. $0.56/kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic dusk photograph at a US suburban retail plaza showing a dark gray electric crossover charging via a NACS-to-CCS1 DC fast charging adapter at a sleek Supercharger stall beside an adjacent CCS1 fast-charging canopy in the background, warm sunset sky reflections on wet asphalt, 35mm wide angle, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric crossover fast charging with a NACS-to-CCS1 adapter at a US Supercharger plaza at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Electrify America vs. Tesla Supercharger Rate Cards in 2026"
+    },
+    {
+      "type": "p",
+      "text": "For apartment renters and highway commuters deciding between **Electrify America** and the **Tesla Supercharger** network, the cheapest network changes depending on whether you drive 300 miles or 1,200 miles per month—and whether your car carries a native **NACS (SAE J3400)** port or a **CCS1** port. Both networks price electricity per kilowatt-hour dispensed at roughly **94% DC fast-charging efficiency (6% wall-to-wheel conversion loss)** and waive per-session connection fees."
+    },
+    {
+      "type": "p",
+      "text": "The structural difference sits in their monthly membership tiers and idle fines. **Electrify America Pass+** charges **$7.00/month** to drop its standard **$0.56/kWh** guest rate by 25% to **$0.42/kWh**, backed by a **$0.40/minute ($24.00/hour)** idle fee. **Tesla's Non-Tesla Supercharger Membership** costs **$12.99/month** to drop its standard **$0.52/kWh** rate to **$0.38/kWh** (the same rate native Tesla owners receive with **$0/month** subscription fee), paired with a far harsher **$1.00/minute ($60.00/hour)** congestion idle penalty."
+    },
+    {
+      "type": "table",
+      "caption": "Electrify America vs. Tesla Supercharger: Rate Cards & 1,000-Mile Monthly Cost (3.6 mi/kWh SUV, 94% DCFC)",
+      "headers": [
+        "Network & Plan",
+        "Monthly Fee",
+        "Rate ($/kWh)",
+        "Session / Idle Fee",
+        "1,000 Mi Mild ($/Mo)",
+        "Cost / Mile",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "Electrify America Standard",
+          "$0.00",
+          "$0.56/kWh",
+          "$0 / $0.40/min",
+          "$165.48/mo",
+          "$0.165/mi",
+          "Costs $42.27/mo more"
+        ],
+        [
+          "Electrify America Pass+",
+          "$7.00",
+          "$0.42/kWh",
+          "$0 / $0.40/min",
+          "$131.11/mo",
+          "$0.131/mi",
+          "Costs $7.90/mo more"
+        ],
+        [
+          "Tesla Non-Tesla Standard",
+          "$0.00",
+          "$0.52/kWh",
+          "$0 / $1.00/min",
+          "$153.66/mo",
+          "$0.154/mi",
+          "Costs $30.45/mo more"
+        ],
+        [
+          "Tesla Non-Tesla Membership",
+          "$12.99",
+          "$0.38/kWh",
+          "$0 / $1.00/min",
+          "$125.28/mo",
+          "$0.125/mi",
+          "Costs $2.07/mo more"
+        ],
+        [
+          "Tesla Vehicle (Native Owner Rate)",
+          "$0.00",
+          "$0.38/kWh",
+          "$0 / $1.00/min",
+          "$112.29/mo",
+          "$0.112/mi",
+          "Saves $10.92/mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Exact 149.8 kWh Cross-Over & Break-Even Thresholds"
+    },
+    {
+      "type": "p",
+      "text": "Choosing the wrong subscription wastes $6–$13 every month. Looking at standalone break-even first: **EA Pass+** pays back its **$7.00** monthly fee against EA Standard (`$0.56 - $0.42 = $0.14/kWh` savings) at **50.0 billed kWh/month**—roughly one 20%–80% session on a 75 kWh SUV (47.87 billed kWh). **Tesla Non-Tesla Membership** pays back its **$12.99** monthly fee (`$0.52 - $0.38 = $0.14/kWh` savings) at **92.8 billed kWh/month**, requiring two full 20%–80% sessions (95.7 billed kWh)."
+    },
+    {
+      "type": "p",
+      "text": "When comparing **EA Pass+ directly against Tesla Non-Tesla Membership**, the subscription difference is `$12.99 - $7.00 = $5.99/month`, while Tesla's per-kWh advantage is `$0.42 - $0.38 = $0.04/kWh`. Dividing `$5.99` by `$0.04/kWh` yields an exact head-to-head cross-over of **149.8 billed kWh/month** (~507 miles/month in a 3.6 mi/kWh SUV, or ~3.1 sessions of 45 kWh):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**0 to 49.9 billed kWh/month (Occasional 1-charge month):** Skip both subscriptions and use **Tesla Standard ($0.52/kWh)** rather than EA Standard ($0.56/kWh), saving $0.04/kWh with zero monthly lock-in.",
+        "**50.0 to 149.7 billed kWh/month (150–506 miles/month):** **Electrify America Pass+ ($7.00 + $0.42/kWh)** is the lowest-cost fast-charging plan because Tesla's extra $5.99 membership fee outweighs its $0.04/kWh rate discount.",
+        "**149.8+ billed kWh/month (507+ miles/month):** **Tesla Non-Tesla Membership ($12.99 + $0.38/kWh)** takes the lead, saving **$5.83/month** at 1,000 miles/month and **$11.96/month** at 1,500 miles/month."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Native Tesla vs. Adapter-Equipped CCS1 Drivers",
+      "text": "If you drive a native **Tesla** (or 2025–2026 EV granted OEM Supercharger parity without a subscription), you pay **$0.38/kWh with $0/month** (`$112.29` per 1,000 miles), beating 28 MPG regular gasoline (`$123.21/mo` at $3.45/gal) by **$10.92/month**. Non-Tesla CCS1 apartment drivers paying the **$12.99** subscription still beat 28 MPG gas once driving efficient **4.0+ mi/kWh** sedans like a Model 3 RWD (`$107.00/mo`) or Hyundai Ioniq 6."
+    },
+    {
+      "type": "h2",
+      "text": "Climate Multipliers, Off-Peak Hours & 800V Speed Differences"
+    },
+    {
+      "type": "p",
+      "text": "Weather penalties hit both networks proportionally, but charging speed and station Time-of-Use (TOU) hours create real-world cost differences. In **95°F+ summer heat (+13% consumption)**, 1,000 miles in a 3.6 mi/kWh SUV climbs from 295.51 billed kWh to **333.92 billed kWh**, pushing EA Pass+ to **$147.25/month** and Tesla Membership to **$139.88/month**. In **15°F–25°F freezing winter driving (+28% consumption)**, billed volume rises to **378.25 kWh**, putting EA Pass+ at **$165.87/month** versus **$156.73/month** on Tesla Membership."
+    },
+    {
+      "type": "table",
+      "caption": "Climate & Vehicle Efficiency Sensitivity (1,000 Miles/Month, 94% DCFC)",
+      "headers": [
+        "Scenario (1,000 Mi/Mo)",
+        "Billed DCFC kWh",
+        "EA Pass+ ($7 + $0.42)",
+        "Tesla Mem ($12.99 + $0.38)",
+        "Tesla Native ($0 + $0.38)",
+        "28 MPG Gas ($3.45/gal)"
+      ],
+      "rows": [
+        [
+          "Compact Sedan (4.3 mi/kWh, Mild)",
+          "247.40 kWh",
+          "$110.91/mo ($0.111/mi)",
+          "$107.00/mo ($0.107/mi)",
+          "$94.01/mo ($0.094/mi)",
+          "$123.21/mo"
+        ],
+        [
+          "Midsize SUV (3.6 mi/kWh, Mild)",
+          "295.51 kWh",
+          "$131.11/mo ($0.131/mi)",
+          "$125.28/mo ($0.125/mi)",
+          "$112.29/mo ($0.112/mi)",
+          "$123.21/mo"
+        ],
+        [
+          "Midsize SUV (Hot Summer +13%)",
+          "333.92 kWh",
+          "$147.25/mo ($0.147/mi)",
+          "$139.88/mo ($0.140/mi)",
+          "$126.89/mo ($0.127/mi)",
+          "$123.21/mo"
+        ],
+        [
+          "Midsize SUV (Freezing Winter +28%)",
+          "378.25 kWh",
+          "$165.87/mo ($0.166/mi)",
+          "$156.73/mo ($0.157/mi)",
+          "$143.74/mo ($0.144/mi)",
+          "$123.21/mo"
+        ],
+        [
+          "3-Row EV SUV (2.5 mi/kWh, Mild)",
+          "425.53 kWh",
+          "$185.72/mo ($0.186/mi)",
+          "$174.69/mo ($0.175/mi)",
+          "$161.70/mo ($0.162/mi)",
+          "$123.21/mo"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Watch two operational wrinkles before choosing one plan exclusively. First, **Tesla V3 Superchargers** operate at 400V, which caps 800V vehicles like the Hyundai Ioniq 5, Kia EV6, and Porsche Taycan around **97–135 kW** (taking ~35 minutes for 10%–80%) unless you find a 1,000V V4 cabinet or use a **350 kW Electrify America** dispenser (~18 minutes). Second, **off-peak TOU windows** (typically 10 PM–8 AM at busy urban Superchargers and 12 AM–6 AM at select EA sites) often discount base rates by **$0.10–$0.20/kWh**, which favors whichever station sits closer to your nightly commute."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Tesla's $1.00/Minute Idle Fee vs. EA's $0.40/Minute",
+      "text": "At high-occupancy Superchargers (50%+ station fullness), Tesla levies **$1.00/minute ($60.00/hour)** once your charge finishes and the 5-minute grace window closes. Electrify America charges **$0.40/minute ($24.00/hour)** after a 10-minute grace period. Two forgotten 20-minute grocery delays at a busy Supercharger add **$40.00**, erasing months of membership savings."
+    },
+    {
+      "type": "h2",
+      "text": "NACS-to-CCS1 Adapter Requirements & Safety Standards"
+    },
+    {
+      "type": "p",
+      "text": "If you drive a Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, or Volvo EV with a CCS1 port, accessing **Tesla V3 and V4 Superchargers** (outside Magic Dock sites) requires a heavy-duty **UL 2252** certified NACS-to-CCS1 DC adapter. Never plug an AC-only Tesla-to-J1772 destination adapter into a Supercharger—DC pins carry up to **500A at 400V–1000V** and require thermal cutoff sensors and dual mechanical interlocks:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Unlocks Tesla V3/V4 Superchargers for eligible CCS1 EVs with reinforced latch geometry designed to prevent hot-unplug arcing.",
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Pairs a single-button release mechanism with dual internal temperature cutoff sensors for sustained high-amperage summer sessions."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Decision Rule for Apartment & Road-Trip Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check V3/V4 Supercharger compatibility in the Tesla app",
+          "text": "Confirm your vehicle model and nearby stations show V3/V4 compatibility; older V2 150 kW Superchargers cannot speak CCS1 protocols even with an adapter."
+        },
+        {
+          "name": "Estimate your monthly billed DCFC kWh",
+          "text": "Divide monthly miles by your EV's mi/kWh rating and divide by **0.94**. If you stay under **150 kWh/month** (~500 mi), pick **EA Pass+ ($7/mo)**; above **150 kWh/month**, switch to **Tesla Membership ($12.99/mo)**."
+        },
+        {
+          "name": "Start sessions in the network app—not factory Plug & Charge",
+          "text": "Initiate the stall inside the **Electrify America** or **Tesla** app before plugging in so your discounted **$0.42/kWh** or **$0.38/kWh** member rate bills instead of full retail pricing."
+        },
+        {
+          "name": "Target off-peak windows and unplug by 80% SoC",
+          "text": "Unplugging at 80% keeps charge speeds high and shields you from **$0.40–$1.00/minute** idle penalties. If an apartment ChargePoint or FLO L2 pole sits nearby, shift daily miles there—see our [ChargePoint vs. EA comparison](/public-charging-networks-and-memberships/chargepoint-vs-electrify-america-cost/) and [FLO vs. ChargePoint guide](/public-charging-networks-and-memberships/flo-curbside-vs-chargepoint-cost/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly mileage, battery pack size, and local station rates across EA Pass+ and Tesla Supercharger Membership in our [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At how many kWh per month does Tesla Supercharger Membership beat Electrify America Pass+?",
+      "a": "Tesla Non-Tesla Membership ($12.99/mo, $0.38/kWh) overtakes Electrify America Pass+ ($7.00/mo, $0.42/kWh) at exactly 149.8 billed kWh per month ($5.99 fee difference divided by $0.04/kWh savings)—roughly 507 miles/month in a 3.6 mi/kWh SUV. Between 50.0 and 149.7 kWh/month, EA Pass+ is cheaper."
+    },
+    {
+      "q": "Why does DC fast charging still lose 6% energy between the dispenser and my battery?",
+      "a": "Although DC fast chargers bypass your vehicle's onboard AC-to-DC rectifier, roughly 6% of dispensed energy (94% wall-to-wheel efficiency) is still consumed by cable resistance, battery thermal management cooling pumps, and pack internal resistance—meaning 45.0 kWh delivered to a battery bills roughly 47.9 kWh at the meter."
+    },
+    {
+      "q": "Can I use a plug-in hybrid (PHEV) at Electrify America or Tesla Superchargers?",
+      "a": "Almost all US PHEVs—including the Toyota RAV4 Prime, Toyota Prius Prime, and Jeep Wrangler 4xe—lack DC fast-charging hardware and use J1772 AC ports only, so they cannot charge at Tesla Superchargers or EA DCFC stalls. Moreover, at $0.42–$0.56/kWh, electricity would cost far more per mile than $3.45/gal gasoline."
+    },
+    {
+      "q": "Are all Tesla Superchargers open to CCS1 vehicles with a UL 2252 NACS-to-CCS1 adapter?",
+      "a": "No. Only Tesla V3 and V4 Superchargers (250 kW+ sites) enabled for partner automakers—plus Magic Dock stalls—work with UL 2252 NACS-to-CCS1 adapters. Legacy V2 150 kW Superchargers use older proprietary signaling and will not charge CCS1 vehicles."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "a2z-typhoon-pro-nacs-to-ccs1"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/chargepoint-vs-blink-apartment-l2-cost/",
+    "/public-charging-networks-and-memberships/chargepoint-vs-electrify-america-cost/",
+    "/public-charging-networks-and-memberships/flo-curbside-vs-chargepoint-cost/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

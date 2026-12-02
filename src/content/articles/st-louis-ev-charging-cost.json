@@ -1,0 +1,261 @@
+{
+  "slug": "st-louis-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/st-louis-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost st. louis mo",
+  "title": "EV Charging Cost in St. Louis, MO: Home vs. Public",
+  "seoTitle": "St. Louis, MO EV Charging Cost: Ameren Rates vs. Gas (2026)",
+  "metaDescription": "St. Louis EV charging drops to $0.025/mi ($24.97/mo) on Ameren TOU vs. $0.136/mi DCFC and $3.02/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Ameren Missouri's $0.08/kWh overnight Time-of-Use tariff drops St. Louis home EV charging to $25/month—yet $3.02/gal Missouri gasoline flips un-discounted DC fast charging into a money-loser. Compare Ameren residential, apartment Level 2, winter heating penalties, and PHEV parity.",
+  "quickAnswer": "Powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in St. Louis, MO costs just $24.97/mo ($0.025/mi) on Ameren Missouri's $0.08/kWh off-peak Time-of-Use rate or $40.57/mo ($0.041/mi) at the $0.13/kWh residential average—saving $67.28 to $82.89/mo against $3.02/gal gas ($107.86/mo at 28 MPG). Apartment shared Level 2 at $0.25/kWh runs $78.03/mo, whereas $0.46/kWh public DC fast charging costs $135.93/mo mild ($174.00/mo in freezing winter), $28.08 to $66.14/mo more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Overcast winter afternoon photograph of a sleek gray electric crossover charging at a residential brick duplex driveway Level 2 wall unit in St. Louis Missouri, historic red-brick architecture, bare winter oak trees, and damp pavement along a quiet tree-lined street, realistic editorial photography, no text, no street numbers, no logos, no watermarks.",
+    "alt": "Gray electric crossover charging beside a historic red-brick duplex in St. Louis, Missouri"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Ameren Missouri Rates vs. $3.02/gal St. Louis Gas"
+    },
+    {
+      "type": "p",
+      "text": "**Ameren Missouri** gives St. Louis homeowners and individually metered townhome renters one of the lowest electricity baselines in the Midwest: **$0.13/kWh** on standard residential schedules and **$0.08/kWh** overnight on off-peak Time-of-Use (TOU) plans. That `$0.08/kWh` off-peak rate matches Seattle, Chicago, and Austin for the lowest major-metro home EV tariff in the United States."
+    },
+    {
+      "type": "p",
+      "text": "At the same time, **$3.02/gal** regular gasoline keeps a 28 MPG gas vehicle at **$0.108/mi** (**$107.86 per 1,000 miles**) and a 48 MPG hybrid at **$0.063/mi** (**$62.92/mo**). Once we include **wall-to-wheel conversion losses**—**85%** on 120V Level 1 (`326.8` wall kWh per 1,000 miles for a `3.6 mi/kWh` Model Y), **89%** on 240V Level 2 (`312.1` wall kWh), and **94%** on DC fast chargers (`295.5` wall kWh)—St. Louis splits cleanly into two worlds: home and apartment Level 2 beat gas handily, while un-discounted **$0.46/kWh** DC fast charging along I-64, I-44, and I-70 costs substantially more than gas."
+    },
+    {
+      "type": "h2",
+      "text": "2026 St. Louis Charging Cost Breakdown (Mild vs. Freezing Winter)"
+    },
+    {
+      "type": "p",
+      "text": "Midwest cold fronts pushing St. Louis temperatures into the **15°F–25°F** range add **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to real-world EV consumption for cabin heating and battery thermal conditioning."
+    },
+    {
+      "type": "table",
+      "caption": "St. Louis, MO Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "Freezing Winter 1.28x ($/mi | $/mo)",
+        "Mild Savings vs. $3.02/gal Gas"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet ($0.13/kWh Res)",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.042/mi | $42.48/mo",
+          "$0.054/mi | $54.38/mo",
+          "Saves $65.37/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU ($0.08/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.025/mi | $24.97/mo",
+          "$0.032/mi | $31.96/mo",
+          "Saves $82.89/mo"
+        ],
+        [
+          "Home L2 Standard Res ($0.13/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.041/mi | $40.57/mo",
+          "$0.052/mi | $51.94/mo",
+          "Saves $67.28/mo"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.25/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.078/mi | $78.03/mo",
+          "$0.100/mi | $99.88/mo",
+          "Saves $29.83/mo"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.136/mi | $135.83/mo",
+          "Saves $1.74/mo (costs +$27.97 winter)"
+        ],
+        [
+          "Public DC Fast Charging ($0.46/kWh)",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.136/mi | $135.93/mo",
+          "$0.174/mi | $174.00/mo",
+          "Costs $28.08/mo more (+$66.14 winter)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.346/kWh on Level 2 and $0.365/kWh on DCFC",
+      "text": "With **$3.02/gal** gas putting a 28 MPG sedan at **$107.86/mo**, a `3.6 mi/kWh` Model Y breaks even at **$0.346/kWh** on Level 2 and **$0.365/kWh** on DCFC. Un-discounted **$0.46/kWh** St. Louis fast charging (`$135.93/mo` mild, **$174.00/mo** freezing winter) runs **$28 to $66/mo above gasoline**—whereas Ameren **$0.08/kWh TOU** stays under **$32/mo** even in January."
+    },
+    {
+      "type": "h2",
+      "text": "BEV and PHEV Fueling Costs Across St. Louis Commuters"
+    },
+    {
+      "type": "p",
+      "text": "Low `$3.02/gal` Missouri gas creates an important split for plug-in hybrid owners commuting between Clayton, Soulard, and St. Charles. A 38 MPG **Toyota RAV4 Prime** (`$0.079/mi` on gas) breaks even at **$0.205/kWh** on Level 2 (`$0.196/kWh` L1), and a 52 MPG **Toyota Prius Prime** (`$0.058/mi` on gas) breaks even at **$0.207/kWh** on Level 2 (`$0.197/kWh` L1). Home Ameren rates (`$0.08–$0.13/kWh`) beat gas easily, while **$0.25/kWh** apartment Level 2 costs more per mile than running on hybrid gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "St. Louis 1,000-Mile Monthly Cost by Vehicle & Powertrain (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Ameren TOU ($0.08)",
+        "Residential ($0.13)",
+        "Apartment L2 ($0.25)",
+        "Public DCFC ($0.46)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$21.92/mo ($0.022/mi)",
+          "$35.63/mo ($0.036/mi)",
+          "$68.51/mo ($0.069/mi)",
+          "$119.36/mo ($0.119/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$24.97/mo ($0.025/mi)",
+          "$40.57/mo ($0.041/mi)",
+          "$78.03/mo ($0.078/mi)",
+          "$135.93/mo ($0.136/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo ($0.026/mi)",
+          "$42.96/mo ($0.043/mi)",
+          "$82.62/mo ($0.083/mi)",
+          "$143.93/mo ($0.144/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo ($0.029/mi)",
+          "$47.12/mo ($0.047/mi)",
+          "$90.61/mo ($0.091/mi)",
+          "$157.86/mo ($0.158/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo ($0.041/mi)",
+          "$66.39/mo ($0.066/mi)",
+          "$127.68/mo ($0.128/mi)",
+          "$222.44/mo ($0.222/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.079/mi)",
+          "$0.031/mi EV",
+          "$0.050/mi EV",
+          "$0.097/mi EV (gas cheaper)",
+          "L2 parity: $0.205/kWh | L1: $0.196/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.058/mi)",
+          "$0.022/mi EV",
+          "$0.037/mi EV",
+          "$0.070/mi EV (gas cheaper)",
+          "L2 parity: $0.207/kWh | L1: $0.197/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "St. Louis Apartment Charging, NEC 80% Rules & Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Missouri does not mandate statewide tenant Right-to-Charge access, so renters in Central West End, Midtown, and Clayton either select buildings with existing `$0.25/kWh` shared Level 2 garages or use an assigned garage 120V/240V outlet on Ameren power. Even a standard 120V outlet at `$0.13/kWh` runs just `$42.48/mo` mild (`$54.38/mo` winter)—saving more than **$93 to $120/mo** over `$0.46/kWh` public DCFC."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Ameren Off-Peak & Workplace L2:** Where apartment stalls exist at `$0.25/kWh`, BEV drivers still save `$29.83/mo` vs. `$3.02/gal` gas in mild weather and `$57.90/mo` vs. public DCFC.",
+        "**NEC 80% Continuous Load Cap:** Limit continuous current to **12A** on 15A 120V garage plugs, **24A** on 30A 240V dryer circuits, and **40A** on 50A NEMA 14-50 receptacles.",
+        "**Midwest Rebates & Renter Guides:** Check landlord negotiation strategies in our [apartment EV charging guides](/apartment-ev-charging-guides/) and utility incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Gear for St. Louis Garages & Public L2 / DCFC Stations",
+      "text": "Renters with access to a 120V or 240V garage receptacle should use a **16A–40A adjustable dual-voltage (110V–240V) SAE J1772 portable charger** with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** weather sealing to stay safely under NEC 80% circuit limits. For I-70 or I-55 corridor travel, CCS1 drivers need a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** for Tesla V3/V4 Superchargers, while NACS drivers using St. Louis ChargePoint, Blink, or FLO public stations benefit from an **80A continuous / 250V AC J1772-to-NACS adapter (UL / IP54) with a public charger security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "Four Steps to Keep St. Louis EV Charging Under $35/Month"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch eligible home meters to Ameren Missouri TOU",
+          "text": "Moving charging into overnight off-peak hours drops your rate from $0.13/kWh to $0.08/kWh—cutting a Model Y's mild monthly bill to $24.97/mo."
+        },
+        {
+          "name": "Precondition cabin and pack while plugged in during winter",
+          "text": "Pre-warming on wall power reduces the 22%–28% cold-weather consumption penalty on freezing I-64 and I-270 commutes."
+        },
+        {
+          "name": "Pair a 25% DCFC membership pass for highway trips",
+          "text": "A $7/mo discount pass drops $0.46/kWh DCFC to $0.345/kWh—back below the $0.365/kWh gas ceiling—breaking even at 60.9 wall kWh/mo (~1.27 Model Y 20%–80% sessions)."
+        },
+        {
+          "name": "Model your exact vehicle and winter driving share",
+          "text": "Compare neighboring Midwest cities in our US city EV charging costs hub and test your numbers in the calculators below."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Ameren Missouri rate tier and vehicle mi/kWh in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the lowest EV charging rate in St. Louis, MO?",
+      "a": "Ameren Missouri's off-peak Time-of-Use rate of $0.08/kWh is the lowest tier in the metro, delivering 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range AWD for $24.97/mo ($0.025/mi) at 89% Level 2 efficiency, saving $82.89/mo versus $3.02/gal gas."
+    },
+    {
+      "q": "Why does public DC fast charging cost more than gas in St. Louis?",
+      "a": "Because St. Louis regular gasoline averages $3.02/gal ($107.86/mo at 28 MPG), a Model Y breaks even at $0.365/kWh on DCFC (94% efficiency). Un-discounted $0.46/kWh DCFC runs $135.93/mo mild ($28.08/mo above gas) and $174.00/mo in freezing winter unless reduced with a 25% membership pass ($0.345/kWh, breaking even at 60.9 wall kWh/mo)."
+    },
+    {
+      "q": "How much do St. Louis winters raise EV charging bills?",
+      "a": "Freezing 15°F–25°F winters add roughly 22% to 28% (1.28x) to kWh/100 mi consumption. That moves Ameren $0.08/kWh TOU from $24.97/mo to $31.96/mo and apartment $0.25/kWh Level 2 from $78.03/mo to $99.88/mo."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at a St. Louis apartment charger?",
+      "a": "At $3.02/gal gas, a 38 MPG RAV4 Prime ($0.079/mi gas) and 52 MPG Prius Prime ($0.058/mi gas) break even at $0.205–$0.207/kWh on Level 2. Home Ameren power ($0.08–$0.13/kWh) beats gas easily, whereas $0.25/kWh apartment L2 costs more per mile than hybrid gas mode."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/riverside-ev-charging-cost/",
+    "/city-ev-charging-costs/cincinnati-ev-charging-cost/",
+    "/city-ev-charging-costs/stockton-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "vinfast-vf8-plus-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/vinfast-vf8-plus-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "vinfast vf 8 eco/plus fast charging cost",
+  "title": "VinFast VF 8 Eco/Plus 20%–80% Public Fast Charging Cost",
+  "seoTitle": "VinFast VF 8 Eco/Plus 20%–80% Fast Charging Cost (150 kW)",
+  "metaDescription": "VinFast VF 8 Eco/Plus 20%–80% DC fast charging adds 52.6 kWh (56.0 kWh wall) for $19.99–$31.77. Compare EA Pass+ & winter range in our calculator.",
+  "excerpt": "Analyze 20%–80% DC fast charging receipts for the 150 kW VinFast VF 8 Eco/Plus across Electrify America, EVgo, IONNA, and Tesla Magic Dock sites. See how 6% dispenser losses, 52.6 kWh session sizing, and winter cold affect membership break-even and per-mile costs.",
+  "quickAnswer": "A 20%–80% DC fast charge on the VinFast VF 8 Eco/Plus adds 52.6 kWh to its 87.7 kWh battery and bills 55.96 kWh wall-adjusted at 94% DCFC efficiency, restoring 142.0 mild-weather miles. That stop costs $22.09 dispensed ($23.50 wall-adjusted, or $0.1655/mi) with Electrify America Pass+ ($0.42/kWh) compared with $29.46 dispensed ($31.34 wall-adjusted, $0.2206/mi) at $0.56/kWh peak pricing—allowing EA Pass+ ($7.00/mo) to break even on your very first 20%–80% session.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a silver metallic midsize electric crossover SUV parked at a sunlit US suburban retail plaza CCS1 DC fast charger in crisp late-afternoon light, liquid-cooled charging cable latched into the front fender port, clean concrete curb, zero text, zero logos, zero watermarks",
+    "alt": "Silver midsize electric crossover SUV plugged into a US retail CCS1 DC fast charger in afternoon sun"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20%–80% DC Fast Charging Math for the 87.7 kWh Battery"
+    },
+    {
+      "type": "p",
+      "text": "Breaking down public fast-charging receipts for the **VinFast VF 8 Eco/Plus** requires separating **energy stored inside the pack** from **wall-adjusted supply billed**. With an **87.7 kWh usable battery**, an EPA efficiency rating of **2.7 mi/kWh** (**37.0 kWh/100 mi**), and a **150 kW peak DC charging rate**, a standard **20% to 80% session** stores **52.6 kWh** (`52.62 kWh` exact). Factoring in our standardized **94% DCFC efficiency benchmark** (6% overhead for high-voltage cable resistance, DC-DC conversion, and active thermal conditioning) puts wall-adjusted demand at **55.96 kWh** (`52.6 ÷ 0.94`)."
+    },
+    {
+      "type": "p",
+      "text": "In mild 65°F–75°F weather at **2.70 mi/kWh**, those 52.6 stored kWh replenish **142.0 miles** of driving range. Because the VF 8 features a **native CCS1 port** and **destination-only** Tesla access (meaning non-Magic Dock NACS Superchargers remain closed without built-in CCS1 adapters), drivers primarily use **Electrify America, EVgo, IONNA Rechargery, open Rivian Adventure Network dispensers, and Tesla Magic Dock sites**. Across those networks, dispensed 20%–80% receipts span **$19.99 to $29.92** ($21.26 to $31.77 wall-adjusted)."
+    },
+    {
+      "type": "table",
+      "caption": "VinFast VF 8 Eco/Plus 20%–80% Session Cost by US DCFC Network (52.6 kWh Stored / 55.96 kWh Wall)",
+      "headers": [
+        "Network & Plan Tier",
+        "Rate ($/kWh)",
+        "Session Fee",
+        "Dispensed (52.6 kWh)",
+        "Wall-Adj (94%)",
+        "Mild Cost / Mi (142.0 mi)",
+        "Winter Cost / Mi (111.0 mi)"
+      ],
+      "rows": [
+        ["Tesla Magic Dock Member ($12.99/mo)", "$0.38", "$0.00", "**$19.99**", "$21.26", "$0.1497", "$0.1916"],
+        ["Public DCFC Off-Peak Benchmark", "$0.39", "$0.00", "$20.51", "$21.82", "$0.1537", "$0.1967"],
+        ["EVgo PlusMAX ($12.99/mo)", "$0.39", "$0.00", "$20.51", "$21.82", "$0.1537", "$0.1967"],
+        ["Electrify America Pass+ ($7.00/mo)", "$0.42", "$0.00", "**$22.09**", "$23.50", "$0.1655", "$0.2118"],
+        ["IONNA Rechargery (Standard)", "$0.44", "$0.00", "$23.14", "$24.62", "$0.1734", "$0.2219"],
+        ["EVgo Plus ($6.99/mo)", "$0.47", "$0.00", "$24.72", "$26.30", "$0.1852", "$0.2370"],
+        ["Rivian Adventure Network (Open)", "$0.48", "$0.00", "$25.25", "$26.86", "$0.1891", "$0.2421"],
+        ["Tesla Magic Dock Standard", "$0.52", "$0.00", "$27.35", "$29.10", "$0.2049", "$0.2623"],
+        ["Electrify America Standard / Peak", "$0.56", "$0.00", "**$29.46**", "$31.34", "$0.2206", "$0.2824"],
+        ["EVgo Standard (Pay-As-You-Go)", "$0.55", "$0.99", "$29.92", "$31.77", "$0.2237", "$0.2863"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "150 kW Charging Curve & Idle Fee Exposure"
+    },
+    {
+      "type": "p",
+      "text": "Rated up to **150 kW peak DC fast charging**, the VinFast VF 8 Eco/Plus completes a preconditioned 20%–80% session in roughly **30 to 35 minutes** on 150–350 kW CCS1 hardware. Peak current holds in the lower state-of-charge window before tapering past 50% and slowing markedly above 80%. Because of its **400V-class pack architecture**, the VF 8 avoids the voltage-boost bottleneck seen on 800V vehicles at 400V dispensers, though plugging into a shared 150 kW dual-cable cabinet alongside another EV can still halve available wattage."
+    },
+    {
+      "type": "p",
+      "text": "Longer 30–35 minute sessions make **idle fees** an easy trap when running errands. **Electrify America levies $0.40/minute** after a 10-minute grace window, **EVgo and IONNA charge $0.50/minute**, and **Tesla Magic Dock stalls bill up to $1.00/minute** during congestion. Lingering 15 minutes past 80% shutoff at an EVgo or IONNA stall adds **$7.50**—wiping out an entire month of membership savings in a single errand."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Public DCFC Costs More Per Mile Than Gas on the VinFast VF 8",
+      "text": "With **2.7 mi/kWh** efficiency, the VinFast VF 8 Eco/Plus requires electricity at or below **$0.313/kWh on DCFC** in mild weather (or **$0.244/kWh** in freezing winter) to beat a 28 MPG regular-gas SUV at **$3.45/gal ($0.1232/mi)**. Even **$0.38/kWh Magic Dock Member ($0.1497/mi)** matches **$4.15/gal premium gas ($0.1482/mi)**, while **$0.56/kWh peak DCFC ($0.2206/mi mild / $0.2824/mi winter)** runs 79% to 129% higher than regular gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even: Why One EA Pass+ Stop Pays Off"
+    },
+    {
+      "type": "p",
+      "text": "Because one 20%–80% fill stores **52.62 kWh** (`87.7 × 60%`), **Electrify America Pass+** ($7.00/month, saving $0.14/kWh) breaks even at **50.0 kWh**—meaning **1 single 20%–80% session per month (`0.95` stops)** covers the entire subscription fee! You save **$7.37** on stop one (`+$0.37` net profit), **$7.73/month net** at two stops, and **+$22.47/month** at four stops."
+    },
+    {
+      "type": "p",
+      "text": "**EVgo PlusMAX** ($12.99/month, cutting rates from $0.55 to $0.39/kWh and waiving the $0.99 session fee) saves **$9.41 per 20%–80% stop**, breaking even at **2 sessions/month** (`1.38` exact) and outperforming EA Pass+ at four or more monthly charges (**+$24.65/month net**). **EVgo Plus** ($6.99/month) and **Tesla Non-Tesla Membership** ($12.99/month, for Magic Dock sites) also break even at **2 sessions/month** (`1.34` and `1.76` exact)."
+    },
+    {
+      "type": "table",
+      "caption": "VinFast VF 8 Eco/Plus DCFC Membership Break-Even Schedule (52.62 kWh / Session)",
+      "headers": [
+        "Membership Plan",
+        "Monthly Fee",
+        "Discount vs. Standard",
+        "Savings / 20%–80% Stop",
+        "Break-Even kWh",
+        "Break-Even Stops / Mo",
+        "Net Savings at 4 Stops"
+      ],
+      "rows": [
+        ["Electrify America Pass+", "$7.00", "$0.14/kWh", "$7.37", "50.0 kWh", "**1 session** (0.95)", "+$22.47 / mo"],
+        ["EVgo Plus", "$6.99", "$0.08/kWh + $0.99 fee", "$5.20", "87.4 kWh", "**2 sessions** (1.34)", "+$13.81 / mo"],
+        ["EVgo PlusMAX", "$12.99", "$0.16/kWh + $0.99 fee", "$9.41", "81.2 kWh", "**2 sessions** (1.38)", "+$24.65 / mo"],
+        ["Tesla Non-Tesla (Magic Dock)", "$12.99", "$0.14/kWh", "$7.37", "92.8 kWh", "**2 sessions** (1.76)", "+$16.48 / mo"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hot Summer & Freezing Winter Session Range Impact"
+    },
+    {
+      "type": "p",
+      "text": "Weather dramatically changes the miles earned from each **52.6 kWh** DC fast charge. Under **Hot Summer A/C (95°F+)** conditions (1.13x multiplier), real efficiency slides from **2.70 mi/kWh** to **2.39 mi/kWh**, dropping 20%–80% range added from **142.0 miles** to **125.7 miles**. Under **Freezing Winter Heat (15°F–25°F)** (1.28x multiplier), efficiency falls to **2.11 mi/kWh**, cutting 20%–80% distance added to **111.0 miles**—31.0 fewer miles per stop than spring driving."
+    },
+    {
+      "type": "table",
+      "caption": "VinFast VF 8 Eco/Plus 20%–80% Range & Cost by Season (Wall-Adjusted 94% Eff.)",
+      "headers": [
+        "Climate Condition",
+        "Real Efficiency",
+        "Miles Added (52.6 kWh)",
+        "Off-Peak ($0.39/kWh)",
+        "EA Pass+ ($0.42/kWh)",
+        "Peak ($0.56/kWh)"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F)", "2.70 mi/kWh", "142.0 mi", "$0.1537 / mi", "$0.1655 / mi", "$0.2206 / mi"],
+        ["Hot Summer (95°F+)", "2.39 mi/kWh", "125.7 mi", "$0.1736 / mi", "$0.1870 / mi", "$0.2493 / mi"],
+        ["Freezing Winter (15°F–25°F)", "2.11 mi/kWh", "111.0 mi", "$0.1967 / mi", "$0.2118 / mi", "$0.2824 / mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Cold-soaked packs also accept power more slowly on initial plug-in, so driving at highway speeds for 20–30 minutes before stopping—or charging right after arriving at a destination rather than early the next morning—keeps the VF 8 closer to its **150 kW** ceiling and minimizes time spent at peak-tariff stalls."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Corridor Strategy for VF 8 Apartment Renters"
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Do Not Mix Up AC Destination Adapters With DC Superchargers",
+      "text": "The VinFast VF 8 Eco/Plus carries **destination-only Tesla access** in our dataset. Use a **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65)** strictly on AC **Tesla Wall Connectors and Destination Chargers** (up to 11.0 kW); for Tesla DC fast charging, stick to **Magic Dock** stalls with integrated CCS1 hardware alongside native CCS1 Electrify America, EVgo, and IONNA corridors."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Treat public DCFC as a highway supplement and shift daily commuting onto home or apartment AC—see our [VinFast VF 8 cost-per-mile guide](/ev-cost-per-mile-by-model/vinfast-vf8-plus-cost-per-mile/) for **$0.0499–$0.1207/mi** Level 2 math.",
+        "Pack a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772)** plus a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC)** so apartment 120V/240V outlets or blocked retail pedestals save you from **$0.56/kWh** DC stops.",
+        "Top up tires before winter highway runs using a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, Auto Shutoff ±1 PSI)**—a 5 PSI drop costs 4%–8% range and shortens your **111-mile** winter 20%–80% leg.",
+        "Keep a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** in the trunk so a cold 12V auxiliary battery never locks out DC fast-charger handshake relays."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Subscribe to EA Pass+ even for one monthly trip",
+          "text": "With 52.62 kWh stored per 20%–80% fill, one EA session already clears the 50.0 kWh break-even threshold and saves money immediately."
+        },
+        {
+          "name": "Choose EVgo PlusMAX for heavy urban fast charging",
+          "text": "If you rely on EVgo for 2+ stops per month, PlusMAX saves $9.41 per session ($0.39/kWh + $0 session fee) and turns net-positive on stop two."
+        },
+        {
+          "name": "Set a 30-minute timer to beat idle fees",
+          "text": "Unplug around 80% before tapering slows to a crawl and before $0.40–$1.00/minute idle billing kicks in."
+        },
+        {
+          "name": "Verify your break-even stop count",
+          "text": "Model local EA, EVgo, IONNA, and Magic Dock rates in our [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Check exact monthly break-even stops for your 87.7 kWh pack in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/), or compare blended apartment L2 and DCFC costs in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20% to 80% fast charge cost on a VinFast VF 8 Eco/Plus?",
+      "a": "Adding 52.6 kWh to the battery (55.96 kWh wall-adjusted at 94% DCFC efficiency) costs $22.09 dispensed ($23.50 wall-adjusted) with Electrify America Pass+ ($0.42/kWh), $23.14 dispensed at IONNA ($0.44/kWh), or $29.46 dispensed ($31.34 wall-adjusted) at $0.56/kWh peak rates."
+    },
+    {
+      "q": "How many fast-charging stops make EA Pass+ or EVgo PlusMAX worth it for a VF 8?",
+      "a": "Electrify America Pass+ ($7.00/mo) breaks even at 50.0 kWh, so just 1 single 20%–80% VF 8 stop (52.62 kWh, saving $7.37) puts you ahead. EVgo PlusMAX ($12.99/mo, saving $9.41/stop) breaks even at 2 sessions per month (1.38 exact)."
+    },
+    {
+      "q": "Can the VinFast VF 8 use Tesla Superchargers?",
+      "a": "With destination-only Tesla access in our dataset, the VF 8 uses Tesla AC Wall Connectors and Destination Chargers via a 48A / 250V AC NACS-to-J1772 adapter, and can DC fast charge at Tesla Magic Dock Superchargers equipped with built-in CCS1 latches ($0.52/kWh standard or $0.38/kWh with the $12.99/mo membership)."
+    },
+    {
+      "q": "Why does VinFast VF 8 fast charging cost more per mile in winter?",
+      "a": "Freezing 15°F–25°F weather applies a 28% efficiency penalty (dropping 2.70 mi/kWh down to 2.11 mi/kWh), so a 52.6 kWh 20%–80% fill adds 111.0 miles instead of 142.0 miles. That pushes $0.56/kWh peak wall-adjusted fast charging from $0.2206/mile up to $0.2824/mile."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/tesla-model-y-rwd-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/tesla-model-y-rwd-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/tesla-model-3-rwd-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

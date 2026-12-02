@@ -1,0 +1,321 @@
+{
+  "slug": "how-many-kwh-for-225-miles-in-an-ev",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-225-miles-in-an-ev/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many kwh for 225 miles in an ev",
+  "title": "How Many kWh Does 225 Miles of EV Driving Actually Use?",
+  "seoTitle": "How Many kWh for 225 Miles in an EV? Wall Draw & Cost Math",
+  "metaDescription": "225 miles in an EV bills 76.61–98.06 kWh on Level 2 ($13.02–$16.67 at $0.17/kWh vs. $27.72 gas). Run your exact rate in our calculator.",
+  "excerpt": "See exact battery kWh, wall-billed kWh, and real charging costs for a 225-mile EV road trip across mild, hot summer, and freezing winter conditions. Understand why 225 miles triggers a fast-charging stop on 80 kWh packs and how blended home-plus-DCFC math compares to gas.",
+  "quickAnswer": "Driving 225 miles in a 3.3 mi/kWh midsize EV crossover consumes 68.18 kWh from the battery in mild 65°F–75°F weather, billing 76.61 kWh on 240V Level 2 (89% efficiency) or 72.53 kWh on DC fast charging (94% efficiency). That costs $9.19 at $0.12/kWh home off-peak power, $13.02 at the $0.17/kWh US average, $22.22 at $0.29/kWh apartment Level 2, or $40.62 at $0.56/kWh peak DCFC—rising in 15°F–25°F winters to 98.06 Level 2 kWh ($16.67 at $0.17/kWh) versus $27.72 for a 28 MPG gas car at $3.45/gal.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide three-quarter angle photograph of a pearl-white electric sedan charging at a coastal US highway DC fast-charging hub at twilight dusk, warm amber station canopy lighting against deep cobalt evening sky, damp coastal asphalt reflections, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "White electric sedan plugged into a coastal highway DC fast-charging hub at twilight dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Battery Draw vs. Wall-Billed kWh for 225 Miles of Road-Trip Driving"
+    },
+    {
+      "type": "p",
+      "text": "Two hundred twenty-five miles—roughly three and a half hours of US highway travel—crosses the single-charge endurance limit of most 75–82 kWh midsize crossovers in mild weather and forces a mid-route fast charge in freezing winter even on 90 kWh long-range models. Knowing both **battery kWh** and **wall-billed kWh** helps you plan the exact departure charge and fast-charging splash required."
+    },
+    {
+      "type": "p",
+      "text": "Applying US charging efficiency benchmarks (**85% on 120V Level 1**, **89% on 240V Level 2**, and **94% on DC fast charging**), 225 mild-weather miles in a 3.3 mi/kWh crossover consumes **68.18 kWh from the pack** while billing **76.61 kWh on Level 2** or **72.53 kWh on DCFC**. In freezing 15°F–25°F winters (+28%), battery demand rises to **70.24 kWh** (4.1 mi/kWh sedan), **87.27 kWh** (3.3 mi/kWh crossover, billing **98.06 kWh L2**), and **120.00 kWh** (2.4 mi/kWh truck, billing **134.83 kWh L2**)."
+    },
+    {
+      "type": "table",
+      "caption": "225-Mile EV Battery Consumption & Wall-Billed kWh Across Efficiency & Weather",
+      "headers": [
+        "Vehicle Efficiency Class",
+        "Weather Condition",
+        "Battery kWh Used",
+        "Level 1 Billed (85%)",
+        "Level 2 Billed (89%)",
+        "DCFC Billed (94%)"
+      ],
+      "rows": [
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "Mild (65°F–75°F, 1.00x)",
+          "54.88 kWh",
+          "64.56 kWh",
+          "61.66 kWh",
+          "58.38 kWh"
+        ],
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "62.01 kWh",
+          "72.96 kWh",
+          "69.68 kWh",
+          "65.97 kWh"
+        ],
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "Freezing Winter (15°F–25°F, 1.28x)",
+          "70.24 kWh",
+          "82.64 kWh",
+          "78.93 kWh",
+          "74.73 kWh"
+        ],
+        [
+          "Midsize Crossover (3.3 mi/kWh)",
+          "Mild (65°F–75°F, 1.00x)",
+          "68.18 kWh",
+          "80.21 kWh",
+          "76.61 kWh",
+          "72.53 kWh"
+        ],
+        [
+          "Midsize Crossover (3.3 mi/kWh)",
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "77.05 kWh",
+          "90.64 kWh",
+          "86.57 kWh",
+          "81.96 kWh"
+        ],
+        [
+          "Midsize Crossover (3.3 mi/kWh)",
+          "Freezing Winter (15°F–25°F, 1.28x)",
+          "87.27 kWh",
+          "102.67 kWh",
+          "98.06 kWh",
+          "92.84 kWh"
+        ],
+        [
+          "EV Truck / 3-Row SUV (2.4 mi/kWh)",
+          "Mild (65°F–75°F, 1.00x)",
+          "93.75 kWh",
+          "110.29 kWh",
+          "105.34 kWh",
+          "99.73 kWh"
+        ],
+        [
+          "EV Truck / 3-Row SUV (2.4 mi/kWh)",
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "105.94 kWh",
+          "124.63 kWh",
+          "119.03 kWh",
+          "112.70 kWh"
+        ],
+        [
+          "EV Truck / 3-Row SUV (2.4 mi/kWh)",
+          "Freezing Winter (15°F–25°F, 1.28x)",
+          "120.00 kWh",
+          "141.18 kWh",
+          "134.83 kWh",
+          "127.66 kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "225-Mile Cost Breakdown Across US Charging Tiers vs. Gas & Hybrid"
+    },
+    {
+      "type": "p",
+      "text": "A 225-mile journey burns **$27.72** of regular gasoline at $3.45/gal in a 28 MPG car (**$33.35** on $4.15/gal premium) and **$16.17** in a 48 MPG hybrid. Fueling a 3.3 mi/kWh crossover on **$0.12/kWh home off-peak** cuts the trip to **$9.19 mild ($11.77 winter)**—saving **$15.95 to $18.53** vs. gas—whereas relying entirely on **$0.56/kWh peak DCFC** reaches **$40.62 mild ($51.99 winter)** in a crossover and **$71.49 winter** in an electric truck."
+    },
+    {
+      "type": "table",
+      "caption": "225-Mile Trip Cost Breakdown Across US Charging Tiers vs. Gasoline & Hybrid",
+      "headers": [
+        "Charging Tier / Fuel Baseline",
+        "Rate & Efficiency",
+        "4.1 mi/kWh (Mild / Winter)",
+        "3.3 mi/kWh (Mild / Winter)",
+        "2.4 mi/kWh (Mild / Winter)",
+        "Spread vs. 28 MPG Gas ($27.72) for 3.3 mi/kWh"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12/kWh @ 89%",
+          "$7.40 / $9.47",
+          "$9.19 / $11.77",
+          "$12.64 / $16.18",
+          "-$18.53 to -$15.95"
+        ],
+        [
+          "US Residential Avg (Level 2)",
+          "$0.17/kWh @ 89%",
+          "$10.48 / $13.42",
+          "$13.02 / $16.67",
+          "$17.91 / $22.92",
+          "-$14.70 to -$11.05"
+        ],
+        [
+          "US Residential Avg (Level 1, 120V)",
+          "$0.17/kWh @ 85%",
+          "$10.98 / $14.05",
+          "$13.64 / $17.45",
+          "$18.75 / $24.00",
+          "-$14.08 to -$10.27"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh @ 89%",
+          "$17.88 / $22.89",
+          "$22.22 / $28.44",
+          "$30.55 / $39.10",
+          "-$5.50 to +$0.72"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh @ 89%",
+          "$20.96 / $26.83",
+          "$26.05 / $33.34",
+          "$35.81 / $45.84",
+          "-$1.67 to +$5.62"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh @ 94%",
+          "$22.77 / $29.14",
+          "$28.29 / $36.21",
+          "$38.90 / $49.79",
+          "+$0.57 to +$8.49"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh @ 94%",
+          "$32.69 / $41.85",
+          "$40.62 / $51.99",
+          "$55.85 / $71.49",
+          "+$12.90 to +$24.27"
+        ],
+        [
+          "48 MPG Hybrid ($3.45/gal)",
+          "4.688 gal",
+          "$16.17",
+          "$16.17",
+          "$16.17",
+          "-$11.55 vs. gas"
+        ],
+        [
+          "28 MPG Regular Gas ($3.45/gal)",
+          "8.036 gal",
+          "$27.72",
+          "$27.72",
+          "$27.72",
+          "Baseline"
+        ],
+        [
+          "28 MPG Premium Gas ($4.15/gal)",
+          "8.036 gal",
+          "$33.35",
+          "$33.35",
+          "$33.35",
+          "+$5.63 vs. regular"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Blended Home-Start + En-Route DCFC Math Beats 100% Fast Charging",
+      "text": "On a 225-mile winter crossover trip (`87.27 battery kWh`), departing at 100% on **$0.17/kWh home L2** (`65 usable kWh` = `$12.42` billed) and fast-charging the remaining **22.27 battery kWh (`23.69 DCFC kWh`)** at **$0.39/kWh off-peak DCFC** (`$9.24`) drops total trip fuel to **$21.66**—saving **$6.06 vs. regular gas ($27.72)** and **$30.33 vs. 100% peak DCFC ($51.99)**."
+    },
+    {
+      "type": "h2",
+      "text": "Recharge Times, Level 2 Limits & DC Fast-Charging Stops"
+    },
+    {
+      "type": "p",
+      "text": "Recharging 61 to 135 Level 2 kWh after 225 miles shows why overnight circuit amperage matters for weekend road-trippers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Level 1 (1.44 kW):** Takes **44.8 to 76.6 hours** mild (**57.4 to 98.0 hours** winter)—three to four days of continuous charging.",
+        "**Apartment Shared Level 2 (7.2 kW, 30A @ 240V):** Requires **8.56 hours** (4.1 mi/kWh), **10.64 hours** (3.3 mi/kWh), or **14.63 hours** (2.4 mi/kWh) mild—stretching to **10.96 to 18.73 hours** in freezing winter.",
+        "**Home NEMA 14-50 Level 2 (9.6 kW, 40A @ 240V):** Under **NEC Article 625** (80% continuous rating on a 50A breaker), 9.6 kW recovers 225 mild miles in **6.42 hours** (sedan), **7.98 hours** (crossover), or **10.97 hours** (truck)—and **8.22 to 14.04 hours** in winter.",
+        "**150 kW DC Fast Charging (avg ~100 kW):** Adding 58.38 to 99.73 DCFC kWh takes roughly **35 to 60 minutes** total, typically split across a 20%–80% highway stop."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Why 225 Miles Exceeds Single-Night TOU Windows on Standard Plugs",
+      "text": "Because **98.06 to 134.83 winter Level 2 kWh** takes **10.21 to 14.04 hours** even on a 9.6 kW NEMA 14-50 outlet (NEC 80% of 50A), a full recharge spills outside typical 6-hour off-peak utility windows. Set your EV charge timer to prioritize the overnight off-peak block first and finish the remainder only if needed—or upgrade home garages to a 48A hardwired EVSE (11.5 kW on a 60A circuit, cutting winter crossover recovery to **8.53 hours**)."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Heat vs. Freezing Winter Penalties Over 225 Miles"
+    },
+    {
+      "type": "p",
+      "text": "In **95°F+ summer heat (+13%)**, 225 miles pulls **62.01 battery kWh** (4.1 mi/kWh sedan), **77.05 kWh** (3.3 mi/kWh crossover, billing **86.57 kWh L2**), and **105.94 kWh** (2.4 mi/kWh truck). While a 4.1 mi/kWh sedan or 82 kWh crossover can often make 225 summer miles with a careful 100% start, **15°F–25°F winter cold (+28%)** pushes crossovers to **87.27 battery kWh** and electric trucks to **120.00 battery kWh**, making at least one mid-trip fast charge mandatory."
+    },
+    {
+      "type": "h2",
+      "text": "Five Steps to Slash Cost & Time on 225-Mile Trips"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Feed live Wh/mi and pack temperature into ABRP via OBD-II",
+          "text": "Connect an **OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe)** to A Better Routeplanner (ABRP) so it calculates exact arrival SoC across elevation changes and lets you schedule a shorter, cheaper DCFC splash."
+        },
+        {
+          "name": "Dial in cold tire PSI before leaving",
+          "text": "Prevent 4%–8% rolling-resistance range loss (**4 to 10 kWh** across 225 miles) by checking cold door-jamb PSI with a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI)**."
+        },
+        {
+          "name": "Charge to 100% on home or apartment Level 2 before departure",
+          "text": "Starting full on $0.12–$0.29/kWh power shifts 70%–85% of your 225-mile bill off expensive highway fast chargers."
+        },
+        {
+          "name": "Fast charge only enough to reach your destination at 15% SoC",
+          "text": "Avoid charging past 75%–80% on public DCFC where taper slows kW speed and leaves you paying high per-kWh rates for energy you could buy cheaper at home."
+        },
+        {
+          "name": "Target off-peak $0.39/kWh fast chargers over $0.56/kWh peak",
+          "text": "Comparing peak vs. off-peak DCFC rates saves **$12.33 mild to $15.78 winter** across 225 crossover miles—or **$3.50–$5.00** even on a partial 25 kWh highway top-up."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact 225-mile home-start plus fast-charging budget in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does an EV use to drive 225 miles?",
+      "a": "In mild 65°F–75°F weather, 225 miles uses 54.88 kWh from the battery in a 4.1 mi/kWh sedan, 68.18 kWh in a 3.3 mi/kWh crossover, and 93.75 kWh in a 2.4 mi/kWh truck. Accounting for 89% Level 2 efficiency, your wall meter bills 61.66 kWh, 76.61 kWh, or 105.34 kWh."
+    },
+    {
+      "q": "Can an EV drive 225 miles on a single charge without stopping?",
+      "a": "In mild weather, 80+ kWh crossovers (needing 68.18 kWh) and efficient sedans (needing 54.88 kWh) can complete 225 miles nonstop from a 100% charge. In 15°F–25°F winters (+28%), crossover demand hits 87.27 battery kWh and truck demand hits 120.00 kWh, requiring a brief DC fast-charging stop on most models."
+    },
+    {
+      "q": "How much does it cost to charge an EV for 225 miles vs. gas?",
+      "a": "At $3.45/gal, a 28 MPG gas car spends $27.72 for 225 miles. A 3.3 mi/kWh crossover costs $9.19 at $0.12/kWh home off-peak, $13.02 at $0.17/kWh residential power, $22.22 at $0.29/kWh apartment L2 ($28.44 winter), and $40.62–$51.99 if powered 100% at $0.56/kWh peak DCFC."
+    },
+    {
+      "q": "How much cheaper is starting full at home vs. fast charging all 225 miles?",
+      "a": "In winter for a 3.3 mi/kWh crossover (87.27 battery kWh), starting at 100% on $0.17/kWh home L2 (65 usable kWh = $12.42) plus a 23.69 kWh stop at $0.39/kWh off-peak DCFC ($9.24) totals $21.66—saving $30.33 compared to buying all 225 miles at $0.56/kWh peak DCFC ($51.99)."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-300-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-325-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-400-miles-in-an-ev/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

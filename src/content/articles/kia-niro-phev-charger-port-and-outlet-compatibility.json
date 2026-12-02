@@ -1,0 +1,288 @@
+{
+  "slug": "kia-niro-phev-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/kia-niro-phev-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia niro plug-in hybrid charger port and supercharger compatibility",
+  "title": "Kia Niro Plug-In Hybrid J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Kia Niro PHEV J1772 Port, 3.3 kW AC & Tesla L2 Guide",
+  "metaDescription": "Kia Niro PHEV uses AC-only J1772 (3.3 kW, 0 kW DC): 3.27 hrs L2, 7.84 hrs 120V, and $0.217/kWh vs. 48 MPG gas. Run our EV Cost Calculator.",
+  "excerpt": "See why the Kia Niro Plug-In Hybrid's AC-only J1772 port locks out DC Superchargers, why its 3.3 kW onboard charger caps every 240V outlet at 3.27 hours, and why 48 MPG hybrid efficiency sets a strict $0.217/kWh ceiling. Includes 120V apartment strategies and NEC 80% rules.",
+  "quickAnswer": "The Kia Niro Plug-In Hybrid uses an AC-only SAE J1772 port (3.3 kW max AC, 0 kW DC), so it cannot use DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. A UL 2251 Tesla-to-J1772 AC adapter lets it charge at Tesla Destination Chargers at 3.3 kW, refilling its 9.6 kWh usable battery (33 EPA electric miles) in 3.27 hours ($1.83 at $0.17/kWh) versus 7.84 hours on 120V ($1.92). Because hybrid mode returns 48 MPG ($0.0719/mi at $3.45/gal), paid L2 above $0.217/kWh costs more than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a steel-gray compact plug-in hybrid crossover parked in a US apartment carport beside a standard 120V wall outlet with a compact portable J1772 charging cable plugged into the front-fender inlet, crisp morning sunlight filtering onto clean concrete pavement, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Kia Niro Plug-In Hybrid crossover charging via its front-fender J1772 port in a US carport"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Kia Niro Plug-In Hybrid J1772 Port & Supercharger Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers researching **kia niro plug-in hybrid charger port and supercharger compatibility** should avoid confusing the Niro PHEV with the all-electric Niro EV. While the Niro EV carries a CCS1 fast-charging inlet, the Niro Plug-In Hybrid uses a 5-pin **SAE J1772 AC-only port** paired with a **3.3 kW max AC** onboard inverter (~14A at 240V) and **0 kW DC** hardware feeding a **9.6 kWh usable pack** (**33 EPA electric miles** at **3.4 mi/kWh**, or **29.4 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Without bottom DC pins or high-voltage DC contactors, public network access follows a strict AC-only boundary:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals supply direct current only. Neither handle fits J1772, and a DC NACS-to-CCS1 adapter will not fit or convert DC into AC.",
+        "**Electrify America / EVgo CCS1 Fast Chargers (Incompatible):** The two heavy lower DC pins on CCS1 connectors physically block insertion into the Niro PHEV's J1772 receptacle.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 3.3 kW AC):** Pairing a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC) unlocks hotel, apartment, and retail Tesla Wall Connectors at the Niro's full **3.3 kW** onboard limit."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Skip DC NACS-to-CCS1 Adapters—Use Only AC Tesla-to-J1772",
+      "text": "Unlike the battery-electric Niro EV, the Niro Plug-In Hybrid has zero DC pins and cannot use DC NACS-to-CCS1 Supercharger adapters. Only an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251) will fit and charge safely at Tesla Destination L2 stations."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlets, NEC 80% Caps & Why 3.3 kW Makes 120V Enough"
+    },
+    {
+      "type": "p",
+      "text": "Because the Niro PHEV tops out at **3.3 kW AC**, high-power residential wallboxes deliver zero speed advantage over a modest **16A 240V NEMA 6-20** circuit. Under **NEC Article 625**, continuous EV loads cap at **80% of breaker ampacity**—setting a 15A 120V NEMA 5-15 outlet at **12A (1.44 kW)**, a 20A 120V NEMA 5-20 at **16A (1.92 kW)**, and a 20A 240V NEMA 6-20 at **16A (3.84 kW circuit ceiling)**, which already saturates the car's **3.30 kW** limit."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Niro Plug-In Hybrid (9.6 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (9.6 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.2 mi/hr",
+          "7.84 hrs",
+          "+8.3 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.5 mi/hr",
+          "5.88 hrs",
+          "+11.1 miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "10.0 mi/hr",
+          "3.27 hrs",
+          "+20.0 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "10.0 mi/hr",
+          "3.27 hrs",
+          "+20.0 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "10.0 mi/hr",
+          "3.27 hrs",
+          "+20.0 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "10.0 mi/hr",
+          "3.27 hrs",
+          "+20.0 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "10.0 mi/hr",
+          "3.27 hrs",
+          "+20.0 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Niro PHEV is the fastest 120V-charging plug-in hybrid in its class: a plain **NEMA 5-15** garage outlet (**7.84 hours** 0%–100%, **4.2 mi/hr**) finishes a full 33-mile refill easily within a normal night's sleep. Even on **208V commercial apartment pedestals** or **NEMA 14-50** plugs, the car pulls no faster than **3.30 kW (3.27 hours)**—so homeowners and renters should never spend $1,200+ on a 50A circuit just for a Niro PHEV."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 48 MPG Hybrid Gas: The Tightest Break-Even Ceiling ($0.217/kWh)"
+    },
+    {
+      "type": "p",
+      "text": "Despite stellar **3.4 mi/kWh (29.4 kWh/100 mi)** electric efficiency, the Niro PHEV's **48 MPG combined hybrid rating** creates a fierce competitor in the gas tank: at **$3.45/gal regular gasoline**, burning fuel costs just **$0.0719 per mile** ($71.88 per 1,000 miles). Factoring in **85% Level 1** (**11.29 wall kWh** per full fill) and **89% Level 2** (**10.79 wall kWh** per full fill) conversion losses narrows the winning electricity window significantly:"
+    },
+    {
+      "type": "table",
+      "caption": "Kia Niro Plug-In Hybrid Electric Cost Per Mile vs. 48 MPG Regular Gas ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (33 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 48 MPG Gas ($0.0719/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "10.79 kWh",
+          "$1.29",
+          "$0.0397/mi",
+          "Saves $0.0322/mi (45% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "11.29 kWh",
+          "$1.92",
+          "$0.0588/mi",
+          "Saves $0.0131/mi (18% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "10.79 kWh",
+          "$1.83",
+          "$0.0562/mi",
+          "Saves $0.0157/mi (22% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.217/kWh · 89%",
+          "10.79 kWh",
+          "$2.35",
+          "$0.0719/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "10.79 kWh",
+          "$3.13",
+          "$0.0958/mi",
+          "Costs +$0.0239/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "10.79 kWh",
+          "$3.67",
+          "$0.1124/mi",
+          "Costs +$0.0405/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff.)**, the Niro PHEV beats **$3.45/gal regular gas** only below **$0.217/kWh** (**$0.208/kWh** on 85% 120V Level 1). Home TOU rates (**$0.0397/mi**) and US average residential outlets (**$0.0562–$0.0588/mi**) remain solidly cheaper, whereas **$0.29/kWh apartment L2 ($0.0958/mi)** and **$0.34/kWh public L2 ($0.1124/mi)** lose money on every mile. Even at `$0.17/kWh`, **15°F–25°F freezing winters (1.28x penalty)** push L2 cost to **$0.0719/mi** (dead even with 48 MPG gas) and **95°F+ hot summer A/C (1.13x penalty)** pushes it to **$0.0635/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Apartment 120V Right-to-Charge & Shared Breaker Discipline",
+      "text": "Because 48 MPG gas beats any paid Level 2 pedestal priced at $0.22/kWh or higher, Niro PHEV renters should focus on standard 120V outlets (12A max on a 15A circuit per NEC Article 625) or free workplace/Destination L2 rather than paying commercial apartment L2 fees. Even in Right-to-Charge states (CA, CO, NY, OR, FL, VA), verify your utility tariff before installing a metered 240V circuit."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cables & Adapters for Niro PHEV"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage Portable Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** delivers the Niro's exact maximum 16A speed on 240V NEMA 6-20 outlets and reaches 28 feet in tight apartment bays.",
+        "**Everyday 120V Trunk Charger:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles complete 7.84-hour overnight refills on standard household receptacles.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** accesses complimentary hotel and retail Tesla Wall Connectors at full 3.3 kW AC speed.",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** Use a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** for awkward public L2 stalls, and keep a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** in the hatch in case a cold 12V auxiliary battery locks out high-voltage charging."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Kia Niro Plug-In Hybrid Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip DC Superchargers and CCS1 fast chargers",
+          "text": "Your J1772 inlet accepts AC only (0 kW DC); let the 48 MPG hybrid powertrain handle interstate drives."
+        },
+        {
+          "name": "Use a UL 2251 Tesla-to-J1772 adapter only at free Destination L2",
+          "text": "Complimentary Tesla Wall Connectors refill all 33 electric miles in 3.27 hours at 3.3 kW."
+        },
+        {
+          "name": "Walk away from paid Level 2 stations above $0.217/kWh",
+          "text": "At $3.45/gal regular gas ($0.0719/mi), paying $0.29–$0.34/kWh is 33%–56% costlier than gasoline."
+        },
+        {
+          "name": "Stick with 120V NEMA 5-15 overnight instead of paying for a 50A drop",
+          "text": "A 12A 120V outlet completes a 0%–100% fill in 7.84 hours, and the 3.3 kW inverter caps every 240V circuit at 3.27 hours anyway."
+        },
+        {
+          "name": "Respect the 80% NEC continuous load cap on garage outlets",
+          "text": "Keep draw at 12A on 15A 120V outlets or 16A on 20A circuits to prevent nuisance breaker trips."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Check whether local electric rates beat 48 MPG gas for your Kia Niro PHEV in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare home 120V vs. paid L2 in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Kia Niro Plug-In Hybrid use Tesla Superchargers?",
+      "a": "No. Unlike the all-electric Niro EV, the Niro Plug-In Hybrid uses an AC-only SAE J1772 port (0 kW DC) and cannot connect to V3/V4 Tesla Superchargers, Magic Dock stalls, or CCS1 DC fast chargers with any adapter."
+    },
+    {
+      "q": "Can a Kia Niro Plug-In Hybrid charge at Tesla Destination Chargers?",
+      "a": "Yes. With a UL 2251 AC Tesla-to-J1772 adapter (48A / 250V AC), the Niro PHEV charges at Tesla Wall Connectors and Destination Chargers at up to its 3.3 kW AC maximum, completing 0%–100% in 3.27 hours."
+    },
+    {
+      "q": "How long does a Kia Niro PHEV take to charge on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), a 9.6 kWh charge takes 7.84 hours. On any 240V Level 2 station, the car's 3.3 kW onboard charger (2.94 kW net at 89% efficiency) caps full charging at 3.27 hours."
+    },
+    {
+      "q": "Is public Level 2 charging worth it for a Kia Niro Plug-In Hybrid?",
+      "a": "Usually not if it is paid. Against $3.45/gal regular gas (48 MPG, $0.0719/mi), Level 2 electricity breaks even at just $0.217/kWh—meaning $0.29/kWh apartment L2 ($0.0958/mi) and $0.34/kWh retail L2 ($0.1124/mi) cost more than driving on gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/ford-escape-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/mazda-cx90-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/bmw-x5-xdrive50e-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

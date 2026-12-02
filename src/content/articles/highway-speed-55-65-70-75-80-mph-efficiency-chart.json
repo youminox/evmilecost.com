@@ -1,0 +1,203 @@
+{
+  "slug": "highway-speed-55-65-70-75-80-mph-efficiency-chart",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/highway-speed-55-65-70-75-80-mph-efficiency-chart/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev efficiency at 65 70 75 80 mph",
+  "title": "Aerodynamic Drag Math: EV Cost Per Mile at 55, 65, 70, 75 & 80 mph",
+  "seoTitle": "EV Efficiency & Cost at 55, 65, 70, 75 & 80 mph (Drag Chart)",
+  "metaDescription": "Cruising at 80 mph instead of 65 mph raises EV consumption 34%, lifting peak DCFC costs from $0.17/mi to $0.23/mi. Check your speed in our calculator.",
+  "excerpt": "See why aerodynamic drag scales with speed squared—pushing EV consumption 34% higher at 80 mph than at 65 mph—and calculate exact $/mile across US charging tiers. Discover when slowing from 80 mph to 70 mph actually gets you there faster by skipping a DC fast-charging stop.",
+  "quickAnswer": "Aerodynamic drag force increases with the square of vehicle speed (and power with speed cubed), causing a mild-weather midsize electric crossover to jump from 25.0 kWh/100 mi (4.00 mi/kWh) at 55 mph and 28.2 kWh/100 mi (3.55 mi/kWh) at 65 mph up to 33.9 kWh/100 mi (2.95 mi/kWh) at 75 mph and 37.7 kWh/100 mi (2.65 mi/kWh) at 80 mph—a 34% energy jump from 65 to 80 mph. At $0.56/kWh peak DC fast charging (94% efficiency), cruising 80 mph costs $0.225/mi versus $0.168/mi at 65 mph ($0.288/mi if combined with 1.28x freezing winter cold), and frequently eliminates the time saved by forcing an extra charging stop.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic low-angle rolling motion photograph of a sleek metallic gray electric crossover cruising smoothly along an open multi-lane US interstate highway in clear late-afternoon sunlight, subtle motion blur on pavement lane lines, aerodynamic silhouette, 50mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Sleek metallic gray electric crossover cruising on an open US interstate highway in late-afternoon sun"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Physics of Speed: Why 80 mph Burns 34% More kWh Than 65 mph"
+    },
+    {
+      "type": "p",
+      "text": "Every EV driver notices highway range evaporating much faster than city driving—the exact opposite of traditional gasoline cars, which peak in mpg at steady highway speeds. Gasoline engines run throttled and inefficient around town, whereas electric motors maintain ~90% efficiency everywhere, exposing **aerodynamic drag** as the dominant energy consumer above **50 mph**."
+    },
+    {
+      "type": "p",
+      "text": "Aerodynamic drag force scales with the **square of velocity**, meaning raising cruise speed from **65 mph to 80 mph (+23% faster)** increases aerodynamic wind resistance by **51%**, while total mechanical power required to push air aside climbs with the **cube of velocity (+86%)**. Because rolling resistance stays roughly constant per mile, total battery energy consumed per 100 miles (**kWh/100 mi**) climbs **34%** from **65 mph to 80 mph**—and **51%** from **55 mph to 80 mph**."
+    },
+    {
+      "type": "h2",
+      "text": "55, 65, 70, 75 & 80 mph Efficiency & Cost-Per-Mile Chart"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a typical **US midsize electric crossover** (EPA combined **3.33 mi/kWh / 30.0 kWh/100 mi**, drag coefficient ~0.24–0.27) on level dry interstate pavement in **mild 65°F–75°F** weather across **US Residential Avg L2 ($0.17/kWh, 89% eff.)**, **Apartment Shared L2 ($0.29/kWh, 89% eff.)**, **DCFC Off-Peak ($0.39/kWh, 94% eff.)**, and **DCFC Peak ($0.56/kWh, 94% eff.)**:"
+    },
+    {
+      "type": "table",
+      "caption": "EV Highway Speed Efficiency & Wall-to-Wheel Cost Per Mile (Mild 65°F–75°F Crossover)",
+      "headers": [
+        "Cruise Speed",
+        "mi/kWh (kWh/100 mi)",
+        "vs. 65 mph Draw",
+        "US Avg L2 ($0.17)",
+        "Apt L2 ($0.29)",
+        "DCFC Off-Peak ($0.39)",
+        "DCFC Peak ($0.56)"
+      ],
+      "rows": [
+        [
+          "55 mph (US Secondary Hwy)",
+          "4.00 mi/kWh (25.0)",
+          "-11% less",
+          "$0.048/mi",
+          "$0.081/mi",
+          "$0.104/mi",
+          "$0.149/mi"
+        ],
+        [
+          "65 mph (Efficiency Sweet Spot)",
+          "3.55 mi/kWh (28.2)",
+          "Baseline (0%)",
+          "$0.054/mi",
+          "$0.092/mi",
+          "$0.117/mi",
+          "$0.168/mi"
+        ],
+        [
+          "70 mph (Interstate Standard)",
+          "3.25 mi/kWh (30.8)",
+          "+9% more",
+          "$0.059/mi",
+          "$0.100/mi",
+          "$0.128/mi",
+          "$0.183/mi"
+        ],
+        [
+          "75 mph (Fast Interstate)",
+          "2.95 mi/kWh (33.9)",
+          "+20% more",
+          "$0.065/mi",
+          "$0.110/mi",
+          "$0.141/mi",
+          "$0.202/mi"
+        ],
+        [
+          "80 mph (Western/Texas Hwy)",
+          "2.65 mi/kWh (37.7)",
+          "+34% more",
+          "$0.072/mi",
+          "$0.123/mi",
+          "$0.156/mi",
+          "$0.225/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **80 mph** row. At **$0.56/kWh** peak DC fast charging, holding 80 mph pushes mild-weather energy cost to **$0.225/mi**—**83% higher than a 28 mpg regular-gas car ($0.123/mi at $3.45/gal)** and more than triple a **48 mpg hybrid ($0.072/mi)**. Even on an apartment **$0.29/kWh** garage charger, driving 80 mph puts your cost per mile right at **$0.123/mi** gas parity."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Compounding Cliff: 80 mph + Freezing Winter (1.28x) + Headwind",
+      "text": "Speed penalties multiply with temperature and aerodynamics. Running **80 mph (37.7 kWh/100 mi)** in **15°F–25°F freezing winter air (1.28x)** drives crossover consumption to **48.3 kWh/100 mi (2.07 mi/kWh)**—a staggering **$0.288/mi ($115.08 for a 400-mile drive)** at **$0.56/kWh** peak DCFC! Boxy 3-row SUVs, roof cargo boxes, and electric pickups cross **55–65 kWh/100 mi** under the same conditions."
+    },
+    {
+      "type": "h2",
+      "text": "The 400-Mile Road Trip Paradox: Why 70 mph Often Beats 80 mph Total Time"
+    },
+    {
+      "type": "p",
+      "text": "On a **400-mile interstate trip**, cruising at **80 mph** covers the pavement in **5 hours 00 minutes** of driving versus **5 hours 43 minutes** at **70 mph**—saving **43 minutes** behind the wheel. However, **80 mph** burns **150.8 net kWh** versus **123.2 net kWh** at **70 mph** (**+27.6 kWh** extra, or **29.4 billed kWh** at **94% DCFC efficiency**)."
+    },
+    {
+      "type": "p",
+      "text": "For a **75 kWh SUV** leaving home at 100% SoC, **70 mph** easily finishes 400 miles with **one 22-minute fast-charge stop**, whereas **80 mph** depletes the pack early and often forces either a deep slow taper above 80% SoC or a **second 20-minute exit-and-plug-in stop**. After adding exit ramps, payment handshakes, and charger ramp-up, arriving at **80 mph** saves barely **10–15 minutes** (or arrives **later** if a stall is queued) while costing **+$16.45 extra** at **$0.56/kWh** DCFC."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Sedan vs. Pickup Drag & Aero Wheel Impact",
+      "text": "Low-slung aero sedans (0.21–0.23 Cd) hold **3.1–3.4 mi/kWh** even at **75 mph**, whereas boxy electric pickups (0.30–0.36 Cd) drop under **1.7–2.0 mi/kWh** above 75 mph. Leaving **18-inch aero wheel covers** installed instead of open **21-inch performance wheels** preserves roughly **4%–8%** of highway efficiency precisely at 70–80 mph where drag dominates."
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Optimize Highway Speed & Charging Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cruise 68–72 mph on long interstate legs between distant DCFC hubs",
+          "text": "Trimming speed from **80 mph to 70 mph** cuts energy consumption by **18%**—often turning a two-stop road trip into a single fast stop."
+        },
+        {
+          "name": "Speed up only when arriving at a 250–350 kW station below 15% SoC",
+          "text": "For 800V EVs charging at 200+ kW, driving **75–78 mph** between dense stations can trim total trip time slightly—just budget **+$0.02–$0.04/mi** extra in peak DCFC spend."
+        },
+        {
+          "name": "Remove roof racks and cargo boxes when not hauling",
+          "text": "An empty roof box or crossbars increases highway aerodynamic drag by **12%–25%** at 75 mph—more than jumping from 65 mph to 75 mph alone."
+        },
+        {
+          "name": "Verify cold tire PSI before every interstate departure",
+          "text": "Underinflated sidewalls flex harder at 75 mph, wasting **4%–8%** more energy and overheating tread shoulders."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Road-Trip Hardware for Live Speed-vs-SoC Calibration"
+    },
+    {
+      "type": "p",
+      "text": "Live route telemetry and exact cold tire pressure make highway pacing effortless instead of stressful:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe):** Feeds live Wh/mi and remaining pack kWh straight into A Better Routeplanner (ABRP), updating optimal cruise speed dynamically if headwinds raise consumption.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI, All EVs & PHEVs):** Locks in cold highway tire PSI before you hit the interstate—preventing **4%–8%** rolling-resistance drag on long runs."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your real highway **mi/kWh** at 65, 70, 75, or 80 mph—plus local DCFC and home tariffs—in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much range does an EV lose going 75 mph or 80 mph instead of 65 mph?",
+      "a": "Because aerodynamic drag scales with speed squared, driving 75 mph increases energy consumption roughly 20% (cutting range ~17%) compared with 65 mph, and cruising at 80 mph raises consumption roughly 34% (cutting range ~25%)."
+    },
+    {
+      "q": "What is the most efficient highway speed for an electric vehicle?",
+      "a": "Physically, EV efficiency peaks around 25–35 mph in mild weather, while on US interstates 55–65 mph is the practical highway sweet spot—delivering 3.55 to 4.00 mi/kWh (25.0–28.2 kWh/100 mi) in a midsize crossover before cubic aero power demand surges."
+    },
+    {
+      "q": "Is driving 80 mph actually faster on an EV road trip?",
+      "a": "Not always. On a 400-mile trip, driving 80 mph instead of 70 mph saves ~43 minutes on the road but burns ~27.6 extra net kWh. If that extra burn forces a second DC fast-charging stop (or slower charging above 80% SoC), total door-to-door time often breaks even while costing $16+ more."
+    },
+    {
+      "q": "How much does 80 mph highway driving cost per mile at public fast chargers?",
+      "a": "At 2.65 mi/kWh (37.7 kWh/100 mi) in mild weather, 80 mph costs $0.156/mi on $0.39/kWh off-peak DCFC and $0.225/mi on $0.56/kWh peak DCFC—rising to $0.288/mi if combined with 15°F–25°F freezing winter weather (1.28x)."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/18-inch-aero-wheels-vs-21-inch-performance-wheels/",
+    "/ev-charging-efficiency-and-kwh-math/regenerative-braking-one-pedal-efficiency-savings/",
+    "/ev-charging-efficiency-and-kwh-math/lfp-vs-nmc-battery-charging-efficiency-and-cold/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "comparing-cost-per-mile-at-65-vs-75-mph",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/comparing-cost-per-mile-at-65-vs-75-mph/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev cost per mile at 65 mph vs 75 mph",
+  "title": "Why Driving 75 mph Instead of 65 mph Costs 22% More Per Mile in an EV",
+  "seoTitle": "EV Cost Per Mile at 65 mph vs. 75 mph: 22% Highway Penalty",
+  "metaDescription": "Cruising 75 mph vs. 65 mph adds 22% energy use—lifting peak DCFC from $0.165 to $0.202/mi ($60.57 per 300 miles). Compare sedan, SUV, and winter math.",
+  "excerpt": "See why aerodynamic drag makes cruising 75 mph roughly 22% more expensive per mile than 65 mph in a US electric vehicle. Compare exact $/mile and 300-mile interstate trip bills across home Level 2, apartment pedestals, and peak DC fast chargers.",
+  "quickAnswer": "Because aerodynamic drag force rises with velocity squared, stepping up from 65 mph to 75 mph (+15.4% speed) raises real-world EV energy consumption by roughly 22%—dropping a 3.60 mi/kWh electric SUV down to 2.95 mi/kWh. Over 300 highway miles on peak $0.56/kWh DC fast charging (94% efficiency), cruising at 75 mph jumps cost from $49.65 ($0.165/mi) to $60.57 ($0.202/mi)—or $77.53 ($0.258/mi) in 15°F–25°F freezing winter weather.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic golden-hour view of a sleek silver electric crossover SUV cruising steadily in the right lane of a wide US interstate highway through open desert scrubland under clear late-afternoon skies, low tracking camera angle, natural sunlight, zero text, zero road sign words, zero logos, zero watermarks.",
+    "alt": "Silver electric crossover SUV cruising on an open US interstate highway at golden hour"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Aerodynamic Physics Behind the 22% Highway Speed Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Gasoline engines often feel comfortable at 75 mph because internal-combustion gearing hides part of the aerodynamic penalty inside pumping efficiency gains. Electric drivetrains run at ~90% efficiency across nearly every speed, which means **aerodynamic drag dominates your energy bill** above 55 mph. Because air resistance scales with the square of speed (`(75 ÷ 65)² = 1.331`, a **33.1% jump in wind drag**), total energy burned per mile—blending rolling resistance and aero drag—typically increases by **22%** when moving from **65 mph to 75 mph**."
+    },
+    {
+      "type": "p",
+      "text": "That **ev cost per mile at 65 mph vs 75 mph** swing hits apartment drivers relying on public DC fast chargers twice as hard as homeowners charging overnight. In a benchmark **3.60 mi/kWh** SUV (**27.78 kWh/100 mi stored** at 65 mph), a **22% consumption penalty** increases energy demand to **33.89 kWh/100 mi**—cutting real-world efficiency down to **2.95 mi/kWh** before any winter cold or headwind."
+    },
+    {
+      "type": "h2",
+      "text": "65 mph vs. 75 mph Cost Per Mile & 300-Mile Trip Table"
+    },
+    {
+      "type": "p",
+      "text": "The table below prices a **300-mile interstate leg** in our benchmark SUV (**83.33 kWh stored** at 65 mph vs. **101.67 kWh stored** at 75 mph) using **89% Level 2** and **94% DCFC** efficiencies in mild **65°F–75°F** weather—plus a **28 MPG gas car ($3.45/gal = $0.123/mi, $36.96 per 300 miles)** for context."
+    },
+    {
+      "type": "table",
+      "caption": "3.60 mi/kWh EV SUV Cost at 65 mph vs. 75 mph (+22% Energy Use, Mild Weather)",
+      "headers": [
+        "Charging Tier & Efficiency",
+        "65 mph $/Mile (3.60 mi/kWh)",
+        "75 mph $/Mile (2.95 mi/kWh)",
+        "300-Mi Trip @ 65 mph",
+        "300-Mi Trip @ 75 mph",
+        "Speed Penalty Per 300 Mi"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU L2 ($0.12, 89%)",
+          "$0.037/mi",
+          "$0.046/mi",
+          "$11.24 (93.6 kWh)",
+          "$13.71 (114.2 kWh)",
+          "+$2.47"
+        ],
+        [
+          "US Residential Avg L2 ($0.17, 89%)",
+          "$0.053/mi",
+          "$0.065/mi",
+          "$15.92 (93.6 kWh)",
+          "$19.42 (114.2 kWh)",
+          "+$3.50"
+        ],
+        [
+          "Apartment Shared L2 ($0.29, 89%)",
+          "$0.091/mi",
+          "$0.110/mi",
+          "$27.15 (93.6 kWh)",
+          "$33.13 (114.2 kWh)",
+          "+$5.98"
+        ],
+        [
+          "Public Curbside L2 ($0.34, 89%)",
+          "$0.106/mi",
+          "$0.130/mi",
+          "$31.84 (93.6 kWh)",
+          "$38.84 (114.2 kWh)",
+          "+$7.00"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39, 94%)",
+          "$0.115/mi",
+          "$0.141/mi",
+          "$34.58 (88.7 kWh)",
+          "$42.19 (108.2 kWh)",
+          "+$7.61"
+        ],
+        [
+          "Public DCFC Peak ($0.56, 94%)",
+          "$0.165/mi",
+          "$0.202/mi",
+          "$49.65 (88.7 kWh)",
+          "$60.57 (108.2 kWh)",
+          "+$10.92"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At home on **$0.12/kWh** off-peak electricity, driving 75 mph adds only **$2.47** per 300 miles (**$0.037 to $0.046/mi**) because energy is cheap. On **$0.39/kWh** off-peak DCFC, however, jumping from 65 mph to 75 mph pushes your EV from **below gasoline ($0.115/mi)** to **above a 28 MPG gas car ($0.141/mi vs. $0.123/mi)**! And on **$0.56/kWh** peak DCFC, 75 mph hits **$0.202/mile ($60.57 for 300 miles)**—**64% costlier** than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "How Vehicle Shape and Winter Cold Multiply the 75 mph Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Not every EV pays the same dollar toll at 75 mph. Slippery sedans hold lower drag than upright trucks, and freezing winter air is denser—further increasing aerodynamic resistance while forcing cabin heat to run harder:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Compact EV Sedan (4.10 mi/kWh @ 65 mph -> 3.36 mi/kWh @ 75 mph):** Peak **$0.56/kWh** DCFC climbs from **$0.145/mi** to **$0.177/mi** (**$43.59 vs. $53.19** per 300 miles).",
+        "**Boxy EV Pickup / 3-Row SUV (2.50 mi/kWh @ 65 mph -> 2.05 mi/kWh @ 75 mph):** Peak **$0.56/kWh** DCFC jumps from **$0.238/mi** to **$0.291/mi** (**$71.49 vs. $87.23** per 300 miles)—and even **$0.29/kWh** apartment L2 hits **$0.159/mi** at 75 mph.",
+        "**Freezing Winter at 75 mph (1.28x Penalty):** Combining 75 mph (**2.95 mi/kWh**) with **15°F–25°F** cold (**2.31 mi/kWh** net) pushes peak DCFC to **$0.258/mile ($77.53 per 300 miles)** in a standard crossover—making it more than double the fuel cost of a 28 MPG gas car."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Benchmark: Why 65 mph Can Beat 75 mph on Total Trip Time Too",
+      "text": "Driving 300 miles at 75 mph takes **4 hours 0 minutes** of wheel time versus **4 hours 37 minutes** at 65 mph (a 37-minute drive gap). Yet consuming **18.3 kWh less** at 65 mph often skips an entire **25–30 minute DC fast-charging stop** (or shortens two stops into one), cutting **$10.92** in peak DCFC spend while arriving at nearly the exact same clock time."
+    },
+    {
+      "type": "h2",
+      "text": "Starting Trips With a 100% Overnight AC Charge"
+    },
+    {
+      "type": "p",
+      "text": "Every mile of highway driving you begin on overnight AC electricity replaces **$0.39–$0.56/kWh** corridor DCFC with **$0.12–$0.17/kWh** residential power. For drivers with a 240V garage setup, a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A)** (`16A–50A`, `240V AC`, `SAE J1772`, `UL Listed / ENERGY STAR`) lets you schedule a top-off to 100% right before a 6 AM departure—while preconditioning the cabin and battery pack from wall power instead of draining range."
+    },
+    {
+      "type": "p",
+      "text": "If you stay overnight with family or rent a cabin along your route, packing a **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`16A–40A Adjustable`, `110V–240V Dual`, `SAE J1772`, `FCC & IP65`) turns a 120V/240V outlet into cheap return-leg miles—see our [plugged-in vs. unplugged preconditioning comparison](/home-vs-public-charging-comparisons/cost-of-preconditioning-battery-plugged-in-vs-unplugged/) for winter launch savings."
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Highway Strategy to Cut Interstate EV Fuel Bills by 20%+"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Set Adaptive Cruise to 65–68 mph on Paid DCFC Legs",
+          "text": "Whenever you pay **$0.39–$0.56/kWh** on the highway, holding 65–68 mph protects your range buffer, skips marginal top-offs, and avoids crossing the [gasoline cost red line](/home-vs-public-charging-comparisons/when-public-charging-costs-more-than-gasoline/)."
+        },
+        {
+          "name": "Save 75 mph for Cheap Home-Fed Commutes",
+          "text": "If a 40-mile round-trip commute starts and ends at a **$0.12/kWh** home wallbox, 75 mph adds only **$0.33/day**—worth it when time is tight, unlike a 300-mile DCFC road trip."
+        },
+        {
+          "name": "Keep Tires at Placard PSI Before Highway Runs",
+          "text": "Cold morning air drops tire pressure 3–5 PSI; restoring manufacturer cold PSI cuts rolling drag and keeps winter efficiency closer to mild benchmarks—critical for [college student and campus commuters](/home-vs-public-charging-comparisons/ev-charging-cost-for-college-students-on-campus/) driving long weekend highways."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test how your highway speed, winter climate, and local DC fast-charging rates affect cost per mile in our **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much more energy does an EV use at 75 mph compared to 65 mph?",
+      "a": "Driving 75 mph instead of 65 mph (+15.4% speed) increases aerodynamic drag force by 33.1% and raises real-world EV energy consumption per mile by roughly 22%—dropping a 3.60 mi/kWh SUV to about 2.95 mi/kWh."
+    },
+    {
+      "q": "How much extra does 75 mph cost per 300 miles on public fast chargers?",
+      "a": "In a 3.60 mi/kWh EV at 94% DCFC efficiency, 300 miles at 65 mph costs $34.58 off-peak ($0.39/kWh) or $49.65 peak ($0.56/kWh). Cruising at 75 mph raises that to $42.19 off-peak (+$7.61) or $60.57 peak (+$10.92)."
+    },
+    {
+      "q": "Does slowing down from 75 mph to 65 mph make an EV road trip take longer?",
+      "a": "Often no. While 65 mph adds 37 minutes of driving per 300 miles, using 22% less energy frequently eliminates an entire 25–30 minute fast-charging stop—making arrival times nearly identical while cutting charging costs."
+    },
+    {
+      "q": "Why does 75 mph hurt apartment EV drivers more than homeowners?",
+      "a": "On $0.12/kWh home charging, the 22% speed penalty costs less than $0.01/mile ($2.47 per 300 miles). On $0.56/kWh peak DCFC relied on by many apartment renters, that same speed jump adds $0.037/mile ($10.92 per 300 miles) and pushes cost per mile well past gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/cost-of-preconditioning-battery-plugged-in-vs-unplugged/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-for-college-students-on-campus/",
+    "/home-vs-public-charging-comparisons/multi-unit-condo-submeter-cost-per-kwh-benchmark/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

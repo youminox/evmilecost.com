@@ -1,0 +1,271 @@
+{
+  "slug": "billings-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/billings-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost billings mt",
+  "title": "EV Charging Cost in Billings, MT: Home vs. Public",
+  "seoTitle": "Billings, MT EV Charging Cost: NorthWestern TOU vs. DCFC",
+  "metaDescription": "Billings, MT EV charging costs $0.031/mi ($31.21/mo) on NorthWestern TOU vs. $0.075/mi apartment L2 and $3.42/gal gas. Use our EV cost-per-mile calculator.",
+  "excerpt": "NorthWestern Energy's $0.13/kWh residential and $0.10/kWh off-peak TOU rates give Billings EV drivers massive savings against $3.42/gal Montana gas, while sparse I-90/I-94 fast-charging corridors make home Level 2 and NACS adapter compatibility essential. Compare every tier, winter heating draw, and PHEV math.",
+  "quickAnswer": "Powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Billings, MT costs $31.21/mo ($0.0312/mi) on NorthWestern Energy's $0.10/kWh off-peak Time-of-Use rate, $40.57/mo ($0.0406/mi) on $0.13/kWh standard residential Level 2, and $74.91/mo ($0.0749/mi) at a $0.24/kWh apartment shared Level 2 garage. Against $3.42/gal regular gasoline ($122.14/mo at 28 MPG), home TOU saves $90.93/mo, whereas $0.46/kWh public DC fast charging ($135.93/mo) runs $13.79/mo more than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Late-afternoon photograph of a white electric crossover SUV plugged into a Level 2 charger outside a modern stucco-and-timber apartment garage in Billings, Montana, golden Rimrocks sandstone cliffs glowing under clear Mountain West skies in the background, realistic photography, zero text, zero street signs with words, zero logos, zero watermarks.",
+    "alt": "White electric crossover charging outside an apartment garage with the Rimrocks behind Billings, Montana"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "NorthWestern Energy Tariffs vs. $3.42/gal Billings Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "In south-central Montana, **NorthWestern Energy** combines low residential power—**$0.13/kWh** standard residential and **$0.10/kWh** off-peak Time-of-Use (TOU)—with relatively pricey **$3.42/gal regular gasoline**. At local pump prices, a **28 MPG** ICE vehicle spends **$0.1221/mi ($122.14 per 1,000 miles)** and a **48 MPG** hybrid spends **$0.0712/mi ($71.25/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Applying real **wall-to-wheel conversion efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DCFC), a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DC fast chargers. On NorthWestern Energy's `$0.10/kWh` TOU tier, 1,000 miles costs **$31.21/mo**—saving **$90.93/mo** against 28 MPG gasoline and even cutting fuel spend to less than half of a 48 MPG hybrid."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Billings Gas Parity: $0.391/kWh on Level 2 vs. $0.413/kWh on DCFC",
+      "text": "With **$3.42/gal** gas putting a 28 MPG driver at **$122.14/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.391/kWh** on Level 2 and **$0.413/kWh** on DC fast charging. NorthWestern TOU (**$0.10/kWh**), flat residential (**$0.13/kWh**), **$0.24/kWh** apartment Level 2 (**$74.91/mo**), and **$0.34/kWh** retail Level 2 all beat gasoline in mild weather, while un-discounted **$0.46/kWh** public DCFC (**$135.93/mo** mild, **$174.00/mo** winter) costs **$13.79 to $51.86/mo more** than gas."
+    },
+    {
+      "type": "h2",
+      "text": "Billings EV Charging Cost by Tier and Montana Winter Draw"
+    },
+    {
+      "type": "p",
+      "text": "Freezing winters in Billings, MT (`15°F–25°F`) add **~22% to 28%** (`1.28x` Freezing Winter benchmark) to `kWh/100 mi` consumption for cabin and pack heating, while dry **95°F+** summer afternoons add **13%** (`1.13x`). Thanks to NorthWestern Energy's `$0.10–$0.13/kWh` base pricing, even a **1.28x winter freeze** keeps home TOU at **$39.95/mo**, flat residential Level 2 at **$51.94/mo**, and `$0.24/kWh` apartment Level 2 at **$95.88/mo**—all still well under **$122.14/mo** gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Billings, MT 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (NorthWestern / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x",
+        "15°F–25°F Winter 1.28x",
+        "Mild vs. $3.42/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU (NorthWestern)",
+          "$0.10/kWh (89%)",
+          "312.1 kWh",
+          "$0.0312/mi | $31.21/mo",
+          "$0.0353/mi | $35.27/mo",
+          "$0.0400/mi | $39.95/mo",
+          "Saves $90.93/mo"
+        ],
+        [
+          "Home L2 Standard Res (NorthWestern)",
+          "$0.13/kWh (89%)",
+          "312.1 kWh",
+          "$0.0406/mi | $40.57/mo",
+          "$0.0458/mi | $45.85/mo",
+          "$0.0519/mi | $51.94/mo",
+          "Saves $81.57/mo"
+        ],
+        [
+          "Home L1 120V Outlet (NorthWestern)",
+          "$0.13/kWh (85%)",
+          "326.8 kWh",
+          "$0.0425/mi | $42.48/mo",
+          "$0.0480/mi | $48.01/mo",
+          "$0.0544/mi | $54.38/mo",
+          "Saves $79.66/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.24/kWh (89%)",
+          "312.1 kWh",
+          "$0.0749/mi | $74.91/mo",
+          "$0.0846/mi | $84.64/mo",
+          "$0.0959/mi | $95.88/mo",
+          "Saves $47.24/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.1061/mi | $106.12/mo",
+          "$0.1199/mi | $119.91/mo",
+          "$0.1358/mi | $135.83/mo",
+          "Saves $16.03/mo"
+        ],
+        [
+          "Public DCFC Off-Peak",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.1152/mi | $115.25/mo",
+          "$0.1302/mi | $130.23/mo",
+          "$0.1475/mi | $147.52/mo",
+          "Saves $6.89/mo"
+        ],
+        [
+          "Billings Peak Public DCFC",
+          "$0.46/kWh (94%)",
+          "295.5 kWh",
+          "$0.1359/mi | $135.93/mo",
+          "$0.1536/mi | $153.61/mo",
+          "$0.1740/mi | $174.00/mo",
+          "Costs $13.79/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Comparison Across Billings Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "On NorthWestern Energy's `$0.10/kWh` TOU plan, a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) spends **$27.40/mo** (`$0.027/mi`), a **Chevy Equinox EV FWD** (`3.4 mi/kWh`) spends **$33.05/mo**, and a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) costs **$51.07/mo**—compared to **$222.44/mo** on `$0.46/kWh` public DCFC. For Montana PHEVs facing **$3.42/gal** gas, a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.0900/mi** gas) breaks even at **$0.232/kWh** on Level 2, and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0658/mi** gas) breaks even at **$0.234/kWh**. Home NorthWestern power (`$0.10–$0.13/kWh`) saves heavily, while `$0.24/kWh` apartment Level 2 is marginally pricier per mile than gas."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Billings (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "NorthWestern TOU ($0.10)",
+        "Residential ($0.13)",
+        "Apartment L2 ($0.24)",
+        "Public DCFC ($0.46)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$27.40/mo ($0.027/mi)",
+          "$35.63/mo ($0.036/mi)",
+          "$65.77/mo ($0.066/mi)",
+          "$119.36/mo ($0.119/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$31.21/mo ($0.031/mi)",
+          "$40.57/mo ($0.041/mi)",
+          "$74.91/mo ($0.075/mi)",
+          "$135.93/mo ($0.136/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo ($0.033/mi)",
+          "$42.96/mo ($0.043/mi)",
+          "$79.31/mo ($0.079/mi)",
+          "$143.93/mo ($0.144/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo ($0.051/mi)",
+          "$66.39/mo ($0.066/mi)",
+          "$122.57/mo ($0.123/mi)",
+          "$222.44/mo ($0.222/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.090/mi)",
+          "$0.0387/mi EV",
+          "$0.0504/mi EV",
+          "$0.0930/mi EV (gas cheaper)",
+          "Gas cheaper above $0.232/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.066/mi)",
+          "$0.0281/mi EV",
+          "$0.0365/mi EV",
+          "$0.0674/mi EV (gas cheaper)",
+          "Gas cheaper above $0.234/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sparse Montana Corridors, NEC 80% Limits & NACS Adapters"
+    },
+    {
+      "type": "p",
+      "text": "Sparse fast-charging corridors across eastern and central Montana make home or apartment Level 2 and NACS adapter compatibility high priority for Billings drivers. Securing even a 120V outlet in the Heights, West End, or downtown Billings (`$42.48/mo` at `$0.13/kWh`) eliminates daily range anxiety while saving **$93.45/mo** versus `$0.46/kWh` fast charging."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rules & High-Plains Adapter Checklist",
+      "text": "Always enforce **NEC 80% continuous load limits** on residential and apartment circuits: **12A max** on a 15A 120V outlet, **24A max** on a 30A 240V dryer plug, and **40A max** on a 50A outlet. A **16A–40A adjustable SAE J1772 portable charger** (**110V–240V Dual**) with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** weather protection handles cold garages reliably. Because DCFC spacing along I-90 toward Bozeman and I-94 toward Miles City is wide, CCS1 EVs need a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)** to access Tesla V3/V4 Superchargers, while NACS drivers using ChargePoint, Blink, or FLO Level 2 stalls should carry an **80A continuous / 250V AC J1772-to-NACS adapter** (**UL / IP54**) with a **security lock ring**. Explore our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "Action Plan for Low-Cost EV Driving in Billings"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Prioritize home or apartment AC charging:** At `$0.10–$0.13/kWh` home power (`$31.21–$40.57/mo`) or `$0.24/kWh` apartment Level 2 (`$74.91/mo`), Billings EV drivers save **$47 to $91/mo** versus `$3.42/gal` gas.",
+        "**Use a 25% DCFC membership on I-90/I-94 trips:** At `$0.46/kWh`, a **$7/mo** discount pass drops sessions to **$0.345/kWh**, breaking even at **60.9 wall kWh/mo** (~**1.27 Model Y 20%–80% sessions** of 47.9 wall kWh) and dipping below `$0.413/kWh` gas parity.",
+        "**Pack dual-standard adapters:** Carrying both NACS-to-CCS1 (for CCS1 cars) or J1772-to-NACS (for NACS cars) removes single-network bottlenecks on Montana highway stretches.",
+        "**Compare regional cities:** Check [Columbia, SC](/city-ev-charging-costs/columbia-ev-charging-cost/), [Birmingham, AL](/city-ev-charging-costs/birmingham-ev-charging-cost/), and [Fort Lauderdale, FL](/city-ev-charging-costs/fort-lauderdale-ev-charging-cost/) on our [US city EV charging costs hub](/city-ev-charging-costs/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Secure 120V or 240V AC charging at your home or apartment",
+          "text": "Even a 120V outlet on NorthWestern Energy's $0.13/kWh rate covers 1,000 miles/month for $42.48."
+        },
+        {
+          "name": "Dial portable EVSE amperage to 80% of the breaker rating",
+          "text": "Lock in 12A on 15A 120V outlets or 24A–40A on 240V receptacles for safe overnight operation."
+        },
+        {
+          "name": "Carry UL 2252 / J1772 adapters and a 25% DCFC pass on highway trips",
+          "text": "Above 61 wall kWh/month, a $7/mo pass cuts $0.46/kWh DCFC to $0.345/kWh across sparse corridors."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calculate Your Exact Billings EV or PHEV Cost"
+    },
+    {
+      "type": "cta",
+      "text": "Plug your NorthWestern Energy rate and vehicle efficiency into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does home EV charging cost in Billings, MT?",
+      "a": "On NorthWestern Energy's $0.10/kWh off-peak TOU tier at 89% Level 2 efficiency, 1,000 miles/month in a 3.6 mi/kWh Model Y costs $31.21/mo ($0.0312/mi). Standard $0.13/kWh residential Level 2 runs $40.57/mo ($0.0406/mi), saving $81.57 to $90.93/mo versus $3.42/gal gasoline ($122.14/mo at 28 MPG)."
+    },
+    {
+      "q": "Why are NACS adapters especially important around Billings, MT?",
+      "a": "Sparse fast-charging corridors across Montana mean relying on a single DCFC network can leave wide gaps on I-90 and I-94. A UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC) unlocks Tesla V3/V4 Superchargers for CCS1 EVs, while an 80A J1772-to-NACS adapter opens public AC stations to NACS vehicles."
+    },
+    {
+      "q": "How much do Montana winters raise Billings EV charging bills?",
+      "a": "Freezing 15°F–25°F winters add roughly 22% to 28% (1.28x multiplier) to EV kWh/100 mi demand for cabin and battery heating. That moves NorthWestern TOU from $31.21/mo to $39.95/mo and $0.24/kWh apartment Level 2 from $74.91/mo to $95.88/mo—both still well below $122.14/mo gas."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at a Billings apartment Level 2 charger?",
+      "a": "At $3.42/gal gas, a 38 MPG RAV4 Prime ($0.0900/mi on gas) breaks even at $0.232/kWh on Level 2, and a 52 MPG Prius Prime ($0.0658/mi) breaks even at $0.234/kWh. Home NorthWestern power ($0.10–$0.13/kWh) saves big, whereas $0.24/kWh apartment L2 is slightly pricier per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/columbia-ev-charging-cost/",
+    "/city-ev-charging-costs/birmingham-ev-charging-cost/",
+    "/city-ev-charging-costs/fort-lauderdale-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

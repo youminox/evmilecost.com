@@ -1,0 +1,304 @@
+{
+  "slug": "hyundai-ioniq-5-lr-rwd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/hyundai-ioniq-5-lr-rwd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hyundai ioniq 5 long range rwd tesla supercharger and nacs compatibility",
+  "title": "Hyundai Ioniq 5 Long Range RWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Hyundai Ioniq 5 LR RWD Native NACS, Supercharger & 240 kW Guide",
+  "metaDescription": "Hyundai Ioniq 5 LR RWD (native NACS, 84 kWh) Supercharger access, 800V 240 kW DC & CCS1/J1772 adapters: $0.039/mi TOU vs. $0.170/mi DCFC. Use our calculator.",
+  "excerpt": "Review native NACS (J3400) port specs, why 400V Tesla V3 Superchargers run slower than 800V 350 kW CCS1 dispensers, and which J1772/CCS1 adapters the 84.0 kWh Hyundai Ioniq 5 Long Range RWD needs. Compare 120V/208V apartment speeds and $/mile rates.",
+  "quickAnswer": "The Hyundai Ioniq 5 Long Range RWD features a native NACS (SAE J3400) port for direct plug-in access at Tesla V3/V4 Superchargers, supports 11.0 kW AC and up to 240 kW DC fast charging, and uses CCS1-to-NACS or J1772-to-NACS adapters for non-NACS public stations. Rated at 3.5 mi/kWh (28.6 kWh/100 mi), mild-weather driving costs $0.039/mile on $0.12/kWh home TOU, $0.093/mile on $0.29/kWh apartment Level 2, and $0.170/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic low three-quarter rear view of a digital teal Hyundai Ioniq 5 Long Range RWD electric crossover parked at a modern US public NACS DC fast charging stall, native NACS port on the passenger-side rear fender connected directly without an adapter, clean afternoon natural light, asphalt bay lines, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Teal Hyundai Ioniq 5 Long Range RWD plugged directly into a native NACS fast charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native NACS (SAE J3400) Port, 11.0 kW AC & 240 kW 800V DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "Unlike earlier CCS1-equipped E-GMP crossovers, the **Hyundai Ioniq 5 Long Range RWD** ships with a **native NACS (SAE J3400) charging port** on the passenger-side rear quarter panel. Because NACS unifies AC and DC power on the same primary pins, a single receptacle handles 120V Level 1, 240V Level 2 up to **11.0 kW AC** (**9.79 kW net** into the **84.0 kWh usable pack** after 11% Level 2 loss, adding **34.3 miles per hour**), and DC fast charging up to **240 kW**."
+    },
+    {
+      "type": "p",
+      "text": "On 800V-native fast chargers, the Ioniq 5 Long Range RWD restores **20% to 80% (50.4 kWh stored, 53.62 kWh billed at 94% DCFC efficiency)**—good for **176.4 mild-weather miles**—in roughly **18 to 22 minutes**. Having native NACS eliminates the NACS-to-CCS1 adapter at Tesla Superchargers, though you will still want reverse adapters (**CCS1-to-NACS** and **J1772-to-NACS**) to unlock legacy public networks and apartment Level 2 pedestals."
+    },
+    {
+      "type": "h2",
+      "text": "800V Architecture vs. 400V V3 Superchargers: Speed & Port Placement"
+    },
+    {
+      "type": "p",
+      "text": "Even though your native NACS port clicks straight into **Tesla V3 and V4 Superchargers**, voltage physics still determine charge time. Standard **Tesla V3 Superchargers** supply ~400V–500V DC, requiring the Ioniq 5's rear motor inverter to boost voltage up to the pack's 800V-class level. That step-up limit typically caps V3 sessions around **~125–135 kW**, stretching a 20%–80% fill to roughly **30–34 minutes**."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, 800V-capable **350 kW CCS1 dispensers** (Electrify America, EVgo) paired with a **500A / 1,000V CCS1-to-NACS adapter**—or native 800V **IONNA and V4 Supercharger cabinets**—unlock up to **240 kW** directly, cutting dwell time nearly in half. Also note stall alignment: because Hyundai places the NACS port on the **passenger-side rear fender** (opposite Tesla's driver-side rear corner), short V3 cords often require backing into the rightmost end bay or choosing longer-cord V4 stalls."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Native NACS Drivers Still Carry CCS1-to-NACS & J1772-to-NACS Adapters",
+      "text": "Carrying a **500A / 1,000V CCS1-to-NACS DC adapter** preserves full 240 kW (~18–22 minute) charging at 350 kW Electrify America and EVgo stations when a 400V V3 Supercharger would take 30+ minutes. Meanwhile, an **80A / 250V J1772-to-NACS AC adapter with a security lock ring** (UL / IP54) lets you plug into thousands of apartment garages, ChargePoint, Blink, and FLO Level 2 pedestals without someone unplugging your cord mid-session."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (NEC 80% Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging is capped at **80% of the breaker's rating**. At **3.5 mi/kWh (28.6 kWh/100 mi)**, the Ioniq 5 Long Range RWD recovers impressive daily range on modest residential and apartment circuits—even after accounting for the **13.3% wattage drop** on **208V three-phase commercial apartment garages** (`208V ÷ 240V = 0.867`)."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Ioniq 5 LR RWD Charging Speeds Across Outlets & DC Networks (3.5 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (50.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "4.3 mi/hr",
+          "41.2 hrs (~42.8 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "5.7 mi/hr",
+          "30.9 hrs (~57.1 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "12.0 mi/hr",
+          "14.7 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "17.9 mi/hr",
+          "9.8 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "25.9 mi/hr",
+          "6.8 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "29.9 mi/hr",
+          "5.9 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 46A (60A breaker)",
+          "11.00 kW",
+          "9.79 kW",
+          "34.3 mi/hr",
+          "5.1 hrs"
+        ],
+        [
+          "Tesla V3 Supercharger (Native NACS, 94% eff.)",
+          "400V DC (~125–135 kW)",
+          "~135 kW",
+          "~127 kW",
+          "~310–350 mi/hr avg",
+          "~30–34 min"
+        ],
+        [
+          "350 kW 800V CCS1 / V4 / IONNA (94% eff.)",
+          "800V DC (up to 240 kW)",
+          "Up to 240 kW",
+          "Up to 226 kW",
+          "~480–580 mi/hr avg",
+          "~18–22 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Do Not Mix Up AC J1772 and DC CCS1 Adapters on NACS",
+      "text": "A **J1772-to-NACS AC adapter** (80A / 250V AC) only carries single-phase AC power and will not initiate at a DC fast charger. Conversely, a **CCS1-to-NACS DC adapter** (500A / 1,000V DC) connects only to high-voltage DC pins and cannot charge at an apartment ChargePoint or Blink Level 2 station. Always use a **UL 2231 / FCC-certified NACS portable cord** on home NEMA outlets."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Spend Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **28.6 kWh/100 mi**, wall-metered draw equals **33.6 wall kWh per 100 miles on Level 1 (85%)**, **32.1 wall kWh on Level 2 (89%)**, and **30.4 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC fill (50.4 kWh stored, 53.62 kWh billed)** adds **176.4 mild miles** for **$20.37** on Tesla Membership ($0.38/kWh), **$20.91** off-peak ($0.39/kWh), **$22.52** on Electrify America Pass+ ($0.42/kWh), **$27.88** at non-member Superchargers ($0.52/kWh), or **$30.03** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Ioniq 5 LR RWD Cost Per Mile & 1,000-Mile Monthly Spend by Season",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.039/mi",
+          "$0.044/mi",
+          "$0.049/mi",
+          "$38.56"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.055/mi",
+          "$0.062/mi",
+          "$0.070/mi",
+          "$54.63"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.093/mi",
+          "$0.105/mi",
+          "$0.119/mi",
+          "$93.19"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.109/mi",
+          "$0.123/mi",
+          "$0.140/mi",
+          "$109.26"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.119/mi",
+          "$0.134/mi",
+          "$0.152/mi",
+          "$118.66"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.170/mi",
+          "$0.193/mi",
+          "$0.218/mi",
+          "$170.38"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Benchmarked against our **28 MPG regular-gas baseline ($3.45/gal = $0.123/mi)**, the Ioniq 5 Long Range RWD beats gasoline across every Level 2 tier—and even stays cheaper on **$0.38/kWh Tesla Member ($0.116/mi)** and **$0.39/kWh off-peak DCFC ($0.119/mi)**. **EA Pass+ ($7.00/mo)** breaks even inside one 20%–80% fill ($7.51 saved), while **Tesla Membership ($12.99/mo)** pays off at two fills per month ($7.51 saved per stop)."
+    },
+    {
+      "type": "h2",
+      "text": "NACS Hardware Kit & 4-Step Fast-Charging Routine"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Portable Level 1 & Level 2 NACS Charger (12A–40A, 110V–240V, UL 2231 / FCC):** Native NACS plug with built-in charge-port opener and swappable NEMA 5-15 / 14-50 cords.",
+        "**80A / 250V J1772-to-NACS Adapter with Security Lock Ring (UL / IP54):** Unlocks apartment ChargePoint, Blink, and FLO Level 2 stalls while blocking unauthorized unplugging.",
+        "**500A / 1,000V CCS1-to-NACS DC Adapter (CE / FCC / IP55):** Lets your native-NACS Ioniq 5 tap 240 kW 800V Electrify America and EVgo stations.",
+        "**1000A 12V Lithium Jump Starter (UL 2743):** Essential winter insurance if a drained 12V auxiliary battery prevents high-voltage contactor closure.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Keeps tire pressure dialed in so cold weather does not add 4%–8% rolling-resistance loss."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick 800V Cabinets When Time Matters Most",
+          "text": "Use your CCS1-to-NACS adapter at 350 kW Electrify America or IONNA stations for 18–22 minute stops, or plug directly into V3 Superchargers when $0.38/kWh member rates beat speed."
+        },
+        {
+          "name": "Back Into End Bays at Short-Cord V3 Superchargers",
+          "text": "Position the passenger-side rear port cleanly next to V3 end pedestals or choose V4 sites with longer cables."
+        },
+        {
+          "name": "Trigger Battery Preconditioning in 15°F–25°F Cold",
+          "text": "Route to your DC charger in Hyundai navigation 20–30 minutes early so cold cells accept peak power upon arrival."
+        },
+        {
+          "name": "Match Portable NACS Cord Amperage to Outlet Breakers",
+          "text": "Apply NEC 80% rules on apartment outlets (12A on 15A 120V, 24A on 30A 240V, 40A on 50A 240V)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your Ioniq 5 Long Range RWD charging spend across home TOU, apartment 208V Level 2, and Supercharger vs. EA memberships in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Hyundai Ioniq 5 Long Range RWD need an adapter for Tesla Superchargers?",
+      "a": "No. This Hyundai Ioniq 5 Long Range RWD comes with a native NACS (SAE J3400) port and plugs directly into Tesla V3 and V4 Superchargers without an adapter."
+    },
+    {
+      "q": "Why does my native NACS Ioniq 5 charge faster at Electrify America than at a Tesla V3 Supercharger?",
+      "a": "Tesla V3 Superchargers output ~400V–500V DC, so the Ioniq 5's 800V-class E-GMP battery must step voltage up through its rear motor inverter—capping speeds around ~125–135 kW (~30–34 minutes for 20%–80%). On 800V 350 kW CCS1 cabinets (via a CCS1-to-NACS adapter) or 800V V4/IONNA stalls, it reaches up to 240 kW (~18–22 minutes)."
+    },
+    {
+      "q": "Which adapters should a native NACS Hyundai Ioniq 5 driver carry?",
+      "a": "Carry two reverse adapters: a 500A / 1,000V CCS1-to-NACS DC adapter for 350 kW CCS1 fast chargers (Electrify America, EVgo), and an 80A / 250V J1772-to-NACS AC adapter (with security lock ring) for apartment, hotel, and retail Level 2 stations."
+    },
+    {
+      "q": "How many miles does a 120V apartment outlet add overnight to the Ioniq 5 Long Range RWD?",
+      "a": "A 120V / 15A NEMA 5-15 outlet running at 12A continuous (1.22 kW net after 15% Level 1 conversion loss) adds 4.3 miles per hour—roughly 42.8 miles in a 10-hour overnight plug-in in mild weather."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-nacs",
+    "j1772-to-nacs-lock-combo",
+    "tesla-ccs1-to-nacs-adapter",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-ev6-wind-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-ev9-light-lr-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/genesis-electrified-gv70-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

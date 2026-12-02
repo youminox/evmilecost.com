@@ -1,0 +1,198 @@
+{
+  "slug": "how-electricity-taxes-and-delivery-fees-raise-kwh-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/how-electricity-taxes-and-delivery-fees-raise-kwh-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "utility delivery fees true kwh rate calculation",
+  "title": "Reading Your Electric Bill: Why 'Supply Rate' Hides True $/kWh Cost",
+  "seoTitle": "Utility Delivery Fees & True $/kWh Rate Calculation for EVs",
+  "metaDescription": "A '$0.085/kWh supply' tariff becomes $0.170–$0.290/kWh once delivery, riders, and taxes are added—doubling your EV cost per mile. Audit your bill here.",
+  "excerpt": "Learn why multiplying EV miles by a utility's headline generation or supply rate understates home charging bills by 45% to 100%. Walk through a line-by-line US electric bill audit separating fixed meter charges from true marginal $/kWh delivery, rider, and tax costs.",
+  "quickAnswer": "Advertised utility supply rates ($0.08–$0.11/kWh) typically represent half or less of your true marginal charging rate. Once you add per-kWh distribution/delivery fees ($0.06–$0.15/kWh), fuel-cost riders, and state/municipal utility taxes—then divide by 89% Level 2 efficiency (or 85% Level 1)—an '$0.085/kWh' supply rate becomes $0.170/kWh at the wall ($0.191/stored kWh), raising 1,000 miles/month in a 3.6 mi/kWh SUV from $26.53 to $53.06/month ($0.053/mi).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up overhead shot of a wooden US kitchen table showing a printed residential electricity utility bill beside a smartphone calculator, pen, and a coiled J1772 EV charging cable resting near a sunlit window, sharp focus, natural daylight, zero readable text, zero numbers, zero logos, zero watermarks.",
+    "alt": "Printed electricity bill and smartphone calculator on a sunlit wooden table next to an EV charging cable"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Supply-Rate Illusion on US Electric Bills"
+    },
+    {
+      "type": "p",
+      "text": "Ask ten new EV owners what they pay for electricity and half will quote a number like **8.5 cents** or **10 cents per kWh**—straight from the top line of their utility's tariff sheet or competitive retail supplier offer. Then their first full monthly electric bill arrives, and the jump is nearly double what they budgeted."
+    },
+    {
+      "type": "p",
+      "text": "That gap happens because US deregulated and investor-owned utilities split electricity into two distinct stacks: **Supply (Generation)** and **Delivery (Transmission & Distribution)**, topped by **pass-through riders** and **percentage taxes**. Performing a proper **utility delivery fees true kwh rate calculation** strips out fixed monthly customer fees (which you already pay for lights and appliances) and sums every *per-kWh* variable charge before applying **89% Level 2** or **85% Level 1** charging efficiency."
+    },
+    {
+      "type": "h2",
+      "text": "Line-by-Line Bill Breakdown: US Average vs. High-Delivery Coastal Utility"
+    },
+    {
+      "type": "p",
+      "text": "To see how quickly hidden per-kWh adders double a headline supply price, compare two real-world US residential bill structures feeding **1,000 miles/month** in a **3.6 mi/kWh** EV SUV (**277.8 kWh stored**, requiring **312.1 billed kWh** on an 89% Level 2 charger)."
+    },
+    {
+      "type": "table",
+      "caption": "Supply-Only Illusion vs. True All-In Marginal $/kWh Rate (3.6 mi/kWh EV, 1,000 Mi/Mo, 89% L2)",
+      "headers": [
+        "Utility Bill Component",
+        "Supply-Only Guess",
+        "US Residential Avg Bill",
+        "High-Delivery Coastal Bill"
+      ],
+      "rows": [
+        [
+          "Fixed Monthly Customer / Meter Charge*",
+          "$0.00 (Ignored)",
+          "$15.00/mo (Excluded from marginal EV kWh)",
+          "$18.00/mo (Excluded from marginal EV kWh)"
+        ],
+        [
+          "Energy Supply / Generation Rate",
+          "$0.085/kWh",
+          "$0.085/kWh",
+          "$0.115/kWh"
+        ],
+        [
+          "Distribution / Delivery Charge",
+          "$0.000/kWh",
+          "$0.062/kWh",
+          "$0.135/kWh"
+        ],
+        [
+          "Transmission, Fuel Adjustment & Clean-Energy Riders",
+          "$0.000/kWh",
+          "$0.013/kWh",
+          "$0.024/kWh"
+        ],
+        [
+          "State / Municipal Utility & Gross Receipts Taxes",
+          "$0.000/kWh",
+          "$0.010/kWh (~6.2%)",
+          "$0.016/kWh (~5.8%)"
+        ],
+        [
+          "True Marginal Wall Rate ($/kWh)",
+          "$0.085/kWh",
+          "$0.170/kWh (2.0x supply!)",
+          "$0.290/kWh (2.5x supply!)"
+        ],
+        [
+          "Effective Rate Per Stored kWh (÷ 0.89 L2)",
+          "$0.085/kWh (Ignoring loss)",
+          "$0.191/kWh",
+          "$0.326/kWh"
+        ],
+        [
+          "Monthly Cost for 1,000 Miles (312.1 Billed kWh)",
+          "$23.61/mo (Naive math)",
+          "$53.06/mo ($0.053/mi)",
+          "$90.51/mo ($0.091/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In the US average column, an **$0.085/kWh** supply rate quietly becomes **$0.170/kWh** at the wall and **$0.191 per stored kWh** after **11% Level 2 loss**—producing **$53.06/month ($0.053/mile)** rather than **$23.61/month**. In high-delivery markets across California, New England, or New York, **$0.135/kWh** delivery charges push the marginal rate to **$0.290/kWh ($90.51/mo, $0.091/mi)**—matching our apartment shared garage benchmark even on your own home meter."
+    },
+    {
+      "type": "h2",
+      "text": "The Trap of Dividing 'Total Bill ÷ Total kWh' vs. True Marginal Rate"
+    },
+    {
+      "type": "p",
+      "text": "Many drivers try a shortcut: dividing their total **$135 electric bill** by **700 kWh** to get **$0.193/kWh**. While far closer than quoting supply-only, that average blends your **fixed $15–$20 customer charge** into every kWh, slightly overstating EV cost on flat tariffs—or fatally understating EV cost if your utility uses **inclining blocks**! Check our deep dive on the [tiered utility rate trap](/home-vs-public-charging-comparisons/tiered-utility-rate-trap-for-home-ev-charging/) if your bill jumps into a higher rate bracket above 400–800 kWh."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Flat Residential Tariff Formula:** Subtract fixed monthly customer charges first: `(Total Variable Supply + Total Delivery + Per-kWh Riders + Variable Taxes) ÷ Total Billed kWh`. That isolates the exact marginal price of every extra kWh your EV draws.",
+        "**Time-of-Use (TOU) Tariff Formula:** Sum only the **off-peak supply + off-peak delivery + riders + taxes** for your overnight charging window (`11 PM–6 AM` or `12 AM–7 AM`). Remember that some utilities waive off-peak generation down to **$0.04/kWh** while keeping **$0.08/kWh** delivery active—making total off-peak **$0.12/kWh**, not $0.04/kWh.",
+        "**Second EV Meter Warning:** If your utility requires a separate dedicated EV meter with an extra **$12–$18/month** customer fee, driving just 400 miles/month adds **$0.03–$0.045/mile** in fixed meter rent alone."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Apartment Strategy: Sub-Metered Garages Still Pass Through Utility Riders",
+      "text": "Even if your apartment complex advertises 'pass-through residential electricity,' third-party sub-metering firms often add **$0.04–$0.08/kWh** administrative fees on top of **$0.17/kWh** utility delivery—pushing billed rates to **$0.25–$0.29/kWh**. Always divide your actual monthly charging invoice by kWh delivered before comparing against **$0.39/kWh** off-peak DC fast charging."
+    },
+    {
+      "type": "h2",
+      "text": "Why Smart Hardware and Climate Multipliers Complete the Calculation"
+    },
+    {
+      "type": "p",
+      "text": "Once you know your exact all-in marginal wall rate, seasonal weather still moves your monthly spend. Under our climate benchmarks, **Hot Summer A/C (95°F+, 1.13x)** raises a **$0.17/kWh** US average charging bill at 1,000 miles/month from **$53.06** to **$59.96/month**, while **Freezing Winter Heat (15°F–25°F, 1.28x)** pushes it to **$67.92/month**—and on a **$0.29/kWh** high-delivery bill, winter reaches **$115.86/month**, approaching our **$123.21/month** 28 MPG gas benchmark (**$3.45/gal**)."
+    },
+    {
+      "type": "p",
+      "text": "Using an app-connected charger lets you verify exact wall-drawn kWh against utility invoices. The **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A)** (`16A–50A`, `240V AC`, `SAE J1772`, `UL Listed / ENERGY STAR`) imports local utility TOU schedules and calculates estimated session cost using your full all-in rate, while the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`16A–40A Adjustable`, `110V–240V Dual`, `SAE J1772`, `FCC & IP65`) helps renters monitor real-world 120V/240V kWh draws across temporary outlets."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Audit to Find Your True Marginal $/kWh in 3 Minutes"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Circle Every Line Item Multiplied by kWh",
+          "text": "On page 2 or 3 of your PDF electric bill, highlight Supply/Generation, Distribution/Delivery, Transmission, Fuel Adjustment, and clean-energy surcharges billed per kWh."
+        },
+        {
+          "name": "Apply Your Local Utility Tax Percentage",
+          "text": "Multiply that per-kWh subtotal by `(1 + Tax %)` (commonly 3%–8% municipal franchise or state utility tax), while leaving fixed flat monthly meter charges out."
+        },
+        {
+          "name": "Divide by Your Charger's Efficiency",
+          "text": "Divide your all-in wall $/kWh by **0.85** for 120V Level 1 or **0.89** for 240V Level 2 to get your true cost per stored battery kWh."
+        },
+        {
+          "name": "Benchmark Against Highway Speed and Public DCFC",
+          "text": "Compare your true home rate against [highway speed penalties at 65 vs. 75 mph](/home-vs-public-charging-comparisons/comparing-cost-per-mile-at-65-vs-75-mph/) and [weekly EV rental public charging rates](/home-vs-public-charging-comparisons/renting-an-ev-for-a-week-charging-cost-guide/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your true all-in marginal $/kWh (supply + delivery + taxes) into the **EV Cost-Per-Mile Calculator** to see exact monthly costs vs. gas and public DCFC."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I include the fixed monthly customer charge in my EV cost per kWh?",
+      "a": "No, unless you install a brand-new second utility meter exclusively for your EV. Because you already pay the $12–$20 monthly meter fee for your home or apartment, only per-kWh supply, delivery, riders, and percentage taxes apply to incremental EV charging."
+    },
+    {
+      "q": "Why is my EV bill higher than the utility's advertised $0.09/kWh off-peak rate?",
+      "a": "Utilities frequently advertise only the generation/supply portion of an off-peak rate. Per-kWh distribution/delivery charges, transmission fees, and fuel-cost riders still apply 24/7 on most tariffs, often lifting an advertised $0.09/kWh supply rate to $0.14–$0.22/kWh all-in."
+    },
+    {
+      "q": "How do wall-to-wheel losses stack on top of delivery fees?",
+      "a": "You pay your full utility marginal rate on every kWh drawn at the meter, not just what reaches the battery. At 89% Level 2 efficiency, a $0.170/kWh marginal rate equals $0.191 per stored kWh ($0.170 ÷ 0.89)—or $0.200 per stored kWh on an 85% Level 1 outlet."
+    },
+    {
+      "q": "Does a Time-of-Use (TOU) plan lower delivery fees too, or only supply?",
+      "a": "It varies by utility. Some US utilities discount both generation and delivery overnight (yielding ~$0.12/kWh all-in), while others only discount supply and charge flat delivery ($0.06–$0.14/kWh) all day—always check the full TOU tariff PDF."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/renting-an-ev-for-a-week-charging-cost-guide/",
+    "/home-vs-public-charging-comparisons/comparing-cost-per-mile-at-65-vs-75-mph/",
+    "/home-vs-public-charging-comparisons/cost-of-preconditioning-battery-plugged-in-vs-unplugged/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

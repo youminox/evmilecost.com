@@ -1,0 +1,284 @@
+{
+  "slug": "phev-suv-vs-sedan-cost-per-mile",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-suv-vs-sedan-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev suv vs sedan cost per mile",
+  "title": "PHEV Crossover vs. PHEV Sedan: Real kWh/100 Mi Gap",
+  "seoTitle": "PHEV SUV vs. Sedan Cost Per Mile: Real kWh/100 Mi Gap",
+  "metaDescription": "PHEV SUV vs. sedan cost per mile spans $0.048/mi (Prius Prime) to $0.127/mi (Wrangler 4xe) at $0.17/kWh L2, yet both break even near $0.23/kWh. Run our tool.",
+  "excerpt": "Moving from an aerodynamic PHEV sedan/hatchback to a compact crossover or 3-row SUV adds 38% to 167% more wall-drawn kWh per 100 miles. Compare real-world $/mile charging costs, seasonal winter penalties, 120V overnight charging limits, and why SUVs still generate bigger annual dollar savings over hybrid gasoline.",
+  "quickAnswer": "At the $0.17/kWh US residential average (89% Level 2 efficiency), a sleek Toyota Prius Prime PHEV sedan/hatchback (4.0 mi/kWh, 28.09 wall kWh/100 mi) costs $0.0478/mi—less than half a Mazda CX-90 3-row PHEV SUV ($0.1061/mi at 1.8 mi/kWh) and nearly a third of a Jeep Wrangler 4xe ($0.1273/mi at 1.5 mi/kWh), while a Toyota RAV4 Prime compact SUV sits at $0.0659/mi. Paradoxically, because gas MPG drops alongside electric efficiency (52 MPG vs. 38 MPG vs. 20 MPG), nearly every PHEV body style breaks even against $3.45/gal regular gas in the same $0.217–$0.236/kWh band—while heavy SUVs capture larger absolute dollar savings ($399–$744/yr vs. $294/yr on $0.12/kWh TOU) by displacing far more gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic split-style daylight driveway photograph showing a sleek low-slung plug-in hybrid sedan parked beside a taller boxy plug-in hybrid SUV at a US suburban home garage with Level 2 J1772 charging cords, crisp morning shadows, asphalt driveway, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Aerodynamic plug-in hybrid sedan parked next to a plug-in hybrid SUV at a US home charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Aerodynamic & Curb-Weight Penalty: Wall kWh/100 Mi Across 6 PHEV Body Styles"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers comparing a plug-in hybrid sedan or hatchback against a compact crossover or 3-row SUV often focus solely on electric range—assuming 35 to 42 EV miles cost roughly the same to refill at the wall. In reality, frontal area, tire rolling resistance, all-wheel-drive drag, and 700 to 1,500 pounds of extra curb weight create a massive spread in **wall-drawn kWh per 100 miles**."
+    },
+    {
+      "type": "p",
+      "text": "Applying US benchmark charging losses—**85% efficiency** on 120V Level 1 outlets (15% loss) and **89% efficiency** on 240V Level 2 chargers (11% loss)—a low-drag **Toyota Prius Prime** (`4.0 mi/kWh`) pulls **28.09 wall kWh/100 mi** on Level 2. Stepping up to a compact **Toyota RAV4 Prime** (`2.9 mi/kWh`) jumps wall consumption by **+38%** (`38.74 wall kWh/100 mi`). Moving into a 3-row **Mazda CX-90 PHEV** (`1.8 mi/kWh`) more than doubles electricity use (**+122%**, `62.42 wall kWh/100 mi`), while an off-road **Jeep Wrangler 4xe** (`1.5 mi/kWh`) draws **+167%** (**2.67x**) more electricity per mile (`74.91 wall kWh/100 mi`)."
+    },
+    {
+      "type": "table",
+      "caption": "PHEV Sedan vs. Crossover vs. 3-Row & Off-Road SUV Cost Per Mile (Mild 65°F–75°F, $3.45/gal Gas)",
+      "headers": [
+        "PHEV Model (Body Style)",
+        "EV / Hybrid Eff.",
+        "Wall kWh / 100 mi (L2)",
+        "Home TOU ($0.12 L2)",
+        "US Avg L2 ($0.17)",
+        "US Avg L1 ($0.17 120V)",
+        "Apt L2 ($0.29)",
+        "Gas Baseline ($3.45/gal)",
+        "Break-Even L2 Ceiling"
+      ],
+      "rows": [
+        [
+          "Toyota Prius Prime (Sedan/Hatch)",
+          "4.0 mi/kWh · 52 MPG",
+          "28.09 kWh",
+          "$0.0337/mi",
+          "$0.0478/mi",
+          "$0.0500/mi",
+          "$0.0815/mi",
+          "$0.0663/mi",
+          "$0.236/kWh"
+        ],
+        [
+          "Kia Niro PHEV (Low Crossover)",
+          "3.4 mi/kWh · 48 MPG",
+          "33.05 kWh",
+          "$0.0397/mi",
+          "$0.0562/mi",
+          "$0.0588/mi",
+          "$0.0958/mi",
+          "$0.0719/mi",
+          "$0.217/kWh"
+        ],
+        [
+          "Toyota RAV4 Prime (Compact SUV)",
+          "2.9 mi/kWh · 38 MPG",
+          "38.74 kWh",
+          "$0.0465/mi",
+          "$0.0659/mi",
+          "$0.0690/mi",
+          "$0.1124/mi",
+          "$0.0908/mi",
+          "$0.234/kWh"
+        ],
+        [
+          "Kia Sorento PHEV (3-Row SUV)",
+          "2.5 mi/kWh · 34 MPG",
+          "44.94 kWh",
+          "$0.0539/mi",
+          "$0.0764/mi",
+          "$0.0800/mi",
+          "$0.1303/mi",
+          "$0.1015/mi",
+          "$0.226/kWh"
+        ],
+        [
+          "Mazda CX-90 PHEV (Midsize 3-Row)",
+          "1.8 mi/kWh · 25 MPG",
+          "62.42 kWh",
+          "$0.0749/mi",
+          "$0.1061/mi",
+          "$0.1111/mi",
+          "$0.1810/mi",
+          "$0.1380/mi",
+          "$0.221/kWh"
+        ],
+        [
+          "Jeep Wrangler 4xe (Off-Road SUV)",
+          "1.5 mi/kWh · 20 MPG",
+          "74.91 kWh",
+          "$0.0899/mi",
+          "$0.1273/mi",
+          "$0.1333/mi",
+          "$0.2172/mi",
+          "$0.1725/mi",
+          "$0.230/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Break-Even Paradox: Why Thirstier PHEV SUVs Save More Dollars vs. Hybrid Gas"
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the rightmost column in the table above. Intuitively, you might expect a **4.0 mi/kWh Prius Prime** to tolerate much higher electricity prices than a **1.5 mi/kWh Jeep Wrangler 4xe**. Instead, every PHEV body style clusters inside a razor-thin **$0.217 to $0.236/kWh** break-even band at **$3.45/gal** regular gasoline."
+    },
+    {
+      "type": "p",
+      "text": "Why do they converge? Because aerodynamics and weight hurt gasoline fuel economy in almost exact lockstep with electric efficiency. Dividing **$0.236/kWh** (Prius Prime) versus **$0.230/kWh** (Wrangler 4xe) shows only a **0.6-cent/kWh** gap in their electricity ceiling! Yet when both vehicles charge on **$0.12/kWh** overnight home TOU power across **12,000 miles/year** at a **75% EV / 25% gas split** (9,000 electric miles + 3,000 hybrid gas miles), the dollar savings relative to each car's own hybrid gas mode invert completely:"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Annual Savings vs. Own Hybrid Mode vs. a 28 MPG Gas Baseline (12,000 mi/yr, 75% EV @ $0.12 TOU)",
+      "text": "**Vs. own hybrid gasoline mode:** The **Prius Prime** saves **$293.74/yr** ($502.41 blended vs. $796.15 all-gas), the **RAV4 Prime** saves **$398.66/yr** ($690.81 vs. $1,089.47), the **CX-90 PHEV** saves **$567.84/yr** ($1,088.16 vs. $1,656.00), and the **Wrangler 4xe** saves **$743.51/yr** ($1,326.49 vs. $2,070.00). **Vs. an average 28 MPG gas car ($1,478.57/yr at $3.45/gal):** the **Prius Prime** wins decisively—saving **$976.16/yr**, compared to **$787.76/yr** on a RAV4 Prime and **$152.08/yr** on a Wrangler 4xe."
+    },
+    {
+      "type": "p",
+      "text": "The takeaway for apartment renters and public-network users is equally stark: at **$0.29/kWh** shared apartment Level 2, *every* regular-gasoline PHEV—from a sedan to a 3-row SUV—costs **$0.015 to $0.045/mi more** on electricity than running in hybrid gas mode unless local pump prices exceed **$4.24 to $4.53/gal**."
+    },
+    {
+      "type": "h2",
+      "text": "Summer A/C and Freezing Winter Penalties on SUVs vs. Sedans"
+    },
+    {
+      "type": "p",
+      "text": "Extreme temperatures magnify the kWh/100 mi gap in absolute cents per mile. Applying our **Hot Summer A/C (`1.13x`)** and **Freezing Winter (`1.28x`)** consumption multipliers at the **$0.17/kWh US residential Level 2 rate** pushes a 3-row SUV or Wrangler 4xe close to—or above—a compact sedan's gasoline cost, while shrinking the Level 2 break-even rate below **$0.185/kWh** across all models."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Electric Cost Per Mile & Break-Even Shift at $0.17/kWh L2 ($3.45/gal Gas)",
+      "headers": [
+        "PHEV Model",
+        "Mild (65°F–75°F, 1.00x)",
+        "Hot Summer (95°F+, 1.13x)",
+        "Freezing Winter (15°F–25°F, 1.28x)",
+        "Winter L2 Break-Even $/kWh"
+      ],
+      "rows": [
+        [
+          "Toyota Prius Prime (Sedan/Hatch)",
+          "$0.0478 / mi",
+          "$0.0540 / mi",
+          "$0.0611 / mi",
+          "$0.185 / kWh"
+        ],
+        [
+          "Kia Niro PHEV (Low Crossover)",
+          "$0.0562 / mi",
+          "$0.0635 / mi",
+          "$0.0719 / mi (ties 48 MPG gas)",
+          "$0.170 / kWh"
+        ],
+        [
+          "Toyota RAV4 Prime (Compact SUV)",
+          "$0.0659 / mi",
+          "$0.0744 / mi",
+          "$0.0843 / mi",
+          "$0.183 / kWh"
+        ],
+        [
+          "Mazda CX-90 PHEV (3-Row SUV)",
+          "$0.1061 / mi",
+          "$0.1199 / mi",
+          "$0.1358 / mi",
+          "$0.173 / kWh"
+        ],
+        [
+          "Jeep Wrangler 4xe (Off-Road SUV)",
+          "$0.1273 / mi",
+          "$0.1439 / mi",
+          "$0.1630 / mi",
+          "$0.180 / kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In winter markets paying **$0.19 to $0.27/kWh** flat residential electricity (such as Detroit, New York, or Boston), **15°F–25°F** temperatures flip flat-rate Level 2 charging into a slight loss compared to hybrid gasoline across *both* sedans and SUVs. Moving to a **$0.08–$0.12/kWh overnight Time-of-Use tariff** keeps winter electric operation solidly cheaper than gas (`$0.043/mi` on a Prius Prime and `$0.060/mi` on a RAV4 Prime)."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment 120V Overnight Charging & Hardware Differences"
+    },
+    {
+      "type": "p",
+      "text": "Battery size and onboard AC charger speed separate PHEV sedans from SUVs even more sharply when parking at an apartment 120V outlet. Because the **Prius Prime** carries **10.9 kWh usable** (`12.82 wall kWh` at 85% Level 1 efficiency), a standard 120V/12A outlet (`1.44 kW` wall) finishes a 0%–100% fill in **~8.91 hours**—giving renters nearly a 3-hour buffer every night. Larger **14.5 to 14.8 kWh SUVs** (`17.06–17.41 wall kWh` on Level 1) need **11.85 to 12.09 hours** at 12A—and over **17.7 hours** if limited to 8A on a shared apartment circuit."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Best 120V Sedan & Low-Mileage SUV Cord:** A **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles overnight apartment refills on 9.6–11.2 kWh PHEV sedans and crossovers without any electrical work.",
+        "**Best Dual-Voltage SUV Upgrade Cord:** A **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, SAE J1772, ETL Listed)** runs 120V today and unlocks **3.84 kW (4.24-hour)** 240V fills on 14.5 kWh SUVs to fit tight overnight utility TOU windows.",
+        "**Hotel & Apartment Tesla Wall Connector Access:** A **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary NACS Level 2 stalls at workplaces, apartments, and hotels for both sedans and SUVs (AC only; never DC Superchargers)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rule on 15A Apartment Outlets",
+      "text": "Regardless of whether you plug in a Prius Prime or a RAV4 Prime, the **NEC 80% continuous load limit** caps sustained overnight draw on a 15A household NEMA 5-15 circuit at **12A (1.44 kW)**. Never pull 15A–16A continuously on a 15A breaker, and dial down to **8A (0.96 kW)** inside the vehicle menu if your carport shares power with garage door openers or lights."
+    },
+    {
+      "type": "h2",
+      "text": "Five-Step Framework to Pick Between a PHEV Sedan and PHEV SUV"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare against your true replacement baseline",
+          "text": "If you are replacing a 28 MPG car, a Prius Prime saves $976/yr in energy; if you need AWD or 3-row space, a RAV4 Prime or CX-90 still saves $399–$568/yr over hybrid gas."
+        },
+        {
+          "name": "Check your nightly 120V parking duration",
+          "text": "A 10.9 kWh sedan finishes on 120V/12A in ~8.9 hours, while 14.5–14.8 kWh SUVs need ~12 hours or a 240V upgrade for full overnight recovery."
+        },
+        {
+          "name": "Measure local $/kWh against $0.217–$0.236/kWh",
+          "text": "Both sedans and SUVs lose money on $0.29+/kWh shared apartment L2 at $3.45/gal gas; prioritize home TOU or free workplace L2."
+        },
+        {
+          "name": "Account for freezing winter 1.28x compression",
+          "text": "Verify your winter rate sits below $0.170–$0.185/kWh—or plan to run Hybrid mode during 15°F–25°F cold snaps."
+        },
+        {
+          "name": "Run your exact commute split in our calculators",
+          "text": "Enter your local gas price, utility rate, and weekly highway vs. city split before signing a lease or purchase order."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare PHEV sedans, crossovers, and 3-row SUVs side by side using your local utility tariff and gas price in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does a 4.0 mi/kWh PHEV sedan have almost the same $/kWh break-even rate as a 1.5 mi/kWh PHEV SUV?",
+      "a": "Break-even $/kWh equals (Gas Price ÷ Hybrid MPG) × EV mi/kWh × Charging Efficiency. Because the Prius Prime pairs 4.0 mi/kWh EV efficiency with 52 MPG hybrid efficiency ($0.236/kWh break-even at $3.45/gal) while the Jeep Wrangler 4xe pairs 1.5 mi/kWh with 20 MPG ($0.230/kWh break-even), higher gas MPG offsets higher electric efficiency in the break-even ratio."
+    },
+    {
+      "q": "How much more does electricity cost per year for a PHEV SUV vs. a PHEV sedan?",
+      "a": "Driving 9,000 electric miles/year at the $0.17/kWh US residential Level 2 average (89% efficiency) costs $429.78/year in a Toyota Prius Prime (2,528 wall kWh), $592.75/year in a Toyota RAV4 Prime (3,487 wall kWh, +$163/yr), $955.06/year in a Mazda CX-90 PHEV, and $1,146.07/year in a Jeep Wrangler 4xe."
+    },
+    {
+      "q": "Is a 120V apartment outlet enough for a PHEV SUV, or only for a PHEV sedan?",
+      "a": "A 120V/12A outlet (1.44 kW wall, 85% efficiency) refills a 10.9 kWh Prius Prime in ~8.91 hours and a 14.5 kWh RAV4 Prime in ~11.85 hours. Both work overnight for typical 9 PM–8 AM parking, though SUVs have almost zero time buffer if parked under 11 hours or throttled to 8A (~17.8 hours full)."
+    },
+    {
+      "q": "Does paying $0.29/kWh at an apartment shared Level 2 charger ever make sense for a PHEV SUV or sedan?",
+      "a": "Only in high-fuel markets like California ($4.75/gal regular gas) or on premium-gas luxury SUVs ($4.15/gal). At the $3.45/gal US average, $0.29/kWh costs $0.0815/mi on a Prius Prime (vs. $0.0663/mi gas) and $0.1124/mi on a RAV4 Prime (vs. $0.0908/mi gas)—so driving in hybrid mode saves money."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/",
+    "/phev-electric-vs-gas-costs/toyota-rav4-prime-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/toyota-rav4-prime-monthly-fuel-and-electricity-budget/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

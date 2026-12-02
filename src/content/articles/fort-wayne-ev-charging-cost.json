@@ -1,0 +1,299 @@
+{
+  "slug": "fort-wayne-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/fort-wayne-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost fort wayne in",
+  "title": "EV Charging Cost in Fort Wayne, IN: Home vs. Public",
+  "seoTitle": "Fort Wayne, IN EV Charging Cost: I&M TOU & Winter",
+  "metaDescription": "Fort Wayne EV charging drops to $0.031/mi ($31.21/mo) on I&M $0.10/kWh TOU vs. $81.15/mo apt L2, $135.93/mo DCFC & $3.25/gal gas. Run our EV calculator.",
+  "excerpt": "Indiana Michigan Power's $0.10/kWh off-peak TOU rate keeps Fort Wayne home EV charging near $31/month mild and $40/month in freezing winters, outperforming $3.25/gal gasoline by more than $75/month. Compare apartment Level 2 rates, Indiana landlord rules, and $0.46/kWh DCFC math.",
+  "quickAnswer": "Powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Fort Wayne, IN costs $0.031/mi ($31.21/mo) on Indiana Michigan Power's $0.10/kWh off-peak TOU rate or $0.044/mi ($43.70/mo) on $0.14/kWh standard residential—saving $72.38 to $84.86/mo over $3.25/gal regular gasoline ($116.07/mo at 28 MPG). Apartment shared Level 2 ($0.26/kWh) costs $81.15/mo mild ($103.87/mo in freezing 15°F–25°F winters), while $0.46/kWh public DC fast charging hits $135.93/mo mild ($174.00/mo winter).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Bright crisp winter morning photograph of a slate-blue electric crossover SUV plugged into a residential Level 2 charger outside a suburban Craftsman home garage in Fort Wayne, Indiana, light snow bordering the concrete driveway and evergreens, wide three-quarter angle, realistic photography, no text, no logos, no watermarks.",
+    "alt": "Slate-blue electric crossover charging in a snowy suburban Craftsman driveway in Fort Wayne, Indiana"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Indiana Michigan Power Rates vs. $3.25/Gal Fort Wayne Gas"
+    },
+    {
+      "type": "p",
+      "text": "Across Allen County and Fort Wayne, **Indiana Michigan Power (I&M)** provides competitive residential electricity averaging **$0.14/kWh**, with off-peak Time-of-Use (TOU) schedules bringing overnight EV charging down to **$0.10/kWh**. Shared multifamily apartment Level 2 stalls around Aboite, Glenbrook, and Downtown average **$0.26/kWh**, while commercial DC fast chargers (DCFC) along I-69 and I-469 average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "With local regular gasoline averaging **$3.25/gal**, a 28 MPG gas car pays **$0.116/mi** (**$116.07/month** or **$1,392.86/year**) and a 48 MPG hybrid pays **$0.068/mi** (**$67.71/month**). To compare wall electricity accurately, we apply real **wall-to-wheel conversion losses**: **85% efficiency** (15% loss) on 120V Level 1, **89%** (11% loss) on 240V Level 2, and **94%** (6% loss) on DC fast charging. A 1,000-mile month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8` battery kWh) pulls **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Fort Wayne EV Cost Breakdown & Freezing Winter Impact"
+    },
+    {
+      "type": "p",
+      "text": "Northern Indiana winters bring prolonged **15°F–25°F** cold spells that add **22% to 28%** (`1.28x` freezing-winter multiplier) to EV energy consumption for cabin heating, pack thermal conditioning, and cold-air drag at I-69 speeds. That seasonal shift increases Model Y Level 2 wall energy from `312.1 kWh` to **399.5 kWh/month**—making the contrast between overnight home rates and `$0.46/kWh` highway fast charging dramatic."
+    },
+    {
+      "type": "table",
+      "caption": "Fort Wayne, IN Monthly & Per-Mile EV Cost by Tier (3.6 mi/kWh Model Y LR AWD, 1,000 Miles/Month)",
+      "headers": [
+        "Charging Tier (I&M / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Weather ($/mi | $/mo)",
+        "Freezing Winter 1.28x ($/mi | $/mo)",
+        "Mild vs. $3.25/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "I&M Off-Peak TOU (L2)",
+          "$0.10/kWh (89%)",
+          "312.1 kWh",
+          "$0.031/mi | $31.21/mo",
+          "$0.040/mi | $39.95/mo",
+          "Saves $84.86/mo"
+        ],
+        [
+          "I&M Standard Residential (L2)",
+          "$0.14/kWh (89%)",
+          "312.1 kWh",
+          "$0.044/mi | $43.70/mo",
+          "$0.056/mi | $55.93/mo",
+          "Saves $72.38/mo"
+        ],
+        [
+          "Home 120V Outlet (L1 Res)",
+          "$0.14/kWh (85%)",
+          "326.8 kWh",
+          "$0.046/mi | $45.75/mo",
+          "$0.059/mi | $58.56/mo",
+          "Saves $70.32/mo"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.26/kWh (89%)",
+          "312.1 kWh",
+          "$0.081/mi | $81.15/mo",
+          "$0.104/mi | $103.87/mo",
+          "Saves $34.92/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.136/mi | $135.83/mo",
+          "Saves $9.95/mo"
+        ],
+        [
+          "Public DCFC Off-Peak (Benchmark)",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.115/mi | $115.25/mo",
+          "$0.148/mi | $147.52/mo",
+          "Saves $0.82/mo"
+        ],
+        [
+          "Fort Wayne Public DC Fast (Peak)",
+          "$0.46/kWh (94%)",
+          "295.5 kWh",
+          "$0.136/mi | $135.93/mo",
+          "$0.174/mi | $174.00/mo",
+          "Costs $19.86/mo more"
+        ],
+        [
+          "Gas Baseline (28 MPG @ $3.25/gal)",
+          "Pump (ICE)",
+          "35.7 gal/mo",
+          "$0.116/mi | $116.07/mo",
+          "$116.07/mo*",
+          "Fuel parity ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Fort Wayne Gas Parity: $0.372/kWh Mild Drops to $0.291/kWh in Winter",
+      "text": "At **$3.25/gal gasoline** (`$116.07/mo` at 28 MPG), a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/) breaks even at **$0.372/kWh on Level 2** (**$0.393/kWh on DCFC**) in mild weather, and **$0.291/kWh on Level 2** (**$0.307/kWh on DCFC**) during freezing `15°F–25°F` winters (`1.28x`). That keeps `$0.26/kWh` apartment Level 2 (`$103.87/mo`) `$12.20/mo` below gas even in January, while un-discounted **$0.46/kWh DCFC (`$174.00/mo`)** runs **$57.93/mo costlier** than gasoline. To beat a 48 MPG hybrid (`$67.71/mo`), keep mild L2 rates under **$0.217/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Fuel Costs in Fort Wayne"
+    },
+    {
+      "type": "p",
+      "text": "I&M's `$0.10/kWh` TOU tier keeps everything from compact sedans to large electric trucks well under gasoline, whereas `$0.26/kWh` apartment garages cross the PHEV break-even threshold:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular EVs & PHEVs in Fort Wayne, IN (Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "I&M TOU ($0.10)",
+        "I&M Res ($0.14)",
+        "Apartment L2 ($0.26)",
+        "Public DCFC ($0.46)",
+        "Gas / Break-Even Note"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$26.13/mo",
+          "$36.58/mo",
+          "$67.94/mo",
+          "$113.81/mo",
+          "BEV (beats gas on all tiers mild)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$27.40/mo",
+          "$38.37/mo",
+          "$71.25/mo",
+          "$119.36/mo",
+          "BEV"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo",
+          "$46.27/mo",
+          "$85.92/mo",
+          "$143.93/mo",
+          "BEV"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$36.25/mo",
+          "$50.74/mo",
+          "$94.24/mo",
+          "$157.86/mo",
+          "BEV"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo",
+          "$71.50/mo",
+          "$132.79/mo",
+          "$222.44/mo",
+          "BEV (Apt L2 +$16.72/mo vs. 28 MPG)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$38.74/mo ($0.039/mi)",
+          "$54.24/mo ($0.054/mi)",
+          "$100.74/mo ($0.101/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.086/mi ($85.53/mo); BE $0.221/kWh L2"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$28.09/mo ($0.028/mi)",
+          "$39.33/mo ($0.039/mi)",
+          "$73.03/mo ($0.073/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.063/mi ($62.50/mo); BE $0.223/kWh L2"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For a [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/) (`16.29` Level 2 wall kWh per full `14.5 kWh` fill), I&M home charging costs **$1.63** on `$0.10/kWh` TOU and **$2.28** on `$0.14/kWh` standard power (`$0.039–$0.054/mi`), undercutting `$3.25/gal` hybrid gas (`$0.086/mi`). At **$0.26/kWh apartment shared Level 2** (`$4.24` per fill, `$0.101/mi`), both the RAV4 Prime (`$0.221/kWh` L2 / `$0.211/kWh` L1 break-even) and Prius Prime (`$0.223/kWh` L2 / `$0.212/kWh` L1 break-even; `$1.22` TOU, `$1.71` Res, `$3.18` Apt) cost more per mile on electricity than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Indiana Landlord Rules, Cold-Soak Limits & Garage Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Indiana does not have a statewide tenant Right-to-Charge statute, meaning apartment EV installations depend on landlord approval and whether units are individually metered. Just as AES Indiana offers off-peak EV rates for metered central Indiana households, **Indiana Michigan Power** gives Fort Wayne residents with dedicated meters access to **$0.10/kWh overnight TOU**—cutting annual mild 12,000-mile fueling to `$374.50/yr`. Review landlord negotiation checklists and utility programs in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Cold-Soak Alert: Why 120V Outlets Struggle in Unheated Indiana Garages",
+      "text": "A `12A/120V` Level 1 outlet nets only `~1.22 kW` after `15%` AC conversion loss. In an unheated Fort Wayne carport or detached alley garage at `15°F–25°F`, battery warming can draw much of that `1.22 kW` before meaningful range accumulates. Moving up to a `240V` dryer or garage outlet delivers `5.1 to 8.5 kW` net so overnight charging finishes cleanly and cabin preheating stays on shore power."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Caps & Winter-Ready Hardware Specs",
+      "text": "Follow **NEC 80% continuous-load limits** on every rental or residential outlet: **12A max** on a 15A 120V NEMA 5-15 circuit, **24A max** on a 30A 240V dryer outlet, and **40A max** on a 50A NEMA 14-50 receptacle. A **16A–40A Adjustable** dual-voltage portable EVSE (`110V–240V Dual`, `SAE J1772`, swappable `NEMA 5-15 and 14-50` plugs, `FCC & IP65`) handles freezing snowmelt while dialing down cleanly for older circuits. For I-69 road trips toward Indianapolis or Michigan, CCS1 owners should pack a **UL 2252 Compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)** for V3/V4 Superchargers, while NACS drivers using workplace or downtown ChargePoint/Blink hubs should carry an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How Fort Wayne Drivers Lower Public DCFC Costs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Activate a 25% DCFC membership past 61 kWh/mo:** Against Fort Wayne's `$0.46/kWh` average DCFC rate, a `$7/mo` pass saving 25% (`$0.115/kWh`) breaks even at **60.9 wall kWh/mo** (~**1.27 Model Y 20%–80% sessions** of `47.9 wall kWh`), bringing effective rates down near `$0.345/kWh`. A `$12.99/mo` Supercharger pass (`$0.14/kWh` off) breaks even at **92.8 wall kWh/mo**.",
+        "**Fast charge warm at the end of a drive:** Plugging into an I-69 DCFC stall right after highway driving avoids slow cold-soaked charge speeds and cuts wasted pack-heating draw.",
+        "**Precondition on wall power:** Running cabin defrost 20 minutes before departure while plugged into I&M TOU saves range and holds winter bills under **$40/mo**. Compare network memberships in our [public charging networks guide](/public-charging-networks-and-memberships/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll your I&M meter in off-peak TOU",
+          "text": "Dropping from $0.14/kWh to $0.10/kWh overnight cuts 1,000-mile mild Model Y fueling from $43.70 to $31.21/mo."
+        },
+        {
+          "name": "Negotiate 240V access or choose apartments with $0.26/kWh L2",
+          "text": "Because Indiana lacks a tenant Right-to-Charge statute, shared apartment L2 or garage 240V outlets save $55–$70/mo over winter DCFC."
+        },
+        {
+          "name": "Cap portable charger current at 80% of circuit capacity",
+          "text": "Run 12A on 15A 120V circuits or 24A–40A on dedicated 240V outlets with an IP65-rated dual-voltage unit."
+        },
+        {
+          "name": "Add a 25% DCFC pass above 61 wall kWh/month",
+          "text": "A $7/mo discount membership pays for itself in just over one 20%–80% fast-charging session per month."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Model Your Exact Fort Wayne EV or PHEV Budget"
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Indiana Michigan Power rate and freezing-winter factor into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per mile in Fort Wayne, IN?",
+      "a": "In a 3.6 mi/kWh Model Y Long Range AWD at 89% Level 2 efficiency, Fort Wayne charging costs $0.031/mi ($31.21/mo) on Indiana Michigan Power's $0.10/kWh off-peak TOU rate, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential, and $0.081/mi ($81.15/mo) on $0.26/kWh apartment shared Level 2—beating $116.07/mo for $3.25/gal gas."
+    },
+    {
+      "q": "How much does Indiana winter weather add to Fort Wayne EV charging costs?",
+      "a": "Freezing 15°F–25°F winters add 22% to 28% (1.28x multiplier) to kWh/100 mi demand. On I&M's $0.10/kWh TOU tier, 1,000 miles rises from $31.21/mo to $39.95/mo, apartment Level 2 moves from $81.15/mo to $103.87/mo, and $0.46/kWh public DCFC climbs from $135.93/mo to $174.00/mo."
+    },
+    {
+      "q": "Does Indiana have a tenant Right-to-Charge law in Fort Wayne?",
+      "a": "No. Indiana relies on landlord approval for apartment charger installations. Renters with dedicated metered meters can enroll in utility off-peak EV rates (such as I&M TOU in Fort Wayne or AES off-peak EV rates in central Indiana), while others rely on shared apartment L2 or workplace stations."
+    },
+    {
+      "q": "When is a PHEV cheaper on electricity vs. $3.25/gal gas in Fort Wayne?",
+      "a": "At $3.25/gal gasoline, a 38 MPG RAV4 Prime breaks even at $0.221/kWh on Level 2 ($0.211/kWh L1) and a 52 MPG Prius Prime breaks even at $0.223/kWh on Level 2. Home I&M power ($0.10–$0.14/kWh) clearly beats gasoline, whereas $0.26/kWh apartment shared L2 costs slightly more per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/madison-ev-charging-cost/",
+    "/city-ev-charging-costs/chandler-ev-charging-cost/",
+    "/city-ev-charging-costs/reno-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

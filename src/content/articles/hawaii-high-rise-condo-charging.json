@@ -1,0 +1,186 @@
+{
+  "slug": "hawaii-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/hawaii-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hawaii high rise condo charging ev",
+  "title": "Hawaii: High-Rise Condo & Tower Garage EV Charging Costs",
+  "seoTitle": "Hawaii High-Rise Condo EV Charging: Submetering vs. DCFC Costs",
+  "metaDescription": "Hawaii high-rise condo EV charging: compare AOAO submeters, 208V load sharing & $0.28/kWh Shift & Save ($0.087/mi) vs. $0.62 DCFC in our calculator.",
+  "excerpt": "Compare AOAO submetering, 208V three-phase load-sharing pedestals, and public DC fast charging for Honolulu and Neighbor Island high-rise condo residents. See exact kWh cost math across Hawaiian Electric TOU windows and NEC 625.42 capacity solutions.",
+  "quickAnswer": "High-rise condo drivers in Hawaii save up to $95.83/month ($1,150/year) by submetering their stall onto Hawaiian Electric's $0.28/kWh Shift and Save TOU window ($87.39/month or $0.087/mi) instead of relying on $0.62/kWh peak public DC fast charging ($183.22/month). Shared AOAO commercial pedestals at $0.46/kWh run $143.57/month ($0.144/mi) before software fees, while 208V three-phase condo panels deliver ~107 miles overnight at just 16 amps.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime photograph inside an elevated concrete multi-story high-rise condominium parking deck in Honolulu Hawaii, showing a slate gray electric sedan plugged into a neat wall-mounted Level 2 charger on a structural concrete column beside galvanized conduit, warm tropical sunlight streaming across the garage floor with distant ocean horizon and palm tops outside the deck opening, clean architectural shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Slate gray electric sedan charging at a column-mounted Level 2 station inside a Honolulu high-rise condo parking deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "High-Rise Tower Reality: AOAO Submetering vs. Commercial Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "In dense Oahu condo towers across Kakaako, Ala Moana, Waikiki, and Downtown Honolulu, individual unit electric meters frequently sit inside stacked floor electrical closets 10 to 30 stories above the parking deck. Wiring a private circuit directly from your condo panel down through fire-rated concrete floor penetrations can cost **$4,000 to $9,000+** per stall. Consequently, high-rise **Associations of Apartment Owners (AOAOs)** typically steer EV drivers toward two alternatives: tapping the **garage house meter via a revenue-grade sub-meter**, or installing **third-party load-managed commercial pedestals**."
+    },
+    {
+      "type": "p",
+      "text": "Those two paths produce very different monthly fuel bills. Under **HRS § 196-7.5**, AOAOs cannot charge placement penalties and may only pass through actual electricity costs. When a sub-metered stall accesses **Hawaiian Electric's Shift and Save daytime solar rate ($0.28/kWh)**, driving **1,000 miles per month** in a **3.6 mi/kWh** EV (**312.1 kWh** at **89% Level 2 efficiency**) costs **$87.39/month ($0.087/mi)**. By contrast, third-party networked apartment pedestals billed at **$0.46/kWh** raise monthly electricity to **$143.57/month ($0.144/mi)**—plus any monthly network subscription fee—nearly erasing the cost edge over **$4.68/gallon** gasoline (**$167.14/month** at 28 MPG)."
+    },
+    {
+      "type": "table",
+      "caption": "Hawaii High-Rise Condo Charging Options (3.6 mi/kWh EV, 1,000 Mi/Mo, Mild vs. 95°F+ A/C Traffic)",
+      "headers": [
+        "Tower Charging Setup (Efficiency)",
+        "Rate ($/kWh)",
+        "Mild Monthly ($/mi)",
+        "Hot A/C Monthly (1.13x)",
+        "Monthly Savings vs. $0.62 DCFC"
+      ],
+      "rows": [
+        [
+          "Unit / Sub-Metered L2 — Shift & Save (89%)",
+          "$0.28/kWh",
+          "$87.39/mo ($0.087/mi)",
+          "$98.75/mo ($0.099/mi)",
+          "$95.83/mo ($108.28/mo hot)"
+        ],
+        [
+          "Unit / Sub-Metered L2 — Standard Flat (89%)",
+          "$0.43/kWh",
+          "$134.21/mo ($0.134/mi)",
+          "$151.65/mo ($0.152/mi)",
+          "$49.01/mo ($55.38/mo hot)"
+        ],
+        [
+          "AOAO Shared Commercial L2 Pedestal (89%)",
+          "$0.46/kWh",
+          "$143.57/mo ($0.144/mi)",
+          "$162.23/mo ($0.162/mi)",
+          "$39.65/mo ($44.80/mo hot)"
+        ],
+        [
+          "Public Curbside / Retail L2 (89%)",
+          "$0.48/kWh",
+          "$149.81/mo ($0.150/mi)",
+          "$169.29/mo ($0.169/mi)",
+          "$33.41/mo ($37.74/mo hot)"
+        ],
+        [
+          "Public DC Fast Off-Peak (94%)",
+          "$0.52/kWh",
+          "$153.66/mo ($0.154/mi)",
+          "$173.64/mo ($0.174/mi)",
+          "$29.56/mo ($33.39/mo hot)"
+        ],
+        [
+          "Public DC Fast Peak (94%)",
+          "$0.62/kWh",
+          "$183.22/mo ($0.183/mi)",
+          "$207.03/mo ($0.207/mi)",
+          "Baseline ($0 savings)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "208V Three-Phase Tower Voltage & NEC 625.42 Load Sharing"
+    },
+    {
+      "type": "p",
+      "text": "High-rise condo garages almost always run on **208V three-phase commercial power** rather than single-family **240V split-phase service**. That 13% voltage difference lowers charging speed slightly: a **16A continuous** circuit (**20A breaker** at the **80% NEC cap**) delivers **3.33 kW** from the wall (**2.96 kW net** at **89% efficiency**), adding **10.7 miles/hour**—or **107 miles in a 10-hour overnight session**. Stepping up to a **24A (30A breaker)** allocation at 208V supplies **4.99 kW** wall power (**4.44 kW net**), recovering **160 miles overnight**."
+    },
+    {
+      "type": "p",
+      "text": "Because older Waikiki and Honolulu high-rises rarely have spare main-switchgear capacity for dozens of 40A–48A chargers, **NEC 625.42 Energy Management Systems (EMS)** and **automated load-sharing pedestals** are the key to board approval. Load-sharing controllers dynamically split a single **100A–200A** garage feeder across **6 to 16 stalls**—delivering **24A–32A** when few cars are plugged in and gracefully throttling down to **12A–16A** during early-evening arrival surges, eliminating **$50,000+** utility transformer upgrades."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Beware the 5 p.m.–9 p.m. Hawaiian Electric Peak Penalty",
+      "text": "Under **Hawaiian Electric's Shift and Save** 1:2:3 TOU tariff, **5 p.m. to 9 p.m.** carries the steepest fossil-fuel peak rate—three times the **9 a.m.–5 p.m.** daytime solar tier. If you commute by car during business hours and return to your condo garage at 5:30 p.m., program your EV's departure timer to delay charging until **9 p.m.** (overnight moderate tier), or shift bulk weekend charging into **9 a.m.–5 p.m.** Saturday/Sunday solar hours to capture the **$0.28/kWh** window."
+    },
+    {
+      "type": "h2",
+      "text": "Avoiding Common High-Rise Billing Traps & Public DCFC Reliance"
+    },
+    {
+      "type": "p",
+      "text": "Without condo charging access, relying exclusively on **$0.62/kWh** peak public DCFC costs **$183.22/month** in mild weather and **$207.03/month** with heavy H-1 freeway air conditioning—plus **30 to 45 minutes** per weekly fast-charge stop. Even if you sign up for a public network membership to drop DCFC from **$0.62/kWh** to **$0.52/kWh**, saving **$0.10/kWh** across **295.5 kWh/month** saves **$29.56/month** before subtracting a **$7–$13/month** membership fee, yielding only **$16–$22/month** net savings."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your tower's commercial meter tariff before agreeing to network fees",
+          "text": "Ask your AOAO property manager whether the garage house meter sits on a commercial flat rate or a **Shift and Save / Commercial TOU** schedule, and compare any third-party platform's **$0.46/kWh** rate against direct **ANSI C12.20** submetering."
+        },
+        {
+          "name": "Propose a 16A or 24A circuit at 208V under HRS § 196-7.5",
+          "text": "Pair your [Hawaii Right-to-Charge request](/apartment-ev-charging-guides/hawaii-right-to-charge-law/) with a **16A (20A breaker)** load calc instead of a 40A demand so your engineer's application clears the board's capacity review."
+        },
+        {
+          "name": "Check shared garage etiquette and idle-fee rules",
+          "text": "If your building installs communal pedestals on visitor decks rather than deeded stalls, confirm per-hour idle fines and maximum dwell rules covered in our [shared apartment garage etiquette guide](/apartment-ev-charging-guides/apartment-shared-garage-ev-charging-etiquette-and-fees/)."
+        },
+        {
+          "name": "Standardize cord locks and weatherproof enclosures in semi-open decks",
+          "text": "Trade-wind rain blows horizontally through upper open-sided Honolulu parking decks; protect plug-in EVSE controls inside a **NEMA 3R** lockbox and keep cords tight to column mounts."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Built for Concrete High-Rise Parking Decks"
+    },
+    {
+      "type": "p",
+      "text": "When your AOAO approves a metered 208V/240V receptacle or shared-column outlet box in your deeded stall, adjustable and lockable gear prevents circuit trips and neighbor tampering:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs plus stepped amperage selection let high-rise condo owners cap draw at 16A or 24A on 208V tower circuits while logging kWh on the built-in LCD.",
+        "**VEVOR Weatherproof Steel EV Charger Lockbox (Universal Fit, NEMA 3R, Cold-Rolled Steel / IP65):** Combination-locked cold-rolled steel enclosure with a bottom cable-pass slot and tempered viewing window that keeps plug-in EVSEs secure in semi-open high-rise decks.",
+        "**Pyle Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber):** Protects charging cables when conduit terminates across a pedestrian walkway or adjacent drive aisle from your assigned concrete column."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your tower's AOAO submeter quote, $0.46/kWh shared pedestal rate, and $0.62/kWh public DCFC costs in our **Home vs. Public Charging Comparator** or **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How fast does a 208V high-rise condo charger charge compared to 240V?",
+      "a": "At 16 amps continuous (a 20A breaker under the NEC 80% rule), 208V three-phase condo power delivers 3.33 kW from the wall (2.96 kW net at 89% efficiency), adding about 10.7 miles/hour or 107 miles in 10 hours—roughly 13% slower than 240V (123 miles), which is still plenty for Oahu commutes."
+    },
+    {
+      "q": "Why do commercial EV pedestals in Hawaii condos often charge $0.46/kWh or more?",
+      "a": "Third-party network operators bundle cellular connectivity, cloud billing, credit-card processing, and equipment lease recovery into per-kWh markups above Hawaiian Electric's base tariff. Under HRS § 196-7.5, owners installing individual sub-metered circuits avoid software markups and pay only actual electricity cost."
+    },
+    {
+      "q": "How can high-rise condo owners use Hawaiian Electric's daytime solar TOU if they work 9-to-5?",
+      "a": "Commuters who park away from home on weekdays should lock vehicle charge timers to avoid the expensive 5 p.m.–9 p.m. evening peak, top up lightly on the moderate 9 p.m.–9 a.m. overnight window, and run bulk weekly charging on weekends between 9 a.m. and 5 p.m. to capture the $0.28/kWh solar tier."
+    },
+    {
+      "q": "Can an AOAO require me to use a specific load-sharing vendor in my high-rise?",
+      "a": "While HRS § 196-7.5 prohibits total bans, an AOAO can enforce reasonable building-wide electrical capacity and safety standards. In capacity-constrained towers, boards frequently standardize on an NEC 625.42 load-sharing controller or approved submetering vendor so multiple owners can charge without triggering a main switchgear upgrade."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/missouri-kansas-city-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/missouri-kansas-city-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/indiana-indianapolis-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "slug": "volvo-xc40-recharge-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/volvo-xc40-recharge-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "volvo ex40 / xc40 recharge fast charging cost",
+  "title": "Volvo EX40 / XC40 Recharge 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Volvo EX40 / XC40 Recharge 20%–80% Fast Charging Cost Guide",
+  "metaDescription": "Volvo EX40 / XC40 Recharge 20%–80% DCFC stores 47.4 kWh (50.43 kWh billed) for $19.16–$28.24 across Tesla and EA. Run our break-even calculator.",
+  "excerpt": "Analyze 20%–80% DC fast charging session prices for the 79.0 kWh Volvo EX40 / XC40 Recharge (47.4 kWh stored, up to 200 kW) across Tesla Superchargers, Electrify America, EVgo, and IONNA. Learn exact membership break-even math and how 15°F–25°F winters change cost per mile.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Volvo EX40 / XC40 Recharge stores 47.4 kWh in the pack—drawing 50.43 kWh at the dispenser after 6% DCFC losses—for 142.2 mild miles or 111.1 freezing-winter miles. That session costs $19.16 as a Tesla Supercharger member ($0.38/kWh) or $21.18 with Electrify America Pass+ ($0.42/kWh), versus $28.24 at $0.56/kWh non-member EA pricing. Because 50.43 metered kWh clears EA Pass+'s 50.0 kWh hurdle, EA Pass+ breaks even in 1–2 sessions while Tesla Membership ($12.99/mo) breaks even at 2 sessions.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-rear angle of a dark metallic sage green compact electric SUV parked beneath an illuminated US highway DC fast charging canopy at dusk, thick charging cable plugged into rear left quarter port, wet asphalt reflecting canopy lights, crisp 35mm DSLR photography, zero text, zero logos, zero watermarks",
+    "alt": "Sage green Volvo compact electric SUV fast charging at a US highway DCFC station at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20%–80% Session Math for the 79.0 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "The **Volvo EX40 / XC40 Recharge** carries **79.0 kWh** of usable energy on a 400V-class architecture peaking at up to **200 kW** DC via its native **CCS1** port (and **Tesla V3/V4 Superchargers** with a UL 2252 NACS-to-CCS1 adapter). Public fast-charging stops center on the **20%–80% state-of-charge window** because power tapers steeply above 80%."
+    },
+    {
+      "type": "p",
+      "text": "Charging from 20% to 80% puts **47.4 kWh** into the battery cells. Factoring in **94% DCFC efficiency** (6% converter and pack thermal-conditioning losses), the station meters **50.43 kWh** per visit. At the EX40 / XC40 Recharge's **3.0 mi/kWh** EPA rating, those 47.4 stored kWh restore **142.2 miles** in mild 65°F–75°F weather—dropping to **111.1 miles** in freezing 15°F–25°F winter driving (**2.34 mi/kWh**, 1.28x energy multiplier)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Wall-Metered Billing Crosses 50 kWh",
+      "text": "Although 20%–80% stores **47.4 kWh** inside the pack, the 6% DCFC loss adds **3.03 kWh** to the dispenser meter (**50.43 kWh** total, adding **$1.70** at $0.56/kWh). That extra 3.03 kWh pushes a single metered session right past Electrify America Pass+'s 50.0 kWh break-even point."
+    },
+    {
+      "type": "h2",
+      "text": "Network-by-Network 20%–80% Session Cost Table"
+    },
+    {
+      "type": "p",
+      "text": "Thanks to native CCS1 plus adapter access at Tesla Superchargers, EX40 / XC40 Recharge drivers can compare rates across every major US network. The table models one 20%–80% stop (**50.43 kWh** billed) across mild (142.2 miles) and freezing winter (111.1 miles) seasons."
+    },
+    {
+      "type": "table",
+      "caption": "Volvo EX40 / XC40 Recharge 20%–80% DCFC Cost Across US Networks",
+      "headers": [
+        "Network / Plan",
+        "Rate & Session Fee",
+        "Stored (47.4 kWh)",
+        "Wall-Metered (50.43 kWh)",
+        "Mild $/mi (142.2 mi)",
+        "Winter $/mi (111.1 mi)"
+      ],
+      "rows": [
+        ["Tesla Supercharger Member ($12.99/mo)", "$0.38/kWh + $0", "$18.01", "$19.16", "$0.135/mi", "$0.172/mi"],
+        ["EVgo PlusMAX ($12.99/mo)", "$0.39/kWh + $0", "$18.49", "$19.67", "$0.138/mi", "$0.177/mi"],
+        ["Electrify America Pass+ ($7.00/mo)", "$0.42/kWh + $0", "$19.91", "$21.18", "$0.149/mi", "$0.191/mi"],
+        ["IONNA Rechargery (No Fee)", "$0.44/kWh + $0", "$20.86", "$22.19", "$0.156/mi", "$0.200/mi"],
+        ["EVgo Plus ($6.99/mo)", "$0.47/kWh + $0", "$22.28", "$23.70", "$0.167/mi", "$0.213/mi"],
+        ["Tesla Supercharger Non-Member", "$0.52/kWh + $0", "$24.65", "$26.22", "$0.184/mi", "$0.236/mi"],
+        ["Electrify America Non-Member", "$0.56/kWh + $0", "$26.54", "$28.24", "$0.199/mi", "$0.254/mi"],
+        ["EVgo Standard Pay-As-You-Go", "$0.55/kWh + $0.99", "$27.06", "$28.72", "$0.202/mi", "$0.259/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Switching from pay-as-you-go EVgo (**$28.72**) or Electrify America (**$28.24**) to Tesla Supercharger Membership (**$19.16**) or EVgo PlusMAX (**$19.67**) saves roughly **$9 per stop**. On a 550-mile weekend trip needing three fast-charge stops, choosing member pricing keeps nearly $28 in your pocket."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even Math for Apartment Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Sitting right between compact 64 kWh crossovers and 95+ kWh luxury SUVs, the 79.0 kWh EX40 / XC40 Recharge clears most monthly DCFC subscriptions quickly:"
+    },
+    {
+      "type": "table",
+      "caption": "DCFC Membership Break-Even Thresholds (Volvo EX40 / XC40 Recharge)",
+      "headers": [
+        "Membership Plan",
+        "Monthly Fee",
+        "Per-kWh Savings",
+        "Break-Even Threshold",
+        "20%–80% Sessions Needed",
+        "Net Monthly Savings at 4 Sessions"
+      ],
+      "rows": [
+        ["Electrify America Pass+", "$7.00/mo", "$0.14/kWh", "50.0 kWh", "1–2 sessions (1.05 stored / 0.99 wall)", "$19.54 (stored) to $21.24 (wall)"],
+        ["EVgo Plus", "$6.99/mo", "$0.08/kWh + $0.99/sess", "—", "2 sessions (1.46 stored / 1.39 wall)", "$12.14 (stored) to $13.11 (wall)"],
+        ["EVgo PlusMAX", "$12.99/mo", "$0.16/kWh + $0.99/sess", "—", "2 sessions (1.52 stored / 1.43 wall)", "$21.31 (stored) to $23.24 (wall)"],
+        ["Tesla Supercharger Non-Tesla", "$12.99/mo", "$0.14/kWh", "92.8 kWh", "2 sessions (1.96 stored / 1.84 wall)", "$13.55 (stored) to $15.25 (wall)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**Electrify America Pass+** ($7.00/mo, 50.0 kWh break-even) sits right on the **1-session cusp** (**0.99 wall-metered sessions** / **1.05 stored sessions**) and locks in clear profit at 2+ stops. **EVgo PlusMAX** and **Tesla Supercharger Membership** both turn net-positive at **2 sessions per month** (1.43 and 1.84 wall sessions, respectively). Compare your exact monthly session count in our [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "200 kW Amperage Demands, Adapter Specs, and Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "Hitting the EX40 / XC40 Recharge's **200 kW** peak on a 400V-class pack requires roughly **500 amps** from the dispenser. Understanding cabinet current limits and thermal preconditioning keeps sessions short and prevents costly idle fees."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Avoid 350A-limited 150 kW CCS1 cabinets when 350 kW stalls are open:** Because 400V × 350A yields only ~140 kW, older 150 kW stations throttle the EX40 below its 200 kW curve. Target 500A-capable 350 kW CCS1, 400 kW IONNA, or **Tesla V3/V4 Supercharger stalls**.",
+        "**Use a true 500A/1000V UL 2252 adapter:** Because peak current approaches 500A, never risk an uncertified NACS-to-CCS1 adapter on Superchargers—choose a **UL 2252 compliant 500A/1000V DC adapter** with dual temperature sensors.",
+        "**Precondition in winter:** Cold-soaked cells at 15°F–25°F pull early dispenser kW into battery heaters; route to the charger in Google built-in 20–30 minutes ahead to trigger thermal preconditioning.",
+        "**Clear the stall promptly:** Idle penalties run up to **$1.00/minute** at Tesla, **$0.50/minute** at EVgo/IONNA, and **$0.40/minute** at EA—15 idle minutes at a Supercharger wipes out an entire session discount."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gasoline Break-Even for Public-Only EX40 Renters",
+      "text": "Versus a 28 MPG compact luxury SUV running $4.15/gal premium gasoline (**$0.148/mile**), the EX40 / XC40 Recharge stays cheaper on DCFC up to **$0.418/kWh** in mild weather (**$0.327/kWh** in freezing winter). Tesla member ($0.38/kWh) and EVgo PlusMAX ($0.39/kWh) beat premium gas in mild seasons, while $0.56/kWh pay-as-you-go costs $0.051/mile more."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook to Lower EX40 / XC40 Recharge Fast-Charging Spend"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair a UL 2252 Adapter With Seasonal Tesla Membership",
+          "text": "Keep a Lectron Vortex Plug NACS to CCS1 Adapter (500A max / 1000V DC, UL 2252 compliant) in the trunk and toggle on the $12.99/month Tesla plan before any month with 2+ Supercharger stops."
+        },
+        {
+          "name": "Use EA Pass+ for Single-Trip or CCS1 Corridors",
+          "text": "With 50.43 kWh metered per 20%–80% stop, EA Pass+ ($7.00/mo) essentially breaks even on session one and delivers $21.24 net savings at 4 sessions/month."
+        },
+        {
+          "name": "Aim for Off-Peak Windows ($0.38–$0.39/kWh)",
+          "text": "Late-night or early-morning charging at urban Superchargers and EVgo hubs keeps a 50.43 kWh metered fill under $20 without pushing past 80%."
+        },
+        {
+          "name": "Supplement With Apartment & Hotel AC Charging",
+          "text": "Pack a UL 2251 Lectron Tesla-to-J1772 AC adapter (48A/250V), a dual-voltage Lectron Portable Level 1 & Level 2 EV Charger (16A–40A adjustable, NEMA 5-15/14-50, FCC & IP65), and a 20ft 40A J1772 extension cable (UL Cable / IP66) to replace $0.56/kWh DCFC with overnight AC."
+        },
+        {
+          "name": "Maintain Cold Tire PSI Year-Round",
+          "text": "Use a cordless 150 PSI digital tire inflator (±1 PSI auto shutoff) monthly so low winter pressure does not add 4%–8% rolling-resistance drag on top of the 28% cold-weather penalty."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "DC Adapter Certification & NEC 80% AC Limits",
+      "text": "On 500A Superchargers, use only a **UL 2252 compliant** NACS-to-CCS1 DC adapter—never an AC Tesla-to-J1772 adapter. When charging on portable AC hardware, follow NEC 80% derating (12A max on 15A/120V; 40A max on 50A/240V)."
+    },
+    {
+      "type": "h2",
+      "text": "Compare EX40 / XC40 Recharge Bills With Peer Luxury EVs"
+    },
+    {
+      "type": "p",
+      "text": "For daily home and apartment Level 2 budgets, read our [Volvo EX40 / XC40 Recharge cost per mile guide](/ev-cost-per-mile-by-model/volvo-xc40-recharge-cost-per-mile/). You can also cross-shop Polestar and Lucid flagships in our [Polestar 3 Long Range AWD cost per mile](/ev-cost-per-mile-by-model/polestar-3-lr-awd-cost-per-mile/), [Polestar 3 Long Range AWD fast charging guide](/ev-cost-per-mile-by-model/polestar-3-lr-awd-fast-charging-cost/), and [Lucid Air Touring cost per mile guide](/ev-cost-per-mile-by-model/lucid-air-touring-cost-per-mile/)."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact monthly 20%–80% DCFC break-even across Tesla Membership, Electrify America Pass+, EVgo PlusMAX, and IONNA for the Volvo EX40 / XC40 Recharge in our Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20%–80% fast charge cost on a Volvo EX40 / XC40 Recharge?",
+      "a": "Adding 47.4 kWh to the 79.0 kWh pack draws 50.43 kWh from the dispenser after 6% DCFC losses. That costs $19.16 with Tesla Supercharger Membership ($0.38/kWh), $19.67 with EVgo PlusMAX ($0.39/kWh), $21.18 with EA Pass+ ($0.42/kWh), $22.19 at IONNA ($0.44/kWh), or $28.24 at $0.56/kWh non-member EA pricing."
+    },
+    {
+      "q": "Is Electrify America Pass+ or Tesla Supercharger Membership better for the EX40 / XC40 Recharge?",
+      "a": "EA Pass+ ($7.00/mo, 50.0 kWh threshold) essentially breaks even on your very first 20%–80% metered stop (50.43 kWh) and offers lower upfront risk for 1-stop months. At 2+ stops per month, Tesla Membership ($12.99/mo, $0.38/kWh) delivers the lowest per-session price ($19.16)."
+    },
+    {
+      "q": "Why does the EX40 / XC40 Recharge charge slower on some 150 kW stations?",
+      "a": "Its 400V-class pack needs roughly 500 amps to hit its 200 kW peak. Older 150 kW CCS1 cabinets capped at 350A limit output to ~140 kW, whereas 500A-capable 350 kW CCS1 stalls and Tesla V3/V4 Superchargers (with a UL 2252 adapter) support full speed."
+    },
+    {
+      "q": "How much does freezing winter weather raise EX40 / XC40 Recharge DCFC cost per mile?",
+      "a": "At 15°F–25°F (28% energy penalty), real efficiency falls from 3.00 to 2.34 mi/kWh, dropping 20%–80% range added from 142.2 miles to 111.1 miles. That raises a Tesla member ($19.16) stop from $0.135/mi to $0.172/mi, and a peak $0.56/kWh ($28.24) stop from $0.199/mi to $0.254/mi."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/polestar-3-lr-awd-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/polestar-3-lr-awd-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/lucid-air-touring-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

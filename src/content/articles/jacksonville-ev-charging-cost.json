@@ -1,0 +1,277 @@
+{
+  "slug": "jacksonville-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/jacksonville-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost jacksonville fl",
+  "title": "EV Charging Cost in Jacksonville, FL: JEA Rates, Condo Laws & Gas Math",
+  "seoTitle": "Jacksonville, FL EV Charging Cost: JEA Rates, Apt L2 & Gas Math",
+  "metaDescription": "Jacksonville, FL EV charging costs $0.10/kWh JEA TOU ($31/mo) to $0.46/kWh DCFC vs. $3.25/gal gas, plus FL condo laws. Try our EV cost calculator.",
+  "excerpt": "JEA's municipal electricity rates give Jacksonville homeowners $0.031–$0.041/mile EV fueling, while Florida condo Right-to-Charge statutes protect unit owners. Compare JEA TOU, apartment Level 2, humid summer A/C loads, and $3.25/gal gas parity.",
+  "quickAnswer": "In Jacksonville, FL, powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month costs $31.21/mo ($0.031/mi) on JEA's $0.10/kWh off-peak Time-of-Use tier or $40.57/mo ($0.041/mi) at the $0.13/kWh residential average—saving $75.50 to $84.86/mo compared with $3.25/gal gasoline ($116.07/mo at 28 MPG). Apartment shared Level 2 garages at $0.26/kWh cost $81.15/mo, whereas $0.46/kWh public DC fast charging runs $135.93/mo ($153.61/mo in 95°F+ summer heat), $19.86/mo above gasoline.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial late-afternoon photograph of an electric SUV charging at a residential garage driveway in Jacksonville Florida, coastal live oak trees with Spanish moss and bright warm humid sky in the background, crisp architectural photography, no text, no house numbers, no logos, no watermarks.",
+    "alt": "Electric crossover plugged into a home Level 2 charger in Jacksonville, Florida beneath oak trees"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "JEA Electricity Tariffs vs. $3.25/gal Northeast Florida Gas"
+    },
+    {
+      "type": "p",
+      "text": "Jacksonville's municipal utility, **JEA**, delivers stable residential electricity averaging **$0.13/kWh**—roughly 24% below the **$0.17/kWh** US national benchmark—and offers Time-of-Use off-peak charging around **$0.10/kWh**. That gives Duval County drivers with home outlets an immediate cost advantage over **$3.25/gal regular gasoline**, which costs **$116.07 per 1,000 miles** ($0.116/mi) in a 28 MPG gas car or **$67.71/mo** in a 48 MPG hybrid."
+    },
+    {
+      "type": "p",
+      "text": "However, apartment renters in Riverside, San Marco, and Southside face higher third-party billing: shared apartment Level 2 pedestals average **$0.26/kWh**, and highway DC fast chargers along I-95 and I-295 average **$0.46/kWh**. Knowing exactly where each tier lands relative to $3.25/gal gas prevents costly charging habits."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Jacksonville EV Charging Cost Breakdown (Mild vs. 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Because power electronics lose energy as heat between the wall and the battery, a `3.6 mi/kWh` Model Y Long Range AWD draws **`326.8` wall kWh** per 1,000 miles on 120V Level 1 (**85% efficiency**), **`312.1` wall kWh** on 240V Level 2 (**89% efficiency**), and **`295.5` wall kWh** on DC fast charging (**94% efficiency**). In humid **95°F+ Jacksonville summer traffic**, sustained cabin air conditioning imposes a **13% efficiency penalty** (`1.13x`, lifting L2 draw to `352.7 kWh/mo`), while mild winters preserve EPA range."
+    },
+    {
+      "type": "table",
+      "caption": "Jacksonville, FL Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild Weather $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $3.25/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "JEA Off-Peak TOU ($0.10/kWh)",
+          "89% (L2)",
+          "$0.0312/mi",
+          "$31.21/mo",
+          "$35.27/mo",
+          "Saves $84.86/mo (mild)"
+        ],
+        [
+          "JEA Residential Average L2 ($0.13/kWh)",
+          "89% (L2)",
+          "$0.0406/mi",
+          "$40.57/mo",
+          "$45.85/mo",
+          "Saves $75.50/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.13/kWh)",
+          "85% (L1)",
+          "$0.0425/mi",
+          "$42.48/mo",
+          "$48.01/mo",
+          "Saves $73.59/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.26/kWh)",
+          "89% (L2)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$91.70/mo",
+          "Saves $34.92/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.92/mo",
+          "Saves $9.95/mo (mild)"
+        ],
+        [
+          "Public DC Fast Charging ($0.46/kWh)",
+          "94% (DCFC)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$19.86/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $3.25/gal)",
+          "Pump",
+          "$0.1161/mi",
+          "$116.07/mo",
+          "$116.07/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Jacksonville's Gas-Parity Threshold: $0.372/kWh L2 / $0.393/kWh DCFC",
+      "text": "At **$3.25/gal** local gas, a `3.6 mi/kWh` crossover breaks even with a 28 MPG gas car at **$0.372/kWh on Level 2** and **$0.393/kWh on DC fast charging**. JEA home charging (**$0.10–$0.13/kWh**) saves **$906 to $1,018 per year**, and even **$0.26/kWh apartment L2** saves **$419/yr**—whereas unsubsidized $0.46/kWh DCFC exceeds gasoline by nearly **$20/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing EVs and Plug-In Hybrids on JEA Rates"
+    },
+    {
+      "type": "p",
+      "text": "Because Jacksonville sprawls across wide I-295 and Beach Boulevard commutes, vehicle mi/kWh directly shapes annual charging costs:"
+    },
+    {
+      "type": "table",
+      "caption": "Jacksonville 1,000-Mile Monthly Cost Across Popular EVs and PHEVs (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "TOU L2 ($0.10/kWh)",
+        "Res L2 ($0.13/kWh)",
+        "Apt L2 ($0.26/kWh)",
+        "DCFC ($0.46/kWh)",
+        "PHEV Gas Mode ($3.25/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$26.13/mo ($0.026/mi)",
+          "$33.97/mo ($0.034/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo ($0.033/mi)",
+          "$42.96/mo ($0.043/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$143.93/mo ($0.144/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$36.25/mo ($0.036/mi)",
+          "$47.12/mo ($0.047/mi)",
+          "$94.24/mo ($0.094/mi)",
+          "$157.86/mo ($0.158/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo ($0.051/mi)",
+          "$66.39/mo ($0.066/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$222.44/mo ($0.222/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0387/mi EV",
+          "$0.0504/mi EV",
+          "$0.1007/mi EV",
+          "No DCFC port",
+          "$0.0855/mi gas ($0.221/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$0.0281/mi EV",
+          "$0.0365/mi EV",
+          "$0.0730/mi EV",
+          "No DCFC port",
+          "$0.0625/mi gas ($0.223/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For Jacksonville PHEV drivers, a **Toyota RAV4 Prime** spends just **$2.12** for a full `14.5 kWh` Level 2 home charge at **$0.13/kWh** (`$0.0504/mi`), beating its `$0.0855/mi` hybrid gas mode by 41%. At a **$0.26/kWh** apartment pedestal (`$4.24` per full charge, or `$0.1007/mi`), however, $3.25/gal gasoline wins because the RAV4 Prime's L2 electric parity cap is **$0.221/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "Florida Condo Right-to-Charge Statute & Apartment Workarounds"
+    },
+    {
+      "type": "p",
+      "text": "Charging rights in Jacksonville depend heavily on whether you own a condominium or lease an apartment:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Florida Stat. § 718.113 (Condo Unit Owners):** Guarantees condominium owners along the St. Johns River and Jacksonville Beach the statutory right to install an EV charging station within their limited common element or assigned parking space, provided they pay installation and electricity costs and meet association safety standards.",
+        "**Apartment Renters:** Florida's statute covers condo associations rather than rental leases, so apartment tenants look for complexes with existing ChargePoint or Blink L2 stations, request written permission to use a **120V NEMA 5-15 garage outlet** (12A continuous under NEC 80% rules), or rely on workplace charging.",
+        "**JEA EV Rebates & Off-Peak Programs:** Check utility charger installation incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Coastal Humidity & Condo Board Hardware Requirements",
+      "text": "Jacksonville's coastal humidity and afternoon thunderstorms make ingress protection essential. Condo owners submitting § 718.113 requests or renters using covered garage outlets should select a **dual-voltage portable charger (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65)** rated against blowing rain and moisture. For CCS1 drivers traveling I-95 or relying on public fast chargers, a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** unlocks V3/V4 Tesla Superchargers; NACS drivers using retail ChargePoint J1772 stations should carry an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a public security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Minimize Your Jacksonville EV Charging Spend"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Use your condo § 718.113 Right-to-Charge if applicable",
+          "text": "Condo owners paying $0.46/kWh at public DCFC save roughly $95/mo by installing a dedicated JEA-metered charger at $0.10–$0.13/kWh."
+        },
+        {
+          "name": "Enroll in JEA off-peak scheduling",
+          "text": "Moving 1,000 miles of Model Y charging from $0.13/kWh flat residential to $0.10/kWh off-peak trims $9.36/mo without changing your driving habits."
+        },
+        {
+          "name": "Pre-cool your cabin while plugged in",
+          "text": "Before merging onto I-95 or Butler Boulevard in 95°F+ humidity, condition the cabin on wall power to offset the 13% summer A/C energy penalty."
+        },
+        {
+          "name": "Cut DCFC costs with a monthly pass if apartment-bound",
+          "text": "An EA Pass+ ($7/mo) or Tesla Supercharger Membership ($12.99/mo) pulls fast-charging rates closer to Jacksonville's $0.393/kWh DCFC gas-parity ceiling."
+        },
+        {
+          "name": "Audit your local blend in our calculators",
+          "text": "Test home, apartment L2, and DCFC mixes in our apartment EV charging guides and interactive cost calculators before signing a lease."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact JEA kWh savings inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare condo vs. public charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test fast-charging passes in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Jacksonville, FL?",
+      "a": "On JEA's $0.13/kWh residential average, 1,000 miles in a 3.6 mi/kWh Model Y Long Range AWD costs $40.57/mo ($0.041/mi) on Level 2 (89% efficiency) or $42.48/mo on 120V Level 1 (85% efficiency). JEA's $0.10/kWh off-peak TOU tier lowers that bill to $31.21/mo."
+    },
+    {
+      "q": "Does Florida have a Right-to-Charge law for Jacksonville residents?",
+      "a": "Yes for condominium owners: Florida Stat. § 718.113 protects a condo unit owner's right to install an EV charger in an assigned parking spot at their own expense. Apartment renters are not covered by the condo statute and must secure landlord approval."
+    },
+    {
+      "q": "Is public DC fast charging cheaper than gas in Jacksonville?",
+      "a": "Not at standard $0.46/kWh rates. With regular gasoline around $3.25/gal ($116.07/mo for 1,000 miles at 28 MPG), a 3.6 mi/kWh EV pays $135.93/mo on unsubsidized $0.46/kWh DCFC ($153.61/mo in 95°F+ summer heat). Using an off-peak network membership or apartment Level 2 ($81.15/mo) keeps you well below gasoline."
+    },
+    {
+      "q": "What NEC safety rule applies to plugging a portable charger into a Jacksonville garage outlet?",
+      "a": "Under the National Electrical Code 80% continuous-load limit, a standard 15A 120V NEMA 5-15 outlet must be capped at 12A continuous (1.44 kW), while a 50A 240V NEMA 14-50 receptacle supports up to 40A continuous (9.6 kW). Always use an adjustable EVSE matched to the breaker."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/charlotte-ev-charging-cost/",
+    "/city-ev-charging-costs/indianapolis-ev-charging-cost/",
+    "/city-ev-charging-costs/denver-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

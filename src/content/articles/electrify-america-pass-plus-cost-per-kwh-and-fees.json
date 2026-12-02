@@ -1,0 +1,227 @@
+{
+  "slug": "electrify-america-pass-plus-cost-per-kwh-and-fees",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/electrify-america-pass-plus-cost-per-kwh-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "electrify america pass+ cost per kwh",
+  "title": "Electrify America Pass+: Cost Per kWh, Session & Idle Fees",
+  "seoTitle": "Electrify America Pass+ Cost Per kWh: $0.42 Rate & Idle Fees",
+  "metaDescription": "Electrify America Pass+ cuts rates from $0.56 to $0.42/kWh ($0.131/mi at 1k mi) with $0 session fees and $0.40/min idle penalties. Compare in our calculator.",
+  "excerpt": "Break down Electrify America Pass+ billing across standard $0.56/kWh guest rates, $0.42/kWh member rates, $0 session fees, and $0.40/minute idle penalties. Learn how 94% DCFC efficiency, Plug & Charge conflicts, and NACS-to-CCS1 adapters affect every dollar per mile.",
+  "quickAnswer": "Electrify America Pass+ costs $7.00/month and lowers DC fast charging from a $0.56/kWh standard rate to $0.42/kWh (roughly a 25% discount) with $0 session connection fees. At 94% DCFC wall-to-wheel efficiency, a 3.6 mi/kWh electric SUV driving 1,000 miles/month pays $131.11/month ($0.131/mi) including the $7.00 subscription—saving $34.38/month over standard guest pricing ($165.49/mo) while avoiding $0.40/minute idle fees.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime photograph of a silver CCS1 electric SUV parked at a modern US suburban retail DC fast charging station, slim charging cabinet with illuminated green light strip and heavy liquid-cooled cable plugged into the front fender port, crisp concrete curb and trees, 35mm wide angle, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric SUV charging at a US public DC fast charger dispenser under clear daylight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Electrify America Pass+ Rate Card: Standard vs. Member Pricing"
+    },
+    {
+      "type": "p",
+      "text": "For US drivers who rely on public DC fast chargers—especially apartment renters without home Level 2 plugs—**Electrify America (EA)** sets one of the clearest fee schedules in the industry. Standard walk-up **Pass** (free account) and credit-card tap sessions average **$0.56/kWh** across major metro and interstate corridors. Upgrading to **Electrify America Pass+ ($7.00/month)** drops that energy price by roughly **25% ($0.14/kWh)** down to a benchmark **$0.42/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Unlike EVgo's pay-as-you-go tier, Electrify America charges a **$0.00 session start fee** on both its free Pass tier and Pass+ membership. That means frequent short top-ups—such as adding 15 kWh during a 15-minute grocery run—never suffer an extra $0.99 connection surcharge. However, EA enforces a strict **$0.40/minute ($24.00/hour)** idle fee once a 10-minute grace period ends after charging reaches your vehicle's target state of charge."
+    },
+    {
+      "type": "table",
+      "caption": "Electrify America Pass vs. Pass+ Complete Fee & Cost-Per-Mile Breakdown (3.6 mi/kWh SUV, 94% DCFC Efficiency)",
+      "headers": [
+        "Pricing Component / Scenario",
+        "Standard (Pass / Guest)",
+        "EA Pass+ ($7.00/mo)",
+        "Billed kWh (1,000 mi)",
+        "Effective Cost / Mile",
+        "Monthly Total (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Monthly Subscription Fee",
+          "$0.00/mo",
+          "$7.00/mo",
+          "—",
+          "—",
+          "+$7.00 fixed"
+        ],
+        [
+          "Benchmark DCFC Energy Rate",
+          "$0.56/kWh",
+          "$0.42/kWh (~25% off)",
+          "295.51 kWh",
+          "$0.165 vs. $0.131/mi",
+          "$165.49 vs. $131.11"
+        ],
+        [
+          "Session Connection Fee",
+          "$0.00/session",
+          "$0.00/session",
+          "—",
+          "$0.000/mi",
+          "$0.00"
+        ],
+        [
+          "Post-Charge Idle Penalty (after 10 min)",
+          "$0.40/min ($24/hr)",
+          "$0.40/min ($24/hr)",
+          "—",
+          "+$0.012/mi per 30 min",
+          "+$12.00 per 30 min idle"
+        ],
+        [
+          "Hot Summer A/C 95°F+ (+13% kWh)",
+          "$0.56/kWh",
+          "$0.42/kWh",
+          "333.92 kWh",
+          "$0.187 vs. $0.147/mi",
+          "$187.00 vs. $147.25"
+        ],
+        [
+          "Freezing Winter 15°F–25°F (+28% kWh)",
+          "$0.56/kWh",
+          "$0.42/kWh",
+          "378.25 kWh",
+          "$0.212 vs. $0.166/mi",
+          "$211.82 vs. $165.87"
+        ],
+        [
+          "High-Mileage 1,500 mi/mo (Mild 65°F–75°F)",
+          "$0.56/kWh",
+          "$0.42/kWh",
+          "443.26 kWh",
+          "$0.165 vs. $0.129/mi",
+          "$248.23 vs. $193.17"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How 94% DCFC Efficiency & Climate Penalties Change Billed kWh"
+    },
+    {
+      "type": "p",
+      "text": "Electrify America meters bill for every kilowatt-hour leaving the dispenser, not the net energy stored inside your traction battery. Because AC-to-DC rectification happens inside EA's 150 kW or 350 kW power cabinets rather than your car's onboard charger, **DC fast charging achieves 94% wall-to-wheel efficiency (6% loss)**—cleaner than **89% Level 2 AC (11% loss)** and **85% Level 1 AC (15% loss)**."
+    },
+    {
+      "type": "p",
+      "text": "Still, that 6% cable, thermal-management, and pack-cooling overhead adds up. A **3.6 mi/kWh** crossover requires **27.78 kWh stored** per 100 miles in mild **65°F–75°F** weather, which becomes **29.55 billed kWh** at the dispenser (**295.51 billed kWh** for 1,000 miles). In **95°F+ summer heat (+13% energy penalty)**, heavy cabin A/C and battery chilling lift billed demand to **333.92 kWh/1,000 mi ($147.25/mo with Pass+)**. During **15°F–25°F winter freezes (+28% penalty)**, cabin resistance heating and cold-pack conditioning push billed energy to **378.25 kWh/1,000 mi ($165.87/mo)**—surpassing a 28 MPG gas car at **$3.45/gal ($123.21/mo)** unless you pair EA Pass+ with cheaper workplace or garage Level 2 charging."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gasoline Benchmark: When EA Pass+ Beats $3.45/Gal Fuel",
+      "text": "At **$3.45/gal regular gasoline**, an average **28 MPG ICE vehicle costs $0.123/mile ($123.21 per 1,000 miles)**. Standard **$0.56/kWh** guest charging ($0.165/mi) runs 34% costlier than gasoline. **EA Pass+ at $0.42/kWh** narrows the gap to **$0.131/mi ($131.11/mo)** in mild weather—and beats gasoline outright for high-efficiency **4.1–4.3 mi/kWh** sedans ($0.111–$0.116/mi including the $7.00 fee) or stations offering off-peak discounts."
+    },
+    {
+      "type": "h2",
+      "text": "Session Fees, Idle Penalties & 85% SoC Congestion Caps"
+    },
+    {
+      "type": "p",
+      "text": "Even though EA Pass+ carries zero session initiation fee, two billing triggers routinely surprise first-time apartment users. First is the **$0.40/minute idle fee**, which begins ticking **10 minutes after your vehicle terminates charging** (either at 100% or your preset 80%–90% charge limit). Sitting idle for 25 billable minutes adds **$10.00**—instantly wiping out the entire **$7.00** monthly subscription discount you earned on a 50 kWh fill-up."
+    },
+    {
+      "type": "p",
+      "text": "Second, Electrify America operates **85% state-of-charge (SoC) congestion caps** at select high-traffic urban stations. When active, the dispenser automatically stops your session at 85% SoC to prevent slow trickle-charging bottlenecks; the normal 10-minute grace window then starts immediately. Watch EA's app push alerts so a congestion cutoff never catches you inside a grocery store accruing $0.40/minute fees."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Mix OEM Plug & Charge With an Active Pass+ Plan",
+      "text": "Many Ford, Volkswagen, Hyundai, and Lucid owners enable factory **Plug & Charge** through their automaker portal alongside an EA Pass+ membership in the Electrify America app. If your automaker wallet bills standard retail rates instead of syncing your Pass+ token, plugging in first can charge **$0.56/kWh** instead of **$0.42/kWh**. Always initiate the stall inside the **Electrify America app** before connecting the cable unless you have verified Pass+ is linked to your OEM wallet."
+    },
+    {
+      "type": "h2",
+      "text": "Connector Coverage: CCS1, CHAdeMO Phase-Out & Native NACS"
+    },
+    {
+      "type": "p",
+      "text": "Electrify America stations primarily deploy dual-handle **CCS1** dispensers rated from **150 kW to 350 kW**, alongside an expanding footprint of **native NACS (SAE J3400)** cables on newly commissioned cabinets. Legacy **50 kW CHAdeMO** handles remain only at older Phase 1 sites and are absent from newer builds."
+    },
+    {
+      "type": "p",
+      "text": "If your primary apartment strategy relies on comparing EA Pass+ against Tesla Superchargers and local Level 2 pedestals, carrying the right certified adapters ensures you never get stranded at a full EA site or locked onto a high-peak station:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Allows Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs to cross-shop Tesla V3/V4 Superchargers when nearby EA bays are occupied or priced higher.",
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring:** Lets native NACS drivers tap free workplace, grocery, and **$0.28–$0.34/kWh** ChargePoint or FLO Level 2 stalls—cutting monthly fast-charging reliance while blocking unauthorized unplugging."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Ways to Verify You Are Paying the Lowest EA Rate Every Session"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check the station's exact Pass+ rate in the EA app before driving over",
+          "text": "Although the national benchmark is **$0.42/kWh**, commercial utility demand charges cause individual EA sites in California, New York, or New England to vary between **$0.36/kWh and $0.48/kWh** on Pass+."
+        },
+        {
+          "name": "Start the charger from the app first if you do not have confirmed Pass+ Plug & Charge",
+          "text": "Swipe to start the numbered dispenser inside the Electrify America app, wait for the authorization beep, and then plug in to lock in the **25% Pass+ discount**."
+        },
+        {
+          "name": "Target 15%–80% sessions to protect both battery speed and cost",
+          "text": "Because EA bills per kWh rather than per minute in almost all US states, fast-charging above 80% does not double your kWh cost—but it invites **85% congestion cutoffs** and wastes 20+ minutes at 25–40 kW."
+        },
+        {
+          "name": "Compare Pass+ against free $0/month networks and your PHEV gas price",
+          "text": "If you drive a **48 MPG hybrid or PHEV** ($0.072/mi at $3.45/gal gas), **$0.42/kWh** fast charging ($0.124/mi) costs **72% more per mile than gasoline**—use Pass+ strictly for full BEVs."
+        },
+        {
+          "name": "Re-evaluate monthly kWh before auto-renewal",
+          "text": "If your travel drops below **50.0 billed kWh/month** (see our [EA Pass+ break-even guide](/public-charging-networks-and-memberships/electrify-america-pass-plus-membership-break-even/)), pause Pass+ in the app with zero cancellation penalty."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety for Cross-Network Backup",
+      "text": "When backing up Electrify America Pass+ with Tesla V3/V4 Superchargers, only use a **UL 2252-compliant NACS-to-CCS1 DC adapter** rated for **500A / 1000V DC** continuous thermal load. Never attempt to plug an AC-only J1772 adapter into a DC fast charger."
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact monthly miles, vehicle mi/kWh efficiency, and local Electrify America station rate in our [Membership Break-Even Calculator](/ev-charging-membership-calculator/) or [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Electrify America Pass+ cost per kWh compared to standard pricing?",
+      "a": "Electrify America Pass+ costs $7.00/month and delivers roughly a 25% per-kWh discount, lowering the US benchmark rate from $0.56/kWh standard to $0.42/kWh. Exact station pricing varies slightly by regional electric utility tariffs, so check the specific site tile in the EA app before plugging in."
+    },
+    {
+      "q": "Does Electrify America Pass+ charge a session connection fee?",
+      "a": "No. Both Electrify America's free Pass plan and the $7.00/month Pass+ membership charge $0.00 per session to initiate a fast charge, unlike EVgo's standard pay-as-you-go tier which adds a $0.99 session fee."
+    },
+    {
+      "q": "How do Electrify America idle fees work if I step away for coffee?",
+      "a": "After your EV reaches its target state of charge or finishes charging, Electrify America provides a 10-minute grace period to unplug. Once those 10 minutes expire, the station bills $0.40 per minute ($24.00/hour) until the handle is returned to the holster."
+    },
+    {
+      "q": "Is Electrify America Pass+ cheaper than $3.45/gal gasoline?",
+      "a": "At 94% DCFC efficiency, $0.42/kWh equals $0.124/mile in energy for a 3.6 mi/kWh SUV ($0.131/mi including the $7.00 fee at 1,000 miles/month)—essentially matching a 28 MPG gas car at $3.45/gal ($0.123/mi). More efficient 4.1–4.3 mi/kWh sedans beat 28 MPG gas outright, whereas 48 MPG PHEVs run cheaper on gasoline than $0.42/kWh DCFC."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/electrify-america-pass-plus-apartment-driver-cost-review/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-apartment-driver-cost-review/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

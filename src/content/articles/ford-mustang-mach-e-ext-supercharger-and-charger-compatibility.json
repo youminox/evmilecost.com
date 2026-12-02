@@ -1,0 +1,296 @@
+{
+  "slug": "ford-mustang-mach-e-ext-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/ford-mustang-mach-e-ext-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ford mustang mach-e extended range tesla supercharger and nacs compatibility",
+  "title": "Ford Mustang Mach-E Extended Range Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Ford Mustang Mach-E ER Supercharger, NACS & 11.5 kW Guide",
+  "metaDescription": "Ford Mustang Mach-E Extended Range (CCS1, 91 kWh) Supercharger adapter, 11.5 kW AC & 150 kW DC guide: $0.044/mi TOU vs. $0.192/mi DCFC. Try our calculator.",
+  "excerpt": "Get exact CCS1 charging port specs, Tesla Supercharger adapter rules, and Plug & Charge billing safeguards for the 91.0 kWh Ford Mustang Mach-E Extended Range. Compare 120V apartment outlets, 208V garage pedestals, and real $/mile costs.",
+  "quickAnswer": "The Ford Mustang Mach-E Extended Range uses a native CCS1 port, supports up to 11.5 kW AC (48A at 240V) and 150 kW DC fast charging, and accesses Tesla V3/V4 Superchargers using a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC). At 3.1 mi/kWh (32.3 kWh/100 mi), mild-weather charging costs $0.044/mile on $0.12/kWh home TOU, $0.105/mile on $0.29/kWh apartment Level 2, and $0.192/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic low three-quarter view of a grabber blue Ford Mustang Mach-E Extended Range electric crossover parked at a US Tesla V3 Supercharger station, driver-side front fender CCS1 port open with a black NACS-to-CCS1 fast charging adapter attached to the pedestal cable, clear afternoon daylight, clean concrete curb, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Blue Ford Mustang Mach-E Extended Range fast charging at a Supercharger using a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 11.5 kW Onboard AC & 150 kW DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "The **Ford Mustang Mach-E Extended Range** houses a standard **CCS1** charging port on the **driver-side front fender** just ahead of the door hinge. Its upper **SAE J1772** socket connects to an **11.5 kW onboard AC charger** (48A continuous at 240V on a 60A hardwired breaker), delivering **10.23 kW net** into the **91.0 kWh usable battery** after 11% Level 2 conversion losses—good for **31.7 miles per hour**."
+    },
+    {
+      "type": "p",
+      "text": "On highway fast chargers, the Mach-E Extended Range peaks at **150 kW DC** on a **400V-class battery architecture**. Going from **20% to 80% stores 54.6 kWh** inside the battery (**58.09 kWh billed at the dispenser** at 94% DCFC efficiency), restoring **169.3 mild-weather miles** in roughly 34 to 40 minutes without needing any 800V voltage step-up conversion."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access, Front-Fender Port Reach & Plug & Charge Trap"
+    },
+    {
+      "type": "p",
+      "text": "Ford was the first non-Tesla automaker to gain Supercharger access, allowing Mach-E Extended Range owners to charge at **Tesla V3 and V4 Superchargers** with a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 stalls (150 kW, silver cord collars) remain Tesla-only and will not initiate with CCS1 vehicles."
+    },
+    {
+      "type": "p",
+      "text": "Two real-world quirks govern Mach-E Supercharger stops. First, **cord geometry**: on **V3 Superchargers**, short cables sit behind the stall curb on the left side when backing in, whereas the Mach-E's port is on the **driver-side front fender**—so pulling nose-in all the way forward (or choosing a far-right end stall) lets the cable reach comfortably without taking two bays, while **V4 Superchargers** solve this completely with long pedestal cables. Second, **Ford BlueOval Plug & Charge (ISO 15118)** automatically bills standard non-member rates ($0.52–$0.56/kWh) unless you start the session inside the Tesla or Electrify America app first."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Disable or Bypass Plug & Charge When Using Paid Memberships",
+      "text": "Many Mach-E Extended Range drivers pay **$0.52–$0.56/kWh** even while paying for a Tesla Membership ($12.99/mo, $0.38/kWh) or Electrify America Pass+ ($7.00/mo, $0.42/kWh) because ISO 15118 Plug & Charge authenticates Ford's default rack-rate account upon plug-in. Always activate the stall inside the **Tesla or EA app** before latching the adapter, or toggle Plug & Charge off in FordPass."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (NEC 80% Limits)"
+    },
+    {
+      "type": "p",
+      "text": "Following **NEC Article 625**, continuous EV charging cannot exceed **80% of the circuit breaker rating**. At **3.1 mi/kWh (32.3 kWh/100 mi)**, the Mach-E Extended Range recovers meaningful daily mileage even on 120V apartment outlets, though shared commercial **208V three-phase apartment pedestals** run **13.3% slower** than single-family 240V garages."
+    },
+    {
+      "type": "table",
+      "caption": "Ford Mustang Mach-E Extended Range Charging Speeds Across Outlets & DC Networks (3.1 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (54.6 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "3.8 mi/hr",
+          "44.6 hrs (~37.9 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "5.1 mi/hr",
+          "33.5 hrs (~50.6 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "10.6 mi/hr",
+          "16.0 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "15.9 mi/hr",
+          "10.7 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "23.0 mi/hr",
+          "7.4 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "26.5 mi/hr",
+          "6.4 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 48A (60A breaker)",
+          "11.50 kW",
+          "10.23 kW",
+          "31.7 mi/hr",
+          "5.3 hrs"
+        ],
+        [
+          "150 kW CCS1 / Tesla V3–V4 Supercharger (94% eff.)",
+          "400V DC / up to 150 kW",
+          "Up to 150 kW",
+          "Up to 141 kW",
+          "~240–300 mi/hr avg",
+          "~34–40 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 DC Adapters vs. Tesla AC Destination Chargers",
+      "text": "Always carry a **UL 2252-compliant NACS-to-CCS1 DC adapter** (500A / 1,000V DC) for Tesla Superchargers so mechanical dual latches and thermal sensors protect your charge port. Remember that a DC adapter will NOT work at AC Tesla Wall Connectors or apartment Destination Chargers—you need an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251 / IP65) for Level 2 NACS pedestals."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Spend Across US Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **32.3 kWh/100 mi**, wall-metered energy equals **38.0 wall kWh per 100 miles on Level 1 (85%)**, **36.3 wall kWh on Level 2 (89%)**, and **34.4 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC stop (54.6 kWh stored, 58.09 kWh billed)** adds **169.3 mild miles** for **$22.07** on Tesla Membership ($0.38/kWh), **$22.65** off-peak ($0.39/kWh), **$24.40** on EA Pass+ ($0.42/kWh), **$30.20** at non-member Superchargers ($0.52/kWh), or **$32.53** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Ford Mustang Mach-E Extended Range Cost Per Mile & 1,000-Mile Monthly Spend",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.044/mi",
+          "$0.049/mi",
+          "$0.056/mi",
+          "$43.55"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.062/mi",
+          "$0.070/mi",
+          "$0.079/mi",
+          "$61.70"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.105/mi",
+          "$0.119/mi",
+          "$0.135/mi",
+          "$105.25"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.123/mi",
+          "$0.139/mi",
+          "$0.158/mi",
+          "$123.39"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.134/mi",
+          "$0.151/mi",
+          "$0.172/mi",
+          "$134.01"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.192/mi",
+          "$0.217/mi",
+          "$0.246/mi",
+          "$192.43"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compared with a **28 MPG regular-gas vehicle at $3.45/gal ($0.123/mi)**, home TOU ($0.044/mi), average residential ($0.062/mi), and **$0.29/kWh apartment Level 2 ($0.105/mi)** all save noticeably—and **$0.34/kWh public Level 2 ($0.123/mi)** matches regular gas dollar-for-dollar in mild weather. Because 54.6 kWh stored (**58.09 kWh billed**) beats EA Pass+'s 50.0 kWh threshold, **EA Pass+ ($7.00/mo)** pays off on your first fast-charge stop ($8.13 saved), and **Tesla Membership ($12.99/mo)** pays off in two stops."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware & 4-Step Compatibility Checklist"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks Tesla V3/V4 Superchargers safely with dual-latch interlocks.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Enables up to 11.5 kW AC charging on Tesla Wall Connectors and apartment Destination Chargers.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Swappable NEMA 5-15 and 14-50 cords support NEC 80% amperage dialing.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Reaches shared apartment pedestals when neighboring parking spaces are full.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Maintains cold tire pressure to avoid 4%–8% efficiency loss."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target End Stalls or V4 Pedestals at Superchargers",
+          "text": "Because the Mach-E port sits on the driver-side front fender, pull nose-in at V3 end stalls or pick long-cord V4 sites to avoid stretching cables."
+        },
+        {
+          "name": "Initiate Paid-Membership Sessions in the Network App",
+          "text": "Start charging from the Tesla or EA app before plugging in so Ford BlueOval Plug & Charge does not default to $0.52–$0.56/kWh rack rates."
+        },
+        {
+          "name": "Cap Rental Wall Outlets at 80% Breaker Rating",
+          "text": "Set portable chargers to 12A (15A 120V), 24A (30A NEMA 14-30), or 40A (50A NEMA 14-50) to stay within NEC Article 625 limits."
+        },
+        {
+          "name": "Unplug at 80% on Highway Trips",
+          "text": "Above 80%, the Mach-E's charging curve tapers sharply—moving on at 80% saves both road-trip minutes and $0.40–$1.00/minute idle fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your Mustang Mach-E Extended Range utility tariff, apartment Level 2 cost, and DCFC membership math in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Ford Mustang Mach-E Extended Range use Tesla Superchargers?",
+      "a": "Yes. The Mach-E Extended Range has a native CCS1 port and can charge at compatible Tesla V3 and V4 Superchargers when paired with a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC). Older V2 Superchargers do not work with CCS1 vehicles."
+    },
+    {
+      "q": "Why did I pay $0.56/kWh at Electrify America even with Pass+ on my Mach-E?",
+      "a": "Ford's Plug & Charge (ISO 15118) feature bills your BlueOval Charge Network account at standard pay-as-you-go rates unless you initiate the session directly inside the Electrify America or Tesla app before plugging in."
+    },
+    {
+      "q": "How fast does a 120V apartment outlet charge the Mach-E Extended Range?",
+      "a": "A 120V / 15A NEMA 5-15 outlet capped at 12A continuous delivers 1.22 kW net after 15% Level 1 conversion loss. At 3.1 mi/kWh, that adds 3.8 miles per hour—or roughly 37.9 miles over a 10-hour overnight plug-in in mild weather."
+    },
+    {
+      "q": "Do I need a different adapter for Tesla Destination Chargers versus Superchargers?",
+      "a": "Yes. A DC NACS-to-CCS1 adapter only connects the bottom DC pins and will not charge at an AC Tesla Wall Connector. Carry a separate 48A / 250V AC Tesla-to-J1772 adapter for apartment and hotel Destination Chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-ioniq-6-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-kona-electric-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-niro-ev-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

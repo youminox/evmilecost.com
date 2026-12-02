@@ -1,0 +1,284 @@
+{
+  "slug": "mini-countryman-se-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/mini-countryman-se-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mini countryman se all4 tesla supercharger and nacs compatibility",
+  "title": "MINI Countryman SE ALL4 Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "MINI Countryman SE ALL4 Supercharger, CCS1 Port & NEMA Guide",
+  "metaDescription": "MINI Countryman SE ALL4 runs CCS1 (11 kW AC, 130 kW DC) with destination-only Tesla access and $0.044–$0.192/mi costs. Test our EV Calculator.",
+  "excerpt": "See which Tesla chargers work with the CCS1-equipped MINI Countryman SE ALL4, why 120V outlets fall short for its 64.6 kWh battery, and how 240V NEMA 14-50 vs. 208V apartment L2 speeds compare. Includes 80% NEC amp rules and exact $/mile benchmarks.",
+  "quickAnswer": "The MINI Countryman SE ALL4 uses a native CCS1 port (11.0 kW max AC, 130 kW max DC) with destination-only Tesla access: standard V3/V4 Superchargers do not authorize MINI vehicles even with a NACS-to-CCS1 DC adapter, whereas Tesla Magic Dock CCS1 stations and AC Tesla Wall Connectors (via a UL 2251 Tesla-to-J1772 adapter) work at full speed. With a 64.6 kWh usable pack (3.1 mi/kWh), a 20%–80% refill (38.8 kWh) takes 4.54 hours on a 40A NEMA 14-50 outlet ($5.23 on $0.12/kWh TOU) or 5.24 hours on a 208V apartment pedestal, versus 31.70 hours on a 120V NEMA 5-15 plug.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic front three-quarter photograph of a sleek sage-green compact electric crossover SUV parked in an American multi-family apartment parking garage bay plugged into a shared commercial Level 2 pedestal with a coiled J1772 cable, warm overhead LED garage lighting mixed with daylight near the entrance ramp, clean concrete surface, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "MINI Countryman SE ALL4 compact electric SUV charging at a shared apartment Level 2 garage pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "MINI Countryman SE ALL4 Charging Port & Supercharger Status"
+    },
+    {
+      "type": "p",
+      "text": "Drivers researching **mini countryman se all4 tesla supercharger and nacs compatibility** need to separate physical plug shape from Tesla network authorization. Equipped with a **64.6 kWh usable battery** (**3.1 mi/kWh**, or **32.3 kWh/100 mi**), the Countryman SE ALL4 uses a native **CCS1** port supporting **11.0 kW AC** Level 2 charging and **130 kW DC** fast charging."
+    },
+    {
+      "type": "p",
+      "text": "Like its smaller MINI sibling, the Countryman SE ALL4 currently holds **destination-only** Tesla access in the United States. Here is exactly what plugs in and starts:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Standard V3 & V4 Tesla Superchargers (Unapproved):** Purchasing an aftermarket UL 2252 NACS-to-CCS1 DC adapter will not bypass Tesla's vehicle whitelist; sessions fail at authentication until BMW/MINI enables official Supercharger access.",
+        "**Tesla Magic Dock Superchargers (Approved):** Magic Dock sites release a captive CCS1 adapter from the stall housing and bill through the Tesla app, charging the Countryman SE ALL4 at up to **130 kW DC**.",
+        "**Tesla Wall Connectors & Destination Chargers (Approved with AC Adapter):** With a **UL 2251 Tesla-to-J1772 AC adapter** rated at 48A / 250V AC, the Countryman SE ALL4 pulls up to its full **11.0 kW AC** onboard limit at apartments, hotels, and offices."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "AC Tesla-to-J1772 vs. DC NACS-to-CCS1: Do Not Confuse Adapters",
+      "text": "DC NACS-to-CCS1 adapters leave the upper J1772 AC pins disconnected and will not work on Tesla Wall Connectors or Destination Chargers. Conversely, an AC Tesla-to-J1772 adapter cannot connect to a DC Supercharger. Right now, Countryman SE ALL4 drivers get immediate real-world value only from the **AC Tesla-to-J1772 adapter**."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Speeds, NEC 80% Continuous Load Limits & 208V Drop"
+    },
+    {
+      "type": "p",
+      "text": "Jumping from the Cooper SE's 28.9 kWh pack up to **64.6 kWh** transforms how you choose home and apartment outlets. Under **NEC Article 625**, continuous EV loads cannot exceed **80% of the circuit breaker rating**—capping a 15A 120V outlet at **12A (1.44 kW)**, a 30A dryer outlet at **24A (5.76 kW)**, and a 50A NEMA 14-50 outlet at **40A (9.60 kW)**. Only a hardwired **48A** EVSE on a 60A circuit unlocks the Countryman SE ALL4's full **11.0 kW AC** onboard inverter."
+    },
+    {
+      "type": "table",
+      "caption": "MINI Countryman SE ALL4 (64.6 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "20%–80% Time (38.8 kWh)",
+        "0%–100% Time (64.6 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.8 mi/hr",
+          "31.70 hrs",
+          "52.78 hrs"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.1 mi/hr",
+          "23.77 hrs",
+          "39.58 hrs"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "15.9 mi/hr",
+          "7.57 hrs",
+          "12.60 hrs"
+        ],
+        [
+          "Apartment 208V Pedestal (40A cont.)",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "23.0 mi/hr",
+          "5.24 hrs",
+          "8.72 hrs"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "26.5 mi/hr",
+          "4.54 hrs",
+          "7.56 hrs"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "11.00 kW (car cap)",
+          "9.79 kW (89% eff.)",
+          "30.3 mi/hr",
+          "3.96 hrs",
+          "6.60 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Because **120V NEMA 5-15** adds just **3.8 miles/hour** (**38–46 miles** in 10–12 overnight hours) and requires **31.70 hours** for a 20%–80% refill, daily commuters driving more than 40 miles need 240V Level 2. Even on a **208V commercial apartment pedestal**—which delivers **8.32 kW instead of 9.60 kW (13.3% slower)** than single-family 240V wiring—a 40A station refills 20%–80% in **5.24 hours**, fitting cleanly inside overnight sleep hours."
+    },
+    {
+      "type": "h2",
+      "text": "130 kW CCS1 DC Fast Charging & Cost-Per-Mile Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "At **130 kW max DC**, the Countryman SE ALL4 charges natively at Electrify America, EVgo, ChargePoint, Ionna, and Tesla Magic Dock CCS1 stations—recovering **20%–80% (38.8 kWh battery / 41.28 kWh billed at 94% DCFC efficiency)** in roughly 30 minutes. Applying US wall-to-wheel losses (**85% L1, 89% L2, 94% DCFC**) reveals how sharply charging tier and climate dictate your monthly spend."
+    },
+    {
+      "type": "table",
+      "caption": "MINI Countryman SE ALL4 Cost Per Mile & Monthly Spend (Mild vs. Winter 1.28x)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / 100 mi",
+        "Cost / Mile (Mild)",
+        "20%–80% Fill (38.8 kWh)",
+        "1,000 mi/mo (Mild / Winter 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "36.24 kWh",
+          "$0.0435/mi",
+          "$5.23",
+          "$43.49 / $55.67"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "37.95 kWh",
+          "$0.0645/mi",
+          "$7.76",
+          "$64.52 / $82.58"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "36.24 kWh",
+          "$0.0616/mi",
+          "$7.41",
+          "$61.62 / $78.87"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "36.24 kWh",
+          "$0.1051/mi",
+          "$12.64",
+          "$105.11 / $134.54"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "36.24 kWh",
+          "$0.1232/mi",
+          "$14.82",
+          "$123.23 / $157.74"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh · 94%",
+          "34.32 kWh",
+          "$0.1338/mi",
+          "$16.10",
+          "$133.84 / $171.32"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh · 94%",
+          "34.32 kWh",
+          "$0.1922/mi",
+          "$23.11",
+          "$192.18 / $245.99"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare those numbers against **$3.45/gal regular gasoline**: a **28 MPG crossover costs $0.1232/mile ($123.21/1,000 mi)** and a **48 MPG hybrid costs $0.0719/mile ($71.88/1,000 mi)**. Home TOU (**$43.49/mo**) and apartment Level 2 (**$105.11/mo**) comfortably beat a 28 MPG gas SUV, whereas **$0.56/kWh peak DCFC ($192.18/mo mild; $245.99/mo in 15°F–25°F winter)** costs 56%–100% more than gas. Because one 20%–80% DC fill bills **41.28 kWh**, just **2 sessions per month** on a $7/mo pass saving $0.14/kWh clears break-even easily."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Apartment Dryer-Outlet Warning & NEC 80% Enforcement",
+      "text": "If your rental carport has a 30A 4-prong **NEMA 14-30** dryer receptacle, never run a 32A or 40A EVSE on it; dial your portable charger down to **24A continuous (5.76 kW)** per NEC Article 625 so you do not trip breakers or overheat receptacle blades over a 7.5-hour charge. Avoid legacy ungrounded 3-prong NEMA 10-30 outlets entirely."
+    },
+    {
+      "type": "h2",
+      "text": "Compatible Hardware & Adapters for Apartment and Road-Trip Drivers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**40A Swappable NEMA 5-15 / 14-50 Charger:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** handles overnight 120V top-ups and delivers 9.60 kW on 50A 240V plugs (87% of the Countryman's 11.0 kW max).",
+        "**Tesla Wall Connector AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** captures the Countryman SE ALL4's full 11.0 kW AC speed at Tesla Destination Chargers.",
+        "**20ft Shared-Pedestal Extension:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges tight apartment stalls when an adjacent gas car blocks close parking.",
+        "**Emergency 12V & Tire Kit:** Store a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (12V Lithium, UL 2743)** for winter 12V auxiliary lockouts and a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, Auto Shutoff ±1 PSI)** to keep 3.1 mi/kWh efficiency intact."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Countryman SE ALL4 Charging Setup Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Locate Magic Dock & CCS1 fast chargers in your corridor",
+          "text": "Use Electrify America, EVgo, or the Tesla app's non-Tesla Magic Dock filter rather than driving to standard V3/V4 Superchargers."
+        },
+        {
+          "name": "Verify apartment garage voltage and breaker size",
+          "text": "Expect 208V commercial service (8.32 kW at 40A) in multi-family garages and set adjustable portable chargers to 80% of the breaker rating."
+        },
+        {
+          "name": "Pair an AC Tesla-to-J1772 adapter for hotels and offices",
+          "text": "A 48A UL 2251 AC adapter unlocks full 11.0 kW Level 2 speed on NACS Wall Connectors."
+        },
+        {
+          "name": "Enroll in a DCFC pass before long highway months",
+          "text": "At 41.28 billed kWh per 20%–80% fill, two off-peak DC charges per month easily recover typical $7–$13 network membership fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your MINI Countryman SE ALL4 charging costs across 208V apartment Level 2, home TOU, and CCS1 fast-charge memberships in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a NACS-to-CCS1 adapter let my MINI Countryman SE ALL4 use Tesla Superchargers?",
+      "a": "No. Standard V3 and V4 Tesla Superchargers require automaker-level software authorization, and MINI currently has destination-only access. Only Tesla Magic Dock Superchargers (which include built-in CCS1 adapters) and AC Tesla Destination Chargers (using an AC Tesla-to-J1772 adapter) work today."
+    },
+    {
+      "q": "Why does an apartment Level 2 charger charge my Countryman SE ALL4 at 8.3 kW instead of 9.6 kW or 11.0 kW?",
+      "a": "Commercial US apartment garages distribute 208V three-phase power rather than 240V residential split-phase power. At 40A continuous (50A breaker × 80% NEC cap), 208V outputs 8.32 kW wall power—13.3% slower than 240V (9.60 kW)—extending a 20%–80% refill from 4.54 hours to 5.24 hours."
+    },
+    {
+      "q": "Can I rely on a standard 120V wall outlet for a MINI Countryman SE ALL4?",
+      "a": "Only if you drive under 35–40 miles per day. A 120V NEMA 5-15 outlet capped at 12A delivers 1.44 kW wall / 1.22 kW net (85% efficiency), adding 3.8 miles/hour—roughly 38–46 miles over a 10–12 hour night and 31.70 hours for a 20%–80% refill."
+    },
+    {
+      "q": "How many fast-charge sessions break even on a DCFC membership for the Countryman SE ALL4?",
+      "a": "A 20%–80% DC session adds 38.8 kWh to the battery, or 41.28 billed kWh at 94% DCFC efficiency. On a $7/month plan saving $0.14/kWh ($0.56 down to $0.42/kWh), break-even is 50 kWh/month—meaning just two partial fast charges per month saves money."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/vinfast-vf8-plus-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/toyota-rav4-prime-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-grand-cherokee-4xe-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

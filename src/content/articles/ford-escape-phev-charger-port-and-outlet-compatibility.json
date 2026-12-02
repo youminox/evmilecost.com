@@ -1,0 +1,288 @@
+{
+  "slug": "ford-escape-phev-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/ford-escape-phev-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ford escape plug-in hybrid charger port and supercharger compatibility",
+  "title": "Ford Escape Plug-In Hybrid J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Ford Escape PHEV J1772 Port, 3.3 kW AC & Tesla L2 Guide",
+  "metaDescription": "Ford Escape PHEV uses AC-only J1772 (3.3 kW, 0 kW DC): 3.81 hrs L2, 9.15 hrs 120V, and $0.253/kWh vs. 40 MPG gas. Run our EV Cost Calculator.",
+  "excerpt": "Understand why the Ford Escape Plug-In Hybrid uses an AC-only J1772 inlet incompatible with DC Superchargers, why its 3.3 kW charger caps all 240V outlets at 3.81 hours, and the exact $0.253/kWh break-even vs. 40 MPG gasoline. Includes apartment 120V and NEC 80% guidance.",
+  "quickAnswer": "The Ford Escape Plug-In Hybrid uses an AC-only SAE J1772 port (3.3 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. Pairing a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at 3.3 kW, refilling its 11.2 kWh usable pack (37 EPA electric miles) in 3.81 hours ($2.14 at $0.17/kWh) versus 9.15 hours on 120V ($2.24). Above $0.253/kWh on Level 2, $3.45/gal regular gas (40 MPG, $0.0863/mi) is cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a vapor-blue compact plug-in hybrid SUV parked in a US apartment garage bay plugged into a compact Level 1 J1772 portable cord reaching a standard 120V wall outlet near the driver-side front fender port, crisp overhead garage LED light with natural daylight from the garage exit, clean concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Ford Escape Plug-In Hybrid compact SUV charging via its driver-side front-fender J1772 port"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Ford Escape Plug-In Hybrid J1772 Port & Supercharger Limits"
+    },
+    {
+      "type": "p",
+      "text": "Drivers checking **ford escape plug-in hybrid charger port and supercharger compatibility** sometimes assume Ford's BlueOval Supercharger access extends to its plug-in hybrid SUV. While Ford's Mustang Mach-E and F-150 Lightning use CCS1/NACS DC fast charging, the Escape PHEV relies on a 5-pin **SAE J1772 AC-only inlet** behind its driver-side front fender door, paired with a **3.3 kW max AC** onboard inverter (~14A at 240V) and **0 kW DC** circuitry serving an **11.2 kWh usable battery** (**37 EPA electric miles** at **3.3 mi/kWh**, or **30.3 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Because no DC pins or DC contactor relays exist behind the charge door, network access splits cleanly between AC destination hardware and DC fast chargers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals supply direct current only. Neither connector fits J1772, and Ford's DC NACS-to-CCS1 adapter cannot plug into an Escape PHEV.",
+        "**Electrify America, EVgo & CCS1 Fast Chargers (Incompatible):** The twin bottom DC pins on a CCS1 connector physically block insertion into the Escape's 5-pin J1772 port.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 3.3 kW AC):** Using a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC), the Escape PHEV charges smoothly at hotel, apartment, and retail Tesla Wall Connectors at its **3.3 kW** limit."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Ford's DC Fast-Charging NACS Adapter Will Not Fit the Escape PHEV",
+      "text": "Ford's NACS-to-CCS1 DC Supercharger adapter works only on CCS1 battery-electric models like the Mach-E and F-150 Lightning. To plug your Escape PHEV into Tesla Wall Connectors or apartment Destination Chargers, carry a dedicated **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Caps & Why 3.3 kW Simplifies Apartment Life"
+    },
+    {
+      "type": "p",
+      "text": "Because the Escape PHEV caps AC charging at **3.3 kW**, expensive 40A–48A residential wallboxes deliver zero speed gain over a basic **16A 240V NEMA 6-20** outlet. Under **NEC Article 625**, continuous EV charging loads cap at **80% of breaker ampacity**—limiting a 15A 120V NEMA 5-15 outlet to **12A (1.44 kW)**, a 20A 120V NEMA 5-20 to **16A (1.92 kW)**, and a 20A 240V NEMA 6-20 to **16A (3.84 kW circuit ceiling)**, which already tops out the Escape's **3.30 kW** inverter."
+    },
+    {
+      "type": "table",
+      "caption": "Ford Escape Plug-In Hybrid (11.2 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (11.2 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.0 mi/hr",
+          "9.15 hrs",
+          "+8.1 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.4 mi/hr",
+          "6.86 hrs",
+          "+10.8 miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "9.7 mi/hr",
+          "3.81 hrs",
+          "+19.4 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "9.7 mi/hr",
+          "3.81 hrs",
+          "+19.4 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "9.7 mi/hr",
+          "3.81 hrs",
+          "+19.4 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "9.7 mi/hr",
+          "3.81 hrs",
+          "+19.4 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "9.7 mi/hr",
+          "3.81 hrs",
+          "+19.4 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "With **37 EPA electric miles** and a **9.15-hour** full refill on a standard **120V NEMA 5-15** outlet (**4.0 mi/hr**), almost every Escape PHEV commuter can charge overnight from a plain wall plug without electrical panel upgrades. Even on **208V apartment pedestals** or **NEMA 14-50** outlets, the 3.3 kW inverter locks Level 2 charging at **3.81 hours (9.7 mi/hr)**."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 40 MPG Hybrid Gas: Exact $/kWh Break-Even & Seasonal Math"
+    },
+    {
+      "type": "p",
+      "text": "Because the Escape PHEV blends **3.3 mi/kWh (30.3 kWh/100 mi)** electric efficiency with a **40 MPG** regular-gasoline hybrid rating, driving on **$3.45/gal unleaded** costs just **$0.0863 per mile** ($86.25 per 1,000 miles). Counting **85% Level 1** (**13.18 wall kWh** per full fill) and **89% Level 2** (**12.58 wall kWh** per full fill) conversion losses establishes exact electricity rate boundaries:"
+    },
+    {
+      "type": "table",
+      "caption": "Ford Escape Plug-In Hybrid Electric Cost Per Mile vs. 40 MPG Regular Gas ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (37 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 40 MPG Gas ($0.0863/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "12.58 kWh",
+          "$1.51",
+          "$0.0409/mi",
+          "Saves $0.0454/mi (53% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "13.18 kWh",
+          "$2.24",
+          "$0.0606/mi",
+          "Saves $0.0257/mi (30% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "12.58 kWh",
+          "$2.14",
+          "$0.0579/mi",
+          "Saves $0.0284/mi (33% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.253/kWh · 89%",
+          "12.58 kWh",
+          "$3.19",
+          "$0.0863/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "12.58 kWh",
+          "$3.65",
+          "$0.0987/mi",
+          "Costs +$0.0124/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "12.58 kWh",
+          "$4.28",
+          "$0.1158/mi",
+          "Costs +$0.0295/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff.)**, plugging in saves money below **$0.253/kWh** (**$0.242/kWh** on 85% 120V Level 1). Home TOU power (**$0.0409/mi**) cuts fuel bills by 53%, while **$0.29/kWh apartment L2 ($0.0987/mi)** and **$0.34/kWh retail L2 ($0.1158/mi)** cost more than 40 MPG gasoline. Accounting for weather, **95°F+ summer A/C (1.13x factor)** lifts `$0.17/kWh` L2 to **$0.0654/mi**, and **15°F–25°F freezing winters (1.28x factor)** raise `$0.17/kWh` L2 to **$0.0741/mi** and `$0.29/kWh` apartment L2 to **$0.1264/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Right-to-Charge Renters & 120V NEC 80% Garage Etiquette",
+      "text": "In Right-to-Charge states (CA, CO, NY, OR, FL, VA), verify utility rates before paying to install a 240V outlet—if a building's shared L2 tariff exceeds $0.253/kWh, 40 MPG hybrid fuel wins. For 120V overnight charging, cap continuous draw at 12A on a 15A breaker per NEC Article 625 and never use household extension cords."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cords & Adapters for Escape PHEV"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage Portable EVSE:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** hits the Escape's full 3.3 kW AC speed on NEMA 6-20 outlets and stretches 28 feet across apartment bays.",
+        "**Budget 120V Garage Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles effortless 9.15-hour overnight fills from standard household plugs.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** accesses free hotel and workplace Tesla Wall Connectors at full 3.3 kW AC speed.",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges blocked apartment Level 2 bays, and a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** prevents winter 12V battery lockouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Ford Escape Plug-In Hybrid Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip Tesla Superchargers and CCS1 DC fast chargers",
+          "text": "Your J1772 inlet accepts AC only (0 kW DC); rely on the 40 MPG hybrid engine on highway trips."
+        },
+        {
+          "name": "Pack a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Complimentary hotel and retail Tesla Wall Connectors refill all 37 EV miles in 3.81 hours at 3.3 kW."
+        },
+        {
+          "name": "Pass on paid Level 2 stations above $0.253/kWh",
+          "text": "At $3.45/gal regular gas ($0.0863/mi), paying $0.29–$0.34/kWh costs more per mile than burning fuel."
+        },
+        {
+          "name": "Use a 120V NEMA 5-15 outlet before paying for 240V wiring",
+          "text": "A 12A 120V outlet refills all 11.2 kWh in 9.15 hours overnight, and 240V saves only $0.10 per full fill."
+        },
+        {
+          "name": "Enforce NEC 80% amperage limits on garage circuits",
+          "text": "Keep draw at 12A on 15A 120V receptacles or 16A on 20A circuits to protect shared apartment breakers."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Ford Escape PHEV electricity vs. 40 MPG gas spend in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or evaluate home 120V vs. apartment L2 economics in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Ford Escape Plug-In Hybrid use a Tesla Supercharger?",
+      "a": "No. The Escape PHEV uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware, so it cannot plug into V3/V4 Superchargers, Magic Dock stalls, or CCS1 DC chargers—even with Ford's DC NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "Can a Ford Escape Plug-In Hybrid charge at Tesla Destination Chargers?",
+      "a": "Yes. Pairing a UL 2251 AC Tesla-to-J1772 adapter (48A / 250V AC) lets the Escape PHEV charge at Tesla Wall Connectors and Destination Chargers at its full 3.3 kW AC speed (3.81 hours 0%–100%)."
+    },
+    {
+      "q": "How long does a Ford Escape PHEV take to charge on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), a full 11.2 kWh charge takes 9.15 hours. On any 240V Level 2 station, the car's 3.3 kW onboard charger (2.94 kW net at 89% efficiency) finishes in 3.81 hours."
+    },
+    {
+      "q": "At what electricity rate is gas cheaper for a Ford Escape PHEV?",
+      "a": "Against $3.45/gal regular gasoline (40 MPG, $0.0863/mi), Level 2 electricity (89% efficiency) breaks even at $0.253/kWh ($0.242/kWh on 120V). Paying $0.29/kWh apartment L2 ($0.0987/mi) costs more per mile than running on gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-xc90-recharge-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/bmw-x5-xdrive50e-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/ul-2252-safety-standard-for-ev-adapters/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

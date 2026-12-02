@@ -1,0 +1,280 @@
+{
+  "slug": "jeep-grand-cherokee-4xe-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/jeep-grand-cherokee-4xe-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "jeep grand cherokee 4xe charger port and supercharger compatibility",
+  "title": "Jeep Grand Cherokee 4xe J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Jeep Grand Cherokee 4xe J1772 Port, 7.2 kW & Tesla L2 Guide",
+  "metaDescription": "Jeep Grand Cherokee 4xe uses an AC-only J1772 port (7.2 kW, 0 kW DC): 2.31 hrs L2, 12.09 hrs 120V, and $0.227/kWh vs. gas. Run EV Calculator.",
+  "excerpt": "See why the Jeep Grand Cherokee 4xe's AC-only J1772 port cannot use DC Superchargers, how fast its 14.8 kWh battery charges across 120V and 7.2 kW 240V/208V outlets, and the exact $/kWh rate where 23 MPG gas beats paid Level 2. Includes 80% NEC rules.",
+  "quickAnswer": "The Jeep Grand Cherokee 4xe PHEV uses an AC-only SAE J1772 port (7.2 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. With a UL 2251 Tesla-to-J1772 AC adapter, it charges at Tesla Wall Connectors and Destination Chargers at up to 7.2 kW—filling its 14.8 kWh usable pack (25 electric miles) in 2.31 hours ($2.83 at $0.17/kWh) versus 12.09 hours on 120V ($2.96). Above $0.227/kWh on L2, $3.45/gal regular gas (23 MPG, $0.1500/mi) is cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a dark slate-blue midsize luxury plug-in hybrid SUV parked in a US suburban townhouse driveway plugged into a sleek black Level 2 cable connected to a residential garage wall unit at the driver-side front fender J1772 port, crisp golden hour sunlight, clean concrete driveway, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Jeep Grand Cherokee 4xe plug-in hybrid SUV charging at a 240V Level 2 residential wall charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Jeep Grand Cherokee 4xe J1772 Port & Supercharger Access Reality"
+    },
+    {
+      "type": "p",
+      "text": "Drivers checking **jeep grand cherokee 4xe charger port and supercharger compatibility** need to distinguish between AC Tesla Destination hardware and DC Superchargers. Behind the driver-side front fender door sits a 5-pin **SAE J1772 AC-only port** paired with a **7.2 kW max AC** onboard inverter (~30A at 240V) and **0 kW DC** hardware serving a **14.8 kWh usable battery** (**25 EPA electric miles** at **1.7 mi/kWh**, or **58.8 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Because the Grand Cherokee 4xe has zero bottom DC pins or DC fast-charging contactors, public and Tesla network compatibility breaks down cleanly:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals output high-voltage DC only; neither fits a J1772 inlet, and a DC NACS-to-CCS1 adapter cannot latch into the Grand Cherokee 4xe.",
+        "**Electrify America / EVgo CCS1 Fast Chargers (Incompatible):** The large bottom DC pins on a CCS1 connector physically block insertion into a J1772 port.",
+        "**Tesla Wall Connectors & Destination Chargers (Compatible up to 7.2 kW AC):** Pairing a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC) unlocks hotel, apartment, and office Tesla Wall Connectors at full **7.2 kW AC** speed."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why NACS-to-CCS1 DC Adapters Will Never Work on a Grand Cherokee 4xe",
+      "text": "Do not purchase a DC NACS-to-CCS1 adapter hoping to use Tesla Superchargers on road trips. A DC adapter cannot convert high-voltage DC into AC and will not fit a J1772 port. Carry an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251) strictly for AC Tesla Destination Chargers."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Continuous Caps & 208V Apartment Speed"
+    },
+    {
+      "type": "p",
+      "text": "With a **7.2 kW AC** onboard ceiling, stepping up from a 120V outlet to 240V Level 2 slashes charge time by more than 5×. Under **NEC Article 625**, continuous EV loads are limited to **80% of breaker ampacity**—capping a 15A 120V NEMA 5-15 outlet at **12A (1.44 kW)**, a 30A NEMA 14-30 dryer outlet at **24A (5.76 kW)**, and a 50A NEMA 14-50 outlet at **40A** (which easily hits the Grand Cherokee 4xe's **7.20 kW** ceiling)."
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Grand Cherokee 4xe (14.8 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (14.8 kWh)",
+        "2-Hr Midday Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.1 mi/hr",
+          "12.09 hrs",
+          "+4.2 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "2.8 mi/hr",
+          "9.07 hrs",
+          "+5.5 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "8.7 mi/hr",
+          "2.89 hrs",
+          "+17.4 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "6.24 kW",
+          "5.55 kW (89% eff.)",
+          "9.4 mi/hr",
+          "2.67 hrs",
+          "+18.9 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "7.20 kW (car cap)",
+          "6.41 kW (89% eff.)",
+          "10.9 mi/hr",
+          "2.31 hrs",
+          "+21.8 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "7.20 kW (car cap)",
+          "6.41 kW (89% eff.)",
+          "10.9 mi/hr",
+          "2.31 hrs",
+          "+21.8 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you plug in overnight at 7:00 PM and leave at 7:30 AM (**12.5 hours**), a standard **120V NEMA 5-15** outlet (**12.09 hrs** 0%–100%, **2.1 mi/hr**) restores all **25 EV miles** without electrical upgrades. When you want fast midday resets between errands or school pickups, **240V Level 2 at 7.2 kW** finishes in **2.31 hours** (or **2.67 hours** on a **208V 30A commercial apartment pedestal**)."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 23 MPG Hybrid Gas: When Plugging In Saves vs. Loses"
+    },
+    {
+      "type": "p",
+      "text": "Rated at **1.7 mi/kWh (58.8 kWh/100 mi)** on battery and **23 MPG** in hybrid mode, the Grand Cherokee 4xe spends **$0.1500/mile** on **$3.45/gallon regular gasoline** (or **$0.1804/mile** if your trim or region runs **$4.15/gal premium gas**). Applying canonical **85% L1** and **89% L2** conversion losses determines the exact rate where electricity beats the gas tank:"
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Grand Cherokee 4xe Electric Cost Per Mile vs. 23 MPG Gas ($3.45 Reg / $4.15 Prem)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (25 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 23 MPG Reg Gas ($0.1500/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "16.63 kWh",
+          "$2.00",
+          "$0.0793/mi",
+          "Saves $0.0707/mi (47% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "17.41 kWh",
+          "$2.96",
+          "$0.1176/mi",
+          "Saves $0.0324/mi (22% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "16.63 kWh",
+          "$2.83",
+          "$0.1124/mi",
+          "Saves $0.0376/mi (25% less)"
+        ],
+        [
+          "Break-Even L2 Rate (vs. Reg Gas)",
+          "$0.227/kWh · 89%",
+          "16.63 kWh",
+          "$3.77",
+          "$0.1500/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "16.63 kWh",
+          "$4.82",
+          "$0.1917/mi",
+          "Costs +$0.0417/mi MORE than reg"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "16.63 kWh",
+          "$5.65",
+          "$0.2247/mi",
+          "Costs +$0.0747/mi MORE than reg"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff., 66.09 wall kWh/100 mi)**, plugging in beats **$3.45/gal regular gas** only below **$0.227/kWh** (**$0.217/kWh** on 85% 120V Level 1)—or **$0.273/kWh** against **$4.15/gal premium gas**. Thus, **$0.12–$0.17/kWh** home charging cuts per-mile spend by 22%–47%, while **$0.29/kWh apartment L2 ($0.1917/mi)** and **$0.34/kWh retail L2 ($0.2247/mi)** cost more than driving on gas—and even more in **15°F–25°F winters (1.28x penalty)** where apartment L2 hits **$0.2454/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Cap & Apartment 120V Best Practices",
+      "text": "If you use a shared 15A 120V garage outlet at an apartment, cap draw at 12A max (or 8A if sharing the circuit) and never run household extension cords across walkways. In Right-to-Charge states (CA, CO, NY, OR, FL, VA), tenants with deeded stalls can request dedicated L2 access—though only if the property's utility rate stays below $0.227/kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Adapters & Backup Kit for Grand Cherokee 4xe"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage PHEV Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** provides 28 feet of cable to reach the front-fender port from rear-wall apartment outlets.",
+        "**Simple 120V Trunk Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles overnight 12.09-hour top-ups cleanly from standard 15A wall receptacles.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** accesses complimentary hotel and workplace Tesla Wall Connectors at full 7.2 kW speed.",
+        "**20ft Reach & 12V Protection:** Pair a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** for awkward shared pedestals with a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** for winter 12V battery lockouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Jeep Grand Cherokee 4xe Charging & Cost Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip DC Superchargers and CCS1 fast-charging stations",
+          "text": "Your J1772 inlet accepts AC only (0 kW DC); rely on the 23 MPG hybrid powertrain for highway drives."
+        },
+        {
+          "name": "Pack a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Free hotel and office Tesla Wall Connectors refill all 25 EV miles in 2.31 hours at 7.2 kW."
+        },
+        {
+          "name": "Avoid paid Level 2 stations priced above $0.227/kWh",
+          "text": "Above $0.227/kWh ($0.273/kWh vs. $4.15/gal premium), driving in hybrid mode costs less per mile than electricity."
+        },
+        {
+          "name": "Test overnight 120V charging before paying for 240V wiring",
+          "text": "A 12A NEMA 5-15 plug finishes a full 14.8 kWh charge in 12.09 hours overnight."
+        },
+        {
+          "name": "Enforce NEC 80% amperage caps on all rental receptacles",
+          "text": "Limit continuous load to 12A on 15A 120V circuits or 24A on 30A NEMA 14-30 dryer outlets."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Jeep Grand Cherokee 4xe electricity vs. gasoline costs with your local $/kWh and pump prices in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or evaluate apartment L2 economics in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Jeep Grand Cherokee 4xe use Tesla Superchargers with an adapter?",
+      "a": "No. The Grand Cherokee 4xe uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware, so it cannot plug into V3/V4 Superchargers, Magic Dock stalls, or CCS1 DC dispensers with any adapter."
+    },
+    {
+      "q": "Can a Grand Cherokee 4xe charge at Tesla Destination Chargers?",
+      "a": "Yes. With an AC Tesla-to-J1772 adapter (48A / 250V AC, UL 2251), the Grand Cherokee 4xe charges at Tesla Wall Connectors and Destination Chargers at up to its full 7.2 kW AC limit (2.31 hours 0%–100%)."
+    },
+    {
+      "q": "How long does a Jeep Grand Cherokee 4xe take on 120V vs. 240V Level 2?",
+      "a": "A 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency) refills the 14.8 kWh pack in 12.09 hours. A 240V Level 2 station at 7.2 kW (6.41 kW net at 89% efficiency) finishes in 2.31 hours."
+    },
+    {
+      "q": "At what electric rate does charging a Grand Cherokee 4xe cost more than gas?",
+      "a": "At the $3.45/gallon regular-gas benchmark (23 MPG, $0.1500/mile), Level 2 electricity (89% efficiency) breaks even at $0.227/kWh—so $0.29/kWh apartment L2 ($0.1917/mile) costs more than running on regular gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-niro-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-sorento-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/mazda-cx90-phev-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

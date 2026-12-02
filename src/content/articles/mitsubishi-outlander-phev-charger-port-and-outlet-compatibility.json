@@ -1,0 +1,288 @@
+{
+  "slug": "mitsubishi-outlander-phev-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/mitsubishi-outlander-phev-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mitsubishi outlander phev charger port and supercharger compatibility",
+  "title": "Mitsubishi Outlander PHEV J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Mitsubishi Outlander PHEV J1772 Port, 3.5 kW & Tesla L2 Guide",
+  "metaDescription": "Mitsubishi Outlander PHEV uses AC-only J1772 (3.5 kW, 0 kW DC): 5.30 hrs L2, 13.48 hrs 120V, and $0.272/kWh vs. gas. Run EV Cost Calculator.",
+  "excerpt": "Understand why the three-row Mitsubishi Outlander PHEV relies on an AC-only J1772 port locked out of Tesla Superchargers and CCS1 stalls, why its 3.5 kW AC charger caps 240V refills at 5.30 hours, and the exact $0.272/kWh break-even vs. 26 MPG regular gas. Includes NEC 80% rules.",
+  "quickAnswer": "The Mitsubishi Outlander PHEV uses an AC-only SAE J1772 inlet (3.5 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. Pairing a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at 3.5 kW, refilling its 16.5 kWh usable pack (38 EPA electric miles) in 5.30 hours ($3.15 at $0.17/kWh) versus 13.48 hours on 120V ($3.30). Above $0.272/kWh on Level 2, $3.45/gal regular gas (26 MPG, $0.1327/mi) is cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear angle of a metallic silver three-row plug-in hybrid SUV parked in a US apartment garage bay plugged into a black Level 2 J1772 cable at the passenger-side rear quarter inlet, warm overhead LED garage lighting mixed with natural daylight, clean concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Mitsubishi Outlander PHEV three-row SUV charging via its rear-quarter J1772 port in a US garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mitsubishi Outlander PHEV J1772 Port & Supercharger Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers evaluating **mitsubishi outlander phev charger port and supercharger compatibility** need clear answers on what works at US public charging plazas. For AC daily charging, the Outlander PHEV uses a 5-pin **SAE J1772 inlet** backed by a **3.5 kW max AC** onboard charger (~15A at 240V) and **0 kW DC** fast-charging support on J1772/CCS1/NACS hardware, feeding a **16.5 kWh usable battery** (**38 EPA electric miles** at **2.3 mi/kWh**, or **43.5 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Because the J1772 port has zero CCS1 or NACS DC fast-charging capability, compatibility across US Tesla and public charging networks splits cleanly:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals output high-voltage direct current only. Neither connector fits J1772, and no NACS-to-CCS1 adapter works on an Outlander PHEV.",
+        "**Electrify America, EVgo & CCS1 Fast Chargers (Incompatible):** The twin lower DC pins on a CCS1 connector physically block insertion into the Outlander's 5-pin J1772 inlet.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 3.5 kW AC):** Using a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC), the Outlander PHEV charges smoothly at hotel, apartment, and workplace Tesla Wall Connectors at its full **3.5 kW** AC ceiling."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Skip DC NACS-to-CCS1 Adapters—Only AC Tesla-to-J1772 Fits",
+      "text": "Do not purchase a DC NACS-to-CCS1 Supercharger adapter hoping to unlock V3/V4 Tesla Superchargers. It will not latch onto a J1772 port and cannot convert DC power into AC. Carry an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251) strictly for AC Tesla Destination Chargers."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Continuous Caps & 3.5 kW Hardware Limits"
+    },
+    {
+      "type": "p",
+      "text": "With **16.5 kWh of usable capacity** paired to a **3.5 kW AC** onboard inverter, the Outlander PHEV bridges the gap between overnight 120V commuting and true 240V Level 2 convenience. Under **NEC Article 625**, continuous EV charging loads cap at **80% of breaker ampacity**—setting a 15A 120V NEMA 5-15 outlet at **12A (1.44 kW)**, a 20A 120V NEMA 5-20 at **16A (1.92 kW)**, and a 20A 240V NEMA 6-20 at **16A (3.84 kW circuit ceiling)**, which already hits the Outlander's **3.50 kW** cap."
+    },
+    {
+      "type": "table",
+      "caption": "Mitsubishi Outlander PHEV (16.5 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (16.5 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.8 mi/hr",
+          "13.48 hrs",
+          "+5.6 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "3.8 mi/hr",
+          "10.11 hrs",
+          "+7.5 miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.50 kW (car cap)",
+          "3.12 kW (89% eff.)",
+          "7.2 mi/hr",
+          "5.30 hrs",
+          "+14.3 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "3.50 kW (car cap)",
+          "3.12 kW (89% eff.)",
+          "7.2 mi/hr",
+          "5.30 hrs",
+          "+14.3 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "3.50 kW (car cap)",
+          "3.12 kW (89% eff.)",
+          "7.2 mi/hr",
+          "5.30 hrs",
+          "+14.3 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "3.50 kW (car cap)",
+          "3.12 kW (89% eff.)",
+          "7.2 mi/hr",
+          "5.30 hrs",
+          "+14.3 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "3.50 kW (car cap)",
+          "3.12 kW (89% eff.)",
+          "7.2 mi/hr",
+          "5.30 hrs",
+          "+14.3 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the practical split for commuters: a **120V NEMA 5-15** outlet (**13.48 hours** 0%–100%, **2.8 mi/hr**) falls just short of a 10-hour overnight park if the battery starts completely empty, restoring roughly **28 miles** overnight unless plugged in for 13.5 hours or bumped to a **20A NEMA 5-20 (10.11 hours)**. By contrast, any **240V Level 2** outlet—even a simple **16A NEMA 6-20**—refills all **38 electric miles** in **5.30 hours (7.2 mi/hr)**."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 26 MPG Regular Gas: Exact $0.272/kWh Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Rated at **2.3 mi/kWh (43.5 kWh/100 mi)** on electricity and **26 MPG combined** on **87-octane regular gasoline**, the Outlander PHEV costs **$0.1327/mile** ($132.69 per 1,000 miles) at the **$3.45/gal** benchmark. Factoring in **85% Level 1** (**19.41 wall kWh** per full fill) and **89% Level 2** (**18.54 wall kWh** per full fill) conversion losses yields one of the strongest regular-fuel break-even margins among three-row crossovers:"
+    },
+    {
+      "type": "table",
+      "caption": "Mitsubishi Outlander PHEV Electric Cost Per Mile vs. 26 MPG Regular Gas ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (38 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 26 MPG Gas ($0.1327/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "18.54 kWh",
+          "$2.22",
+          "$0.0586/mi",
+          "Saves $0.0741/mi (56% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "19.41 kWh",
+          "$3.30",
+          "$0.0870/mi",
+          "Saves $0.0457/mi (34% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "18.54 kWh",
+          "$3.15",
+          "$0.0830/mi",
+          "Saves $0.0497/mi (37% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.272/kWh · 89%",
+          "18.54 kWh",
+          "$5.04",
+          "$0.1327/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "18.54 kWh",
+          "$5.38",
+          "$0.1417/mi",
+          "Costs +$0.0090/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "18.54 kWh",
+          "$6.30",
+          "$0.1661/mi",
+          "Costs +$0.0334/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff.)**, electric driving beats **$3.45/gal regular gas** below **$0.272/kWh** (**$0.259/kWh** on 85% 120V Level 1). Home TOU (**$0.0586/mi**) and average residential rates (**$0.0830–$0.0870/mi**) deliver steep 34%–56% savings, whereas **$0.29/kWh apartment L2 ($0.1417/mi)** and **$0.34/kWh retail L2 ($0.1661/mi)** cross above regular gasoline. In **95°F+ summer A/C (1.13x factor)**, `$0.17/kWh` L2 rises to **$0.0938/mi**; in **15°F–25°F freezing winters (1.28x factor)**, `$0.17/kWh` L2 climbs to **$0.1063/mi** while `$0.29/kWh` apartment L2 reaches **$0.1813/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Rules, Cord Safety & 20A 240V Apartment Upgrades",
+      "text": "Because 120V sessions run 10–13.5 hours on a 16.5 kWh pack, never use household extension cords; keep 15A 120V draw at 12A continuous per NEC Article 625 using a 28ft ETL/UL-listed cord. Renters in Right-to-Charge states (CA, CO, NY, OR, FL, VA) gain full overnight recovery with an inexpensive 20A 240V NEMA 6-20 circuit—profitable whenever utility rates stay below $0.272/kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cords & Adapters for Outlander PHEV"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage Long-Reach Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** hits the Outlander's full 3.5 kW AC cap on a NEMA 6-20 outlet (5.30 hrs) and reaches rear-quarter ports from front-wall apartment plugs.",
+        "**Compact 120V Garage Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles overnight top-ups cleanly from standard 15A wall receptacles.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary hotel and resort Tesla Wall Connectors at full 3.5 kW AC speed.",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges awkward shared L2 bays, while a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** resolves cold-weather 12V lockouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Mitsubishi Outlander PHEV Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Bypass Tesla Superchargers and CCS1 fast-charging bays",
+          "text": "Your J1772 inlet accepts AC only (0 kW DC); rely on the 26 MPG hybrid drivetrain on highway family trips."
+        },
+        {
+          "name": "Pack a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Complimentary hotel and office Tesla Wall Connectors refill all 38 EV miles in 5.30 hours at 3.5 kW."
+        },
+        {
+          "name": "Avoid paid Level 2 stations above $0.272/kWh",
+          "text": "At $3.45/gal regular gas ($0.1327/mi), paying $0.29–$0.34/kWh loses money compared to gasoline."
+        },
+        {
+          "name": "Use a 20A NEMA 6-20 or 5-20 if 13.48 hours on 120V is too slow",
+          "text": "A 16A 240V NEMA 6-20 outlet cuts full recharge time to 5.30 hours without paying for a 50A wallbox."
+        },
+        {
+          "name": "Enforce NEC 80% continuous caps on every rental outlet",
+          "text": "Limit continuous draw to 12A on 15A 120V circuits or 16A on 20A NEMA 5-20/6-20 receptacles."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your Mitsubishi Outlander PHEV electricity vs. 26 MPG gas numbers in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare home outlets vs. apartment L2 in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Mitsubishi Outlander PHEV charge at a Tesla Supercharger?",
+      "a": "No. The Outlander PHEV uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware for NACS or CCS1, so it cannot plug into V3/V4 Tesla Superchargers, Magic Dock stalls, or CCS1 DC dispensers with any adapter."
+    },
+    {
+      "q": "Can a Mitsubishi Outlander PHEV use Tesla Destination Chargers?",
+      "a": "Yes. Pairing a UL 2251 AC Tesla-to-J1772 adapter (48A / 250V AC) allows the Outlander PHEV to charge at Tesla Wall Connectors and Destination Chargers at its full 3.5 kW AC ceiling (5.30 hours 0%–100%)."
+    },
+    {
+      "q": "How long does a Mitsubishi Outlander PHEV take on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), a full 16.5 kWh refill takes 13.48 hours. On any 240V Level 2 station, the 3.5 kW onboard charger (3.12 kW net at 89% efficiency) completes 0%–100% in 5.30 hours."
+    },
+    {
+      "q": "At what electricity rate does gas beat charging an Outlander PHEV?",
+      "a": "Against $3.45/gal regular gasoline (26 MPG, $0.1327/mi), Level 2 electricity (89% efficiency) breaks even at $0.272/kWh ($0.259/kWh on 120V). Paying $0.29/kWh apartment L2 ($0.1417/mi) or $0.34/kWh retail L2 ($0.1661/mi) costs more than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/80-percent-nec-continuous-load-rule-ev-charging/",
+    "/ev-connector-standards-and-compatibility/nema-5-15-outlet-ev-charging-amps-and-speed/",
+    "/ev-connector-standards-and-compatibility/nema-14-30-dryer-outlet-ev-charging-guide/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

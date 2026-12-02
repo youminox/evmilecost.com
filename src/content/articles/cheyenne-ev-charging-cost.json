@@ -1,0 +1,297 @@
+{
+  "slug": "cheyenne-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/cheyenne-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost cheyenne wy",
+  "title": "EV Charging Cost in Cheyenne, WY: Black Hills Energy vs. Public DCFC",
+  "seoTitle": "Cheyenne, WY EV Charging Cost: Black Hills Energy TOU vs. DCFC",
+  "metaDescription": "Cheyenne, WY EV charging runs $0.028/mi ($28.09/mo) on Black Hills $0.09/kWh TOU vs. $0.136/mi DCFC and $3.30/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare real wall-to-wheel EV and PHEV charging costs in Cheyenne, WY across Black Hills Energy residential and overnight Time-of-Use tariffs, apartment Level 2 garages, and public DC fast chargers. See how Wyoming's $200 annual EV decal fee and freezing high-plains winters reshape your monthly fuel budget against $3.30/gal gasoline.",
+  "quickAnswer": "In Cheyenne, WY, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.028/mi ($28.09/mo) on Black Hills Energy's $0.09/kWh overnight Time-of-Use rate, $0.037/mi ($37.45/mo) on $0.12/kWh standard residential Level 2, and $0.075/mi ($74.91/mo) on $0.24/kWh apartment shared Level 2 after 11% AC conversion losses. Against $3.30/gal regular gasoline ($117.86/mo at 28 MPG), home charging saves $80 to $90 per month—easily covering Wyoming's $200 annual EV decal fee—whereas $0.46/kWh public DC fast charging ($135.93/mo mild, or $174.00/mo in freezing 15°F–25°F winters) runs $18 to $56/mo pricier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide-angle late-afternoon photograph of an electric crossover SUV plugged into a residential Level 2 charger inside an open garage in Cheyenne Wyoming, crisp winter sunlight illuminating snow-dusted prairie plains and distant wind turbines along the horizon, clean architectural lines, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric crossover SUV charging on a Level 2 home unit in Cheyenne, Wyoming with snowy plains behind"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Black Hills Energy Tariffs vs. Cheyenne Gas: Wall-to-Wheel Baseline"
+    },
+    {
+      "type": "p",
+      "text": "**Black Hills Energy** serves Cheyenne with some of the lowest residential electricity rates in the Mountain West, keeping standard home power near **$0.12/kWh** and dropping eligible overnight Time-of-Use (**TOU**) charging to **$0.09/kWh**. Across Cheyenne apartment complexes and downtown mixed-use properties near Capitol Avenue and Dell Range Boulevard, shared **Level 2** stations average **$0.24/kWh**, while corridor **DC fast chargers (DCFC)** along I-25 and I-80 average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Utility bills reflect wall kilowatt-hours drawn from the grid, not just energy stored inside your battery pack. **120V Level 1 outlets** run at **85% efficiency** (15% heat and onboard-charger loss), **240V Level 2 stations** average **89% efficiency** (11% loss), and **public DCFC** reaches **94% efficiency** (6% loss). Driving **1,000 mild-weather miles** in a **3.6 mi/kWh** SUV (`27.78 kWh/100 mi`) draws **326.80 wall kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Cheyenne Home, Apartment & Public Charging Costs by Season"
+    },
+    {
+      "type": "p",
+      "text": "At **6,062 feet elevation**, Cheyenne combines strong high-plains winter cold snaps (`15°F–25°F` sustained winds adding **22%–28%** consumption, modeled at `1.28x`) with dry summer heatwaves (`95°F+`, `1.13x` A/C load). With local regular gasoline averaging **$3.30/gal** (**$117.86/mo** at 28 MPG, or **$68.75/mo** in a 48 MPG hybrid), the matrix below tracks **1,000 monthly miles** across all three weather regimes."
+    },
+    {
+      "type": "table",
+      "caption": "Cheyenne, WY EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Cheyenne Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "95°F+ Summer (1.13x)",
+        "15°F–25°F Winter (1.28x)",
+        "vs. 28 MPG Gas ($117.86/mo)"
+      ],
+      "rows": [
+        [
+          "Black Hills Energy TOU (Level 2)",
+          "$0.09",
+          "89%",
+          "$0.028/mi",
+          "$28.09",
+          "$31.74",
+          "$35.96",
+          "Saves $89.77/mo mild"
+        ],
+        [
+          "Black Hills Residential (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.037/mi",
+          "$37.45",
+          "$42.32",
+          "$47.94",
+          "Saves $80.40/mo mild"
+        ],
+        [
+          "Black Hills 120V Outlet (Level 1)",
+          "$0.12",
+          "85%",
+          "$0.039/mi",
+          "$39.22",
+          "$44.31",
+          "$50.20",
+          "Saves $78.64/mo mild"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.24",
+          "89%",
+          "$0.075/mi",
+          "$74.91",
+          "$84.64",
+          "$95.88",
+          "Saves $42.95/mo mild"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.106/mi",
+          "$106.12",
+          "$119.91",
+          "$135.83",
+          "Saves $11.74/mo mild"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.115/mi",
+          "$115.25",
+          "$130.23",
+          "$147.52",
+          "Saves $2.61/mo mild"
+        ],
+        [
+          "Cheyenne Public DCFC (Standard)",
+          "$0.46",
+          "94%",
+          "$0.136/mi",
+          "$135.93",
+          "$153.61",
+          "$174.00",
+          "Costs $18.08/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas ($3.30/gal)",
+          "N/A",
+          "ICE",
+          "$0.069/mi",
+          "$68.75",
+          "$68.75",
+          "$68.75",
+          "Saves $49.11/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Cheyenne Gas Break-Even Ceiling & Wyoming's $200 EV Decal Fee",
+      "text": "Against **$3.30/gal gasoline** (`$0.118/mi` at 28 MPG), a 3.6 mi/kWh EV breaks even at **$0.378/kWh** on mild Level 2 (`$0.295/kWh` in 15°F–25°F winter) and **$0.399/kWh** on mild DCFC (`$0.312/kWh` winter). Even after factoring in Wyoming's **$200 annual EV decal fee** (`$16.67/mo`), Black Hills **$0.09/kWh TOU ($28.09/mo)** still nets **$73.10/mo** in fuel-and-fee savings over a 28 MPG sedan in mild weather, while **$0.46/kWh DCFC** adds **$18.08 to $56.14/mo** above gasoline before the decal fee."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Cheyenne"
+    },
+    {
+      "type": "p",
+      "text": "Long stretches along I-25 toward Fort Collins or I-80 over Sherman Summit reward aerodynamic sedans while penalizing boxy trucks and uncharged plug-in hybrids (**PHEVs**). Here is how four benchmark US powertrains fare across **1,000 mild miles per month** in Cheyenne."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even in Cheyenne (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "Black Hills TOU ($0.09)",
+        "Black Hills Res ($0.12)",
+        "Apartment L2 ($0.24)",
+        "Public DCFC ($0.46)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$23.52/mo ($0.024/mi)",
+          "$31.36/mo ($0.031/mi)",
+          "$62.71/mo ($0.063/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "L2 beats $3.30 gas <$0.451/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$28.09/mo ($0.028/mi)",
+          "$37.45/mo ($0.037/mi)",
+          "$74.91/mo ($0.075/mi)",
+          "$135.93/mo ($0.136/mi)",
+          "L2 beats $3.30 gas <$0.378/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$40.45/mo ($0.040/mi)",
+          "$53.93/mo ($0.054/mi)",
+          "$107.87/mo ($0.108/mi)",
+          "$195.74/mo ($0.196/mi)",
+          "Beats 20 MPG gas ($165.00) <$0.367/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$34.87/mo ($0.035/mi)",
+          "$46.49/mo ($0.046/mi)",
+          "$92.99/mo ($0.093/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $86.84/mo; L2 BE = $0.224/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Consider the **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid): at **$3.30/gal**, gasoline hybrid operation costs **$86.84/month** (`$0.087/mi`). Accounting for 11% Level 2 conversion losses, electric charging breaks even at **$0.224/kWh** in mild weather and **$0.175/kWh** in freezing winter temperatures. On **$0.09/kWh Black Hills TOU ($34.87/mo)** or **$0.12/kWh residential ($46.49/mo)**, electric miles win decisively—whereas paying **$0.24/kWh** at a shared apartment pedestal (**$92.99/mo**) costs **$6.15/mo more** than running on gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Wyoming Tenant Rights, 120V Outlets & Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "Wyoming does not have a statewide tenant Right-to-Charge statute, so Cheyenne renters cannot legally compel a landlord or HOA to install a dedicated 240V pedestal. However, low **$0.12/kWh** residential power makes a simple utility-reimbursement agreement around an existing **120V** garage or carport receptacle unusually attractive for property managers. Explore proven negotiation templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and compare neighboring Mountain West markets in the [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Trickle Outlet Economics:** Under National Electrical Code (**NEC Article 625**) 80% continuous-load limits, a 15A 120V **NEMA 5-15** receptacle maxes out at **12A (1.44 kW wall, ~1.22 kW net after 15% L1 loss)**—delivering **4.4 miles/hour** (44–53 miles overnight) for **$39.22/month** mild on Black Hills residential rates, saving **$96.71/month** versus DCFC.",
+        "**Dual-Voltage Portable EVSE Flexibility:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** switches between a standard **NEMA 5-15** apartment outlet and a **240V NEMA 14-50** garage receptacle (capped at 40A on a 50A breaker) with IP65 weather sealing against blowing Cheyenne snow.",
+        "**I-25 / I-80 Supercharger Access for CCS1 EVs:** Non-Tesla CCS1 vehicles (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) unlock Tesla V3/V4 Superchargers across the Front Range and I-80 corridor with a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Securing Public Level 2 Sessions:** NACS drivers topping up at downtown Cheyenne municipal or retail ChargePoint, Blink, and FLO stalls should pair a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with its public security lock ring to prevent accidental or unauthorized unplugging."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rules & Landlord Stipend Framing",
+      "text": "When pitching a landlord or HOA for outlet access in Cheyenne, document **FCC/UL-listed EVSE** capped at **80% circuit capacity** (`12A` on 15A 120V, `16A` on 20A 120V, `40A` on 50A 240V). Because 1,000 monthly miles on Level 1 consume only **$39.22/month** of electricity at Black Hills Energy's **$0.12/kWh** residential rate (`$50.20/mo` in peak winter), offering a **$45–$55/month parking stipend** covers the property's utility cost cleanly."
+    },
+    {
+      "type": "h2",
+      "text": "Beating High-Plains Winter Cold & Cutting Cheyenne EV Costs"
+    },
+    {
+      "type": "p",
+      "text": "Freezing winter winds (`15°F–25°F`) raise cabin heating and pack thermal-management demand by **22%–28%** (`1.28x`), pushing **$0.46/kWh** public DCFC from **$135.93/mo to $174.00/mo** (`$56.14/mo` above 28 MPG gas). Use these five tactics to keep your Cheyenne fuel bill anchored near $28–$48/month year-round:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Black Hills Energy off-peak TOU",
+          "text": "Shifting charging to overnight TOU windows cuts your residential rate from **$0.12 to $0.09/kWh**, reducing mild 1,000-mile fueling from **$37.45 to $28.09/mo** (`$35.96/mo` even in freezing winter)."
+        },
+        {
+          "name": "Pre-condition battery and cabin on wall power",
+          "text": "Warming the pack and interior while plugged into 240V Level 2—or even 120V Level 1—prevents cold-soak resistance from draining range during early-morning Cheyenne commutes."
+        },
+        {
+          "name": "Keep PHEVs on gasoline above $0.224/kWh",
+          "text": "If you drive a 38 MPG plug-in hybrid and lack home charging, skip **$0.24/kWh** apartment L2 in favor of **$3.30/gal** hybrid mode (`$86.84/mo`), reserving electric miles for **$0.09–$0.12/kWh** residential plugs."
+        },
+        {
+          "name": "Add a DCFC membership for winter I-80 trips",
+          "text": "When road-tripping without home AC, **Electrify America Pass+** (`$7.00/mo`, dropping `$0.56 to $0.42/kWh`) breaks even at **50 kWh/mo** (~1.1 sessions of 45 kWh), while **Tesla Supercharger Membership** (`$12.99/mo`, dropping `$0.52 to $0.38/kWh`) breaks even at **92.8 kWh/mo** (~2.1 sessions)."
+        },
+        {
+          "name": "Model your winter efficiency and fee offset",
+          "text": "Plug your exact EV, Black Hills tariff, and winter driving mix into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Black Hills Energy rate, winter heating penalty, and $200 decal break-even in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV in Cheyenne, WY per month?",
+      "a": "Driving 1,000 mild-weather miles in a 3.6 mi/kWh SUV costs $28.09/mo ($0.028/mi) on Black Hills Energy's $0.09/kWh overnight TOU tariff, $37.45/mo ($0.037/mi) on $0.12/kWh standard residential Level 2, $74.91/mo ($0.075/mi) on $0.24/kWh apartment shared Level 2, and $135.93/mo ($0.136/mi) on $0.46/kWh public DC fast chargers after 11% AC or 6% DC conversion losses."
+    },
+    {
+      "q": "Do Cheyenne EV fuel savings cover Wyoming's $200 annual EV decal fee?",
+      "a": "Yes—if you charge at home or an apartment L2 station. Driving 1,000 miles/month in a 3.6 mi/kWh EV saves $89.77/mo ($1,077/year) on Black Hills TOU ($0.09/kWh) and $80.40/mo ($965/year) on residential L2 ($0.12/kWh) versus $3.30/gal gasoline in a 28 MPG vehicle ($117.86/mo), leaving $765 to $877 in annual net savings after the $200 decal fee."
+    },
+    {
+      "q": "How much do freezing Cheyenne winters increase EV charging costs?",
+      "a": "Sustained 15°F–25°F temperatures and prairie winds add roughly 22%–28% (1.28x) to kWh/100 mi consumption for cabin and pack heating. That raises Black Hills TOU monthly costs modestly from $28.09 to $35.96/mo, while pushing $0.46/kWh public DCFC from $135.93 to $174.00/mo—$56.14/mo higher than $3.30/gal gasoline."
+    },
+    {
+      "q": "What outlets and adapters should Cheyenne apartment and road-trip drivers carry?",
+      "a": "Renters negotiating access to a 120V NEMA 5-15 outlet should use an FCC/IP65-rated 16A–40A dual-voltage portable J1772 EVSE locked to 12A continuous under NEC 80% rules (~4.4 mi/hr, $39.22/mo at $0.12/kWh). CCS1 drivers traveling I-25 or I-80 can unlock Tesla V3/V4 Superchargers with a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/birmingham-ev-charging-cost/",
+    "/city-ev-charging-costs/chattanooga-ev-charging-cost/",
+    "/city-ev-charging-costs/west-palm-beach-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

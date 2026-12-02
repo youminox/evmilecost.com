@@ -1,0 +1,209 @@
+{
+  "slug": "polestar-3-lr-awd-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/polestar-3-lr-awd-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "polestar 3 long range dual motor fast charging cost",
+  "title": "Polestar 3 Long Range Dual Motor 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Polestar 3 Long Range Dual Motor 20%–80% Fast Charging Cost",
+  "metaDescription": "Polestar 3 Long Range Dual Motor 20%–80% fast charge adds 64.2 kWh for $26–$39 across Tesla and EA. Check winter $/mi and break-even calculator.",
+  "excerpt": "Break down exact 20%–80% DC fast charging session costs for the 107.0 kWh Polestar 3 Long Range Dual Motor across Electrify America, Tesla Superchargers, EVgo, and IONNA. Learn how fast big-pack memberships pay off and where winter DCFC exceeds luxury-gas costs.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Polestar 3 Long Range Dual Motor stores 64.2 kWh in the pack (drawing 68.30 kWh from the dispenser at 94% DCFC efficiency) to add 173.3 miles in mild weather or 135.4 miles in freezing winter. That session costs $25.95 as a Tesla Supercharger member ($0.38/kWh) or $28.69 with Electrify America Pass+ ($0.42/kWh), versus $38.25 at $0.56/kWh non-member EA rates. Because of the huge 64.2 kWh session size, EA Pass+ ($7/mo) pays for itself before you even finish a single 20%–80% stop.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear view of a dark charcoal luxury electric SUV parked under an illuminated US highway DC fast charging station canopy at twilight, heavy liquid-cooled fast-charge cable plugged into rear fender, clean concrete bay, zero text or brand logos",
+    "alt": "Polestar 3 Long Range Dual Motor plugged into a US highway DC fast charger at twilight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20%–80% Session Math for the 107.0 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "The **Polestar 3 Long Range Dual Motor** carries **107.0 kWh** of usable battery capacity and accepts up to **250 kW** on high-power DC fast chargers via its native **CCS1** inlet (plus **Tesla V3/V4 Superchargers** with an approved NACS-to-CCS1 adapter). Public fast-charging sessions target the **20%–80% state-of-charge window** to stay on the fastest part of the charge curve and avoid slow top-end tapering."
+    },
+    {
+      "type": "p",
+      "text": "Moving from 20% to 80% stores **64.2 kWh** in the Polestar 3's battery. Applying **94% DCFC efficiency** (6% conversion and thermal conditioning loss), the pedestal meters **68.30 kWh** from the grid. At the SUV's **2.7 mi/kWh** EPA rating, those 64.2 kWh deliver **173.3 miles** of mild-weather range—shrinking to **135.4 miles** when freezing 15°F–25°F winter commutes cut efficiency by 28% to **2.11 mi/kWh**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Battery kWh vs. Wall-Metered kWh",
+      "text": "On a 107.0 kWh SUV, that 6% DCFC thermal and conversion loss adds **4.10 kWh** to every 20%–80% stop—an extra **$2.30** at $0.56/kWh, raising an unsubsidized Electrify America receipt from $35.95 (stored) to **$38.25** (wall-metered)."
+    },
+    {
+      "type": "h2",
+      "text": "Network-by-Network 20%–80% Session Cost Table"
+    },
+    {
+      "type": "p",
+      "text": "Because the Polestar 3 swallows nearly 70 wall-metered kilowatt-hours per 20%–80% stop, per-kWh network pricing produces huge swings on a single highway refill. The table below compares all major US plans for mild (173.3 miles) and freezing winter (135.4 miles) driving."
+    },
+    {
+      "type": "table",
+      "caption": "Polestar 3 Long Range Dual Motor 20%–80% DCFC Cost Across US Networks",
+      "headers": [
+        "Network / Plan",
+        "Rate & Session Fee",
+        "Stored (64.2 kWh)",
+        "Wall-Metered (68.30 kWh)",
+        "Mild $/mi (173.3 mi)",
+        "Winter $/mi (135.4 mi)"
+      ],
+      "rows": [
+        ["Tesla Supercharger Member ($12.99/mo)", "$0.38/kWh + $0", "$24.40", "$25.95", "$0.150/mi", "$0.192/mi"],
+        ["EVgo PlusMAX ($12.99/mo)", "$0.39/kWh + $0", "$25.04", "$26.64", "$0.154/mi", "$0.197/mi"],
+        ["Electrify America Pass+ ($7.00/mo)", "$0.42/kWh + $0", "$26.96", "$28.69", "$0.165/mi", "$0.212/mi"],
+        ["IONNA Rechargery (No Fee)", "$0.44/kWh + $0", "$28.25", "$30.05", "$0.173/mi", "$0.222/mi"],
+        ["EVgo Plus ($6.99/mo)", "$0.47/kWh + $0", "$30.17", "$32.10", "$0.185/mi", "$0.237/mi"],
+        ["Tesla Supercharger Non-Member", "$0.52/kWh + $0", "$33.38", "$35.51", "$0.205/mi", "$0.262/mi"],
+        ["Electrify America Non-Member", "$0.56/kWh + $0", "$35.95", "$38.25", "$0.221/mi", "$0.282/mi"],
+        ["EVgo Standard Pay-As-You-Go", "$0.55/kWh + $0.99", "$36.30", "$38.55", "$0.222/mi", "$0.285/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The spread between **Tesla Supercharger Member** (**$25.95**) and **EVgo Standard** (**$38.55**) or **Electrify America Non-Member** (**$38.25**) is **$12.30 to $12.60 per stop**. On a 650-mile weekend trip needing three 20%–80% sessions, paying non-member pricing burns nearly $37 in avoidable markups."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even Math for Apartment Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Large-battery SUVs clear DC fast-charging subscription thresholds faster than almost any other vehicle class. With **64.2 kWh** stored (**68.30 kWh** wall-metered) per 20%–80% fill, even a single road-trip stop justifies passing on pay-as-you-go rates:"
+    },
+    {
+      "type": "table",
+      "caption": "DCFC Membership Break-Even Thresholds (Polestar 3 Long Range Dual Motor)",
+      "headers": [
+        "Membership Plan",
+        "Monthly Fee",
+        "Per-kWh Savings",
+        "Break-Even kWh / Mo",
+        "20%–80% Sessions to Break Even",
+        "Net Savings at 4 Sessions/Mo"
+      ],
+      "rows": [
+        ["Electrify America Pass+", "$7.00/mo", "$0.14/kWh", "50.0 kWh", "1 session (0.78 stored / 0.73 wall)", "$28.95/mo (stored) to $31.25/mo (wall)"],
+        ["EVgo Plus", "$6.99/mo", "$0.08/kWh + $0.99/sess", "—", "2 sessions (1.14 stored / 1.08 wall)", "$17.51/mo (stored) to $18.83/mo (wall)"],
+        ["EVgo PlusMAX", "$12.99/mo", "$0.16/kWh + $0.99/sess", "—", "2 sessions (1.15 stored / 1.09 wall)", "$32.06/mo (stored) to $34.68/mo (wall)"],
+        ["Tesla Supercharger Non-Tesla", "$12.99/mo", "$0.14/kWh", "92.8 kWh", "2 sessions (1.45 stored / 1.36 wall)", "$22.96/mo (stored) to $25.26/mo (wall)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "**Electrify America Pass+** reaches parity at **50.0 kWh**, meaning a single 20%–80% session (**0.73 wall / 0.78 stored sessions**) leaves you net positive right away. **EVgo Plus**, **EVgo PlusMAX**, and **Tesla Non-Tesla** each clear break-even on your **second session** (1.08 to 1.45 sessions) and save $18 to $34+ per month at four stops. Run your exact monthly stop count in our [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "250 kW Charging Curve, Stall Amperage Limits, and Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "The Polestar 3 Long Range Dual Motor hits up to **250 kW** under warm battery conditions below ~25% state of charge. On 400V-class architecture, reaching 200–250 kW demands maximum **500A+** output from the charging pedestal—so stall hardware matters just as much as the network logo on the canopy."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Skip 150 kW CCS1 cabinets when 350 kW is available:** Older 150 kW stalls often max out at 350A–375A, throttling a 400V-class SUV below 150 kW even when the battery can accept 250 kW. Prioritize 350 kW CCS1 pedestals, IONNA 400 kW stalls, or Tesla V3/V4 Superchargers.",
+        "**Rely only on UL 2252 NACS-to-CCS1 adapters:** Pulling 500A DC through an uncertified adapter risks connector overheating and session derating. Use a **UL 2252 compliant NACS-to-CCS1 adapter** rated for 500A / 1000V DC.",
+        "**Avoid steep idle penalties:** Tesla assesses up to **$1.00/minute** at busy sites, EVgo charges **$0.50/minute**, and Electrify America charges **$0.40/minute** once grace windows close. Fifteen minutes of lingering can erase an entire session's membership discount.",
+        "**Unplug at 80% on multi-stop trips:** Past 80%, charge speeds drop sharply while the SUV still needs 21+ kWh for the top fifth of the pack—moving on to the next 250 kW station cuts total travel time."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Cold-Soaked Batteries Throttle 250 kW Speeds",
+      "text": "Plugging a 20°F cold-soaked 107.0 kWh pack into a 250 kW dispenser diverts significant initial power to battery heaters while capping charge acceptance. Always set the fast charger as your destination in the Polestar 3's Google Maps navigation 25–30 minutes out to trigger active thermal preconditioning."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook to Slash Public Fast Charging Costs"
+    },
+    {
+      "type": "p",
+      "text": "At 2.7 mi/kWh, fast-charging-only apartment drivers feel every $0.05/kWh rate swing. Follow these five steps to keep operating expenses under control."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize Late-Night Off-Peak Superchargers and Hubs",
+          "text": "Many urban Tesla V3/V4 stations and EA/EVgo sites drop tariffs to ~$0.39/kWh between 10 PM and 8 AM. Paying $0.39/kWh trims a 68.30 kWh wall-metered fill to **$26.64** without needing a subscription."
+        },
+        {
+          "name": "Carry a UL 2252 500A/1000V NACS-to-CCS1 Adapter",
+          "text": "Adding Tesla Supercharger access eliminates waiting behind slower or offline CCS1 dispensers and unlocks **$0.38/kWh** member pricing (**$25.95** per 20%–80% fill)."
+        },
+        {
+          "name": "Toggle Monthly Passes Strategically",
+          "text": "Enable EA Pass+ ($7/mo) whenever you expect even one 20%–80% stop, or turn on EVgo PlusMAX / Tesla Non-Tesla ($12.99/mo) during road-trip months with two or more stops, then cancel before idle months."
+        },
+        {
+          "name": "Move Baseline Miles to $0.29–$0.34/kWh Level 2",
+          "text": "Charging overnight at apartment L2 ($0.121/mi) or using Tesla Destination Chargers with a UL 2251 48A/250V Tesla-to-J1772 adapter cuts driving cost by up to **$0.10/mile** versus non-member $0.56/kWh DCFC."
+        },
+        {
+          "name": "Keep Heavy-SUV Tires Inflated to Spec",
+          "text": "Use a cordless 150 PSI digital tire inflator monthly so cold-weather pressure drops do not tack 4%–8% rolling-resistance losses onto the 28% winter efficiency penalty."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gasoline Break-Even for Fast-Charge-Only Renters",
+      "text": "Against a 28 MPG luxury SUV on $4.15/gal premium gasoline ($0.148/mi), the Polestar 3 breaks even on public DCFC only at **$0.376/kWh or less** in mild weather (**$0.294/kWh** in freezing winter). At **$0.38/kWh** Tesla Member pricing ($0.150/mi mild), you essentially tie premium gasoline, while $0.56/kWh pay-as-you-go ($0.221/mi mild, $0.282/mi winter) costs noticeably more than gas."
+    },
+    {
+      "type": "h2",
+      "text": "Compare Polestar 3 DCFC Bills to Sibling Models"
+    },
+    {
+      "type": "p",
+      "text": "For daily home and apartment Level 2 rates, read our [Polestar 3 Long Range Dual Motor cost per mile guide](/ev-cost-per-mile-by-model/polestar-3-lr-awd-cost-per-mile/). Comparing across body styles, the [Cadillac Lyriq AWD fast charging guide](/ev-cost-per-mile-by-model/cadillac-lyriq-awd-fast-charging-cost/) trims 20%–80% wall draw to 65.11 kWh ($24.74–$36.46), while the sleeker [Polestar 2 Long Range Single Motor fast charging guide](/ev-cost-per-mile-by-model/polestar-2-lr-rwd-fast-charging-cost/) drops a 20%–80% fill to $19.16–$28.72 while delivering slightly more mild-weather range (175.4 miles)."
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact Supercharger, Electrify America, or EVgo stop frequency in our Membership Break-Even Calculator and EV Cost-Per-Mile Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does a 20%–80% fast charge take on a Polestar 3 Long Range Dual Motor?",
+      "a": "With a preconditioned battery in mild temperatures on a 350 kW CCS1 or Tesla V3/V4 Supercharger, replenishing 64.2 kWh from 20% to 80% typically takes around 28 to 35 minutes as peak wattage reaches up to 250 kW early in the curve and tapers toward 80%. Unpreconditioned cold packs or 350A-limited 150 kW stations lengthen stops."
+    },
+    {
+      "q": "Which DC fast-charging membership saves the most on a Polestar 3?",
+      "a": "Because a single 20%–80% fill stores 64.2 kWh (68.30 kWh wall-metered), Electrify America Pass+ ($7.00/mo, $0.42/kWh) pays for itself before you finish one stop (50.0 kWh break-even). If you charge 2+ times monthly, Tesla Non-Tesla ($12.99/mo, $0.38/kWh) delivers the lowest receipt at $25.95 wall-metered, while EVgo PlusMAX ($12.99/mo, $0.39/kWh) saves $34.68/month at four sessions."
+    },
+    {
+      "q": "Why does public DC fast charging cost more than gas for a Polestar 3?",
+      "a": "At 2.7 mi/kWh and 94% DCFC efficiency, every 100 miles draws 39.40 kWh from the dispenser—costing $0.221/mi ($0.282/mi in freezing winter) at $0.56/kWh. A 28 MPG SUV on $4.15/gal premium gas runs $0.148/mi, so DCFC must stay at or below $0.376/kWh in mild weather ($0.294/kWh in winter) to undercut gas."
+    },
+    {
+      "q": "What adapter rating does the Polestar 3 need for Tesla Superchargers?",
+      "a": "Because the Polestar 3 peaks at 250 kW via its native CCS1 port, only use an automaker-approved or UL 2252 compliant NACS-to-CCS1 adapter rated for 500A / 1000V DC with temperature protection. Never plug an AC-only Tesla-to-J1772 adapter into a DC Supercharger."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-level-1-2-portable-j1772-40a",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/lucid-air-touring-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/lucid-air-touring-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/mini-cooper-se-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

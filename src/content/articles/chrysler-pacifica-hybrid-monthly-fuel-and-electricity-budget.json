@@ -1,0 +1,333 @@
+{
+  "slug": "chrysler-pacifica-hybrid-monthly-fuel-and-electricity-budget",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/chrysler-pacifica-hybrid-monthly-fuel-and-electricity-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chrysler pacifica plug-in hybrid monthly fuel and electricity budget",
+  "title": "Chrysler Pacifica Plug-In Hybrid Monthly Electric & Gas Budget by EV Share",
+  "seoTitle": "Chrysler Pacifica PHEV Monthly Fuel & Electric Budget (1,000 mi)",
+  "metaDescription": "Chrysler Pacifica Plug-In Hybrid monthly cost runs $62.06–$133.69 per 1,000 mi vs. $115.00 on gas. Model your split in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "See how much a Chrysler Pacifica Plug-In Hybrid costs per month at 1,000 miles across 25%, 50%, 75%, and 90% electric driving shares. Compare overnight home electricity against $3.45/gallon gasoline and discover where apartment Level 2 markups erase your savings.",
+  "quickAnswer": "At 1,000 miles per month and $3.45/gal regular gasoline, running the Chrysler Pacifica Plug-In Hybrid purely in 30 MPG hybrid mode costs $115.00/mo ($0.115/mi). Shifting 75% of your driving onto electric mode lowers total monthly fuel plus electricity spend to $70.88/mo on $0.12/kWh home Time-of-Use (saving $44.12/mo) or $88.44/mo on $0.17/kWh residential Level 2, whereas charging at $0.29/kWh apartment shared Level 2 raises the 75% EV bill to $130.58/mo—$15.58 more than burning gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial wide-angle daylight photograph of a modern silver plug-in hybrid minivan parked in a clean US suburban residential driveway plugged into an outdoor 120V portable J1772 charging cord, crisp morning sunlight, realistic concrete driveway and garage trim shadows, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver Chrysler Pacifica Plug-In Hybrid minivan charging in a US residential driveway"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pacifica Plug-In Hybrid Efficiency Baseline: Electric vs. 30 MPG Hybrid Mode"
+    },
+    {
+      "type": "p",
+      "text": "The Chrysler Pacifica Plug-In Hybrid remains the only plug-in minivan on the US market, combining a **13.8 kWh usable battery pack** (`32 miles` of EPA all-electric range) with a V6 hybrid powertrain rated at **30 MPG** once the battery depletes. On electric power alone, the Pacifica delivers **2.4 mi/kWh** (**41.7 kWh/100 mi**), which reflects the aerodynamic and curb-weight physics of a three-row family hauler."
+    },
+    {
+      "type": "p",
+      "text": "Because your electric utility bills for **wall energy delivered** rather than net energy stored in the battery, charging conversion losses directly shape your monthly fuel bill. Under US charging benchmarks, **120V Level 1** operates at **85% efficiency** (15% AC-to-DC loss), while **240V Level 2** averages **89% efficiency** (11% loss). A full 0%–100% recharge draws **16.24 kWh from a 120V wall outlet** (`~11.3 hours` at 12A continuous) or **15.51 kWh from a 240V Level 2 station** (`~2.35 hours` at the van's `6.6 kW` maximum AC onboard acceptance; `maxDcKw: 0`)."
+    },
+    {
+      "type": "p",
+      "text": "At **$3.45/gal** regular unleaded, driving in 30 MPG hybrid mode costs **$0.115/mi**, or **$115.00/mo** for 1,000 miles. On electricity in mild `65°F–75°F` weather, electric miles cost **$0.056/mi** on `$0.12/kWh` home off-peak Time-of-Use (TOU) Level 2, **$0.080/mi** on `$0.17/kWh` US residential average Level 2, **$0.083/mi** on `$0.17/kWh` 120V Level 1, and **$0.136/mi** on `$0.29/kWh` apartment shared Level 2."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The Pacifica PHEV Break-Even Electricity Ceiling ($0.246/kWh)",
+      "text": "Using `($3.45 ÷ 30 MPG) × 2.4 mi/kWh × 0.89`, the Pacifica Plug-In Hybrid breaks even on Level 2 electricity at **$0.246/kWh** (and **$0.235/kWh** on 85%-efficient 120V Level 1). Any paid charger above $0.246/kWh costs more per mile than regular gas. In freezing `15°F–25°F` weather (`1.28x` consumption penalty), that Level 2 break-even threshold drops to **$0.192/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "1,000-Mile Monthly Budget Across 25%, 50%, 75%, and 90% Electric Splits"
+    },
+    {
+      "type": "p",
+      "text": "Because 32 miles of EV range covers most school drop-offs, grocery loops, and suburban commutes—while weekend highway drives shift onto gasoline—real Pacifica households rarely run 100% electric or 100% gas. Modeling **25%, 50%, 75%, and 90% electric-mode splits** across a **1,000-mile month** shows exactly how much your charging tier determines annual fuel savings."
+    },
+    {
+      "type": "table",
+      "caption": "Chrysler Pacifica Plug-In Hybrid Monthly Spend (1,000 Miles/Month, $3.45/gal Gas, Mild Weather)",
+      "headers": [
+        "EV Share & Charging Tier",
+        "Electric Cost",
+        "Gasoline Cost",
+        "Total Monthly Spend",
+        "Blended $/Mile",
+        "vs. All-Gas ($115.00)"
+      ],
+      "rows": [
+        [
+          "0% EV / 100% Gas (30 MPG Baseline)",
+          "$0.00",
+          "$115.00",
+          "$115.00/mo",
+          "$0.115/mi",
+          "$0.00 (Baseline)"
+        ],
+        [
+          "25% EV (250 EV / 750 Gas) · Home TOU ($0.12 L2)",
+          "$14.04",
+          "$86.25",
+          "$100.29/mo",
+          "$0.100/mi",
+          "Saves $14.71/mo"
+        ],
+        [
+          "25% EV (250 EV / 750 Gas) · US Avg ($0.17 L2)",
+          "$19.90",
+          "$86.25",
+          "$106.15/mo",
+          "$0.106/mi",
+          "Saves $8.85/mo"
+        ],
+        [
+          "25% EV (250 EV / 750 Gas) · US Avg ($0.17 L1)",
+          "$20.83",
+          "$86.25",
+          "$107.08/mo",
+          "$0.107/mi",
+          "Saves $7.92/mo"
+        ],
+        [
+          "25% EV (250 EV / 750 Gas) · Apt Shared ($0.29 L2)",
+          "$33.94",
+          "$86.25",
+          "$120.19/mo",
+          "$0.120/mi",
+          "Costs +$5.19/mo"
+        ],
+        [
+          "50% EV (500 EV / 500 Gas) · Home TOU ($0.12 L2)",
+          "$28.09",
+          "$57.50",
+          "$85.59/mo",
+          "$0.086/mi",
+          "Saves $29.41/mo"
+        ],
+        [
+          "50% EV (500 EV / 500 Gas) · US Avg ($0.17 L2)",
+          "$39.79",
+          "$57.50",
+          "$97.29/mo",
+          "$0.097/mi",
+          "Saves $17.71/mo"
+        ],
+        [
+          "50% EV (500 EV / 500 Gas) · US Avg ($0.17 L1)",
+          "$41.67",
+          "$57.50",
+          "$99.17/mo",
+          "$0.099/mi",
+          "Saves $15.83/mo"
+        ],
+        [
+          "50% EV (500 EV / 500 Gas) · Apt Shared ($0.29 L2)",
+          "$67.88",
+          "$57.50",
+          "$125.38/mo",
+          "$0.125/mi",
+          "Costs +$10.38/mo"
+        ],
+        [
+          "75% EV (750 EV / 250 Gas) · Home TOU ($0.12 L2)",
+          "$42.13",
+          "$28.75",
+          "$70.88/mo",
+          "$0.071/mi",
+          "Saves $44.12/mo"
+        ],
+        [
+          "75% EV (750 EV / 250 Gas) · US Avg ($0.17 L2)",
+          "$59.69",
+          "$28.75",
+          "$88.44/mo",
+          "$0.088/mi",
+          "Saves $26.56/mo"
+        ],
+        [
+          "75% EV (750 EV / 250 Gas) · US Avg ($0.17 L1)",
+          "$62.50",
+          "$28.75",
+          "$91.25/mo",
+          "$0.091/mi",
+          "Saves $23.75/mo"
+        ],
+        [
+          "75% EV (750 EV / 250 Gas) · Apt Shared ($0.29 L2)",
+          "$101.83",
+          "$28.75",
+          "$130.58/mo",
+          "$0.131/mi",
+          "Costs +$15.58/mo"
+        ],
+        [
+          "90% EV (900 EV / 100 Gas) · Home TOU ($0.12 L2)",
+          "$50.56",
+          "$11.50",
+          "$62.06/mo",
+          "$0.062/mi",
+          "Saves $52.94/mo"
+        ],
+        [
+          "90% EV (900 EV / 100 Gas) · US Avg ($0.17 L2)",
+          "$71.63",
+          "$11.50",
+          "$83.13/mo",
+          "$0.083/mi",
+          "Saves $31.87/mo"
+        ],
+        [
+          "90% EV (900 EV / 100 Gas) · US Avg ($0.17 L1)",
+          "$75.00",
+          "$11.50",
+          "$86.50/mo",
+          "$0.087/mi",
+          "Saves $28.50/mo"
+        ],
+        [
+          "90% EV (900 EV / 100 Gas) · Apt Shared ($0.29 L2)",
+          "$122.19",
+          "$11.50",
+          "$133.69/mo",
+          "$0.134/mi",
+          "Costs +$18.69/mo"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The financial takeaway is unmistakable: moving from a 25% electric split to a 90% electric split on `$0.12/kWh` overnight TOU power slashes your monthly driving cost from **$100.29 to $62.06** (`$52.94/mo` or `$635/year` saved versus gasoline). Conversely, an apartment renter paying `$0.29/kWh` at a shared garage pedestal actually pays **more** as EV share rises—losing **$18.69/mo** at a 90% electric split unless local gas tops **$4.07/gal** (or reaches California's **$4.75/gal** average, where the Level 2 break-even jumps to **$0.338/kWh**)."
+    },
+    {
+      "type": "h2",
+      "text": "How Summer Heat and Freezing Winters Shift Your Monthly Spend"
+    },
+    {
+      "type": "p",
+      "text": "Minivan cabins hold large air volumes, so rear-zone air conditioning in **95°F+ summer heat (`1.13x` consumption)** and electric cabin heating in **15°F–25°F freezing winters (`1.28x` consumption)** noticeably alter electric range and wall energy draw. At a 75% electric split (`750 EV mi + 250 gas mi`), seasonal weather pushes monthly spend up by `$5` to `$17/month`."
+    },
+    {
+      "type": "table",
+      "caption": "Pacifica Plug-In Hybrid Seasonal Budget Sensitivity (75% EV Split, 1,000 Miles/Month)",
+      "headers": [
+        "Climate Scenario",
+        "Effective EV Eff.",
+        "TOU ($0.12 L2) Total",
+        "US Avg ($0.17 L2) Total",
+        "L2 Break-Even vs. $3.45 Gas"
+      ],
+      "rows": [
+        [
+          "Mild Weather (65°F–75°F, 1.00x)",
+          "2.40 mi/kWh",
+          "$70.88/mo",
+          "$88.44/mo",
+          "$0.246/kWh"
+        ],
+        [
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "2.12 mi/kWh",
+          "$76.36/mo",
+          "$96.20/mo",
+          "$0.217/kWh"
+        ],
+        [
+          "Freezing Winter Heat (15°F–25°F, 1.28x)",
+          "1.88 mi/kWh",
+          "$82.68/mo",
+          "$105.15/mo",
+          "$0.192/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice that in freezing winter conditions, the Pacifica's V6 engine also kicks on intermittently for cabin defrosting and oil-temperature management, shifting part of your winter commute into blended hybrid fuel burn. If your utility charges `$0.20/kWh` or more during winter peak hours, preconditioning the cabin while still plugged in—or running hybrid mode on frigid highway mornings—protects your budget."
+    },
+    {
+      "type": "h2",
+      "text": "Level 1 vs. Level 2 Hardware Strategy for Apartment and Home Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the US Average `$0.17/kWh` column in the main budget table: at 75% EV share, **120V Level 1 costs $91.25/mo** while **240V Level 2 costs $88.44/mo**—a difference of just **$2.81/month** (`$33.72/year`). Unless you routinely drain the 13.8 kWh pack twice in a single day and need the `2.35-hour` refill speed of a `6.6 kW` Level 2 circuit, a standard `120V` NEMA 5-15 garage outlet delivers nearly identical monthly savings without paying an electrician."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**For standard 120V home or assigned apartment outlets:** A dedicated `12A–15A` `120V AC` portable SAE J1772 cord (`FCC / IP65`) or an `ETL-listed` dual-voltage `16A Max` `120V / 240V` SAE J1772 unit with a 28-foot cable reaches outlets tucked behind garage storage racks while respecting the National Electrical Code (NEC) `80%` continuous-load limit (`12A` continuous on a `15A` breaker).",
+        "**For cramped shared apartment pedestals:** Carrying a heavy-duty `40A Continuous` `240V AC` SAE J1772 `20ft` extension cable (`UL Cable / IP66`) allows you to plug in from an adjacent stall when the charger-side bay is blocked—remembering that the Pacifica caps AC draw at `6.6 kW` (`~27.5A`).",
+        "**For cold-climate 12V protection:** Plug-in minivans can lock out high-voltage charging if the auxiliary 12V battery dips during sub-freezing trips; stashing a `1000A Peak` `12V Lithium` jump starter (`UL 2743`) in the underfloor cargo bin avoids stranded mornings.",
+        "**Public charging reality:** Because the Pacifica has `maxDcKw: 0`, DC fast chargers are physically incompatible, and paid public Level 2 stations above `$0.246/kWh` lose money against `$3.45/gal` regular gas."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Five-Step Checklist to Lock In a 75%+ Electric Driving Split"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your daily round-trip mileage against the 32-mile EV cap",
+          "text": "Log school, errand, and commute loops under 32 miles; if two drivers split shifts, a 2.4-hour Level 2 top-up between midday errands pushes EV share toward 90%."
+        },
+        {
+          "name": "Verify your utility rate against the $0.246/kWh ceiling",
+          "text": "Check your electric bill's per-kWh all-in supply plus delivery rate; enroll in overnight TOU pricing ($0.08–$0.12/kWh) before installing dedicated 240V wiring."
+        },
+        {
+          "name": "Use Level 1 overnight whenever parking exceeds 11 hours",
+          "text": "A 120V 12A circuit delivers 16.24 kWh wall energy in 11.3 hours, refilling 100% of the pack overnight for $1.95 at $0.12/kWh or $2.76 at $0.17/kWh."
+        },
+        {
+          "name": "Skip paid apartment or retail Level 2 above $0.24/kWh",
+          "text": "Unless local regular gasoline exceeds $4.00/gal, let the Pacifica run in 30 MPG hybrid mode rather than paying $0.29–$0.34/kWh public tariffs."
+        },
+        {
+          "name": "Model custom gas and electric prices before road-trip months",
+          "text": "Adjust your exact monthly miles and winter climate factor in our EV Cost-Per-Mile Calculator and Home vs. Public Charging Comparator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Chrysler Pacifica Plug-In Hybrid electric share, local utility $/kWh tariff, and pump gas price in our **EV Cost-Per-Mile Calculator** or compare shared garage pricing inside the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge a Chrysler Pacifica Plug-In Hybrid at home every month?",
+      "a": "Charging a Pacifica Plug-In Hybrid for 750 electric miles per month (a 75% EV split on a 1,000-mile month) costs $42.13/mo in electricity on $0.12/kWh Time-of-Use Level 2, $59.69/mo on $0.17/kWh US residential average Level 2, or $62.50/mo on $0.17/kWh 120V Level 1 after factoring in 11%–15% conversion losses. Combined with $28.75 in gasoline for the remaining 250 miles, total monthly fuel spend runs $70.88–$91.25/mo."
+    },
+    {
+      "q": "At what electricity rate does gasoline become cheaper than charging a Pacifica Plug-In Hybrid?",
+      "a": "At $3.45/gal regular gasoline and 30 MPG hybrid efficiency ($0.115/mi), the Pacifica Plug-In Hybrid breaks even on Level 2 electricity (89% efficiency) at $0.246/kWh, and on 120V Level 1 (85% efficiency) at $0.235/kWh. In freezing 15°F–25°F weather with a 28% electric consumption penalty, the Level 2 break-even threshold falls to $0.192/kWh."
+    },
+    {
+      "q": "Can a standard 120V apartment or garage outlet fully charge a Pacifica Hybrid overnight?",
+      "a": "Yes. Because the Pacifica carries a 13.8 kWh usable battery pack, a standard 120V NEMA 5-15 outlet running at the NEC 80% continuous load limit of 12A (1.44 kW wall draw, ~1.22 kW net into the pack at 85% efficiency) delivers a full 0%–100% recharge in about 11.3 hours. That easily completes overnight between 7:30 PM and 7:00 AM."
+    },
+    {
+      "q": "Can the Chrysler Pacifica Plug-In Hybrid use DC fast chargers or Tesla Superchargers?",
+      "a": "No. The Pacifica Plug-In Hybrid has 0 kW DC fast-charging capability and accepts a maximum of 6.6 kW AC through its SAE J1772 port. It can only use Tesla AC Wall Connectors or Destination Chargers with a UL 2251-rated NACS-to-J1772 AC adapter—never high-voltage DC Superchargers."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/kia-sportage-phev-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/kia-sportage-phev-level-1-vs-level-2-charge-time/",
+    "/phev-electric-vs-gas-costs/kia-niro-phev-public-charging-worth-it/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

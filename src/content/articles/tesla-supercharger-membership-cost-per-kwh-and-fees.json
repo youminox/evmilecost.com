@@ -1,0 +1,219 @@
+{
+  "slug": "tesla-supercharger-membership-cost-per-kwh-and-fees",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/tesla-supercharger-membership-cost-per-kwh-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla supercharger membership (non-tesla) cost per kwh",
+  "title": "Tesla Supercharger Membership (Non-Tesla): Cost Per kWh, Session & Idle Fees",
+  "seoTitle": "Tesla Non-Tesla Supercharger Membership: $0.38/kWh & Idle Fees",
+  "metaDescription": "Tesla Non-Tesla Supercharger Membership ($12.99/mo) drops rates from $0.52 to $0.38/kWh ($0.125/mi at 1k mi) with $1.00/min idle fees. Check our calculator.",
+  "excerpt": "Explore the full fee breakdown for Tesla Supercharger Membership (Non-Tesla): $12.99/month unlocks $0.38/kWh owner-tier pricing versus $0.52/kWh walk-up rates, $0 session fees, and up to $1.00/minute idle fines across V3/V4 Superchargers.",
+  "quickAnswer": "Tesla's Non-Tesla Supercharger Membership costs $12.99/month and drops benchmark V3/V4 Supercharger pricing from $0.52/kWh standard to $0.38/kWh ($0.14/kWh savings) with $0 session fees. At 94% DCFC efficiency, a 3.6 mi/kWh SUV driving 1,000 miles/month pays $125.28/month ($0.125/mi) including the $12.99 plan—saving $28.39/month versus non-member pricing ($153.67/mo) while avoiding $1.00/minute idle penalties.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime photograph of a non-Tesla dark gray electric pickup truck connected via a compact NACS-to-CCS1 adapter to a sleek white-and-red public DC fast charging pedestal at a US interstate travel plaza, clean concrete stall markings, blue sky, 35mm wide shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Non-Tesla electric pickup charging via NACS-to-CCS1 adapter at a US Supercharger stall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Tesla Non-Tesla Supercharger Rate Card: Owner-Tier vs. Walk-Up Pricing"
+    },
+    {
+      "type": "p",
+      "text": "When Ford, Rivian, GM, Hyundai, Kia, Volvo, Mercedes, and other CCS1 automakers gained access to **Tesla V3 and V4 Superchargers**, non-Tesla drivers discovered a two-tier billing structure inside the Tesla app. Without a subscription, non-Tesla vehicles pay an elevated walk-up tariff averaging **$0.52/kWh** across US stations. Subscribing to the **Tesla Supercharger Membership ($12.99/month)** drops your rate to **Tesla owner-tier pricing—averaging $0.38/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Like Electrify America, Tesla charges **$0.00 session connection fees** on both standard and member tiers, so frequent short top-ups carry no fixed penalty. Where Tesla enforces the toughest discipline in the US market is post-charge stalling: **idle fees reach up to $1.00/minute ($60.00/hour)** at high-occupancy stations, making prompt unplugging essential."
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Supercharger (Non-Tesla) Standard vs. Member Cost Matrix (3.6 mi/kWh SUV, 94% DCFC Efficiency)",
+      "headers": [
+        "Fee / Driving Scenario",
+        "Non-Member (Pay-As-You-Go)",
+        "Supercharger Membership ($12.99/mo)",
+        "Billed kWh (1,000 mi)",
+        "Effective Cost / Mile",
+        "Monthly Total (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Monthly Subscription Fee",
+          "$0.00/mo",
+          "$12.99/mo",
+          "—",
+          "—",
+          "+$12.99 fixed"
+        ],
+        [
+          "Benchmark V3/V4 Rate (Mild 65°F–75°F)",
+          "$0.52/kWh",
+          "$0.38/kWh (~27% off)",
+          "295.51 kWh",
+          "$0.154 vs. $0.125/mi",
+          "$153.67 vs. $125.28"
+        ],
+        [
+          "Session Initiation Fee",
+          "$0.00/session",
+          "$0.00/session",
+          "—",
+          "$0.000/mi",
+          "$0.00"
+        ],
+        [
+          "Idle Penalty (at busy/full stations)",
+          "Up to $1.00/min ($60/hr)",
+          "Up to $1.00/min ($60/hr)",
+          "—",
+          "+$0.030/mi per 30 min",
+          "+$30.00 per 30 min idle"
+        ],
+        [
+          "Hot Summer A/C 95°F+ (+13% kWh)",
+          "$0.52/kWh",
+          "$0.38/kWh",
+          "333.92 kWh",
+          "$0.174 vs. $0.140/mi",
+          "$173.64 vs. $139.88"
+        ],
+        [
+          "Freezing Winter 15°F–25°F (+28% kWh)",
+          "$0.52/kWh",
+          "$0.38/kWh",
+          "378.25 kWh",
+          "$0.197 vs. $0.157/mi",
+          "$196.69 vs. $156.73"
+        ],
+        [
+          "High-Mileage 1,500 mi/mo (Mild 65°F–75°F)",
+          "$0.52/kWh",
+          "$0.38/kWh",
+          "443.26 kWh",
+          "$0.154 vs. $0.121/mi",
+          "$230.50 vs. $181.43"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "94% DCFC Efficiency, 400V Architecture & Real Billed kWh"
+    },
+    {
+      "type": "p",
+      "text": "Because Tesla Superchargers convert grid AC to DC inside the station's power electronics cabinet, sessions run at **94% wall-to-wheel efficiency (6% loss)** rather than the **89%** efficiency of Level 2 AC pedestals. Driving **1,000 miles/month** in a **3.6 mi/kWh** SUV draws **277.78 kWh** of driving energy, which meters at **295.51 billed kWh** on the Supercharger receipt."
+    },
+    {
+      "type": "p",
+      "text": "One technical nuance affects **800V-class CCS1 vehicles** (such as Hyundai Ioniq 5/6, Kia EV6/EV9, and Porsche Taycan): older **V3 Supercharger cabinets** output roughly **400V–500V DC**, requiring the car's rear inverter to boost voltage up to 800V. While that boost step caps power around 97 kW–135 kW on V3 stalls (versus 230+ kW on 800V Electrify America or V4 sites), per-kWh billing ensures slower charging does not inflate your energy rate—though you spend 10–15 minutes longer at the stall."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gasoline Comparison: $0.125/Mi vs. $3.45/Gal Regular Fuel",
+      "text": "At **1,000 miles/month** on the **$12.99/mo** Tesla Non-Tesla plan (**$125.28/mo**), a 3.6 mi/kWh SUV sits within **$2.07/month** of a **28 MPG gas vehicle at $3.45/gal ($123.21/mo)**—and actually beats 28 MPG gas once you drive **1,075+ miles/month** or charge during **10 PM–8 AM** off-peak hours. At 1,500 miles/month, Tesla Membership ($181.43) undercuts gasoline ($184.82) while saving **$49.07/month** over non-member Supercharger pricing."
+    },
+    {
+      "type": "h2",
+      "text": "Idle Fees, Congestion Fees & How Tesla Enforces Turnover"
+    },
+    {
+      "type": "p",
+      "text": "Tesla's aggressive turnover rules explain why Superchargers rarely suffer broken or abandoned stalls—but they penalize distracted drivers harshly. After your charging session ends, a **5-minute grace period** starts if the Supercharger site is **50% or more occupied**. Leaving your car plugged in triggers **$0.50/minute** at partially busy sites and jumps to **$1.00/minute ($60.00/hour)** when the station reaches 100% capacity."
+    },
+    {
+      "type": "p",
+      "text": "Additionally, select high-demand urban Superchargers enforce **congestion fees** instead of or alongside idle penalties when charging past **80% or 90% state of charge** while the site is full. Always unplug at **80% SoC** when stalls are busy—not only does it save $1.00/minute fines, it avoids tapering down to 35 kW for the final 20%."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Verify V3/V4 Compatibility: V2 Superchargers Do Not Support CCS1",
+      "text": "Not every Tesla pin on Google Maps works for non-Tesla EVs. Legacy **V2 (150 kW)** Superchargers use proprietary CAN-bus signaling and **cannot charge CCS1 vehicles even with an adapter**. Only **V3/V4 (250+ kW)** partner-enabled sites or **Magic Dock** stations shown inside the Tesla app ('Charge Your Other EV') will authorize your car."
+    },
+    {
+      "type": "h2",
+      "text": "Magic Dock vs. NACS-to-CCS1 Adapters & Connector Coverage"
+    },
+    {
+      "type": "p",
+      "text": "Non-Tesla drivers access V3/V4 Superchargers in one of two ways: pulling up to a built-in **Magic Dock** pedestal (which releases an integrated CCS1 coupler inside the Tesla app) or carrying a dedicated **NACS-to-CCS1 DC adapter** at thousands of NACS-only partner stalls. Meanwhile, drivers of newer native-NACS vehicles also benefit from carrying an AC J1772 adapter so they are not forced onto DC fast chargers when cheaper Level 2 pedestals sit nearby:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Engineered for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs charging at Tesla V3/V4 Superchargers, with dual-latch interlocks preventing disconnect under load.",
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring:** Lets NACS-equipped EVs plug into **$0.25–$0.34/kWh** ChargePoint, Blink, and FLO Level 2 stalls at apartments or workplaces—and locks the public handle against unauthorized unplugging."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Lock In Tesla Member Pricing Without Plug & Charge Conflicts"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Activate the $12.99/mo Membership inside the Tesla app before arrival",
+          "text": "Open the Tesla app, tap **Charge Your Other EV → Membership**, and subscribe to the monthly plan under the exact account you will use to start the stall."
+        },
+        {
+          "name": "Initiate the stall in the Tesla app instead of automaker Plug & Charge",
+          "text": "If your Ford or Rivian supports automaker Plug & Charge, plugging in blindly bills your automaker card at the **$0.52/kWh** non-member rate. Start the numbered post inside the **Tesla app first**, then plug in."
+        },
+        {
+          "name": "Match your vehicle's charge port corner to short V3 cables",
+          "text": "Older V3 pedestals have ~6.5-foot cables designed for rear-left ports. Pull carefully to the side of an end stall or adjacent stall as instructed by the Tesla app diagram without stranding two empty bays unnecessarily."
+        },
+        {
+          "name": "Enable push alerts and unplug within the 5-minute grace window",
+          "text": "Watch your Tesla app notification at 78%–80% SoC so you reach the car before **$1.00/minute** idle charges start."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Safety & Automaker Adapter Guidelines",
+      "text": "High-amperage **500A DC** Supercharger sessions generate real thermal stress on adapter pins. Only connect a **UL 2252-compliant NACS-to-CCS1 adapter** (or OEM-supplied adapter) rated for **500A / 1000V DC** continuous duty, and never stack two adapters together."
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly miles and Supercharger vs. EA Pass+ rates through our [Membership Break-Even Calculator](/ev-charging-membership-calculator/) or [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Tesla Supercharger Membership for non-Tesla EVs?",
+      "a": "The Tesla Supercharger Membership for non-Tesla drivers costs $12.99/month and reduces benchmark V3/V4 Supercharger pricing from roughly $0.52/kWh standard to $0.38/kWh—the same per-kWh tier paid by Tesla owners at that station."
+    },
+    {
+      "q": "Why did I still pay $0.52/kWh via Plug & Charge even though I have a Tesla Membership?",
+      "a": "Automaker Plug & Charge integrations (such as Ford BlueOval or Rivian's network billing) authenticate directly with your car's VIN and bill standard non-member rates. To receive your $12.99/month Tesla Member discount, open the Tesla app, select the stall number, tap Start Charging, and then plug in."
+    },
+    {
+      "q": "How much are Tesla Supercharger idle fees for non-Tesla drivers?",
+      "a": "When a Supercharger site is 50% or more full, Tesla starts a 5-minute grace period after charging finishes, then bills $0.50/minute at partially full stations and up to $1.00/minute ($60.00/hour) when 100% of stalls are occupied."
+    },
+    {
+      "q": "Do all Tesla Superchargers accept non-Tesla EVs with an adapter?",
+      "a": "No. Only partner-enabled V3 and V4 Superchargers (plus Magic Dock sites) listed under 'Charge Your Other EV' in the Tesla app work with non-Tesla vehicles. Legacy V2 (150 kW) stations and certain high-congestion urban V3 sites remain Tesla-only."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-apartment-driver-cost-review/",
+    "/public-charging-networks-and-memberships/evgo-plusmax-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/evgo-plusmax-apartment-driver-cost-review/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

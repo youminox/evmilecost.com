@@ -1,0 +1,218 @@
+{
+  "slug": "arizona-phoenix-garden-apartment-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/arizona-phoenix-garden-apartment-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "arizona & phoenix garden apartment charging ev",
+  "title": "Phoenix Garden Apartment & Carport EV Charging: Heat & Cost Guide",
+  "seoTitle": "Phoenix Garden Apartment EV Charging: Carport Heat & 120V Math",
+  "metaDescription": "Phoenix garden apartment EV charging cuts $160.28/mo summer DCFC to $55.39/mo on 120V or 240V dryer splitters. Model heat losses in our EV Calculator.",
+  "excerpt": "Analyze 120V carport charging limits in 110°F+ Phoenix heat, safe 240V townhome dryer-splitter setups, and EVSE thermal derating for garden-style apartments across Mesa, Chandler, Glendale, and Scottsdale. Compare monthly $/mile costs against Valley DCFC.",
+  "quickAnswer": "Phoenix garden apartment renters driving 1,000 miles/month in a 3.6 mi/kWh EV spend $49.02/month mild ($55.39/month in 95°F+ summer weather) on a resident-metered 120V outlet at $0.15/kWh APS/SRP residential rates (85% Level 1 efficiency)—or $28.09–$31.74/month on a 240V dryer splitter using $0.09/kWh overnight TOU. That saves $104.89–$128.54/month against $0.48/kWh Valley public DCFC ($160.28/mo summer), though 110°F+ afternoon carport heat slows 120V trickle recovery until temperatures drop overnight.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Morning sunlight editorial photograph of a desert-modern stucco garden apartment complex in Scottsdale Arizona with saguaro cactus landscaping, a silver electric hatchback parked beneath a steel metal carport bay next to a shaded stucco column holding a weatherproof steel lockbox and a rubber cable protector ramp along the walkway, sharp architectural shadows, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric hatchback parked under a shaded Arizona garden apartment carport beside a steel charger lockbox and cable ramp"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Phoenix Garden-Style Complexes: Covered Carports vs. Attached Garages"
+    },
+    {
+      "type": "p",
+      "text": "Low-rise stucco apartment communities and rental townhomes across Mesa, Chandler, Gilbert, Glendale, Scottsdale, and North Phoenix typically feature two parking layouts: assigned **corrugated-steel carports** lining perimeter driveways or **attached 1- to 2-car garages** in townhome-style units. Because **Arizona has no statewide tenant Right-to-Charge statute** and older garden complexes predate the Phoenix Building Construction Code's EV-ready new-build mandates, renters rely on negotiating existing **120V patio/carport outlets** or in-unit **240V/30A clothes dryer receptacles**."
+    },
+    {
+      "type": "p",
+      "text": "Unlike cold-climate cities where snow and road salt dominate, Phoenix apartment renters deal with **extreme desert summer heat**. Understanding how **110°F–118°F** Valley afternoons affect wall-to-wheel energy use, battery thermal cooling, and portable EVSE derating helps you design a reliable, code-safe setup that still beats **$3.45/gal gasoline ($123.21/month at 28 MPG)**."
+    },
+    {
+      "type": "h2",
+      "text": "120V Carport vs. 240V Dryer Splitter vs. Valley Public DCFC Math"
+    },
+    {
+      "type": "p",
+      "text": "Applying verified **wall-to-wheel efficiencies** (**85% Level 1**, **89% Level 2**, **94% DCFC**) alongside Phoenix's **95°F+ summer A/C consumption multiplier (`1.13x`)**, a **3.6 mi/kWh** EV driving **1,000 miles/month** faces dramatic spreads between resident-metered outlets and commercial fast chargers:"
+    },
+    {
+      "type": "table",
+      "caption": "Phoenix Garden Apartment & Townhome EV Charging Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Phoenix Garden Apartment Setup",
+        "Net Power & Efficiency",
+        "Mild $/Mi & $/Mo",
+        "Hot 95°F+ (1.13x)",
+        "10-Hr Overnight Range",
+        "vs. $3.45/gal Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "240V Dryer Splitter @ 24A (APS/SRP TOU $0.09)",
+          "5.13 kW (89% L2)",
+          "$0.028/mi | $28.09",
+          "$31.74/mo",
+          "~185 miles",
+          "Saves $95.12/mo mild"
+        ],
+        [
+          "240V Dryer Splitter @ 24A (APS/SRP Res $0.15)",
+          "5.13 kW (89% L2)",
+          "$0.047/mi | $46.82",
+          "$52.90/mo",
+          "~185 miles",
+          "Saves $76.39/mo mild"
+        ],
+        [
+          "120V NEMA 5-15 @ 12A (APS/SRP Res $0.15)",
+          "1.22 kW (85% L1)",
+          "$0.049/mi | $49.02",
+          "$55.39/mo",
+          "~44 miles (overnight)",
+          "Saves $74.19/mo mild"
+        ],
+        [
+          "120V NEMA 5-15 @ 12A (US Avg $0.17)",
+          "1.22 kW (85% L1)",
+          "$0.056/mi | $55.56",
+          "$62.78/mo",
+          "~44 miles (overnight)",
+          "Saves $67.65/mo mild"
+        ],
+        [
+          "Phoenix Complex Shared L2 ($0.27/kWh)",
+          "5.87–6.41 kW (89%)",
+          "$0.084/mi | $84.27",
+          "$95.22/mo",
+          "~210–230 miles",
+          "Saves $38.94/mo mild"
+        ],
+        [
+          "US Benchmark Shared L2 ($0.29/kWh)",
+          "5.87–6.41 kW (89%)",
+          "$0.091/mi | $90.51",
+          "$102.28/mo",
+          "~210–230 miles",
+          "Saves $32.70/mo mild"
+        ],
+        [
+          "Phoenix Valley Peak DCFC ($0.48/kWh)",
+          "50–250 kW (94%)",
+          "$0.142/mi | $141.84",
+          "$160.28/mo",
+          "Fast top-up",
+          "Costs $18.63/mo more"
+        ],
+        [
+          "US Peak Public DCFC ($0.56/kWh)",
+          "50–250 kW (94%)",
+          "$0.165/mi | $165.48",
+          "$187.00/mo",
+          "Fast top-up",
+          "Costs $42.27/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 110°F+ Phoenix Afternoons Throttle 120V Carport Charging"
+    },
+    {
+      "type": "p",
+      "text": "In mild 65°F–75°F Valley winters, a **12A 120V outlet (1.44 kW wall / 1.22 kW net)** comfortably adds **~44 miles in a 10-hour night**. From June through September, however, ambient afternoon temperatures inside an unenclosed metal carport routinely hit **110°F–118°F**—creating two distinct hits to Level 1 speed:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Battery thermal cooling draw:** When a hot lithium-ion pack stays plugged in at 4 PM, the car's liquid cooling pump and radiator fan can consume **0.3–0.6 kW** continuously to keep cells within safe temperature limits—leaving barely **0.6–0.9 kW** (under 3 miles/hour) for actual charging until ambient air cools after sunset.",
+        "**Portable EVSE thermal derating & APS/SRP peak windows:** Charging boxes baking in direct afternoon sunlight inside dark enclosures frequently derate current by 25%–50% to protect internal relays, right when **APS and SRP on-peak TOU rates** are highest. Scheduling your 120V or 240V charger to start at **9 PM or 10 PM** fixes both problems simultaneously."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Mount Lockboxes on Shaded North-Facing Columns & Run 24A Dryer Splitters",
+      "text": "If you live in an attached-garage rental townhome in Chandler, Gilbert, or Mesa, a **UL-listed automatic 240V dryer splitter** capped at **24A continuous (5.13 kW net)** restores a full **~185 miles overnight** completely indoors—avoiding afternoon carport heat and letting you capture **$0.09/kWh APS/SRP overnight TOU ($28.09–$31.74/mo)**."
+    },
+    {
+      "type": "h2",
+      "text": "NEC 80% Continuous-Load Limits & PHEV Break-Even in Phoenix"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV loads over three hours cannot exceed **80% of breaker capacity**: **12A max on a 15A 120V outlet**, **16A max on a 20A 120V or 240V circuit**, and **24A max on a 30A 240V dryer outlet**. Always verify **NEC 625.54 GFCI protection** on exterior carport or patio outlets, and never use passive Y-cables that risk pulling 54A through a 30A dryer breaker."
+    },
+    {
+      "type": "p",
+      "text": "For Phoenix **PHEV** renters driving a **2.9 mi/kWh Toyota RAV4 Prime** (38 MPG hybrid gas = **$0.091/mi** at $3.45/gal), Level 2 electricity breaks even at **$0.234/kWh** (`$0.224/kWh` on 120V Level 1). Resident-metered **$0.15/kWh** outlets (**$0.058–$0.061/mi**) deliver strong savings, whereas **$0.27–$0.29/kWh** shared apartment pedestals (**$0.105–$0.112/mi**) cost more per mile than running on hybrid gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Four Steps to Build a Heat-Safe Garden Apartment Setup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify outlet metering and carport shade exposure",
+          "text": "Confirm whether patio or carport 120V outlets connect to your apartment breaker panel or common house power; if common-metered, propose a transparent **$50–$55/month flat utility addendum**."
+        },
+        {
+          "name": "Program delayed overnight start timers (9 PM–6 AM)",
+          "text": "Avoiding 2 PM–8 PM charging protects your battery from peak summer heat soak, avoids EVSE thermal throttling, and aligns with **APS/SRP off-peak TOU windows**."
+        },
+        {
+          "name": "Protect outdoor gear and shared sidewalks",
+          "text": "With landlord consent, mount a shaded **NEMA 3R cold-rolled steel lockbox** to keep dust and monsoon rain off your plug, and bridge any concrete pedestrian path with **ADA-slope rubber cable ramps**."
+        },
+        {
+          "name": "Standardize on adjustable dual-voltage portable hardware",
+          "text": "Equip your trunk with **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)**, **VEVOR Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R)**, and **Pyle Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load)** so you can dial current safely from 12A 120V up to 24A on a 240V dryer splitter."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Coiled-Wrap or Pinch Cords Across Hot Asphalt",
+      "text": "Leaving an uncoiled charging cable pinched under a garage door or loosely draped across 140°F Phoenix asphalt wears jacket insulation fast and triggers tenant safety notices. Use **heavy-duty rubber cable protector ramps** across walkways and keep excess cable loosely draped rather than tightly coiled while charging."
+    },
+    {
+      "type": "cta",
+      "text": "Run your Phoenix summer A/C factor, 120V or 240V dryer-splitter rate, and APS/SRP TOU schedule through the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare Valley public DCFC in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a 120V carport outlet charge an EV during a 115°F Phoenix summer?",
+      "a": "Yes, if you delay charging until overnight (9 PM–6 AM) when air temperatures cool. Plugging into 120V (1.22 kW net at 85% efficiency) during peak 115°F afternoons forces battery cooling fans to consume 0.3–0.6 kW, stalling range recovery until evening."
+    },
+    {
+      "q": "Is a 240V dryer splitter safe in a Mesa or Chandler townhome rental?",
+      "a": "Yes, provided you use a UL-listed automatic power-sharing splitter on your NEMA 10-30 or 14-30 dryer outlet and set your portable EVSE to 24A continuous (80% of the 30A breaker). That yields 5.13 kW net at 89% Level 2 efficiency (~185 miles in 10 hours)."
+    },
+    {
+      "q": "Does Arizona give garden apartment renters a legal right to install an EV outlet?",
+      "a": "No. Arizona has no statewide Right-to-Charge statute for apartment renters or condo owners. Always get written landlord approval before mounting a steel lockbox, tapping common outlets, or running cables across shared walkways."
+    },
+    {
+      "q": "How much does a Phoenix renter save using 120V home power vs. $0.48/kWh DCFC?",
+      "a": "Driving 1,000 miles/month in a 3.6 mi/kWh EV, $0.15/kWh APS/SRP residential 120V charging costs $49.02/month mild and $55.39/month in 95°F+ summer traffic—saving $92.82–$104.89/month compared with $0.48/kWh Valley public DCFC ($141.84–$160.28/mo)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/minnesota-twin-cities-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/michigan-detroit-right-to-charge-law/",
+    "/apartment-ev-charging-guides/pennsylvania-philadelphia-right-to-charge-law/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

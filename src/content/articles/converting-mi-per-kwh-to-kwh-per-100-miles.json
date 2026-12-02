@@ -1,0 +1,233 @@
+{
+  "slug": "converting-mi-per-kwh-to-kwh-per-100-miles",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/converting-mi-per-kwh-to-kwh-per-100-miles/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "convert mi per kwh to kwh per 100 miles",
+  "title": "EV Efficiency Math: Converting mi/kWh, kWh/100 mi, Wh/mi & MPGe",
+  "seoTitle": "Convert mi/kWh to kWh/100 mi, Wh/mi & MPGe (Formula + Chart)",
+  "metaDescription": "Convert mi/kWh to kWh/100 mi, Wh/mi, and EPA MPGe with exact formulas and cost-per-mile benchmarks ($0.03–$0.27/mi). Check your EV in our calculator.",
+  "excerpt": "Master the four efficiency units used across US EV dashboards, EPA window stickers, and utility bills—mi/kWh, kWh/100 mi, Wh/mi, and MPGe. Avoid the nonlinear mi/kWh savings illusion and convert any metric directly into real $/mile charging costs.",
+  "quickAnswer": "To convert mi/kWh to kWh/100 mi, divide 100 by mi/kWh (for example, 3.33 mi/kWh equals 30.0 kWh/100 mi, and 4.00 mi/kWh equals 25.0 kWh/100 mi). To get Wh/mi, divide 1,000 by mi/kWh (300 Wh/mi at 3.33 mi/kWh), and for approximate battery-equivalent MPGe, multiply mi/kWh by 33.705 (112 MPGe). Note that EPA window stickers report wall-to-wheel kWh/100 mi (including charging losses), whereas vehicle dashboards report battery-to-wheel mi/kWh or Wh/mi—meaning your utility meter bills 6% to 15% more than dash numbers show.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior-to-exterior perspective photograph from the back seat of a modern US electric sedan parked at a suburban outdoor Level 2 charging station in crisp afternoon sunlight, sharp cockpit steering wheel silhouette without readable display text, clean glass reflections, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Modern US electric vehicle cockpit interior parked at an outdoor Level 2 charger in afternoon sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The 4 US Electric Vehicle Efficiency Units Explained"
+    },
+    {
+      "type": "p",
+      "text": "Gasoline drivers only ever had to learn one fuel-economy number: miles per gallon (mpg). EV and plug-in hybrid (PHEV) drivers juggle **four competing metrics** depending on which automaker they drive and which document they read. Hyundai, Kia, Ford, Rivian, and GM dashboards favor **mi/kWh** (higher is better). Tesla and Polestar trip meters display **Wh/mi** (lower is better). US EPA Monroney window stickers highlight **kWh/100 mi** alongside **MPGe**."
+    },
+    {
+      "type": "p",
+      "text": "Fortunately, all four metrics describe the exact same physical ratio—distance traveled per unit of electrical energy—and convert cleanly with simple division or multiplication. Knowing how to flip between them in two seconds lets you compare a Tesla Model Y trip computer (**285 Wh/mi**) directly against a Hyundai Ioniq 5 readout (**3.51 mi/kWh**) or an EPA sticker (**32 kWh/100 mi**) before plugging into a paid apartment or DC fast charger."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Conversion Formulas (mi/kWh, kWh/100 mi, Wh/mi & MPGe)"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**mi/kWh to kWh/100 mi:** Divide **100 ÷ (mi/kWh)**. Example: **3.33 mi/kWh** becomes **100 ÷ 3.33 = 30.0 kWh/100 mi**.",
+        "**kWh/100 mi to mi/kWh:** Divide **100 ÷ (kWh/100 mi)**. Example: **25.0 kWh/100 mi** becomes **100 ÷ 25.0 = 4.00 mi/kWh**.",
+        "**mi/kWh to Wh/mi (and back):** Divide **1,000 ÷ (mi/kWh)** to get Wh/mi, or multiply **kWh/100 mi × 10**. Example: **4.00 mi/kWh** equals **250 Wh/mi**.",
+        "**mi/kWh to MPGe:** Multiply **mi/kWh × 33.705** (the energy in kWh inside one US gallon of gasoline), or divide **3,370.5 ÷ (kWh/100 mi)**. Remember that **EPA sticker MPGe** already factors in EPA test charging losses, whereas multiplying dashboard **mi/kWh × 33.705** gives battery-only MPGe."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Complete Conversion Chart & Wall-to-Wheel Cost Per Mile (2.0 to 5.0 mi/kWh)"
+    },
+    {
+      "type": "p",
+      "text": "Use the benchmark table below to convert any dashboard efficiency readout into EPA-style **kWh/100 mi**, **Wh/mi**, battery-equivalent **MPGe**, and true mild-weather (**65°F–75°F**) cost per mile across **US Residential Avg L2 ($0.17/kWh, 89% eff.)**, **Apartment Shared L2 ($0.29/kWh, 89% eff.)**, and **Peak DCFC ($0.56/kWh, 94% eff.)**:"
+    },
+    {
+      "type": "table",
+      "caption": "EV Efficiency Conversion Chart & Mild-Weather Cost Per Mile (Includes 89% L2 / 94% DCFC Losses)",
+      "headers": [
+        "mi/kWh",
+        "kWh/100 mi",
+        "Wh/mi",
+        "Battery MPGe",
+        "US Avg L2 ($0.17)",
+        "Apt L2 ($0.29)",
+        "Peak DCFC ($0.56)"
+      ],
+      "rows": [
+        [
+          "2.00 mi/kWh (Heavy Truck)",
+          "50.0 kWh/100 mi",
+          "500 Wh/mi",
+          "67 MPGe",
+          "$0.096/mi",
+          "$0.163/mi",
+          "$0.298/mi"
+        ],
+        [
+          "2.50 mi/kWh (3-Row SUV)",
+          "40.0 kWh/100 mi",
+          "400 Wh/mi",
+          "84 MPGe",
+          "$0.076/mi",
+          "$0.130/mi",
+          "$0.238/mi"
+        ],
+        [
+          "3.00 mi/kWh (AWD Crossover)",
+          "33.3 kWh/100 mi",
+          "333 Wh/mi",
+          "101 MPGe",
+          "$0.064/mi",
+          "$0.109/mi",
+          "$0.199/mi"
+        ],
+        [
+          "3.33 mi/kWh (Midsize Benchmark)",
+          "30.0 kWh/100 mi",
+          "300 Wh/mi",
+          "112 MPGe",
+          "$0.057/mi",
+          "$0.098/mi",
+          "$0.179/mi"
+        ],
+        [
+          "3.50 mi/kWh (RWD Crossover)",
+          "28.6 kWh/100 mi",
+          "286 Wh/mi",
+          "118 MPGe",
+          "$0.055/mi",
+          "$0.093/mi",
+          "$0.170/mi"
+        ],
+        [
+          "4.00 mi/kWh (Aero Sedan)",
+          "25.0 kWh/100 mi",
+          "250 Wh/mi",
+          "135 MPGe",
+          "$0.048/mi",
+          "$0.081/mi",
+          "$0.149/mi"
+        ],
+        [
+          "4.50 mi/kWh (Light Hatch)",
+          "22.2 kWh/100 mi",
+          "222 Wh/mi",
+          "152 MPGe",
+          "$0.042/mi",
+          "$0.072/mi",
+          "$0.132/mi"
+        ],
+        [
+          "5.00 mi/kWh (City Commuter)",
+          "20.0 kWh/100 mi",
+          "200 Wh/mi",
+          "169 MPGe",
+          "$0.038/mi",
+          "$0.065/mi",
+          "$0.119/mi"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Nonlinear Savings Trap: Why kWh/100 mi Beats mi/kWh for Budgeting"
+    },
+    {
+      "type": "p",
+      "text": "Just like miles per gallon, **mi/kWh** is nonlinear—meaning equal **+0.5 mi/kWh** gains do **not** save equal amounts of electricity or money. Moving from a **2.00 mi/kWh** electric pickup (**50.0 kWh/100 mi**) to a **2.50 mi/kWh** large SUV (**40.0 kWh/100 mi**) cuts energy consumption by **10.0 kWh per 100 miles**—saving **$32.58 per 1,000 miles** on **$0.29/kWh** apartment Level 2 power."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, trading a **4.00 mi/kWh** sedan (**25.0 kWh/100 mi**) for an ultra-efficient **4.50 mi/kWh** sedan (**22.2 kWh/100 mi**) only trims consumption by **2.78 kWh per 100 miles**—saving **$9.05 per 1,000 miles** on that same apartment charger. That is why **kWh/100 mi** (and **Wh/mi**) are far superior for household budgeting: every **1 kWh/100 mi** reduction saves the exact same fixed amount of cash per 1,000 miles (**$3.26** on **$0.29/kWh** L2, or **$5.96** on **$0.56/kWh** peak DCFC), regardless of what vehicle you start from."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Dashboard Battery kWh vs. EPA Wall-Side kWh/100 mi",
+      "text": "An EPA window sticker reading **30 kWh/100 mi** already bakes in the EPA's lab charging losses (roughly **12%–15%** AC overhead), meaning the car itself may only burn **26.0 kWh/100 mi (3.85 mi/kWh)** from the battery on a mild test loop. Meanwhile, real US highway driving at **70–75 mph** or in **15°F–25°F winters (1.28x)** often pushes battery draw back up to **30–38 kWh/100 mi**—requiring you to apply **89% L2** or **94% DCFC** losses on top of real-world dashboard numbers."
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Standardize Your EV or PHEV Energy Tracking"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Reset Trip B on the 1st of every month",
+          "text": "Use your vehicle's secondary trip odometer to capture real-world **mi/kWh** or **Wh/mi** across mixed errands, highway commutes, and temperature swings."
+        },
+        {
+          "name": "Convert monthly average into kWh/100 mi",
+          "text": "Divide **100 ÷ Trip mi/kWh** (or **Trip Wh/mi ÷ 10**) so you immediately see how many battery kWh each 100 miles consumed."
+        },
+        {
+          "name": "Divide by your charging tier efficiency",
+          "text": "Divide battery **kWh/100 mi** by **0.85** (120V), **0.89** (240V L2), or **0.94** (DCFC) to see exact wall-billed **kWh/100 mi**."
+        },
+        {
+          "name": "Keep cold tire PSI and wheel choice consistent",
+          "text": "Upgrading from 18-inch aero covers to 21-inch performance wheels or running 5 PSI underinflated shifts a **3.50 mi/kWh** EV down to **3.10 mi/kWh**, adding **+3.7 kWh/100 mi**."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware for Logging True Wh/mi & Protecting Cold Tire PSI"
+    },
+    {
+      "type": "p",
+      "text": "If your EV's native dash rounds efficiency aggressively or lacks a per-trip Wh/mi readout, pair these two compact tools with your monthly log:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe):** Pulls unfiltered Wh/mi, state-of-charge, and battery pack temperature straight into A Better Routeplanner (ABRP) for precise highway kWh/100 mi calibration.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI, All EVs & PHEVs):** Maintains factory cold PSI across seasonal temperature drops so rolling resistance never silently erodes your mi/kWh baseline."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter either your **mi/kWh** or **kWh/100 mi** along with local utility rates and climate zone in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) to generate your exact monthly and annual fuel bill."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I convert 3.5 mi/kWh to kWh/100 miles and Wh/mi?",
+      "a": "Divide 100 by 3.5 to get 28.57 kWh/100 miles. Multiply kWh/100 miles by 10 (or divide 1,000 by 3.5) to get 285.7 Wh/mi. Multiply 3.5 by 33.705 to get roughly 118 battery-equivalent MPGe."
+    },
+    {
+      "q": "Why is kWh/100 mi better than mi/kWh for calculating savings?",
+      "a": "Because mi/kWh is nonlinear, improving from 2.0 to 2.5 mi/kWh saves 10.0 kWh per 100 miles, whereas improving from 4.0 to 4.5 mi/kWh saves only 2.78 kWh per 100 miles. kWh/100 mi scales linearly with your electric bill."
+    },
+    {
+      "q": "Is 300 Wh/mi good efficiency for a US electric SUV?",
+      "a": "Yes. 300 Wh/mi equals 3.33 mi/kWh (30.0 kWh/100 mi), which is the standard benchmark for modern midsize electric crossovers—costing $0.057/mi at the $0.17/kWh US residential average (including 89% Level 2 efficiency) or $0.098/mi on $0.29/kWh apartment Level 2."
+    },
+    {
+      "q": "How do I convert a PHEV's kWh/100 mi rating to see if gas is cheaper?",
+      "a": "Divide (kWh/100 mi ÷ 100) by 0.89 Level 2 efficiency and multiply by your $/kWh tariff, then compare against ($3.45 ÷ hybrid mpg). If a 33.3 kWh/100 mi PHEV gets 45 mpg ($0.077/mi), any electricity above $0.205/kWh costs more per mile than regular gas."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/cabin-overheat-protection-monthly-kwh-cost/",
+    "/ev-charging-efficiency-and-kwh-math/cold-weather-ev-efficiency-loss-by-temperature/",
+    "/ev-charging-efficiency-and-kwh-math/highway-speed-55-65-70-75-80-mph-efficiency-chart/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

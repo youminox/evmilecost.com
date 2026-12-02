@@ -1,0 +1,265 @@
+{
+  "slug": "anaheim-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/anaheim-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost anaheim ca",
+  "title": "EV Charging Cost in Anaheim, CA: Home vs. Public",
+  "seoTitle": "Anaheim, CA EV Charging Cost: Anaheim Public Utilities vs. Gas",
+  "metaDescription": "Anaheim EV charging costs $0.050/mi ($49.94/mo) on municipal TOU vs. $0.112/mi apartment L2 and $4.75/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Anaheim Public Utilities delivers municipal electricity rates far below neighboring investor-owned utilities in Orange County, turning home overnight EV charging into a major win against $4.75/gal gasoline. Compare Anaheim Time-of-Use, apartment Level 2, and peak DC fast charging costs across popular EVs and PHEVs.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Anaheim, CA costs $49.94/mo ($0.050/mi) on Anaheim Public Utilities' $0.16/kWh off-peak Time-of-Use rate or $74.91/mo ($0.075/mi) on the $0.24/kWh standard residential tier—saving $94.74 to $119.71/mo compared to $4.75/gal gasoline ($169.64/mo at 28 MPG). Apartment shared Level 2 garages at $0.36/kWh cost $112.36/mo ($0.112/mi), while $0.56/kWh public DC fast charging runs $165.48/mo ($0.165/mi) in mild weather and climbs to $187.00/mo during 95°F+ summer traffic.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm golden-hour street-level photograph of a dark blue electric crossover charging at a sleek Level 2 wall station in a palm-lined Anaheim California stucco apartment courtyard, terracotta roof tiles and clear late-afternoon Southern California sky, natural realistic lighting, no text, no street signs with words, no logos, no watermarks.",
+    "alt": "Electric crossover SUV charging at a Level 2 station in a palm-lined Anaheim apartment courtyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Anaheim Public Utilities Rates vs. $4.75/gal Orange County Gas"
+    },
+    {
+      "type": "p",
+      "text": "Because **Anaheim Public Utilities** is a city-owned municipal utility rather than an investor-owned utility, Anaheim EV drivers enjoy a substantial rate cushion compared to adjacent Orange County cities served by Southern California Edison. Standard residential power averages **$0.24/kWh**, and enrolling in Anaheim's off-peak Time-of-Use (TOU) schedule lowers overnight charging to **$0.16/kWh**—roughly 24% to 29% cheaper than surrounding investor-owned TOU and standard residential tiers."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, local regular gasoline sits near **$4.75/gal**, putting a 28 MPG gas car at **$0.170/mi** (**$169.64 per 1,000 miles**) and a 48 MPG hybrid at **$0.099/mi** (**$98.96/mo**). Once we account for **wall-to-wheel conversion losses**—**85% efficiency** on 120V Level 1 (`326.8` wall kWh per 1,000 miles for a `3.6 mi/kWh` Model Y Long Range AWD), **89% efficiency** on 240V Level 2 (`312.1` wall kWh), and **94% efficiency** on DC fast chargers (`295.5` wall kWh)—every home and apartment Level 2 tier in Anaheim undercuts gasoline by **$57 to $120 per month**."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Anaheim EV Charging Cost Breakdown (Mild vs. 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Anaheim's mild coastal-basin winters preserve EPA driving range year-round, while inland summer afternoons above **95°F** along the I-5, SR-91, and SR-57 corridors add roughly **10% to 14%** (`1.13x` Hot Summer A/C benchmark) to energy consumption for cabin air conditioning and battery thermal management."
+    },
+    {
+      "type": "table",
+      "caption": "Anaheim, CA Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild Savings vs. $4.75/gal Gas"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet ($0.24/kWh Res)",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.078/mi | $78.43/mo",
+          "$0.089/mi | $88.63/mo",
+          "Saves $91.21/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU ($0.16/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.050/mi | $49.94/mo",
+          "$0.056/mi | $56.43/mo",
+          "Saves $119.71/mo"
+        ],
+        [
+          "Home L2 Standard Res ($0.24/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.075/mi | $74.91/mo",
+          "$0.085/mi | $84.64/mo",
+          "Saves $94.74/mo"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.36/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.112/mi | $112.36/mo",
+          "$0.127/mi | $126.97/mo",
+          "Saves $57.28/mo"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.120/mi | $119.91/mo",
+          "Saves $63.53/mo"
+        ],
+        [
+          "Public DC Fast Charging ($0.56/kWh)",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.165/mi | $165.48/mo",
+          "$0.187/mi | $187.00/mo",
+          "Saves $4.16/mo (costs +$17.36 summer)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.544/kWh on Level 2 and $0.574/kWh on DCFC",
+      "text": "With Anaheim regular gas at **$4.75/gal** (`$169.64/mo` for 28 MPG), a `3.6 mi/kWh` Model Y breaks even at **$0.544/kWh** on Level 2 and **$0.574/kWh** on DC fast charging. Un-discounted **$0.56/kWh** public DCFC barely ekes out a `$4.16/mo` edge in mild weather and flips **$17.36/mo more expensive than gasoline** during `95°F+` summer afternoons—whereas municipal **$0.16/kWh TOU** saves nearly **$120/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly BEV and PHEV Charging Costs Across Popular Models"
+    },
+    {
+      "type": "p",
+      "text": "Efficiency varies sharply between compact sedans, family crossovers, full-size pickups, and plug-in hybrids commuting through Anaheim Hills, Platinum Triangle, and West Anaheim. For PHEV drivers, `$4.75/gal` California gas creates a generous break-even threshold of **$0.323/kWh** (`$0.308/kWh` on Level 1) for a 38 MPG **Toyota RAV4 Prime** (`2.9 mi/kWh`) and **$0.325/kWh** (`$0.311/kWh` on Level 1) for a 52 MPG **Toyota Prius Prime** (`4.0 mi/kWh`)."
+    },
+    {
+      "type": "table",
+      "caption": "Anaheim 1,000-Mile Monthly Cost by Vehicle & Powertrain (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Municipal TOU ($0.16)",
+        "Residential ($0.24)",
+        "Apartment L2 ($0.36)",
+        "Public DCFC ($0.56)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$43.85/mo ($0.044/mi)",
+          "$65.77/mo ($0.066/mi)",
+          "$98.66/mo ($0.099/mi)",
+          "$145.30/mo ($0.145/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$49.94/mo ($0.050/mi)",
+          "$74.91/mo ($0.075/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$165.48/mo ($0.165/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$52.88/mo ($0.053/mi)",
+          "$79.31/mo ($0.079/mi)",
+          "$118.97/mo ($0.119/mi)",
+          "$175.22/mo ($0.175/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$57.99/mo ($0.058/mi)",
+          "$86.99/mo ($0.087/mi)",
+          "$130.48/mo ($0.130/mi)",
+          "$192.18/mo ($0.192/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$81.72/mo ($0.082/mi)",
+          "$122.57/mo ($0.123/mi)",
+          "$183.86/mo ($0.184/mi)",
+          "$270.79/mo ($0.271/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.125/mi)",
+          "$0.062/mi EV",
+          "$0.093/mi EV",
+          "$0.139/mi EV (gas cheaper)",
+          "L2 parity: $0.323/kWh | L1: $0.308/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.091/mi)",
+          "$0.045/mi EV",
+          "$0.067/mi EV",
+          "$0.101/mi EV (gas cheaper)",
+          "L2 parity: $0.325/kWh | L1: $0.311/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the clear split for Anaheim PHEV owners: charging on `$0.16/kWh` TOU or `$0.24/kWh` residential meters beats `$4.75/gal` gasoline by 26% to 51%, whereas plugging a RAV4 Prime or Prius Prime into a **$0.36/kWh** apartment shared pedestal costs more per mile than running on hybrid gasoline unless your complex offers subsidized off-peak billing."
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Rules, NEC Limits & Anaheim Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Anaheim renters and townhome owners benefit from **California Civil Code § 1947.6 and § 4745**, which grant strong Right-to-Charge protections allowing tenants and HOA/condo owners to install dedicated Level 2 charging equipment at their own expense when conditions are met. When renting a townhome or assigned garage bay, pairing municipal electricity rates with properly rated portable gear keeps charging safe and code-compliant."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Anaheim Municipal vs. SCE Advantage:** Moving from neighboring [Santa Ana, CA](/city-ev-charging-costs/santa-ana-ev-charging-cost/) or SCE territory into Anaheim Public Utilities saves **$15.60/mo** on TOU and **$31.21/mo** on standard residential Level 2 for 1,000 miles of Model Y driving.",
+        "**NEC 80% Continuous Load Cap:** Keep continuous EVSE draw at or below **12A** on a 15A 120V garage outlet (`1.44 kW`), **24A** on a 30A 240V dryer circuit (`5.76 kW`), and **40A** on a 50A NEMA 14-50 receptacle (`9.6 kW`).",
+        "**Apartment & Rebate Planning:** Explore utility EVSE incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and landlord negotiation templates in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Hardware Specs for Anaheim Renters & Public Chargers",
+      "text": "For townhome garages or assigned carport outlets, a **16A–40A adjustable dual-voltage (110V–240V) SAE J1772 portable charger** with swappable **NEMA 5-15 and NEMA 14-50 plugs** and **FCC & IP65** weather sealing lets you dial down current to meet NEC 80% outlet limits. CCS1 EV owners traveling I-5 or SR-91 should carry a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** to access Tesla V3/V4 Superchargers, while NACS drivers using Anaheim retail or municipal ChargePoint, Blink, and FLO pedestals benefit from an **80A continuous / 250V AC J1772-to-NACS adapter (UL / IP54) with a public charger security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How Anaheim Drivers Cut EV Charging Costs Under $55/Month"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch your residential meter to Anaheim Public Utilities TOU",
+          "text": "Shifting charging to off-peak hours cuts your bill from $74.91/mo ($0.24/kWh) to $49.94/mo ($0.16/kWh)—an instant $24.97/mo savings."
+        },
+        {
+          "name": "Pre-cool your cabin before unplugging on 95°F+ afternoons",
+          "text": "Drawing cooling power from your wall outlet instead of your traction pack trims the 13% summer A/C range penalty on I-5 and SR-91 commutes."
+        },
+        {
+          "name": "Use a 25% DCFC membership pass if you fast charge monthly",
+          "text": "A $7/mo network pass drops $0.56/kWh public DCFC to $0.420/kWh and breaks even at 50.0 wall kWh/mo (~1.04 Model Y 20%–80% sessions)."
+        },
+        {
+          "name": "Compare regional rates and run your exact budget",
+          "text": "Check neighboring metros in our US city EV charging costs hub and test your daily commute inside the calculators below."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Anaheim Public Utilities tier and vehicle efficiency in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh apartment Level 2 against public fast stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Anaheim, CA?",
+      "a": "On Anaheim Public Utilities' $0.16/kWh off-peak Time-of-Use tier, driving 1,000 miles per month in a 3.6 mi/kWh Model Y Long Range costs $49.94/mo ($0.050/mi) after 89% Level 2 efficiency losses, or $74.91/mo ($0.075/mi) on the $0.24/kWh standard residential rate."
+    },
+    {
+      "q": "Is public DC fast charging cheaper than $4.75/gal gas in Anaheim?",
+      "a": "Only marginally in mild weather and not without a discount in summer. Un-discounted $0.56/kWh DCFC costs $165.48/mo in mild conditions—just $4.16/mo below $4.75/gal gas at 28 MPG ($169.64/mo)—and climbs to $187.00/mo during 95°F+ summer traffic. A $7/mo 25%-off pass ($0.420/kWh) breaks even at 50.0 wall kWh/mo (~1.04 sessions)."
+    },
+    {
+      "q": "Do Anaheim apartment tenants have Right-to-Charge protections?",
+      "a": "Yes. California Civil Code § 1947.6 grants residential tenants the right to request a dedicated EV charging installation at their own expense subject to written landlord approval and statutory criteria, while § 4745 provides parallel protections for condo and HOA homeowners."
+    },
+    {
+      "q": "Should Anaheim PHEV owners use $0.36/kWh apartment Level 2 chargers?",
+      "a": "No. At $4.75/gal gas, a 38 MPG RAV4 Prime breaks even at $0.323/kWh on Level 2 and a 52 MPG Prius Prime breaks even at $0.325/kWh. Both PHEVs save money on $0.16–$0.24/kWh home power, while $0.36/kWh apartment L2 costs slightly more per mile than running on hybrid gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/st-louis-ev-charging-cost/",
+    "/city-ev-charging-costs/pittsburgh-ev-charging-cost/",
+    "/city-ev-charging-costs/cincinnati-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

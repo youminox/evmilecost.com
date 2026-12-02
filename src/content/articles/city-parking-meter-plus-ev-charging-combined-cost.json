@@ -1,0 +1,203 @@
+{
+  "slug": "city-parking-meter-plus-ev-charging-combined-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/city-parking-meter-plus-ev-charging-combined-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "curbside meter plus ev charging cost",
+  "title": "Metered Street Parking + Level 2 Charging: Combined Hourly Cost",
+  "seoTitle": "City Parking Meter + Level 2 EV Charging: Combined Cost Per Mile",
+  "metaDescription": "Adding a $3/hr city parking meter to $0.34/kWh L2 pushes EV charging to $0.795/kWh ($0.248/mi)—double 28 MPG gas. Compare fees in our EV Comparator.",
+  "excerpt": "Calculate the true combined cost per kWh and cost per mile when a city street parking meter or garage gate fee stacks onto public Level 2 electricity. Shows why metered 3.3 kW/6.6 kW curbside L2 often costs more than peak DCFC and gasoline—and how PHEVs get hit hardest.",
+  "quickAnswer": "Stacking a $3.00/hour city parking meter on top of a $0.34/kWh Level 2 charger running at 6.6 kW pushes your effective electricity rate to $0.795/kWh ($0.248/mile, or $247.99/month at 1,000 miles)—double a 28 MPG gas car ($0.123/mi). If dual-port sharing throttles that pole to 3.3 kW, effective cost hits $1.249/kWh ($0.390/mi), making even $0.56/kWh Peak DCFC with free short-term parking ($0.165/mi) 33% to 58% cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic downtown US street-level photograph of a dark green electric crossover parallel-parked beside a municipal curbside Level 2 charger and city parking kiosk on a brick sidewalk, daytime urban architecture, 28mm wide perspective, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark green electric crossover parked at a metered city street stall beside a curbside Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Formula Behind Metered Curbside Level 2 Sticker Shock"
+    },
+    {
+      "type": "p",
+      "text": "Downtown apartment dwellers and urban errand runners frequently plug into curbside poles assuming they are paying a simple **$0.25–$0.34/kWh** energy tariff—forgetting the city parking meter running beside the bumper. To measure true **curbside meter plus ev charging cost**, you must divide the hourly parking rate by the actual wall kW flowing into the car:"
+    },
+    {
+      "type": "p",
+      "text": "`Combined $/kWh = Electricity $/kWh + (Hourly Parking Meter ÷ Wall kW Drawn)`. Because a standard public Level 2 pedestal draws **6.6 kW** from the grid (delivering **5.87 net kWh/hour** at **89% Level 2 efficiency**, or roughly 21 miles of range/hour in a 3.6 mi/kWh EV), every **$1.00/hour** of street parking silently adds **$0.152/kWh** to your charging rate."
+    },
+    {
+      "type": "table",
+      "caption": "Combined City Parking Meter + Public L2 Cost (3.6 mi/kWh EV, 89% Eff., 1,000 Mi/Mo Equivalent)",
+      "headers": [
+        "Energy Rate + Street Meter + Speed",
+        "Hourly Meter Surcharge ($/kWh)",
+        "Effective $/kWh",
+        "Cost / Mile",
+        "1,000-Mi Monthly Equiv.",
+        "vs. 28 MPG Gas ($0.123/mi)"
+      ],
+      "rows": [
+        [
+          "$0.34/kWh + $0/hr (Overnight Exempt) @ 6.6 kW",
+          "+$0.000/kWh",
+          "$0.340/kWh",
+          "$0.106/mi",
+          "$106.12/mo",
+          "Saves $0.017/mi"
+        ],
+        [
+          "$0.25/kWh Muni + $2.00/hr Meter @ 6.6 kW",
+          "+$0.303/kWh",
+          "$0.553/kWh",
+          "$0.173/mi",
+          "$172.61/mo",
+          "Costs +$0.050/mi"
+        ],
+        [
+          "$0.34/kWh + $1.50/hr Meter @ 6.6 kW",
+          "+$0.227/kWh",
+          "$0.567/kWh",
+          "$0.177/mi",
+          "$177.05/mo",
+          "Costs +$0.054/mi"
+        ],
+        [
+          "$0.34/kWh + $3.00/hr Meter @ 11.0 kW (48A EV)",
+          "+$0.273/kWh",
+          "$0.613/kWh",
+          "$0.191/mi",
+          "$191.24/mo",
+          "Costs +$0.068/mi"
+        ],
+        [
+          "$0.34/kWh + $3.00/hr Meter @ 6.6 kW",
+          "+$0.455/kWh",
+          "$0.795/kWh",
+          "$0.248/mi",
+          "$247.99/mo",
+          "Double gas (+$0.125/mi)"
+        ],
+        [
+          "$0.34/kWh + $5.00/hr CBD Meter @ 6.6 kW",
+          "+$0.758/kWh",
+          "$1.098/kWh",
+          "$0.343/mi",
+          "$342.56/mo",
+          "2.8x gas (+$0.220/mi)"
+        ],
+        [
+          "$0.34/kWh + $3.00/hr Meter @ 3.3 kW (Shared)",
+          "+$0.909/kWh",
+          "$1.249/kWh",
+          "$0.390/mi",
+          "$389.85/mo",
+          "3.2x gas (+$0.267/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Peak DC Fast Charging Beats Metered Curbside Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Many urban drivers instinctively avoid **$0.56/kWh Peak DCFC** assuming fast charging is always the priciest option. Yet when a street meter runs above **$1.45/hour** alongside a **$0.34/kWh** 6.6 kW pole, the math flips upside down. At **$1.50/hour**, metered curbside L2 already costs **$0.567/kWh ($0.177/mi)**—more expensive per mile than **$0.56/kWh DCFC (94% efficiency, $0.165/mi)** in a retail lot with free 45-minute parking."
+    },
+    {
+      "type": "p",
+      "text": "At a **$3.00/hour** downtown meter, paying $0.34/kWh on a 6.6 kW pedestal costs **$0.248/mile**, or **50% more per mile** than a 25-minute Peak DCFC stop—and takes six times longer to deliver the same range. Even worse, if another EV plugs into a dual-port post and throttles your feed to **3.3 kW**, you pay **$0.390/mile**—equivalent to driving a 9 MPG pickup truck at $3.45/gallon."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "PHEV Drivers Take the Worst Hit at Metered Curbs",
+      "text": "Most plug-in hybrids cap onboard AC charging at **3.3 kW to 3.7 kW**. Plugging a **3.0 mi/kWh** PHEV into a **$0.34/kWh** charger behind a **$2.00/hour** street meter yields an effective **$0.946/kWh ($0.354/mile)** at 89% efficiency—roughly **4× more expensive** than running that same PHEV on **$3.45/gallon gasoline at 40 MPG ($0.086/mile)**."
+    },
+    {
+      "type": "h2",
+      "text": "When Curbside Street Charging Still Wins: Overnight Exemptions & Sunk Parking"
+    },
+    {
+      "type": "p",
+      "text": "There are exactly two scenarios where metered curbside Level 2 becomes a financial win for apartment EV owners:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Overnight Meter-Exempt Windows (e.g., 7 PM–7 AM or Sundays):** Several US cities (including municipal curbside programs in New York, Seattle, Portland, and Los Angeles) waive street-meter enforcement overnight. Charging purely during exempt hours strips the parking surcharge to **$0.00/hr**, dropping a **$0.25–$0.34/kWh** pole right back to **$0.078–$0.106/mile**.",
+        "**Sunk-Cost Parking You Would Pay Regardless:** If you are already paying $3.00/hour to park downtown for dinner, a concert, or a medical appointment, the parking meter is a sunk cost—your marginal fuel cost is strictly the **$0.34/kWh ($0.106/mi)** energy line item."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Does a Faster 11.0 kW (48A) Onboard Charger Rescue Metered Parking?"
+    },
+    {
+      "type": "p",
+      "text": "Vehicles equipped with **11.0–11.5 kW (48A)** onboard AC chargers pull 67% faster than 6.6 kW cars—*if* the public pedestal itself is provisioned on a 60A+ circuit. At **11.0 kW**, a **$3.00/hour** meter surcharge drops from **$0.455/kWh to $0.273/kWh**, pulling effective cost down from **$0.795/kWh to $0.613/kWh ($0.191/mi)**. Unfortunately, most municipal curbside L2 pedestals cap output at **6.0–7.2 kW** (30A–32A), so verify station amperage in the app before relying on 11 kW math."
+    },
+    {
+      "type": "h2",
+      "text": "4 Rules to Avoid Overpaying at Metered Urban Chargers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Whether Charging Requires Paying the City Meter Simultaneously",
+          "text": "Read signage carefully: in some cities EV stalls still require feeding the parking kiosk during posted hours, while dedicated city-owned EV-only spaces waive meter fees for up to 3–4 hours."
+        },
+        {
+          "name": "Skip Curbside Meters Whenever You Are Only There to Charge",
+          "text": "Never pay $2.00–$5.00/hour just to sit in your car at a 6.6 kW post; drive 5 minutes to a **$0.39/kWh off-peak DCFC** or free-parking retail charger instead."
+        },
+        {
+          "name": "Watch Winter Throttling at Curbside Poles",
+          "text": "In **15°F–25°F** winters (**+28% driving consumption**), metered curbside charging at **$0.795/kWh** balloons to **$0.317/mile**—meaning one 100-mile winter week costs $31.74."
+        },
+        {
+          "name": "Transition to Off-Meter Residential/Duplex Outlets Whenever Possible",
+          "text": "If you gain access to a private alley or garage spot with a 120V/240V outlet, a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** or a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** drops that $0.248/mi urban cost down to **$0.037–$0.056/mi**."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Input your local street meter rate, station kW speed, and $/kWh tariff into our **Home vs. Public Comparator** or **EV Cost-Per-Mile Calculator** before plugging in downtown."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I calculate the real $/kWh when a public EV charger charges both energy and a street parking meter?",
+      "a": "Divide the hourly meter fee by your charger's actual kW speed (usually 6.6 kW, or 3.3 kW on shared posts and PHEVs) and add it to the kWh rate. For example, $0.34/kWh + ($3.00/hr ÷ 6.6 kW) = $0.795/kWh effective."
+    },
+    {
+      "q": "When is Peak DC fast charging cheaper than metered public Level 2?",
+      "a": "At $0.34/kWh on a 6.6 kW Level 2 pole, any street meter or parking garage fee above $1.45/hour makes the combined L2 rate exceed $0.56/kWh Peak DCFC—and DCFC finishes in 25–35 minutes instead of 4+ hours."
+    },
+    {
+      "q": "Should plug-in hybrid (PHEV) drivers use metered street Level 2 stations?",
+      "a": "Not if you have to pay the parking meter specifically to charge. Because PHEVs charge slowly at 3.3–3.7 kW, a $2.00/hr meter plus $0.34/kWh hits ~$0.354/mile—roughly four times costlier than driving on $3.45/gallon gasoline."
+    },
+    {
+      "q": "Do all US cities enforce parking meters overnight at curbside EV chargers?",
+      "a": "No. Many municipal curbside charging programs suspend parking meter fees overnight (typically 7 PM or 8 PM through 7 AM) and on Sundays, returning your charging cost to the pure electricity rate ($0.25–$0.34/kWh)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/ev-towing-a-trailer-cost-per-mile-doubling/",
+    "/home-vs-public-charging-comparisons/mountain-elevation-climbing-ev-kwh-cost/",
+    "/home-vs-public-charging-comparisons/heat-pump-ev-vs-resistive-heater-winter-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

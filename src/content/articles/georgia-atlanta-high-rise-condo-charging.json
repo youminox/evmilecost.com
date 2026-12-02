@@ -1,0 +1,231 @@
+{
+  "slug": "georgia-atlanta-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/georgia-atlanta-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "georgia & atlanta high rise condo charging ev",
+  "title": "Atlanta High-Rise Condo & Tower Garage EV Charging Costs",
+  "seoTitle": "Atlanta High-Rise Condo EV Charging: Submetering & Tower Costs",
+  "metaDescription": "Atlanta high-rise condo EV charging drops $156.94/mo summer DCFC to $28.21–$49.38/mo on Georgia Power rates. Check payback in our Home vs Public tool.",
+  "excerpt": "Compare HOA submetering, post-tensioned deck conduit costs, load-sharing pedestals, and public DCFC alternatives for Atlanta high-rise condo residents in Midtown and Buckhead. Analyze real summer A/C kWh penalties and Georgia Power TOU-EVC-2 economics.",
+  "quickAnswer": "Submetered Level 2 charging inside an Atlanta high-rise condo tower cuts 1,000-mile/month fueling costs in a 3.6 mi/kWh EV from $156.94/month ($0.157/mi) on $0.47/kWh local DCFC in 95°F+ summer traffic down to $49.38/month ($0.049/mi) on Georgia Power's $0.14/kWh residential rate—or $28.21/month ($0.028/mi) on $0.08/kWh overnight TOU. Even $0.26–$0.29/kWh shared tower pedestals ($81.15–$102.28/mo) beat $0.56/kWh peak DCFC ($187.00/mo summer) by over $84/month.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide-angle interior photograph of a multi-level post-tensioned concrete condominium parking deck in Buckhead Atlanta looking toward sunlit glass office towers outside, a dark green electric SUV parked at a structural concrete column with a dual-port load-managed Level 2 pedestal, realistic depth of field, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark green electric SUV charging at a load-managed pedestal inside a Buckhead Atlanta high-rise condo parking deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Atlanta Condo Towers Face Unique Garage Charging Costs"
+    },
+    {
+      "type": "p",
+      "text": "In Midtown, Buckhead, Downtown, and Old Fourth Ward high-rise towers, multi-level podium garages are built with **post-tensioned concrete slabs** and thick shear walls. Because electricians cannot drill blindly through post-tension cables without X-ray or ground-penetrating radar scanning—and because Georgia lacks a statewide Right-to-Charge statute—getting power to a single deeded space often costs **$2,200–$4,500** unless your stall sits near an electrical closet."
+    },
+    {
+      "type": "p",
+      "text": "Cellular dead zones deep inside concrete parking levels P2–P5 create a second headache: standard cloud-dependent pedestals lose connectivity unless the HOA adds repeaters or uses local Bluetooth/mesh protocols like Xeal. Understanding the exact **cost per mile** across unit-meter tie-ins, HOA submetering, shared commercial pedestals, and Atlanta public DC fast chargers tells you which infrastructure path pays back fastest."
+    },
+    {
+      "type": "h2",
+      "text": "Atlanta Tower Garage vs. Public DCFC Cost Matrix (Mild & 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Using verified **wall-to-wheel charging efficiencies** (**85% Level 1**, **89% Level 2**, **94% DCFC**) and Atlanta's long **95°F+ summer A/C season (`1.13x` consumption penalty)**, a **3.6 mi/kWh** SUV draws **312.11 wall kWh/1,000 mi** in mild weather and **352.68 wall kWh/1,000 mi** in summer on Level 2 (versus **295.51 / 333.93 wall kWh** on DCFC). Compare local **Georgia Power** tariffs against shared pedestals, US benchmarks, and **$3.08/gal Atlanta regular gasoline ($110.00/month at 28 MPG)**:"
+    },
+    {
+      "type": "table",
+      "caption": "Atlanta High-Rise Condo EV Charging Costs (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Atlanta High-Rise Charging Tier",
+        "Rate & Efficiency",
+        "Mild $/Mi & $/Mo",
+        "95°F+ Summer (1.13x)",
+        "vs. $3.08/gal Gas ($110.00)",
+        "Savings vs. $0.56 Peak DCFC"
+      ],
+      "rows": [
+        [
+          "Georgia Power EV TOU (Unit Meter L2)",
+          "$0.08/kWh (89%)",
+          "$0.025/mi | $24.97",
+          "$28.21/mo",
+          "Saves $85.03/mo mild",
+          "Saves $140.51–$158.79/mo"
+        ],
+        [
+          "Georgia Power Res / Submeter (L2)",
+          "$0.14/kWh (89%)",
+          "$0.044/mi | $43.70",
+          "$49.38/mo",
+          "Saves $66.30/mo mild",
+          "Saves $121.78–$137.62/mo"
+        ],
+        [
+          "US Residential Avg Submeter (L2)",
+          "$0.17/kWh (89%)",
+          "$0.053/mi | $53.06",
+          "$59.96/mo",
+          "Saves $56.94/mo mild",
+          "Saves $112.42–$127.04/mo"
+        ],
+        [
+          "Atlanta Tower Shared Pedestal (L2)",
+          "$0.26/kWh (89%)",
+          "$0.081/mi | $81.15",
+          "$91.70/mo",
+          "Saves $28.85/mo mild",
+          "Saves $84.33–$95.30/mo"
+        ],
+        [
+          "US Apartment Shared L2 Tier",
+          "$0.29/kWh (89%)",
+          "$0.091/mi | $90.51",
+          "$102.28/mo",
+          "Saves $19.49/mo mild",
+          "Saves $74.97–$84.72/mo"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "$0.39/kWh (94%)",
+          "$0.115/mi | $115.25",
+          "$130.23/mo",
+          "Costs $5.25/mo more",
+          "Saves $50.23–$56.77/mo"
+        ],
+        [
+          "Atlanta Standard DCFC ($0.47/kWh)",
+          "$0.47/kWh (94%)",
+          "$0.139/mi | $138.89",
+          "$156.94/mo",
+          "Costs $28.89/mo more",
+          "Saves $26.59–$30.06/mo"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh US)",
+          "$0.56/kWh (94%)",
+          "$0.165/mi | $165.48",
+          "$187.00/mo",
+          "Costs $55.48/mo more",
+          "Baseline peak cost"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "HOA Submetering vs. Georgia Power TOU-EVC-2 & Load-Sharing Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "High-rise boards usually compare three ways to scale EV charging beyond the first two or three lucky stalls next to meter closets:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Resident Unit Meter Tie-Ins ($1,800–$3,500 per stall):** Best when meter rooms sit on the parking deck. You pay Georgia Power's **$0.08–$0.14/kWh** directly with zero software subscriptions, recovering a $2,800 install in **23.0–29.4 months** versus $0.47/kWh Atlanta DCFC.",
+        "**Georgia Power Dedicated `TOU-EVC-2` Meter + Load-Sharing Pedestals:** For buildings out of unit-meter space, associations install a separate commercial EV meter on Georgia Power's **TOU-EVC-2** schedule and deploy **NEC 625.42 load-managed pedestals** sharing one 100A–200A feeder across 8–16 bays. Even if the HOA sets a **$0.26–$0.29/kWh** user tariff to amortize hardware and software fees, residents still save **$47–$84/month** versus public DCFC.",
+        "**ANSI C12.20 Revenue Submeters on Existing House Panels:** If an HOA already has spare 3-phase house capacity, adding revenue submeters or smart outlets on **16A NEMA 6-20** or **24A–32A** circuits avoids monthly commercial SaaS per-port fees that often double the cost of shared pedestals."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Beware Hourly Billing & Idle Fines on Shared Tower Pedestals",
+      "text": "A dual-port tower pedestal rated at 7.2 kW often throttles down to **3.3 kW** when two Midtown neighbors plug in simultaneously. If your HOA's vendor bills **$2.00/hour** instead of per kWh, that 50% speed drop doubles your real electricity price to **$0.606/kWh ($189.16/month)**—worse than peak DC fast charging. Always push your board for strict **per-kWh billing** and waived overnight idle fees between 10 PM and 7 AM."
+    },
+    {
+      "type": "h2",
+      "text": "Five Steps to Propose High-Rise Charging to an Atlanta Condo Board"
+    },
+    {
+      "type": "p",
+      "text": "Because Atlanta associations do not face a state Right-to-Charge deadline, framing your proposal around **property value and Georgia Power incentives** works best:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check whether Georgia Power Make Ready or Business Rebates apply",
+          "text": "Ask an approved commercial contractor to evaluate **Georgia Power's Business EV Charger Plus Rebate** and **Make Ready** programs for shared tower stalls before quoting residents out-of-pocket."
+        },
+        {
+          "name": "Order a post-tension X-ray / conduit path survey if crossing decks",
+          "text": "Keep conduit surface-mounted along ceiling cable trays whenever possible so electricians avoid slab coring and firestop penetration surcharges."
+        },
+        {
+          "name": "Specify NEC 625.42 load management or 16A NEMA 6-20 circuits",
+          "text": "Capping individual stalls at 16A–24A or using dynamic EMS load-sharing prevents tripping main garage transformers during 5 PM–8 PM summer elevator and HVAC peaks."
+        },
+        {
+          "name": "Provide a COI and UL/IP65 lockbox hardware specs",
+          "text": "Submit your contractor's license, certificate of insurance, and **UL/FCC/IP65** specs for column-mounted gear—using a steel **NEMA 3R lockbox** for any plug-in receptacle."
+        },
+        {
+          "name": "Verify cellular/Bluetooth connectivity in basement levels",
+          "text": "In concrete decks P2–P4 where cell bars disappear, select submeters or Bluetooth-enabled smart chargers that log kWh offline without losing billing records."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Practical Hardware for Column-Mounted High-Rise Stalls"
+    },
+    {
+      "type": "p",
+      "text": "If your condo board approves a dedicated **240V receptacle** or interim **120V/20A** column plug inside a shared tower garage, three rugged hardware components solve amperage limits, column theft, and cable routing:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Lets you step down amperage to 16A or 24A to match HOA panel caps while supporting both 120V NEMA 5-15 and 240V NEMA 14-50 outlets.",
+        "**VEVOR Weatherproof Steel EV Charger Lockbox (Universal Fit, J1772 / NACS, Cold-Rolled Steel / IP65, Combination Key Lock, NEMA 3R):** Protects your charger brick and receptacle inside busy multi-resident parking towers.",
+        "**Pyle Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber, Universal Cord):** Keeps cords safe where a column outlet sits across an aisle curb or pedestrian walkway."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Public DCFC Is Not a Cheap Backup in Atlanta Summer Traffic",
+      "text": "Between Georgia's **$223/year EV fee ($18.58/month)** and **95°F+ summer A/C penalties (`1.13x`)**, relying on **$0.47–$0.56/kWh** Atlanta DC fast plazas pushes monthly fuel + road fee costs to **$175.52–$205.58/month**—up to **$95/month more** than driving a 28 MPG gas car at $3.08/gal. Securing even **120V ($45.75–$51.70/mo)** or **shared $0.26/kWh L2 ($81.15–$91.70/mo)** keeps your EV budget decisively ahead."
+    },
+    {
+      "type": "cta",
+      "text": "Model your Atlanta condo submeter or pedestal tariff against public DC fast chargers using our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/) or [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do Atlanta high-rise condo EV charger installs cost more than townhome installs?",
+      "a": "Midtown and Buckhead condo towers use post-tensioned concrete slabs that require X-ray scanning before drilling, fire-rated penetrations between garage levels, and long conduit runs from electrical closets—pushing private stall quotes to $2,200–$4,500 unless your parking bay sits near a meter room."
+    },
+    {
+      "q": "What does shared Level 2 condo charging cost per mile in Atlanta compared to gas?",
+      "a": "At $0.26/kWh (89% Level 2 efficiency), a 3.6 mi/kWh EV pays $0.081/mi ($81.15/mo for 1,000 miles) in mild weather and $91.70/mo in 95°F+ summer traffic—beating a 28 MPG gas car at $3.08/gal ($110.00/mo) even before factoring in workplace Level 2 top-ups."
+    },
+    {
+      "q": "How can an Atlanta condo HOA keep EV chargers from causing demand-charge spikes?",
+      "a": "Associations can put dedicated chargers on Georgia Power's TOU-EVC-2 schedule, install NEC 625.42 Energy Management Systems (EMS) that cap total garage draw dynamically, and program default charging schedules outside afternoon peak demand windows."
+    },
+    {
+      "q": "Should a Buckhead condo PHEV driver pay $0.29/kWh at a shared tower pedestal?",
+      "a": "Probably not for daily commuting. Against $3.08/gal Atlanta regular gas ($0.081/mi in a 38 MPG RAV4 Prime), Level 2 electricity breaks even at $0.209/kWh. Paying $0.29/kWh ($0.112/mi) costs more than gasoline unless your building bills residential rates ($0.08–$0.14/kWh)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/arizona-phoenix-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/arizona-phoenix-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/minnesota-twin-cities-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

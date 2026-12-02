@@ -1,0 +1,289 @@
+{
+  "slug": "audi-q8-e-tron-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/audi-q8-e-tron-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "audi q8 e-tron quattro tesla supercharger and nacs compatibility",
+  "title": "Audi Q8 e-tron Quattro Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Audi Q8 e-tron Charging Port, Supercharger & Adapter Guide",
+  "metaDescription": "Audi Q8 e-tron Quattro uses CCS1 (9.6 kW AC, 170 kW DC) with Magic Dock & destination Tesla access. Costs $0.054–$0.238/mi. Run our EV calculator.",
+  "excerpt": "See exact CCS1, 9.6 kW AC, and 170 kW DC charging specs for the 106.0 kWh Audi Q8 e-tron Quattro, including why its 40A AC cap makes 48A hardwired chargers unnecessary and why destination-only Tesla rules restrict Superchargers to Magic Dock.",
+  "quickAnswer": "The Audi Q8 e-tron Quattro uses a CCS1 port capped at 9.6 kW AC (40A @ 240V) and 170 kW DC, with destination-only Tesla access—allowing AC charging on Tesla Wall Connectors via a UL 2251 Tesla-to-J1772 adapter and DC fast charging only at Tesla Magic Dock stations, not standard V3/V4 Superchargers via NACS-to-CCS1 adapters. Refilling its large 106.0 kWh battery from 20% to 80% (63.6 kWh stored, 71.46 kWh wall-metered on L2) takes 7.4 hours on a 240V NEMA 14-50 outlet and costs $0.054/mi at $0.12/kWh home off-peak, $0.130/mi at $0.29/kWh apartment L2, or $0.238/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-front three-quarter photograph of a silver luxury full-size electric SUV parked in a residential driveway beside an open garage holding a NEMA 14-50 portable charger, J1772 cable connected to the front driver-side charging port door, clean morning sunlight, long shadows on concrete, crisp detail, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Audi Q8 e-tron Quattro luxury electric SUV plugged into a 240V Level 2 portable charger at a residential garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Audi Q8 e-tron Quattro Port Specs & The 9.6 kW Onboard AC Ceiling"
+    },
+    {
+      "type": "p",
+      "text": "The **Audi Q8 e-tron Quattro** carries a **CCS1** charging inlet mounted on the driver-side front fender (with an optional passenger-side AC-only J1772 secondary port on select trims). Its massive **106.0 kWh** usable lithium-ion pack accepts up to **170 kW** DC fast charging on high-amperage CCS1 dispensers, holding a relatively flat mid-pack plateau that keeps 20%–80% highway stops brisk despite the battery's sheer capacity."
+    },
+    {
+      "type": "p",
+      "text": "On alternating current (AC), however, the Q8 e-tron Quattro has an important hardware limit that saves buyers money when equipping a garage: its standard US onboard AC charger maxes out at **9.6 kW** (**40A at 240V**). Even if you hardwire a 60A circuit / 48A wallbox (11.52 kW) or plug into an 80A commercial pedestal, the Q8 e-tron still draws no more than **9.60 kW** from the wall (**8.54 kW** stored at 89% Level 2 efficiency). A 50A **NEMA 14-50** circuit running at 40A continuous already delivers the vehicle's absolute AC ceiling."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger & NACS Compatibility: Destination-Only Rules"
+    },
+    {
+      "type": "p",
+      "text": "Because the Audi Q8 e-tron Quattro holds **destination-only** Tesla access, standard Tesla V3 and V4 Superchargers do not authenticate the vehicle with third-party NACS-to-CCS1 DC adapters. You must stick to **Tesla Magic Dock** stalls (which deploy an integrated CCS1 adapter controlled via the Tesla app) or open CCS1 fast-charging networks such as **Electrify America**, **EVgo**, **IONNA Rechargery**, and **Rivian Adventure Network**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Separate AC Destination Charging From DC Supercharger Access",
+      "text": "With **destination-only** Tesla status, buying a DC NACS-to-CCS1 adapter will not unlock standard Superchargers for your Q8 e-tron. Instead, carry an AC-only **Tesla-to-J1772 adapter (48A / 250V AC, UL 2251 / IP65)** so you can plug into Tesla Wall Connectors at apartments, offices, and resorts. Remember that the Q8 e-tron's 9.6 kW onboard charger draws 40A on a 240V Tesla Destination Charger—comfortably inside a 48A UL 2251 adapter's continuous rating, whereas a [DC NACS-to-CCS1 adapter physically omits AC pins](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Charging Math for a 106.0 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "Because the Q8 e-tron Quattro weighs more and rates **2.5 mi/kWh** EPA (`40.0 kWh/100 mi`), every kilowatt-hour restores fewer miles than in a compact crossover, and a **20%–80%** cycle requires storing **63.6 kWh** (**159.0 mild miles** or **124.2 freezing-winter miles**). Applying the **80% NEC continuous load rule** (`12A` on 15A, `16A` on 20A, `24A` on 30A, `40A` on 50A), **85% Level 1 efficiency**, **89% Level 2 efficiency**, and the **13.3% voltage drop** on **208V** apartment garages reveals why outlet choice makes or breaks Q8 e-tron ownership."
+    },
+    {
+      "type": "table",
+      "caption": "Audi Q8 e-tron Quattro Charging Speeds by NEMA Outlet (NEC 80% Limit & 9.6 kW Max AC)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (63.6 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "3.1 mi/hr",
+          "52.0 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "4.1 mi/hr",
+          "39.0 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "8.5 mi/hr",
+          "18.6 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "12.8 mi/hr",
+          "12.4 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "18.5 mi/hr",
+          "8.6 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "21.4 mi/hr",
+          "7.4 hours"
+        ],
+        [
+          "Hardwired 48A EVSE (9.6 kW Cap)",
+          "60A breaker / vehicle caps 40A",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "21.4 mi/hr",
+          "7.4 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a 120V **NEMA 5-15** apartment outlet, adding **63.6 kWh** takes an impractical **52.0 hours**—adding just **3.1 mi/hr** (`~31 miles` in a 10-hour overnight plug-in). Apartment renters driving a Q8 e-tron need at least a 24A **NEMA 14-30** dryer circuit (`12.8 mi/hr`, `12.4 hours` 20%–80%) or a **208V/240V Level 2 pedestal** (`18.5–21.4 mi/hr`, `7.4–8.6 hours`), backed up by a 350 kW CCS1 station for weekly recovery if home L2 isn't available."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Mild vs. Freezing Winter"
+    },
+    {
+      "type": "p",
+      "text": "Accounting for charging losses (`89%` on Level 2, `94%` on DCFC), a 20%–80% Q8 e-tron session pulls **71.46 kWh** at a Level 2 pedestal or **67.66 kWh** at a DC fast charger. In freezing 15°F–25°F winter driving, the **28% climate penalty** drops real-world economy from `2.50 mi/kWh` to `1.95 mi/kWh`, turning `63.6 kWh` stored into **124.2 miles** instead of **159.0 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "Audi Q8 e-tron Quattro Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "71.46 kWh",
+          "$8.58",
+          "$0.054/mi",
+          "$0.069/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "71.46 kWh",
+          "$12.15",
+          "$0.076/mi",
+          "$0.098/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "71.46 kWh",
+          "$20.72",
+          "$0.130/mi",
+          "$0.167/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "71.46 kWh",
+          "$24.30",
+          "$0.153/mi",
+          "$0.196/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "67.66 kWh",
+          "$26.39",
+          "$0.166/mi",
+          "$0.212/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "67.66 kWh",
+          "$37.89",
+          "$0.238/mi",
+          "$0.305/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Premium Gas Break-Even & Subscription Payoff",
+      "text": "At `2.5 mi/kWh`, the Q8 e-tron Quattro breaks even against a 28 MPG luxury gas SUV burning **$4.15/gal premium gasoline ($0.148/mi)** at **$0.330/kWh** on Level 2 and **$0.348/kWh** on DCFC in mild weather. That means **$0.56/kWh** peak DCFC (**$0.238/mi** mild, **$0.305/mi** winter) costs noticeably more than premium gas—so using a monthly pass like Electrify America Pass+ (`$7/mo` for `$0.42/kWh`) pays back its entire fee in just **one** 67.66 kWh 20%–80% fill (`$9.47` saved)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging Hardware & Trunk Backup Gear"
+    },
+    {
+      "type": "p",
+      "text": "Equipping the Q8 e-tron Quattro for apartment garages and highway corridors comes down to five targeted tools:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**40A Portable Level 1/Level 2 EVSE (110V–240V, NEMA 5-15 & 14-50, FCC & IP65):** Because the Q8 e-tron tops out at 9.6 kW (40A) AC, a 40A NEMA 14-50 portable charger delivers 100% of the vehicle's maximum AC speed.",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V, IP65):** Opens hotel and apartment Tesla Wall Connectors at full 9.6 kW (or 8.32 kW on 208V commercial garages).",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66):** Useful when backing or pulling into tight multi-unit garage stalls with short shared pedestal whips.",
+        "**UL 2743 1000A 12V Lithium Jump Starter:** Protects against cold-weather 12V battery lockouts that prevent the main 106.0 kWh pack from engaging a DC fast charger.",
+        "**150 PSI Cordless Digital Tire Inflator:** Heavy luxury SUVs lose 4%–8% efficiency rapidly when cold winter mornings drop tire pressure; holding factory PSI preserves `2.5 mi/kWh` economy."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Strategy to Minimize Q8 e-tron Charging Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match your charger to 40A, not 48A",
+          "text": "Skip paying extra for a 60A hardwired installation unless future-proofing for another vehicle; a 50A NEMA 14-50 circuit at 40A continuous already hits the Q8 e-tron's 9.6 kW AC max."
+        },
+        {
+          "name": "Avoid relying on 120V NEMA 5-15 for regular commutes",
+          "text": "At 3.1 mi/hr, reserve Level 1 outlets strictly for overnight top-ups under 30 miles or standby battery warming, and pursue apartment Level 2 or workplace charging."
+        },
+        {
+          "name": "Target 350 kW CCS1 cabinets & Magic Dock sites",
+          "text": "Choose 350 kW (500A) CCS1 dispensers on Electrify America, EVgo, IONNA, or Tesla Magic Dock to sustain the Q8 e-tron's 170 kW DC curve without current-limiting."
+        },
+        {
+          "name": "Activate DCFC memberships even for a single monthly trip",
+          "text": "One 67.66 kWh wall-metered 20%–80% fill clears EA Pass+'s 50.0 kWh break-even threshold in a single stop—check [Audi Q8 e-tron fast charging cost math](/ev-cost-per-mile-by-model/audi-q8-e-tron-fast-charging-cost/) and [Q8 e-tron cost per mile](/ev-cost-per-mile-by-model/audi-q8-e-tron-cost-per-mile/)."
+        },
+        {
+          "name": "Use a UL 2251 AC adapter at Tesla Destination sites",
+          "text": "Turn hotel stays and apartment Tesla Wall Connectors into $0.29–$0.34/kWh (or complimentary) overnight refills instead of $0.56/kWh daytime DC fast stops."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 9.6 kW home charging against apartment L2 and public DCFC memberships for the Audi Q8 e-tron Quattro in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Tool."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an Audi Q8 e-tron Quattro charge at Tesla Superchargers?",
+      "a": "Because the Q8 e-tron has destination-only Tesla access, it can DC fast charge at Tesla Superchargers only where built-in Magic Dock CCS1 adapters are installed. Standard V3 and V4 Superchargers will not authorize the Q8 e-tron with a third-party NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "Why does a 48A hardwired wall charger not charge the Audi Q8 e-tron faster than a 40A NEMA 14-50?",
+      "a": "The Q8 e-tron Quattro's onboard AC charger caps intake at 9.6 kW (40A at 240V). A 50A NEMA 14-50 circuit operating at the 80% NEC continuous load limit (40A) already supplies 9.60 kW wall power (8.54 kW stored at 89% efficiency), matching a 48A hardwired box."
+    },
+    {
+      "q": "Can I charge an Audi Q8 e-tron on a regular 120V apartment garage outlet?",
+      "a": "Yes, safely at 12A continuous (1.44 kW wall / 1.22 kW stored), but it adds only 3.1 miles per hour and needs 52.0 hours for a 20%–80% refill. That works only if you drive under 30 miles daily or supplement with public Level 2 or DCFC."
+    },
+    {
+      "q": "How much does a 20%–80% public fast charge cost on the Audi Q8 e-tron Quattro?",
+      "a": "A 20%–80% fill stores 63.6 kWh and meters 67.66 kWh at 94% DCFC efficiency. That costs $26.39 at $0.39/kWh off-peak ($0.166/mi mild, $0.212/mi winter) or $37.89 at $0.56/kWh peak ($0.238/mi mild, $0.305/mi winter)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-ex30-twin-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-xc40-recharge-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/lucid-air-pure-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

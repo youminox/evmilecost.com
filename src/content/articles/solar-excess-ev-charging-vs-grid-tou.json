@@ -1,0 +1,250 @@
+{
+  "slug": "solar-excess-ev-charging-vs-grid-tou",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/solar-excess-ev-charging-vs-grid-tou/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "solar ev charging vs off peak grid cost",
+  "title": "Surplus Rooftop Solar EV Charging vs. Off-Peak Grid Opportunity Cost",
+  "seoTitle": "Surplus Solar EV Charging vs. Off-Peak Grid TOU Opportunity Cost",
+  "metaDescription": "Surplus rooftop solar EV charging vs. off-peak grid TOU: $0.05/kWh NEM 3.0 ($0.016/mi) beats $0.12 TOU ($0.038/mi), while 1:1 NEM loses. Run our Calculator.",
+  "excerpt": "Understand the true opportunity cost of charging your EV with excess daytime rooftop solar compared to buying $0.12/kWh overnight grid TOU electricity. Learn why NEM 3.0 and avoided-cost export states reward daytime solar EV charging while legacy 1:1 net-metering homes lose money by not exporting.",
+  "quickAnswer": "Charging an EV from surplus rooftop solar is only 'free' if your utility pays zero for exported power; otherwise, every diverted kWh carries an opportunity cost equal to your lost export credit. Under California NEM 3.0 or $0.05/kWh avoided-cost exports, charging 1,000 miles/month on excess solar costs $15.61/month ($0.016/mi at 89% L2 efficiency)—saving $21.84/month ($262/year) against $0.12/kWh overnight grid TOU ($37.45/month). Under legacy 1:1 retail net metering ($0.17/kWh export), diverting midday solar costs $53.06/month in lost credits—$15.61/month worse than exporting at noon and charging overnight at $0.12/kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic sunny afternoon US residential photograph of a sleek electric SUV parked in a driveway plugged into a garage Level 2 charger beneath rooftop solar photovoltaic panels glistening under clear blue skies, 28mm wide architectural shot, natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric SUV charging in a sunny driveway beneath rooftop solar panels on a US home"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Surplus Solar EV Charging Has a Real Opportunity Cost"
+    },
+    {
+      "type": "p",
+      "text": "Homeowners with rooftop photovoltaic (PV) arrays frequently treat midday solar charging as **$0.00/mile** electricity. From a strict utility-bill accounting standpoint, however, every surplus kilowatt-hour you steer into your EV battery is one fewer kilowatt-hour exported to the grid—meaning your true cost per EV kWh equals your **utility's solar export compensation rate**."
+    },
+    {
+      "type": "p",
+      "text": "Compare that foregone export credit against what it costs to buy **overnight off-peak Time-of-Use (TOU) grid power** (**$0.12/kWh** benchmark) after accounting for **89% Level 2 charging efficiency** (or **85%** when smart solar EVSEs throttle down to low amperages on partly cloudy afternoons). Whenever your **export credit is lower than your overnight TOU import rate**, charging on surplus daytime solar wins decisively. Whenever your **export credit exceeds overnight TOU**, exporting midday solar and charging after midnight puts extra cash in your pocket."
+    },
+    {
+      "type": "h2",
+      "text": "Surplus Solar Opportunity Cost vs. Grid TOU & Public DCFC (1,000 Miles/Month)"
+    },
+    {
+      "type": "p",
+      "text": "Evaluate how every major US net-metering and export tariff compares for a **3.6 mi/kWh** electric SUV driven **1,000 miles per month** (**277.78 battery kWh/month**) in mild **65°F–75°F** weather:"
+    },
+    {
+      "type": "table",
+      "caption": "Opportunity Cost of Surplus Solar EV Charging vs. Grid & Public Alternatives (3.6 mi/kWh EV, 1,000 Mi/Mo)",
+      "headers": [
+        "Charging Energy Source / Export Rule",
+        "Effective $/kWh & Eff.",
+        "Cost / Mile",
+        "1,000 Mi/Mo Opportunity Cost",
+        "Annual Cost (12,000 mi)",
+        "vs. $0.12 Overnight TOU"
+      ],
+      "rows": [
+        [
+          "Zero-Export / Full Home Battery Overflow",
+          "$0.00/kWh @ 89%",
+          "$0.000/mi",
+          "$0.00",
+          "$0.00",
+          "Saves $449.44/yr"
+        ],
+        [
+          "NEM 3.0 / Wholesale Export (Full 32A L2)",
+          "$0.05/kWh @ 89%",
+          "$0.016/mi",
+          "$15.61",
+          "$187.27",
+          "Saves $262.17/yr"
+        ],
+        [
+          "NEM 3.0 Throttled 10A Cloud Tracking",
+          "$0.05/kWh @ 85%",
+          "$0.016/mi",
+          "$16.34",
+          "$196.08",
+          "Saves $253.36/yr"
+        ],
+        [
+          "Mid-Tier Avoided-Cost Export Credit",
+          "$0.08/kWh @ 89%",
+          "$0.025/mi",
+          "$24.97",
+          "$299.63",
+          "Saves $149.81/yr"
+        ],
+        [
+          "Home Off-Peak Overnight Grid TOU",
+          "$0.12/kWh @ 89%",
+          "$0.038/mi",
+          "$37.45",
+          "$449.44",
+          "Baseline ($0)"
+        ],
+        [
+          "Legacy 1:1 Retail Net Metering (Flat)",
+          "$0.17/kWh @ 89%",
+          "$0.053/mi",
+          "$53.06",
+          "$636.70",
+          "Costs +$187.26/yr"
+        ],
+        [
+          "High-Rate 1:1 TOU Peak Solar Export",
+          "$0.28/kWh @ 89%",
+          "$0.087/mi",
+          "$87.39",
+          "$1,048.69",
+          "Costs +$599.25/yr"
+        ],
+        [
+          "Public DC Fast Peak (No Home Charging)",
+          "$0.56/kWh @ 94%",
+          "$0.165/mi",
+          "$165.48",
+          "$1,985.82",
+          "Costs +$1,536.38/yr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the contrast between **NEM 3.0 ($0.05/kWh export)** and **Legacy 1:1 Net Metering ($0.17–$0.28/kWh export)**. Under California's NEM 3.0 or non-export utility interconnects, midday grid exports earn roughly a nickel per kWh—making daytime excess solar EV charging (**$15.61/month**) **58% cheaper** than buying **$0.12/kWh** overnight TOU grid power (**$37.45/month**) and **90.6% cheaper** than **$0.56/kWh** public fast charging (**$165.48/month**)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 1:1 Net-Metering Arbitrage Rule",
+      "text": "If you are grandfathered into **1:1 retail net metering** with Time-of-Use billing—where midday exports bank credits at **$0.28/kWh** while midnight EV imports cost **$0.12/kWh**—never charge your EV during sunny peak hours. Exporting **312.11 kWh** at noon banks **$87.39** in credits, while pulling that same **312.11 kWh** overnight costs **$37.45**, leaving you **$49.94/month ($599.25/year) ahead**."
+    },
+    {
+      "type": "h2",
+      "text": "Does Low-Amperage Solar Tracking Hurt Charging Efficiency?"
+    },
+    {
+      "type": "p",
+      "text": "To match surplus PV production without pulling from the grid during passing clouds, solar-aware EVSEs dynamically modulate amperage down from **32A (7.68 kW)** to **6A–12A (1.44–2.88 kW)**. At low currents, the vehicle's onboard charger, coolant pumps, and 12V DC-DC converter consume a larger fixed overhead—dropping wall-to-wheel efficiency from **89% down toward 85%** (similar to Level 1 charging)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Small Dollar Impact Under Avoided-Cost Exports:** At **$0.05/kWh**, dropping from 89% to 85% efficiency only increases your monthly opportunity cost from **$15.61 to $16.34/month** (**+$0.73/month**)—still beating **$0.12/kWh** grid TOU by **$21.11/month**.",
+        "**Watch Frequent Relay Cycling:** Rather than letting a charger toggle on and off every 90 seconds under scattered clouds, set a minimum export buffer (such as 1.4 kW / 6A continuous) or allow a small 2–3A grid cushion so your EV's contactor relays do not wear prematurely.",
+        "**What About Apartment Renters & Community Solar?** Renters without roof access can sometimes enroll in state **community solar subscriptions** (available in NY, MA, IL, CO, MN, MD, and NJ) that apply a **10%–20% discount** directly to utility-metered kWh bills—trimming a **$0.17/kWh** apartment outlet cost down to roughly **$0.14/kWh ($43.70/month)**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Winter Sun Hours & Home Batteries Affect Surplus Solar Charging"
+    },
+    {
+      "type": "p",
+      "text": "Between November and February in northern US states, shorter daylight hours cut PV surplus by 40%–65% right when **15°F–25°F winter driving (+28% energy penalty)** pushes 1,000-mile monthly wall demand from **312.11 kWh up to 399.50 kWh** on Level 2. A realistic northern solar EV household covers **80% of miles on excess solar in April–October** ($12.49/mo at $0.05/kWh + $7.49/mo grid TOU = **$19.98/mo**), shifting to **30% solar / 70% overnight grid TOU** in winter (**$38.35/mo** even after the +28% cold penalty)."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Solar + Grid TOU Blend (3.6 mi/kWh SUV, 1,000 Mi/Mo, $0.05 Export vs. $0.12 TOU)",
+      "headers": [
+        "Season & Solar Share",
+        "Wall kWh Required",
+        "Solar Opportunity Cost ($0.05)",
+        "Overnight Grid TOU ($0.12)",
+        "Blended Monthly Cost",
+        "vs. 100% Peak DCFC"
+      ],
+      "rows": [
+        [
+          "Spring/Summer (90% Solar / 10% TOU, Mild)",
+          "312.11 kWh",
+          "$14.04",
+          "$3.75",
+          "$17.79/mo",
+          "Saves $147.69/mo"
+        ],
+        [
+          "95°F+ Summer A/C (75% Solar / 25% TOU, +13%)",
+          "352.68 kWh",
+          "$13.23",
+          "$10.58",
+          "$23.81/mo",
+          "Saves $163.19/mo"
+        ],
+        [
+          "Freezing Winter (30% Solar / 70% TOU, +28%)",
+          "399.50 kWh",
+          "$5.99",
+          "$33.56",
+          "$39.55/mo",
+          "Saves $172.27/mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Choosing Charger Hardware & Optimizing Your Solar-to-EV Schedule"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify your utility export rate before automating daytime charging",
+          "text": "Check whether your export tariff is **below $0.10/kWh** (charge during midday solar) or **1:1 retail credit >= $0.15/kWh** (export midday and charge overnight on TOU)."
+        },
+        {
+          "name": "Pair an ENERGY STAR smart EVSE with your TOU or solar schedule",
+          "text": "A **ChargePoint Home Flex Level 2 EV Charger (16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** automates overnight TOU windows cleanly when exporting 1:1 solar, while a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets you dial down to **16A (3.84 kW)** manually so charging fits underneath a mid-sized 5–6 kW solar array."
+        },
+        {
+          "name": "Prioritize your home battery vs. EV battery logically",
+          "text": "Under NEM 3.0, fill your stationary home battery first to cover expensive **4 PM–9 PM** household peak loads ($0.45–$0.54/kWh), then spill remaining **10 AM–3 PM** solar into your EV instead of exporting at $0.05/kWh."
+        },
+        {
+          "name": "Account for weekend daytime occupancy",
+          "text": "Commuters who drive to an office Monday–Friday can capture **100% of midday solar** on Saturdays and Sundays (up to 40–60 kWh per weekend) and top up lightly on overnight TOU midweek."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your solar export credit rate against overnight grid TOU, apartment Level 2, and public DC fast charging inside our **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is charging an EV from rooftop solar really free?",
+      "a": "Only if your solar system is off-grid, zero-export, or overflowing a full home battery with zero export compensation. Otherwise, charging from surplus solar has an opportunity cost equal to your lost export credit—roughly $0.05/kWh ($15.61/month for 1,000 miles) under NEM 3.0 or $0.17/kWh ($53.06/month) under 1:1 retail net metering."
+    },
+    {
+      "q": "Should I charge from solar during the day or from the grid at night under 1:1 net metering?",
+      "a": "If you have 1:1 Time-of-Use net metering where daytime exports earn $0.25–$0.35/kWh and overnight TOU imports cost $0.10–$0.14/kWh, export your solar at midday and charge your EV overnight. You pocket the $0.11–$0.21/kWh spread on every mile."
+    },
+    {
+      "q": "How many solar panels does it take to charge an EV 1,000 miles per month?",
+      "a": "Driving 1,000 miles per month in a 3.6 mi/kWh EV requires 312.11 wall kWh/month on Level 2 (3,745 kWh/year). In a sunny US metro averaging 1,500 kWh per installed kW per year, that takes roughly 2.5 kW of dedicated solar capacity—around six to seven 400W rooftop panels."
+    },
+    {
+      "q": "Can apartment renters use solar EV charging?",
+      "a": "While most apartment renters cannot install rooftop panels, renters in states with community solar programs (such as NY, CO, IL, MA, MN, NJ, and MD) can subscribe to off-site solar farms for a 10%–20% discount on their unit-metered utility bill, lowering 120V or 240V garage charging costs without landlord roof modifications."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/cost-to-add-100-miles-of-range-home-vs-public/",
+    "/home-vs-public-charging-comparisons/cost-to-add-200-miles-of-range-highway-vs-home/",
+    "/home-vs-public-charging-comparisons/ev-charger-installation-payback-for-renters/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "slug": "home-vs-public-charging-comparisons",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "home vs. public charging comparisons",
+  "title": "Home vs. Public EV Charging Comparisons: Real Cost-Per-Mile Breakdown",
+  "seoTitle": "Home vs. Public EV Charging Comparisons: US Cost-Per-Mile Guide",
+  "metaDescription": "Home vs. public charging comparisons for US drivers: $0.12 TOU ($0.038/mi) vs. $0.56 DCFC ($0.165/mi) and 28 MPG gas—test yours in our EV Cost Calculator.",
+  "excerpt": "Compare side-by-side US charging costs across Home Off-Peak TOU ($0.12/kWh), Home Average ($0.17/kWh), 120V outlets, Apartment Shared Level 2 ($0.29/kWh), and Public DC Fast Charging ($0.39–$0.56/kWh) at 600, 1,000, and 1,500 miles per month. Factor in real wall-to-wheel losses, summer A/C, freezing winter range penalties, and gasoline vs. hybrid break-even rates.",
+  "quickAnswer": "Driving 1,000 miles/month in a 3.6 mi/kWh EV costs $37.45/month ($0.038/mi) on $0.12/kWh overnight Home TOU Level 2 and $53.06/month ($0.053/mi) at the $0.17/kWh US residential average, compared to $90.51/month ($0.091/mi) on $0.29/kWh Apartment Level 2 and $165.48/month ($0.165/mi) on $0.56/kWh Peak DC Fast Charging. That $1,536/year spread between Home TOU ($449/yr) and Peak DCFC ($1,986/yr) also determines whether an EV beats a 28 MPG gas car ($123.21/mo at $3.45/gal) or a 48 MPG hybrid ($71.88/mo).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Split-composition photorealistic US automotive photograph contrasting a clean suburban home garage on the left with a wall-mounted Level 2 EV charger plugged into a compact electric SUV, and on the right a bustling commercial highway DC fast charging station at dusk, crisp natural lighting, 28mm editorial framing, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Split visual comparison of home garage Level 2 EV charging and public highway DC fast charging in the US"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Home vs. Public Charging: Why the $1,536 Annual Spread Exists"
+    },
+    {
+      "type": "p",
+      "text": "Every kilowatt-hour of electricity delivers roughly the same chemical energy into your traction battery, yet what US drivers pay per mile spans more than a **4.4x price range** depending on where and when they plug in. Residential utilities sell off-peak overnight power between **$0.08 and $0.14/kWh** (averaging **$0.17/kWh** nationwide around the clock), while public DC fast-charging operators pass through commercial demand charges, transformer installations, and retail margins at **$0.39–$0.56/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Accurate home vs. public comparisons must also adjust for **wall-to-wheel charging efficiency**—the electricity metered and billed before it actually sits in your battery. **Level 1 (120V)** outlets convert AC to DC at **85% efficiency (15% loss)**, **Level 2 (240V)** home and apartment chargers convert at **89% efficiency (11% loss)**, and **public DCFC** cabinets average **94% efficiency (6% loss)**. Even though DCFC is slightly more efficient from dispenser to battery, its **3x to 4.6x higher $/kWh price** overwhelms that 5% efficiency edge."
+    },
+    {
+      "type": "table",
+      "caption": "Side-by-Side Monthly & Annual Cost Comparison (3.6 mi/kWh Midsize EV SUV, Mild 65°F–75°F Weather)",
+      "headers": [
+        "Charging / Fuel Tier",
+        "Rate & Efficiency",
+        "Cost / Mile",
+        "600 Miles / Mo",
+        "1,000 Miles / Mo",
+        "1,500 Miles / Mo",
+        "Annual Cost (12,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12/kWh @ 89%",
+          "$0.038/mi",
+          "$22.47",
+          "$37.45",
+          "$56.18",
+          "$449.44"
+        ],
+        [
+          "Home Residential Avg (Level 2)",
+          "$0.17/kWh @ 89%",
+          "$0.053/mi",
+          "$31.84",
+          "$53.06",
+          "$79.59",
+          "$636.70"
+        ],
+        [
+          "Home 120V Outlet (Level 1)",
+          "$0.17/kWh @ 85%",
+          "$0.056/mi",
+          "$33.33",
+          "$55.56",
+          "$83.33",
+          "$666.67"
+        ],
+        [
+          "48 MPG Hybrid Baseline ($3.45/gal)",
+          "48 MPG Regular",
+          "$0.072/mi",
+          "$43.13",
+          "$71.88",
+          "$107.81",
+          "$862.50"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29/kWh @ 89%",
+          "$0.091/mi",
+          "$54.31",
+          "$90.51",
+          "$135.77",
+          "$1,086.14"
+        ],
+        [
+          "Public Curbside / Retail (Level 2)",
+          "$0.34/kWh @ 89%",
+          "$0.106/mi",
+          "$63.67",
+          "$106.12",
+          "$159.18",
+          "$1,273.41"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh @ 94%",
+          "$0.115/mi",
+          "$69.15",
+          "$115.25",
+          "$172.87",
+          "$1,382.98"
+        ],
+        [
+          "28 MPG Gas Car Baseline ($3.45/gal)",
+          "28 MPG Regular",
+          "$0.123/mi",
+          "$73.93",
+          "$123.21",
+          "$184.82",
+          "$1,478.57"
+        ],
+        [
+          "28 MPG Premium Gas ($4.15/gal)",
+          "28 MPG Premium",
+          "$0.148/mi",
+          "$88.93",
+          "$148.21",
+          "$222.32",
+          "$1,778.57"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh @ 94%",
+          "$0.165/mi",
+          "$99.29",
+          "$165.48",
+          "$248.23",
+          "$1,985.82"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Vehicle Efficiency & Seasonal Climate Penalties Change the Break-Even Line"
+    },
+    {
+      "type": "p",
+      "text": "The **$0.165/mi** peak DCFC benchmark above assumes a 3.6 mi/kWh SUV in 70°F weather. Swap the vehicle class or the season, and home vs. public gaps widen dramatically. An aerodynamic **4.3 mi/kWh sedan** like a Tesla Model 3 RWD uses just **26.1 wall kWh/100 mi** on Level 2 (**$31.36/month** at $0.12/kWh Home TOU vs. **$138.55/month** at $0.56/kWh Peak DCFC for 1,000 miles). By contrast, a large **2.5 mi/kWh three-row EV SUV or pickup** (such as a Rivian R1S Dual Large Pack) draws **44.9 wall kWh/100 mi** on Level 2, pushing 1,000 miles from **$53.93/month** at Home TOU up to **$238.30/month** on Peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Climate Impact on 1,000 Miles/Month Charging Cost (3.6 mi/kWh EV SUV)",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F / 1.00x)",
+        "Hot Summer A/C (95°F+ / +13%)",
+        "Freezing Winter Heat (15°F–25°F / +28%)",
+        "Winter Cost / Mile"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2)",
+          "$37.45 / mo",
+          "$42.32 / mo",
+          "$47.94 / mo",
+          "$0.048/mi"
+        ],
+        [
+          "Home Residential Avg ($0.17 L2)",
+          "$53.06 / mo",
+          "$59.96 / mo",
+          "$67.92 / mo",
+          "$0.068/mi"
+        ],
+        [
+          "Home 120V Outlet ($0.17 L1)",
+          "$55.56 / mo",
+          "$62.78 / mo",
+          "$71.11 / mo",
+          "$0.071/mi"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2)",
+          "$90.51 / mo",
+          "$102.28 / mo",
+          "$115.86 / mo",
+          "$0.116/mi"
+        ],
+        [
+          "Public Curbside L2 ($0.34 L2)",
+          "$106.12 / mo",
+          "$119.91 / mo",
+          "$135.83 / mo",
+          "$0.136/mi"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39 DC)",
+          "$115.25 / mo",
+          "$130.23 / mo",
+          "$147.52 / mo",
+          "$0.148/mi"
+        ],
+        [
+          "Public DCFC Peak ($0.56 DC)",
+          "$165.48 / mo",
+          "$187.00 / mo",
+          "$211.82 / mo",
+          "$0.212/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Winter Shifts Public Charging Above $0.21/Mile",
+      "text": "During freezing **15°F–25°F** commutes (+28% energy draw for cabin heat and battery warming), **1,000 miles/month** on **$0.56/kWh Peak DCFC** climbs to **$211.82/month ($0.212/mi)**—nearly **4.4x higher** than Home Off-Peak TOU (**$47.94/month**). Even in high-gas-price metros like Los Angeles or Chicago, winter Peak DCFC forfeits EV fuel savings unless supplemented by Home, Workplace, or Off-Peak Level 2."
+    },
+    {
+      "type": "h2",
+      "text": "Level 1 (120V) vs. Level 2 (240V) at Home: Is a Wallbox Worth Installing?"
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the mild-weather table above: **Level 1 120V ($55.56/month)** costs only **$2.50/month more** than **Level 2 240V ($53.06/month)** on a flat $0.17/kWh residential meter due to the 4-percentage-point efficiency gap (85% vs. 89%). So why do energy analysts still recommend installing a 240V NEMA 14-50 or hardwired smart EVSE? Two financial reasons dominate:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Unlocking Off-Peak TOU Windows:** A 120V outlet at **1.44 kW (12A)** only transfers ~10 kWh during an 8-hour overnight TOU window (**11 PM–7 AM**), forcing drivers commuting over 35 miles/day to continue charging into expensive daytime peak tiers (**$0.28–$0.48/kWh**) or hit public DCFC.",
+        "**Cutting Cold-Weather Preheating Losses:** At **15°F**, a 120V cord spends much of its **1.44 kW** budget simply keeping the battery warm rather than adding state of charge, dragging winter Level 1 effective efficiency even lower—whereas a **9.6 kW–11.5 kW Level 2** wallbox finishes charging in 3–5 hours inside the cheapest utility window.",
+        "**Fast Hardware Payback vs. Public DCFC:** Saving **$128/month** (1,000 mi/mo Home TOU vs. Peak DCFC) recovers **$1,536 per year**, paying back a **ChargePoint Home Flex** or **Emporia Level 2** unit plus NEMA 14-50 install inside 10–18 months."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Choosing Smart Home EVSE Hardware for Utility TOU & Rate Tracking"
+    },
+    {
+      "type": "p",
+      "text": "If you have access to a 240V garage receptacle or dedicated apartment panel, choosing an **ENERGY STAR, UL-listed** smart charger guarantees both utility rebate eligibility and exact kWh cost tracking:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR):** Syncs directly with thousands of US utility TOU rate schedules to pause charging automatically during peak afternoon pricing and calculate exact monthly spend.",
+        "**Emporia Smart Level 2 EV Charger (NEMA 14-50, 6A–48A, 240V AC, SAE J1772, UL 2594 / ENERGY STAR):** Offers granular per-session kWh billing logs, 40A plug-in or 48A hardwired configurability, and automated off-peak and excess-solar load management.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Ideal for renters moving between homes or garages with swappable **NEMA 5-15** and **NEMA 14-50** plugs and an LCD kWh meter."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Rule & Utility TOU Rebate Check",
+      "text": "Under **NEC Article 625**, a plug-in **NEMA 14-50** outlet on a 50A breaker supports a maximum continuous draw of **40A (9.6 kW)**, while **48A (11.5 kW)** operation requires **hardwiring onto a 60A circuit**. Most US utilities offering $250–$500 EVSE rebates or $0.05–$0.12/kWh off-peak discounts require **UL 2594 / ENERGY STAR** Wi-Fi chargers."
+    },
+    {
+      "type": "h2",
+      "text": "How to Slash Your Blended Cost Per Mile in 4 Practical Moves"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in your utility's EV Time-of-Use or off-peak credit program",
+          "text": "Switching from flat residential rates ($0.17/kWh) to overnight TOU ($0.08–$0.12/kWh) immediately saves **$15–$25/month** per 1,000 miles without changing driving habits."
+        },
+        {
+          "name": "Shift at least 50% of apartment miles off peak DCFC",
+          "text": "Even if you cannot charge at home, replacing half of your $0.56/kWh fast charges with **$0.29/kWh** garage L2 or **free workplace L2** lowers 1,000-mile spend from **$165.48** to **$57.62–$128.00/month**."
+        },
+        {
+          "name": "Use a paid DCFC membership above 2–3 sessions/month",
+          "text": "Dropping public fast-charge rates from $0.56 to $0.38–$0.42/kWh saves **$25–$40/month** on heavy public-charging months."
+        },
+        {
+          "name": "Benchmark your exact $/kWh against your local gas price",
+          "text": "Compare your regional electricity tariff at **600, 1,000, or 1,500 miles/month** using our rate-tier guides—starting with [EV charging cost at 10¢/kWh (600 mi)](/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-600-miles/), [10¢/kWh (1,000 mi)](/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1000-miles/), [10¢/kWh (1,500 mi)](/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1500-miles/), and [12¢/kWh (600 mi)](/home-vs-public-charging-comparisons/ev-charging-cost-at-12-cents-kwh-600-miles/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your own home TOU rate, apartment Level 2 tariff, workplace free charging share, and public DC fast-charging rates side by side inside our **Home vs. Public Charging Comparator** and **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much cheaper is home EV charging than public fast charging in the US?",
+      "a": "For a 3.6 mi/kWh electric SUV driven 1,000 miles per month in mild weather, Home Off-Peak TOU charging at $0.12/kWh costs $37.45/month ($0.038/mi) and the US residential average of $0.17/kWh costs $53.06/month ($0.053/mi). Relying on $0.56/kWh peak public DC fast charging costs $165.48/month ($0.165/mi)—saving $1,349 to $1,536 per year by charging at home."
+    },
+    {
+      "q": "Is public EV charging cheaper than gasoline at $3.45 per gallon?",
+      "a": "It depends on the public rate tier and your EV's efficiency. At $3.45/gal, a 28 MPG gas car costs $0.123/mile ($123.21/month for 1,000 miles). A 3.6 mi/kWh EV costs less on Apartment L2 ($0.091/mi at $0.29/kWh), Curbside L2 ($0.106/mi at $0.34/kWh), and Off-Peak DCFC ($0.115/mi at $0.39/kWh), but costs more on Peak DCFC ($0.165/mi at $0.56/kWh)."
+    },
+    {
+      "q": "Does Level 1 120V home charging waste noticeably more electricity than Level 2?",
+      "a": "Level 1 120V charging averages 85% wall-to-wheel efficiency (15% loss) versus 89% efficiency (11% loss) for Level 2 240V charging—a 4-percentage-point difference that adds only about $2.50/month for 1,000 miles at $0.17/kWh. However, in freezing winter weather or on Time-of-Use plans, Level 2 cuts battery-warming overhead and fits all charging inside cheaper overnight utility hours."
+    },
+    {
+      "q": "How much does winter cold increase home and public EV charging costs?",
+      "a": "Freezing 15°F–25°F winter driving increases EV energy consumption by roughly 28% for cabin heating and cold battery management. For 1,000 miles/month in a 3.6 mi/kWh EV, Home TOU rises from $37.45 to $47.94/month, while Peak $0.56/kWh DC fast charging jumps from $165.48 to $211.82/month."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-600-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1000-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1500-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-12-cents-kwh-600-miles/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

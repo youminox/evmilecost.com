@@ -1,0 +1,286 @@
+{
+  "slug": "ann-arbor-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/ann-arbor-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost ann arbor mi",
+  "title": "EV Charging Cost in Ann Arbor, MI: Home vs. Public",
+  "seoTitle": "Ann Arbor, MI EV Charging Cost: DTE TOU, Winter & DCFC",
+  "metaDescription": "Ann Arbor, MI EV charging runs $0.037/mi ($37.45/mo) on DTE TOU vs. $0.091/mi apt L2, $0.148/mi DCFC, and $3.38/gal gas. Test our EV Cost Calculator.",
+  "excerpt": "DTE Energy's $0.19/kWh standard residential rate makes enrolling in $0.12/kWh overnight Time-of-Use essential in Ann Arbor, MI—especially once Great Lakes freezing winters add 22%–28% to battery consumption. Compare DTE tariffs, apartment Level 2 margins, public DCFC, and PHEV break-evens against $3.38/gal gasoline.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Ann Arbor, MI costs $37.45/mo ($0.0375/mi) on DTE Energy's $0.12/kWh overnight Time-of-Use plan, $59.30/mo ($0.0593/mi) on $0.19/kWh standard residential service, and $90.51/mo ($0.0905/mi) at $0.29/kWh apartment shared Level 2 garages. Against $3.38/gal Washtenaw County gas ($120.71/mo at 28 MPG), DTE TOU saves $83.26/mo in mild weather—whereas freezing 15°F–25°F winters (+28%) squeeze apartment L2 savings to $4.85/mo and push $0.50/kWh public DC fast charging ($147.75/mo mild, $189.13/mo winter) up to $68.42/mo pricier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter morning photograph of a snow-dusted craftsman duplex driveway in Ann Arbor, Michigan lined with bare sugar maples, a blue electric sedan parked beside the porch plugged into a weatherproof Level 2 portable charger, clean plowed tire tracks on concrete, soft winter sun, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric sedan charging in a snow-dusted Ann Arbor, Michigan duplex driveway in winter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "DTE Energy Rates vs. $3.38/Gal Ann Arbor Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "In Ann Arbor, **DTE Energy** bills standard flat residential electricity near **$0.19/kWh**—elevated compared with national averages—while overnight Time-of-Use (TOU) EV plans slice rates nearly in half to **$0.12/kWh**. Meanwhile, regular gasoline along Washtenaw Avenue and State Street averages **$3.38/gal**, putting a **28 MPG** gas vehicle at **$0.1207/mi ($120.71 per 1,000 miles)** and a **48 MPG** hybrid at **$0.0704/mi ($70.42/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Accounting for real **wall-to-wheel conversion efficiency**—**85%** (`15%` loss) on 120V Level 1 outlets, **89%** (`11%` loss) on 240V Level 2 chargers, and **94%** (`6%` loss) on DC fast chargers (DCFC)—moving a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on L1, **312.1 wall kWh** on L2, and **295.5 wall kWh** on DCFC. Shifting onto DTE's `$0.12/kWh` overnight TOU window cuts fueling to **$37.45/mo** (`$0.0375/mi`), beating a 48 MPG hybrid by **$32.97/mo**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Ann Arbor Break-Even: $0.387/kWh L2 ($0.230/kWh for 38 MPG PHEVs)",
+      "text": "Against **$3.38/gal** Michigan gas (`$120.71/mo` at 28 MPG), a 3.6 mi/kWh Model Y breaks even at **$0.387/kWh** on Level 2 and **$0.408/kWh** on DCFC. DTE TOU (`$37.45/mo`) and flat residential (`$59.30/mo`) easily beat gas, while **$0.29/kWh apartment L2 (`$90.51/mo` mild)** sees its cushion shrink to just **$4.85/mo** (`$115.86/mo`) in freezing winter—and **$0.50/kWh public DCFC (`$147.75/mo` mild, `$189.13/mo` winter)** costs **$27.04 to $68.42/mo more than gas**. For a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG` = **$0.0889/mi**), L2 breaks even at **$0.230/kWh** (`$0.219/kWh` L1)."
+    },
+    {
+      "type": "h2",
+      "text": "Ann Arbor Charging Cost Table Across Tiers & Michigan Winters"
+    },
+    {
+      "type": "p",
+      "text": "Great Lakes **15°F–25°F** winters along I-94 and US-23 cut real-world `mi/kWh` by **22%–28%** (`1.28x` freezing winter factor) due to cabin heating and cold lithium pack resistance, while **95°F+** summer afternoons add **13%** (`1.13x`). Every Ann Arbor charging tier shifts across seasons as shown below:"
+    },
+    {
+      "type": "table",
+      "caption": "Ann Arbor, MI Charging Cost per Mile & Monthly Spend (1,000 mi/mo Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier (DTE Energy / Public)",
+        "Wall Eff.",
+        "Mild $/mi (Mo)",
+        "Hot Summer 95°F+ (1.13x)",
+        "Freezing Winter 15°F–25°F (1.28x)",
+        "Mild vs. 28 MPG Gas ($120.71)"
+      ],
+      "rows": [
+        [
+          "DTE Off-Peak TOU L2 ($0.12/kWh)",
+          "89%",
+          "**$0.0375/mi** ($37.45)",
+          "$0.0423/mi ($42.32)",
+          "$0.0479/mi ($47.94)",
+          "Saves $83.26/mo"
+        ],
+        [
+          "DTE Standard Residential L2 ($0.19/kWh)",
+          "89%",
+          "**$0.0593/mi** ($59.30)",
+          "$0.0670/mi ($67.01)",
+          "$0.0759/mi ($75.91)",
+          "Saves $61.41/mo"
+        ],
+        [
+          "DTE Standard Residential 120V L1 ($0.19/kWh)",
+          "85%",
+          "**$0.0621/mi** ($62.09)",
+          "$0.0702/mi ($70.16)",
+          "$0.0795/mi ($79.48)",
+          "Saves $58.62/mo"
+        ],
+        [
+          "Ann Arbor Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.0905/mi** ($90.51)",
+          "$0.1023/mi ($102.28)",
+          "$0.1159/mi ($115.86)",
+          "Saves $30.20/mo (Winter: $4.85/mo)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1061/mi** ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $14.60/mo (Winter: +$15.12/mo)"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh)",
+          "94%",
+          "**$0.1152/mi** ($115.25)",
+          "$0.1302/mi ($130.23)",
+          "$0.1475/mi ($147.52)",
+          "Saves $5.47/mo (Winter: +$26.81/mo)"
+        ],
+        [
+          "Ann Arbor Public DCFC ($0.50/kWh)",
+          "94%",
+          "**$0.1478/mi** ($147.75)",
+          "$0.1670/mi ($166.96)",
+          "$0.1891/mi ($189.13)",
+          "+$27.04 to +$68.42/mo"
+        ],
+        [
+          "28 MPG Gas / 48 MPG Hybrid ($3.38/gal)",
+          "—",
+          "**$0.1207/mi** / $0.0704/mi",
+          "$120.71 / $70.42 mo",
+          "$120.71 / $70.42 mo",
+          "Gasoline Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Popular EV & PHEV Monthly Costs in Washtenaw County"
+    },
+    {
+      "type": "p",
+      "text": "From campus commuters in efficient sedans to Michigan pickups built near Detroit, vehicle `mi/kWh` drives huge monthly swings once you step off DTE TOU:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Ann Arbor, MI (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "DTE TOU ($0.12)",
+        "DTE Res ($0.19)",
+        "Apartment L2 ($0.29)",
+        "Public DCFC ($0.50)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh, NACS)",
+          "$0.0314/mi ($31.36)",
+          "$0.0496/mi ($49.65)",
+          "$0.0758/mi ($75.78)",
+          "$0.1237/mi ($123.70)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh, NACS)",
+          "$0.0375/mi ($37.45)",
+          "$0.0593/mi ($59.30)",
+          "$0.0905/mi ($90.51)",
+          "$0.1478/mi ($147.75)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh, CCS1)",
+          "$0.0397/mi ($39.66)",
+          "$0.0628/mi ($62.79)",
+          "$0.0958/mi ($95.84)",
+          "$0.1564/mi ($156.45)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh, CCS1)",
+          "$0.0435/mi ($43.49)",
+          "$0.0689/mi ($68.87)",
+          "$0.1051/mi ($105.11)",
+          "$0.1716/mi ($171.59)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh, CCS1)",
+          "$0.0613/mi ($61.29)",
+          "$0.0970/mi ($97.04)",
+          "$0.1481/mi ($148.11)",
+          "$0.2418/mi ($241.78)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0465/mi ($46.49)",
+          "$0.0736/mi ($73.61)",
+          "$0.1124/mi ($112.36)",
+          "$0.1834/mi ($183.42)*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*PHEVs use AC charging only; RAV4 Prime gas mode at $3.38/gal runs **$0.0889/mi ($88.95/mo)** and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.0650/mi`) breaks even at **$0.231/kWh** L2. Explore DTE charger rebates and state EV registration fees in our [DTE Energy Michigan EV charger rebate guide](/ev-charging-rebates-and-incentives/dte-energy-michigan-ev-charger-rebate/) and [Michigan EV registration fee guide](/ev-charging-rebates-and-incentives/michigan-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "h2",
+      "text": "Duplex Rentals, NEC 80% Limits & Winter Hardware Safety"
+    },
+    {
+      "type": "p",
+      "text": "Unlike states with sweeping multifamily mandates, Michigan leaves apartment charger approvals largely to landlord negotiations and municipal/DTE incentives—making portable duplex and carport charging vital across Kerrytown, Burns Park, and the Old West Side. Moving from **$0.50/kWh public DCFC ($147.75/mo)** onto **$0.29/kWh apartment L2 ($90.51/mo)** saves **$57.24/mo** in mild weather (`$73.27/mo` in winter), while plugging into a duplex 120V outlet on DTE's `$0.19/kWh` residential rate costs **$62.09/mo** (`$49.65–$62.09` depending on model)."
+    },
+    {
+      "type": "p",
+      "text": "Because century-old Ann Arbor duplexes often share garage branch circuits, strictly observe **NEC 80% continuous-load caps**: **12A max** on 15A 120V outlets, **24A max** on 30A 240V dryer plugs, and **40A max** on 50A **NEMA 14-50** receptacles. Browse renter outlet tips in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Snow-Season Portable EVSE & Corridor Adapter Specs",
+      "text": "Michigan slush and sub-zero driveways demand sealed, amperage-adjustable hardware that stays inside NEC 80% limits on older rental wiring. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** swaps **NEMA 5-15 and NEMA 14-50** plugs while dialing down to 12A on shared 120V porch/garage outlets. For I-94 trips toward Chicago or Detroit, CCS1 drivers unlock **Tesla V3/V4 Superchargers** with a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)**, while NACS drivers using downtown Ann Arbor or U-M ChargePoint, Blink, and FLO stalls rely on an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Ways to Protect Your Ann Arbor EV Budget From Winter & DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Beating `$3.38/gal` gas in winter starts with DTE's overnight TOU plan and disciplined fast-charging habits:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Switch from `$0.19/kWh` DTE flat residential to `$0.12/kWh` TOU:** Cuts Model Y monthly fuel by **$21.85/mo** (`$262/year`) mild and **$27.97/mo** in winter (`$47.94/mo` vs `$75.91/mo`), while qualifying eligible installs for DTE Energy charger rebates.",
+        "**Use a DCFC pass above ~54 wall kWh/month:** On `$0.50/kWh` stations, a **$7/mo** discount plan trimming ~$0.13/kWh (`~$0.37/kWh`) pays back in ~1.1 Model Y 20%–80% sessions and drags fast charging back below Ann Arbor's `$0.408/kWh` gas threshold.",
+        "**Precondition on DTE wall power before freezing commutes:** Drawing cabin and battery heat before unplugging limits the `1.28x` winter drop on US-23 and I-94. Compare curves in our [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in DTE Energy's overnight EV TOU plan",
+          "text": "Moving off $0.19/kWh residential ($59.30/mo) onto $0.12/kWh overnight TOU ($37.45/mo) saves nearly 37% every single month."
+        },
+        {
+          "name": "Negotiate 120V or 240V duplex outlet access with NEC 80% limits",
+          "text": "Show landlords an adjustable FCC & IP65 charger capped at 12A (120V) or 24A/40A (240V) to replace $0.50/kWh public DCFC."
+        },
+        {
+          "name": "Pre-warm cabin and battery while tethered on cold mornings",
+          "text": "Offsetting freezing 15°F–25°F losses from wall AC keeps DTE TOU at $47.94/mo instead of draining range on the highway."
+        },
+        {
+          "name": "Run PHEVs in hybrid gas mode above $0.230/kWh",
+          "text": "At $3.38/gal gas, charge PHEVs on DTE home tariffs ($0.12–$0.19/kWh) and skip $0.29/kWh apartment or $0.34/kWh retail L2."
+        },
+        {
+          "name": "Test your winter months and DTE plan online",
+          "text": "Enter your cold-weather share, DTE tariff, and DCFC usage into the EV Cost-Per-Mile Calculator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your DTE Energy TOU savings and winter adjustment in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh duplex vs. public charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does DTE Energy home EV charging cost in Ann Arbor, MI?",
+      "a": "Driving 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range (312.1 wall kWh at 89% Level 2 efficiency) costs $37.45/mo ($0.0375/mi) on DTE's $0.12/kWh overnight TOU plan and $59.30/mo ($0.0593/mi) on $0.19/kWh flat residential power—saving $61.41 to $83.26/mo against $3.38/gal gasoline ($120.71/mo at 28 MPG)."
+    },
+    {
+      "q": "How much do freezing Michigan winters raise Ann Arbor EV charging costs?",
+      "a": "Freezing 15°F–25°F winters add roughly 22%–28% (1.28x consumption factor) for cabin and battery heating. That raises DTE TOU from $37.45/mo to $47.94/mo, apartment L2 ($0.29/kWh) from $90.51/mo to $115.86/mo (just $4.85/mo below gas), and $0.50/kWh DCFC from $147.75/mo to $189.13/mo."
+    },
+    {
+      "q": "Why does $0.50/kWh public DC fast charging lose to gas in Ann Arbor?",
+      "a": "At $3.38/gal gas, a 28 MPG ICE sedan spends $120.71/mo ($0.1207/mi), setting a Model Y DCFC break-even of $0.408/kWh (94% efficiency). Walk-up $0.50/kWh Ann Arbor DCFC costs $147.75/mo in mild weather ($27.04/mo over gas) and $189.13/mo in winter ($68.42/mo over gas)."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at Ann Arbor apartment chargers?",
+      "a": "Gasoline wins at $0.29/kWh apartment L2. With $3.38/gal local gas, a 38 MPG RAV4 Prime spends $0.0889/mi on gasoline (L2 break-even $0.230/kWh) and a 52 MPG Prius Prime spends $0.0650/mi (L2 break-even $0.231/kWh). Plugging in on DTE home tariffs ($0.12–$0.19/kWh) beats gas cleanly."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/chapel-hill-ev-charging-cost/",
+    "/city-ev-charging-costs/bakersfield-ev-charging-cost/",
+    "/city-ev-charging-costs/clearwater-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

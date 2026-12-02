@@ -1,0 +1,290 @@
+{
+  "slug": "portland-or-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/portland-or-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost portland or",
+  "title": "EV Charging Cost in Portland, OR: Home vs. Public",
+  "seoTitle": "Portland, OR EV Charging Cost: PGE Rates, Apt L2 & DCFC",
+  "metaDescription": "Portland, OR EV charging costs $0.031/mi on PGE $0.10/kWh TOU ($31.21/mo) vs $0.145/mi DCFC & $4.05/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Portland General Electric off-peak tariffs combined with $4.05/gal Oregon gasoline and formal Right-to-Charge statutes give Portland EV and PHEV drivers massive monthly savings. Compare PGE TOU, apartment Level 2, public DCFC, and ORS 90.462 renter rights.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Portland, OR costs $31.21/mo ($0.0312/mi) on Portland General Electric $0.10/kWh off-peak Time-of-Use rates, $49.94/mo ($0.0499/mi) on $0.16/kWh standard residential L2, and $84.27/mo ($0.0843/mi) in $0.27/kWh apartment shared Level 2 garages. Against $4.05/gal local gasoline ($144.64/mo at 28 MPG), home TOU saves $113.43/mo and apartment L2 matches a 48 MPG hybrid ($84.37/mo), while $0.49/kWh public DC fast charging ($144.80/mo) sits dead even with 28 MPG gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Soft overcast morning photograph of a green Portland Oregon residential neighborhood framed by tall Douglas fir trees and modern cedar-sided apartments, a compact electric SUV parked in a covered shared garage bay plugged into a Level 2 charging cord, natural Pacific Northwest diffused light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact electric SUV charging in a covered Portland Oregon apartment garage bay"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Portland General Electric Tariffs vs. Oregon Gas: The Real $/Mile Baseline"
+    },
+    {
+      "type": "p",
+      "text": "Portland combines moderate Pacific Northwest electricity rates from **Portland General Electric (PGE)**—**$0.16/kWh** standard residential and **$0.10/kWh** off-peak Time-of-Use—with **$4.05/gal regular gasoline**, creating strong savings across every AC charging tier. Counting real wall-to-wheel conversion losses (**85% efficiency** on 120V Level 1, **89% efficiency** on 240V Level 2, and **94% efficiency** on DCFC), a `3.6 mi/kWh` **Tesla Model Y Long Range AWD** pulls **326.8 wall kWh** (L1), **312.1 wall kWh** (L2), or **295.5 wall kWh** (DCFC) to travel **1,000 miles**."
+    },
+    {
+      "type": "p",
+      "text": "At **$4.05/gal**, an average **28 MPG gas car** spends **$0.1446/mi ($144.64/mo)** and a **48 MPG hybrid** spends **$0.0844/mi ($84.37/mo)**. That puts Portland's Model Y gasoline break-even at **$0.463/kWh** for Level 2 and **$0.489/kWh** for DC fast charging. Home TOU (`$0.10/kWh`), flat residential (`$0.16/kWh`), and **$0.27/kWh apartment L2 ($84.27/mo)** all crush 28 MPG gas—while walk-up **$0.49/kWh public DCFC ($144.80/mo)** ties gasoline almost to the penny in mild weather."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Portland Break-Even: $0.463/kWh L2 ($0.275/kWh for 38 MPG PHEVs)",
+      "text": "On PGE **$0.10/kWh TOU ($31.21/mo)**, Model Y drivers save **$113.43/mo** against $4.05/gal gas ($144.64/mo), while **$0.27/kWh apartment L2 ($84.27/mo)** saves **$60.37/mo** and matches a 48 MPG hybrid ($84.37/mo). Even for a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG` hybrid gas at **$0.1066/mi**), L2 electricity breaks even at **$0.275/kWh**—so TOU (`$0.0387/mi`), residential (`$0.0620/mi`), and **$0.27/kWh apartment L2 (`$0.1046/mi`)** all beat burning gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Portland, OR EV Charging Cost Table by Tier & Seasonal Weather"
+    },
+    {
+      "type": "p",
+      "text": "Mild Willamette Valley winters preserve EPA range most of the year, while **95°F+ August heat domes** add **10%–14%** A/C load (`1.13x`), and winter Mt. Hood ski trips (`15°F–25°F`) apply a **28%** (`1.28x`) heating penalty. Compare every Portland tier across seasonal conditions:"
+    },
+    {
+      "type": "table",
+      "caption": "Portland, OR Charging Cost per Mile & Monthly Spend (1,000 mi/mo Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier & Rate",
+        "Wall Eff.",
+        "Mild $/mi (Mo)",
+        "Hot Summer 95°F+",
+        "Freezing 15°F–25°F",
+        "vs. 28 MPG Gas ($144.64)"
+      ],
+      "rows": [
+        [
+          "PGE Off-Peak TOU ($0.10/kWh)",
+          "89%",
+          "**$0.0312/mi** ($31.21)",
+          "$0.0353/mi ($35.27)",
+          "$0.0400/mi ($39.95)",
+          "Saves $113.43/mo"
+        ],
+        [
+          "PGE Flat Residential L2 ($0.16/kWh)",
+          "89%",
+          "**$0.0499/mi** ($49.94)",
+          "$0.0564/mi ($56.43)",
+          "$0.0639/mi ($63.92)",
+          "Saves $94.70/mo"
+        ],
+        [
+          "PGE Flat Residential 120V L1 ($0.16/kWh)",
+          "85%",
+          "**$0.0523/mi** ($52.29)",
+          "$0.0591/mi ($59.08)",
+          "$0.0669/mi ($66.93)",
+          "Saves $92.35/mo"
+        ],
+        [
+          "Portland Apartment Shared L2 ($0.27/kWh)",
+          "89%",
+          "**$0.0843/mi** ($84.27)",
+          "$0.0952/mi ($95.22)",
+          "$0.1079/mi ($107.87)",
+          "Saves $60.37/mo"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1061/mi** ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $38.52/mo (mild)"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh)",
+          "94%",
+          "**$0.1152/mi** ($115.25)",
+          "$0.1302/mi ($130.23)",
+          "$0.1475/mi ($147.52)",
+          "Saves $29.39/mo (mild)"
+        ],
+        [
+          "Portland Peak Public DCFC ($0.49/kWh)",
+          "94%",
+          "**$0.1448/mi** ($144.80)",
+          "$0.1636/mi ($163.62)",
+          "$0.1853/mi ($185.34)",
+          "+$0.16 to +$40.70/mo"
+        ],
+        [
+          "28 MPG Regular Gas / 48 MPG Hybrid ($4.05/gal)",
+          "—",
+          "**$0.1446/mi** / $0.0844/mi",
+          "$144.64 / $84.37 mo",
+          "$144.64 / $84.37 mo",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Popular EV & PHEV Monthly Costs in Portland, OR (1,000 Miles/Month)"
+    },
+    {
+      "type": "p",
+      "text": "Whether commuting from Beaverton, Lake Oswego, or Hawthorne, compare monthly fueling spend across six popular US EVs and PHEVs on Portland rates:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost Across Popular EVs & PHEVs in Portland (Mild Weather, 1,000 mi/mo)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "PGE TOU ($0.10)",
+        "PGE Res L2 ($0.16)",
+        "Apt Garage L2 ($0.27)",
+        "Public DCFC ($0.49)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh, NACS)",
+          "$0.0261/mi ($26.13)",
+          "$0.0418/mi ($41.81)",
+          "$0.0706/mi ($70.55)",
+          "$0.1212/mi ($121.23)"
+        ],
+        [
+          "Tesla Model Y Long Range AWD (3.6 mi/kWh, NACS)",
+          "$0.0312/mi ($31.21)",
+          "$0.0499/mi ($49.94)",
+          "$0.0843/mi ($84.27)",
+          "$0.1448/mi ($144.80)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh, CCS1)",
+          "$0.0330/mi ($33.05)",
+          "$0.0529/mi ($52.88)",
+          "$0.0892/mi ($89.23)",
+          "$0.1533/mi ($153.32)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh, CCS1)",
+          "$0.0362/mi ($36.25)",
+          "$0.0580/mi ($57.99)",
+          "$0.0979/mi ($97.86)",
+          "$0.1682/mi ($168.15)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh, CCS1)",
+          "$0.0511/mi ($51.07)",
+          "$0.0817/mi ($81.72)",
+          "$0.1379/mi ($137.90)",
+          "$0.2369/mi ($236.94)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh EV / 38 MPG)",
+          "$0.0387/mi ($38.74)",
+          "$0.0620/mi ($61.99)",
+          "$0.1046/mi ($104.61)",
+          "$0.1898/mi ($189.85)*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note: PHEVs use AC charging only; RAV4 Prime hybrid gas at $4.05/gal costs **$0.1066/mi ($106.58/mo)**, so even $0.27/kWh apartment L2 saves money. Review incentives in our [Oregon EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/oregon-ev-registration-fee-and-charging-rebates/) and the [PGE Oregon multifamily EV charging fund overview](/ev-charging-rebates-and-incentives/pge-oregon-multifamily-ev-charging-fund/)."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Renters, Condo Right-to-Charge Rules & Multifamily Workarounds"
+    },
+    {
+      "type": "p",
+      "text": "Oregon gives both renters and condo owners formal legal access to home charging. Under **Oregon ORS 90.462** (residential tenants) and **ORS 94.762** (condo/HOA owners), landlords and associations cannot unreasonably prohibit resident-funded charger installations in dedicated parking spaces. Combined with the **PGE Oregon Multifamily EV Charging Fund**, Portland apartments can install shared `$0.27/kWh` Level 2 pedestals—saving **$60.53/mo** compared with `$0.49/kWh` walk-up public DCFC."
+    },
+    {
+      "type": "p",
+      "text": "Even an existing **120V NEMA 5-15** carport outlet on PGE's `$0.16/kWh` residential rate costs just **$52.29/mo** (`$0.0523/mi`, 85% efficiency). Always respect **NEC 80% continuous-load limits**: **12A (1.44 kW)** max on a 15A 120V circuit and **40A (9.6 kW)** max on a 50A **NEMA 14-50** receptacle. Browse apartment cord guides in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Oregon ORS 90.462 / 94.762 Hardware & Adapter Compliance",
+      "text": "Portland landlords and condo HOAs approve installations smoothly when hardware matches NEC limits and wet-weather durability. A **Lectron Portable Level 1 & Level 2 EV Charger (110V–240V Dual, 16A–40A Adjustable, SAE J1772, FCC & IP65)** handles Pacific Northwest drizzle and swaps cleanly between **NEMA 5-15 and NEMA 14-50** outlets. For CCS1 owners traveling I-5 or lacking garage L2, a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** unlocks Portland metro **Tesla V3/V4 Superchargers**, while NACS drivers using PGE Electric Avenue or ChargePoint L2 poles should carry an **80A / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Climate Impact & Public Fast-Charging Membership Math"
+    },
+    {
+      "type": "p",
+      "text": "Portland's moderate climate keeps annual efficiency predictable, with two key seasonal and fast-charging inflection points:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Summer heatwaves (`95°F+`) vs. mountain trips:** Summer A/C (`1.13x`) lifts PGE TOU only **$4.06/mo** (to **$35.27/mo**) and apartment L2 to **$95.22/mo**, while pushing `$0.49/kWh` DCFC from **$144.80/mo to $163.62/mo**—crossing **$18.98/mo over $4.05/gal gasoline**.",
+        "**Public DCFC membership break-even:** At `$0.49/kWh` walk-up DCFC, an **Electrify America Pass+ ($7.00/mo)** or **Tesla Supercharger / EVgo PlusMAX ($12.99/mo)** pass trimming **$0.13–$0.17/kWh** breaks even at **55 to 95 wall kWh/month**, bringing fast charging back down to **$0.32–$0.36/kWh** (`$95–$106/mo`, saving **$38–$50/mo** against $4.05/gal gas).",
+        "**PGE Electric Avenue & workplace Level 2:** Using `$0.27–$0.34/kWh` Level 2 stalls saves **$38 to $60/mo** over walk-up DCFC and avoids battery thermal throttling. Explore rate comparisons in our [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lower Your Portland, OR EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Portland General Electric's EV Time-of-Use plan",
+          "text": "Moving charging overnight cuts your rate from $0.16/kWh ($49.94/mo) to $0.10/kWh ($31.21/mo), saving $113.43/mo vs. $4.05/gal gas."
+        },
+        {
+          "name": "Use Oregon ORS 90.462 or ORS 94.762 for assigned stalls",
+          "text": "Submit FCC/IP65 or UL-certified EVSE specs to install a 120V or 240V outlet at your apartment or condo parking space."
+        },
+        {
+          "name": "Ask property managers about PGE Multifamily EV Charging Funds",
+          "text": "Utility-subsidized apartment L2 at $0.27/kWh ($84.27/mo) saves $60.53/mo vs. $0.49/kWh public DCFC."
+        },
+        {
+          "name": "Pair public DCFC reliance with an off-peak membership",
+          "text": "Shifting away from walk-up $0.49/kWh DCFC saves ~$0.15/kWh and restores a clear cost edge over $4.05/gal gas."
+        },
+        {
+          "name": "Calculate your exact PGE mix in our tools",
+          "text": "Plug your Portland commute, PHEV or BEV efficiency, and DCFC share into the EV Cost-Per-Mile Calculator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Portland General Electric TOU savings in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment options in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass payback in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV in Portland, OR?",
+      "a": "Driving 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range costs $31.21/mo ($0.0312/mi) on PGE's $0.10/kWh off-peak TOU plan, $49.94/mo ($0.0499/mi) on $0.16/kWh flat residential L2 ($52.29/mo on 120V L1), and $84.27/mo on $0.27/kWh apartment L2. All three beat $4.05/gal 28 MPG gas ($144.64/mo), while walk-up $0.49/kWh DCFC ($144.80/mo) matches gas in mild weather."
+    },
+    {
+      "q": "Do Oregon renters have Right-to-Charge rights in Portland apartments?",
+      "a": "Yes. Oregon ORS 90.462 protects apartment tenants and ORS 94.762 protects condo and HOA owners who request an EV charger installation in their assigned stall at their own expense, following local electrical code and NEC 80% continuous-load breaker limits (12A on 15A 120V, 40A on 50A 240V)."
+    },
+    {
+      "q": "Does apartment Level 2 charging beat gasoline for a PHEV in Portland?",
+      "a": "Yes. With Portland gasoline near $4.05/gal, a 38 MPG Toyota RAV4 Prime PHEV spends $0.1066/mi on fuel, setting its L2 electricity break-even at $0.275/kWh. PGE TOU ($0.10/kWh = $0.0387/mi), flat residential ($0.16/kWh = $0.0620/mi), and $0.27/kWh apartment L2 ($0.1046/mi) all beat hybrid gasoline."
+    },
+    {
+      "q": "How can CCS1 and NACS renters cut public fast-charging costs in Portland?",
+      "a": "Carry a UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter (for non-Tesla CCS1 EVs) and a lockable 80A J1772-to-NACS adapter (for Tesla/NACS cars). Using a monthly DCFC pass during off-peak hours drops $0.49/kWh walk-up rates into the low-$0.30s/kWh—well below Oregon's $0.489/kWh gas break-even."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/louisville-ev-charging-cost/",
+    "/city-ev-charging-costs/baltimore-ev-charging-cost/",
+    "/city-ev-charging-costs/tucson-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

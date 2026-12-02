@@ -1,0 +1,265 @@
+{
+  "slug": "colorado-springs-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/colorado-springs-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost colorado springs co",
+  "title": "EV Charging Cost in Colorado Springs, CO: Home TOU vs. Apartment & Public",
+  "seoTitle": "Colorado Springs, CO EV Charging Cost: Home TOU vs. Public DCFC",
+  "metaDescription": "Colorado Springs, CO EV charging runs $0.025/mi ($24.97/mo) on off-peak TOU vs. $0.136/mi DCFC and $3.30/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Analyze exact wall-to-wheel EV and PHEV charging costs in Colorado Springs, CO across Colorado Springs Utilities tariffs, apartment garages, and public DC fast chargers. Learn how Colorado SB23-178 Right-to-Charge protections and Front Range winters impact your monthly spend.",
+  "quickAnswer": "In Colorado Springs, CO, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.025/mi ($24.97/mo) on Colorado Springs Utilities' $0.08/kWh off-peak Time-of-Use schedule, $0.041/mi ($40.57/mo) on $0.13/kWh residential Level 2, and $0.078/mi ($78.03/mo) on $0.25/kWh apartment shared Level 2 after 11% AC losses. Compared with $3.30/gal gasoline ($117.86/mo at 28 MPG), home and apartment Level 2 beat gas year-round—even in 15°F–25°F winters ($31.96 to $99.88/mo)—while $0.46/kWh DCFC ($135.93/mo mild, $174.00/mo winter) costs more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide-angle crisp winter afternoon photograph of an electric SUV parked in a modern Colorado Springs townhouse condo carport with snow-dusted Front Range mountain peaks in the distant background, plugged into a wall-mounted Level 2 charger, clear high-altitude sunlight and long shadows, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric SUV charging at a Colorado Springs condo carport with snow-dusted Front Range mountains behind"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Colorado Springs EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Served by municipal **Colorado Springs Utilities**, Front Range drivers benefit from low, predictable electric rates: **$0.13/kWh** on standard residential schedules and **$0.08/kWh** on overnight off-peak Time-of-Use (**TOU**) tiers. Shared apartment Level 2 pedestals across Briargate, Downtown, and Powers corridors average **$0.25/kWh**, while public DC fast chargers (**DCFC**) average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Every kilowatt-hour measured at the meter carries **wall-to-wheel conversion losses** before reaching the vehicle pack. Standard **120V Level 1 outlets** run at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** hits **94% efficiency** (6% loss). Driving 1,000 mild-weather miles in a **3.6 mi/kWh** SUV (27.78 kWh/100 mi) requires **326.80 wall kWh** on Level 1, **312.11 wall kWh** on Level 2, and **295.51 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment, and Public Charging Costs in Colorado Springs, CO"
+    },
+    {
+      "type": "p",
+      "text": "At **$3.30/gal regular gasoline** (**$117.86/mo** at 28 MPG), Colorado Springs sits comfortably in the middle of US fuel markets—giving home and apartment Level 2 charging wide savings even after accounting for Front Range winter cold. The table below models **1,000 miles per month** in mild weather versus **15°F–25°F winter commutes** (`1.28x` cabin and battery heating multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Colorado Springs, CO EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Colorado Springs Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "15°F–25°F Winter (1.28x)",
+        "vs. 28 MPG Gas ($117.86/mo)"
+      ],
+      "rows": [
+        [
+          "CSU Off-Peak TOU (Level 2)",
+          "$0.08",
+          "89%",
+          "$0.025/mi",
+          "$24.97",
+          "$31.96",
+          "Saves $92.89/mo mild"
+        ],
+        [
+          "CSU Residential Standard (Level 2)",
+          "$0.13",
+          "89%",
+          "$0.041/mi",
+          "$40.57",
+          "$51.94",
+          "Saves $77.29/mo mild"
+        ],
+        [
+          "CSU Residential 120V Outlet (Level 1)",
+          "$0.13",
+          "85%",
+          "$0.042/mi",
+          "$42.48",
+          "$54.38",
+          "Saves $75.38/mo mild"
+        ],
+        [
+          "Apartment Shared Garage Pedestal (L2)",
+          "$0.25",
+          "89%",
+          "$0.078/mi",
+          "$78.03",
+          "$99.88",
+          "Saves $39.83/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.46",
+          "94%",
+          "$0.136/mi",
+          "$135.93",
+          "$174.00",
+          "Costs $18.07/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($3.30/gal)",
+          "N/A",
+          "ICE",
+          "$0.069/mi",
+          "$68.75",
+          "$68.75",
+          "Saves $49.11/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Colorado Springs $0.378/kWh Gas Break-Even Ceiling",
+      "text": "Against **$3.30/gal gasoline** in a **28 MPG car ($0.118/mi, $117.86/mo)**, a 3.6 mi/kWh EV breaks even at **$0.378/kWh** on mild Level 2 (`$0.295/kWh` in 15°F–25°F winters) and **$0.399/kWh** on mild DCFC (`$0.312/kWh` in winter). Shared **$0.25/kWh** apartment L2 stays profitable all winter ($99.88/mo), whereas **$0.46/kWh** public DCFC ($174.00/mo in January) exceeds 28 MPG gas by **$56.14/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Colorado Springs"
+    },
+    {
+      "type": "p",
+      "text": "High-elevation highway climbs along I-25 and Highway 24 make drivetrain efficiency critical—especially for all-wheel-drive crossovers, three-row SUVs, and plug-in hybrids (**PHEVs**). Below is the 1,000-mile mild comparison across four representative models."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Colorado Springs (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "CSU TOU ($0.08 L2)",
+        "Apartment L2 ($0.25 L2)",
+        "Public DCFC ($0.46 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$20.90/mo ($0.021/mi)",
+          "$65.33/mo ($0.065/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "L2 beats $3.30 gas <$0.451/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$24.97/mo ($0.025/mi)",
+          "$78.03/mo ($0.078/mi)",
+          "$135.93/mo ($0.136/mi)",
+          "L2 beats $3.30 gas <$0.378/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$35.96/mo ($0.036/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$195.74/mo ($0.196/mi)",
+          "Beats 20 MPG gas ($165.00) <$0.367/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$31.00/mo ($0.031/mi)",
+          "$96.86/mo ($0.097/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $86.84/mo; L2 BE = $0.224/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid), **$3.30/gal gasoline** runs **$86.84/month** (`$0.087/mi`). Factoring in 11% Level 2 conversion losses, electric charging breaks even at **$0.224/kWh** in mild weather (`$0.175/kWh` in 15°F–25°F winters). Charging on CSU home rates ($0.08–$0.13/kWh = $31.00–$50.37/mo) saves $36 to $56/month, whereas **$0.25/kWh** shared apartment pedestals (**$96.86/mo**) cost $10.02/month more than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Colorado Springs renters and condo owners hold strong statutory backing under **Colorado SB23-178** (HOA/condo protections) and **HB1236** (tenant Right-to-Charge protections). Landlords and associations cannot unreasonably block reasonable EV charger or dedicated receptacle installations paid for at the resident's expense in an assigned space. Review formal request checklists in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V NEMA 5-15 Garage Trickle Math:** Under the National Electrical Code (**NEC Article 625**) 80% continuous-load cap, a 15A 120V circuit maxes out at **12A (1.44 kW wall, ~1.22 kW net)**—adding **4.4 miles/hour** (44–53 miles overnight) at **$42.48/month** on $0.13/kWh residential rates, saving **$93.45/month** vs. DCFC.",
+        "**Dual-Voltage Portable EVSE for SB23-178 / HB1236 Installs:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** pairs swappable NEMA 5-15 and NEMA 14-50 plugs with adjustable amperage to match landlord-approved 20A or 50A receptacles.",
+        "**Unlocking I-25 Superchargers for CCS1 EVs:** CCS1 drivers (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) can access V3/V4 Superchargers along the Front Range using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Public J1772 Lock Protection for NACS Cars:** When using downtown Colorado Springs or apartment J1772 stations, a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring prevents unauthorized unplugging."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Using Colorado HB1236 & NEC 80% Specs With Landlords",
+      "text": "When submitting a **Colorado HB1236** or **SB23-178** request, specify licensed electrician installation, liability coverage, and **NEC 80% continuous load limits** (**12A on 15A 120V**, **16A on 20A 240V**, **40A on 50A NEMA 14-50**). Where panel capacity is tight, requesting a 20A 240V NEMA 6-20 circuit (3.84 kW) installs far cheaper than a 50A line while still recovering ~120 miles overnight."
+    },
+    {
+      "type": "h2",
+      "text": "Front Range Winter Cold & How to Cut Your Colorado Springs Bill"
+    },
+    {
+      "type": "p",
+      "text": "Colorado Springs' **15°F–25°F winter mornings** add **22% to 28%** (`1.28x` multiplier) to EV consumption for cabin heat and cold-battery resistance. While CSU off-peak TOU absorbs winter effortlessly ($24.97 to **$31.96/month**), **$0.46/kWh** public DCFC climbs from **$135.93 to $174.00/month** ($56.14/mo above 28 MPG gasoline). Follow these five steps to keep costs low:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in CSU's off-peak Time-of-Use schedule",
+          "text": "Scheduling charging overnight at **$0.08/kWh** trims 1,000-mile fueling from **$40.57 to $24.97/month** in mild weather ($31.96/mo in winter)."
+        },
+        {
+          "name": "Precondition cabin and battery while plugged in",
+          "text": "Warming your vehicle on garage Level 2 before cold Front Range mornings shifts thermal load onto utility AC instead of battery range."
+        },
+        {
+          "name": "Invoke HB1236 or SB23-178 for a dedicated stall outlet",
+          "text": "Use Colorado's tenant and HOA Right-to-Charge statutes to get a sub-metered 20A or 50A receptacle approved at your assigned condo or apartment space."
+        },
+        {
+          "name": "Use DCFC memberships if you fast-charge regularly",
+          "text": "**Electrify America Pass+** ($7.00/mo, cutting $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), while **Tesla Supercharger Membership** ($12.99/mo, cutting $0.52 to $0.38/kWh) breaks even at **92.8 kWh/month**."
+        },
+        {
+          "name": "Compare seasonal budgets in our calculators",
+          "text": "Model winter vs. mild Front Range commutes inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Colorado Springs Utilities tariff, winter climate band, and EV or PHEV efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per month in Colorado Springs, CO?",
+      "a": "Driving 1,000 mild miles in a 3.6 mi/kWh SUV costs $24.97/mo ($0.025/mi) on CSU's $0.08/kWh off-peak TOU rate, $40.57/mo ($0.041/mi) on $0.13/kWh residential Level 2, $78.03/mo ($0.078/mi) on $0.25/kWh apartment shared Level 2, and $135.93/mo ($0.136/mi) on $0.46/kWh public DCFC after 11% AC or 6% DC conversion losses."
+    },
+    {
+      "q": "How do Colorado SB23-178 and HB1236 protect Colorado Springs EV drivers?",
+      "a": "Colorado SB23-178 protects HOA and condo owners, while HB1236 gives apartment tenants statutory Right-to-Charge protections—barring boards and landlords from unreasonably blocking EV charger installations in assigned spaces when paid for by the resident and compliant with NEC 80% breaker rules and safety standards."
+    },
+    {
+      "q": "How much do freezing Front Range winters raise EV charging bills?",
+      "a": "Sustained 15°F–25°F winters add roughly 22% to 28% (1.28x) to kWh/100 mi consumption. Over 1,000 miles, CSU TOU rises slightly from $24.97 to $31.96/mo and $0.25/kWh apartment L2 rises from $78.03 to $99.88/mo (still cheaper than $117.86/mo 28 MPG gas at $3.30/gal), whereas $0.46/kWh public DCFC climbs to $174.00/mo."
+    },
+    {
+      "q": "When does charging a PHEV beat $3.30/gal gasoline in Colorado Springs?",
+      "a": "A 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime burns $0.087/mi ($86.84/mo) on $3.30/gal gasoline. After 11% Level 2 conversion losses, electric charging breaks even at $0.224/kWh in mild weather and $0.175/kWh in winter—so CSU home power ($0.08–$0.13/kWh) saves $36 to $56/mo, while $0.25/kWh apartment shared L2 ($96.86/mo) costs more than hybrid driving."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/virginia-beach-ev-charging-cost/",
+    "/city-ev-charging-costs/oakland-ev-charging-cost/",
+    "/city-ev-charging-costs/arlington-tx-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

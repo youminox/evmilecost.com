@@ -1,0 +1,292 @@
+{
+  "slug": "kia-ev9-light-lr-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/kia-ev9-light-lr-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia ev9 light long range fast charging cost",
+  "title": "Kia EV9 Light Long Range 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Kia EV9 Light Long Range Fast Charging Cost (20%–80% DCFC)",
+  "metaDescription": "Kia EV9 Light Long Range 20%–80% fast charging adds 59.9 kWh for $22.76–$33.94 dispensed ($24.21–$36.04 wall). Compare EA vs. Tesla and calculate break-even.",
+  "excerpt": "See exact 20%–80% DC fast charging bills, Supercharger vs. Electrify America pricing, and winter range penalties for the 99.8 kWh Kia EV9 Light Long Range. Learn how 800V architecture, UL 2252 NACS-to-CCS1 adapters, and membership break-even math protect apartment and road-trip budgets.",
+  "quickAnswer": "A 20%–80% public DC fast charge on the Kia EV9 Light Long Range delivers 59.9 kWh to the battery (63.72 kWh wall-adjusted at 94% DCFC efficiency) for $33.54 dispensed ($35.69 wall-adjusted, or $0.2128/mile) at $0.56/kWh Electrify America standard rates. An EA Pass+ membership ($7.00/mo, $0.42/kWh) cuts the session to $25.16 dispensed and pays for itself in just 1 session per month, while Tesla Non-Tesla Membership ($12.99/mo, $0.38/kWh) drops a session to $22.76 dispensed and breaks even in 2 sessions per month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter rear angle of a metallic gray three-row electric SUV plugged into a 350 kW DC fast charging stall under an American interstate travel plaza canopy at dusk with soft ambient lighting, photorealistic editorial photography, sharp detail, zero text, zero logos, zero watermarks",
+    "alt": "Kia EV9 Light Long Range SUV charging at a high-power US highway DC fast charging plaza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Kia EV9 Light Long Range 20%–80% DC Fast Charging Math"
+    },
+    {
+      "type": "p",
+      "text": "The Kia EV9 Light Long Range carries a **99.8 kWh usable battery pack** rated at **2.8 mi/kWh** (**35.7 kWh/100 mi**) and supports up to **210 kW peak DC fast charging** on its 800V-class E-GMP architecture. Because DC fast charging tapers sharply above 80% state of charge to protect cell longevity, US road-trippers and apartment dwellers almost always charge across the **20%–80% window**, which adds **59.9 kWh** of usable battery energy."
+    },
+    {
+      "type": "p",
+      "text": "Under our standardized **94% DCFC efficiency benchmark** (accounting for 6% thermal management and pack-level losses during high-power charging), delivering **59.9 kWh** into the pack draws **63.72 kWh** from the supply line. Depending on whether a dispenser bills strictly on DC energy dispensed to the vehicle or total metered AC-side energy, your real-world 20%–80% bill falls tightly between those two figures—adding **167.7 miles** of mild-weather range in roughly **20 to 24 minutes** on a 350 kW CCS1 cabinet."
+    },
+    {
+      "type": "table",
+      "caption": "Kia EV9 Light Long Range 20%–80% Session Cost by US DCFC Network (59.9 kWh / 63.72 kWh Wall)",
+      "headers": [
+        "Network & Plan Tier",
+        "Rate ($/kWh)",
+        "Session Fee",
+        "Dispensed (59.9 kWh)",
+        "Wall-Adj (94%)",
+        "Cost / Mile (Mild)"
+      ],
+      "rows": [
+        [
+          "Tesla Non-Tesla Member ($12.99/mo)",
+          "$0.38",
+          "$0.00",
+          "**$22.76**",
+          "$24.21",
+          "$0.1444"
+        ],
+        [
+          "Public DCFC Off-Peak Benchmark",
+          "$0.39",
+          "$0.00",
+          "$23.36",
+          "$24.85",
+          "$0.1482"
+        ],
+        [
+          "EVgo PlusMAX ($12.99/mo)",
+          "$0.39",
+          "$0.00",
+          "$23.36",
+          "$24.85",
+          "$0.1482"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo)",
+          "$0.42",
+          "$0.00",
+          "**$25.16**",
+          "$26.76",
+          "$0.1596"
+        ],
+        [
+          "IONNA Rechargery (Standard)",
+          "$0.44",
+          "$0.00",
+          "$26.36",
+          "$28.04",
+          "$0.1672"
+        ],
+        [
+          "EVgo Plus ($6.99/mo)",
+          "$0.47",
+          "$0.00",
+          "$28.15",
+          "$29.95",
+          "$0.1786"
+        ],
+        [
+          "Rivian Adventure Network (Non-Member)",
+          "$0.48",
+          "$0.00",
+          "$28.75",
+          "$30.59",
+          "$0.1824"
+        ],
+        [
+          "Tesla Non-Tesla Standard (Pay-as-you-go)",
+          "$0.52",
+          "$0.00",
+          "$31.15",
+          "$33.14",
+          "$0.1976"
+        ],
+        [
+          "Electrify America Standard / Peak",
+          "$0.56",
+          "$0.00",
+          "**$33.54**",
+          "$35.69",
+          "$0.2128"
+        ],
+        [
+          "EVgo Standard (Pay-as-you-go)",
+          "$0.55",
+          "$0.99",
+          "$33.94",
+          "$36.04",
+          "$0.2149"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "800V E-GMP vs. 400V Tesla V3 Supercharger Speed Caveat",
+      "text": "The Kia EV9 Light Long Range uses an 800V-class battery architecture that hits **210 kW** on 350 kW 800V CCS1 dispensers (Electrify America, EVgo 350 kW, IONNA) and V4 Superchargers. On older **400V Tesla V3 Supercharger cabinets**, the EV9's rear inverter must boost-convert incoming DC voltage, capping charging power well below 210 kW (typically ~85–100 kW) and extending a 20%–80% stop to roughly 38–45 minutes—even though per-kWh billing keeps the session price low."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even Math: EA Pass+ vs. Tesla vs. EVgo"
+    },
+    {
+      "type": "p",
+      "text": "Because each 20%–80% refill on the EV9 Light Long Range pulls nearly **60 kWh**, monthly DC fast-charging subscriptions pay back remarkably fast compared with smaller-pack EVs. Every **Electrify America Pass+** session saves **$8.38** ($0.56 vs. $0.42/kWh on 59.88 kWh), meaning a single 20%–80% stop covers the **$7.00 monthly fee** with **$1.38 in net savings**—an exact break-even of just **0.84 sessions (50.0 kWh/month)**."
+    },
+    {
+      "type": "p",
+      "text": "On **Tesla Superchargers**, the **$12.99/month** Non-Tesla Membership drops rates from $0.52 to $0.38/kWh, saving **$8.38 per 20%–80% stop** and breaking even at **1.55 sessions (2 sessions/month, 92.8 kWh)**. On **EVgo PlusMAX** ($12.99/mo), waiving the $0.99 session fee plus a $0.16/kWh discount saves **$10.57 per session**, breaking even at **1.23 sessions (2 sessions/month)**."
+    },
+    {
+      "type": "table",
+      "caption": "Kia EV9 Light Long Range DCFC Membership Break-Even Schedule (59.88 kWh / Session)",
+      "headers": [
+        "Membership Plan",
+        "Monthly Fee",
+        "Savings / kWh",
+        "Savings / 20%–80% Stop",
+        "Break-Even kWh",
+        "Break-Even Stops / Mo",
+        "Net Savings at 4 Stops"
+      ],
+      "rows": [
+        [
+          "Electrify America Pass+",
+          "$7.00",
+          "$0.14",
+          "$8.38",
+          "50.0 kWh",
+          "**1 session** (0.84)",
+          "+$26.54 / mo"
+        ],
+        [
+          "EVgo Plus",
+          "$6.99",
+          "$0.08 (+$0.99 fee)",
+          "$5.78",
+          "87.4 kWh",
+          "**2 sessions** (1.21)",
+          "+$16.13 / mo"
+        ],
+        [
+          "EVgo PlusMAX",
+          "$12.99",
+          "$0.16 (+$0.99 fee)",
+          "$10.57",
+          "81.2 kWh",
+          "**2 sessions** (1.23)",
+          "+$29.30 / mo"
+        ],
+        [
+          "Tesla Non-Tesla Membership",
+          "$12.99",
+          "$0.14",
+          "$8.38",
+          "92.8 kWh",
+          "**2 sessions** (1.55)",
+          "+$20.54 / mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Summer Heat & Freezing Winter Impact on Fast-Charging Cost Per Mile"
+    },
+    {
+      "type": "p",
+      "text": "While your receipt per kWh stays fixed at a fast charger, extreme weather shrinks how many miles each **$25.16 to $33.54** stop actually buys. In **mild 65°F–75°F weather**, 59.9 kWh delivers **167.7 miles** of driving range (`2.80 mi/kWh`). In **95°F+ summer A/C heat** (1.13x multiplier), that same 20%–80% refill yields **148.4 miles** (`2.48 mi/kWh`), pushing a $0.56/kWh wall-adjusted session from **$0.2128/mi** to **$0.2404/mi**."
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F freezing winter weather** (1.28x multiplier), 59.9 kWh yields just **131.0 miles** (`2.19 mi/kWh`). That pushes wall-adjusted peak DCFC cost to **$0.2723/mile**—more than double a 28 MPG regular-gas SUV at $3.45/gal (**$0.1232/mile**). Cold-soaked batteries also throttle peak kW intake unless you route directly to the charger in Kia's built-in navigation to trigger automatic **battery preconditioning** 25 to 35 minutes before arrival."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & Idle Fee Protection",
+      "text": "Because the US Kia EV9 Light Long Range has a **CCS1** port, only use a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** at V3/V4 Tesla Superchargers—never plug a 48A AC NACS-to-J1772 adapter into a Supercharger, and avoid uncertified adapters that lack dual thermal cutoffs. Also watch post-session grace periods: **Tesla charges up to $1.00/min idle fees**, **EVgo charges $0.50/min**, and **Electrify America charges $0.40/min** after the 10-minute grace window."
+    },
+    {
+      "type": "h2",
+      "text": "How Apartment & Road-Trip EV9 Drivers Cut Fast Charging Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Navigate via Kia's in-dash EV charger POIs in winter",
+          "text": "Selecting a DCFC station inside Kia navigation activates battery preconditioning, heating the 99.8 kWh pack so it accepts peak power instead of sitting cold-throttled on arrival."
+        },
+        {
+          "name": "Default to 350 kW CCS1 or V4 stalls for speed, off-peak for price",
+          "text": "Prioritize 350 kW Electrify America (with Pass+ at $0.42/kWh) or IONNA ($0.44/kWh) for 20-minute 210 kW stops, and use late-night **$0.38/kWh Tesla member** or **$0.39/kWh EVgo PlusMAX** windows when dwelling longer."
+        },
+        {
+          "name": "Carry the right adapter kit for every plug standard",
+          "text": "Pack a **500A / 1000V DC NACS-to-CCS1 adapter** (UL 2252 compliant) for Superchargers, plus a **48A / 250V AC NACS-to-J1772 adapter** (UL 2251 / IP65) so you can top off cheaply on hotel or apartment Tesla Wall Connectors overnight."
+        },
+        {
+          "name": "Check cold tire PSI and pack a backup Level 1/2 EVSE",
+          "text": "Use a **150 PSI cordless digital tire inflator** before highway trips to stop 4%–8% underinflation drag, and keep a **16A–40A dual-voltage portable J1772 charger** plus **20ft 40A J1772 extension cable** in the frunk so you can recover miles on rental outlets between fast-charge stops."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "EV9 Light Long Range DCFC vs. Home L2 & Rival Models"
+    },
+    {
+      "type": "p",
+      "text": "Even with memberships, public fast charging costs roughly triple home overnight power: **$25.16** for 167.7 miles at EA Pass+ versus just **$8.08** for the exact same 167.7 miles on $0.12/kWh home TOU L2 (detailed in our [Kia EV9 Light Long Range cost-per-mile guide](/ev-cost-per-mile-by-model/kia-ev9-light-lr-cost-per-mile/)). Against the smaller [Kia Niro EV](/ev-cost-per-mile-by-model/kia-niro-ev-fast-charging-cost/), the EV9 Light Long Range spends **$8.82 more per 20%–80% EA Pass+ stop** ($25.16 vs. $16.34) because it takes on 54% more kWh—but cuts charging dwell time nearly in half thanks to 210 kW peak power."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Best road-trip plan**: **Electrify America Pass+** ($7.00/mo) pays off on your very first 20%–80% stop and retains full 800V 210 kW speed.",
+        "**Best urban off-peak backup**: **EVgo PlusMAX** ($0.39/kWh) or **Tesla Non-Tesla Membership** ($0.38/kWh) for apartment drivers charging 2+ times monthly.",
+        "**Avoid 80%–100% DCFC**: Charging speed plunges below 50 kW above 80% SoC, turning a 22-minute stop into a 50-minute session with minimal extra range."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your monthly fast-charging sessions against home or apartment Level 2 power in our [Membership Break-Even Calculator](/ev-charging-membership-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20% to 80% fast charge cost on a Kia EV9 Light Long Range?",
+      "a": "Adding 59.9 kWh (20% to 80% of the 99.8 kWh pack) costs $33.54 dispensed ($35.69 wall-adjusted at 94% DCFC efficiency) at $0.56/kWh Electrify America standard pricing, or $25.16 dispensed ($26.76 wall-adjusted) with EA Pass+ at $0.42/kWh. At Tesla Non-Tesla member rates ($0.38/kWh), the same 59.9 kWh costs $22.76 dispensed."
+    },
+    {
+      "q": "Is an Electrify America Pass+ or Tesla membership worth it for Kia EV9 drivers?",
+      "a": "Yes. Because a 20%–80% EV9 session draws 59.9 kWh, EA Pass+ ($7.00/month, saving $0.14/kWh) breaks even in just 1 session per month (0.84 sessions, or 50.0 kWh). Tesla Non-Tesla Membership ($12.99/month, saving $0.14/kWh) and EVgo PlusMAX ($12.99/month, saving $0.16/kWh plus waiving the $0.99 session fee) both break even at 2 sessions per month."
+    },
+    {
+      "q": "Why does the Kia EV9 charge slower at V3 Tesla Superchargers than at 350 kW CCS1 chargers?",
+      "a": "The EV9 uses an 800V-class E-GMP battery architecture that accepts up to 210 kW at 800V 350 kW CCS1 dispensers or V4 Superchargers. Tesla V3 cabinets deliver roughly 400V–500V DC, forcing the EV9's rear inverter to boost voltage up to pack level—limiting charging speeds to roughly 85–100 kW even when using a UL 2252 compliant NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "How many miles does a 20%–80% fast charge add to a Kia EV9 Light Long Range in winter?",
+      "a": "In mild 65°F–75°F weather (2.80 mi/kWh), 59.9 kWh adds 167.7 miles of range. In 95°F+ summer heat (2.48 mi/kWh), it adds 148.4 miles, and in 15°F–25°F freezing winter weather (2.19 mi/kWh, 1.28x penalty), that same 20%–80% stop yields 131.0 miles—raising wall-adjusted peak DCFC cost to $0.2723 per mile."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "fanttik-x8-apex-tire-inflator",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/kia-niro-ev-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/kia-niro-ev-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/genesis-electrified-gv70-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

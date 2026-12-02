@@ -1,0 +1,281 @@
+{
+  "slug": "gmc-sierra-ev-denali-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/gmc-sierra-ev-denali-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "gmc sierra ev denali tesla supercharger and nacs compatibility",
+  "title": "GMC Sierra EV Denali Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "GMC Sierra EV Denali Port, 350 kW Supercharger & Adapter Guide",
+  "metaDescription": "GMC Sierra EV Denali pairs CCS1 (19.2 kW AC, 350 kW DC 800V) with a UL 2252 Supercharger adapter at $0.0642/mi home TOU & $48.51 stops. Run our calculator.",
+  "excerpt": "Verify native CCS1 specs (19.2 kW AC, 350 kW DC), V3/V4 Supercharger adapter compatibility, and 800V vs. 400V speed differences for the 200.0 kWh GMC Sierra EV Denali. Compare 100A hardwired vs. 40A portable AC speeds and 1-stop Supercharger membership savings.",
+  "quickAnswer": "The GMC Sierra EV Denali integrates a native CCS1 port on the rear-left bedside supporting 19.2 kW AC (80A hardwired) and 350 kW DC fast charging at 800V CCS1 stations, while accessing Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 adapter (around 180–190 kW on 400V V3 cabinets). Rated at 2.1 mi/kWh (47.6 kWh/100 mi) across its 200.0 kWh usable pack, 1,000 mild miles cost $64.21 ($0.0642/mi) on $0.12/kWh home TOU power, and a 20%–80% DC stop (127.66 wall kWh) pays back the $12.99/mo Supercharger pass on stop #1 ($48.51 vs. $66.38).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear-left view of a metallic thunderstorm gray luxury electric pickup truck parked at a covered US residential EV charging carport connected to a Level 2 J1772 wall charger on its rear-left fender, warm morning daylight across clean concrete driveway, zero text, zero words, zero logos, zero watermarks",
+    "alt": "GMC Sierra EV Denali luxury electric pickup truck charging via rear-left CCS1 port"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Sierra EV Denali CCS1 Port Placement, 19.2 kW AC & 350 kW DC"
+    },
+    {
+      "type": "p",
+      "text": "Built around GM's flagship **200.0 kWh usable Ultium battery pack** (**2.1 mi/kWh**, **47.6 kWh/100 mi**), the **GMC Sierra EV Denali** places its **native CCS1 / SAE J1772 charge port** on the driver-side rear fender. That rear-left layout matches Tesla's port position, allowing clean back-in parking at V3 Supercharger pedestals—though the Denali's full-size bed overhang still requires watching rear concrete wheel stops and favoring pull-through stalls when towing."
+    },
+    {
+      "type": "p",
+      "text": "On AC Level 2, an **19.2 kW (80A @ 240V)** onboard charger enables true overnight zero-to-full replenishment when paired with a 100A hardwired circuit. On DC fast charging, the Denali uses **adapter-based Tesla Supercharger access** at V3 and V4 sites (V2 stalls remain incompatible). Because the 200.0 kWh battery splits into parallel 400V halves when plugged into 400V V3 Superchargers, V3 speeds peak near **180–190 kW** (~500A × ~380V), whereas 800V CCS1 dispensers (Electrify America, EVgo, IONNA) and 800V V4 Supercharger cabinets unlock the full **350 kW** series charge curve."
+    },
+    {
+      "type": "h2",
+      "text": "200.0 kWh AC Charging Reality: Portable 40A vs. Hardwired 80A"
+    },
+    {
+      "type": "p",
+      "text": "Apartment dwellers and travelers using a **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (FCC & IP65) need realistic expectations on a 200.0 kWh luxury truck. Applying the **NEC 80% continuous load rule** and US **wall-to-wheel conversion efficiency** (85% L1, 89% L2), a 120V NEMA 5-15 outlet recovers just **2.6 mi/hr**—meaning 120V works only for maintaining battery conditioning or tiny errands. Even a 40A NEMA 14-50 portable charger takes **14.0 hours** (or **16.2 hours** on **208V commercial apartment power**) for a 20%–80% refill (120.0 kWh stored):"
+    },
+    {
+      "type": "table",
+      "caption": "GMC Sierra EV Denali AC Charging Speeds by Receptacle & Breaker (NEC 80% Limit)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (120.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.6 mi/hr",
+          "98.0 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "7.2 mi/hr",
+          "35.1 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "10.8 mi/hr",
+          "23.4 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "17.9 mi/hr",
+          "14.0 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "15.6 mi/hr",
+          "16.2 hours"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A)",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "21.5 mi/hr",
+          "11.7 hours"
+        ],
+        [
+          "Hardwired 100A EVSE (240V / 100A)",
+          "80A",
+          "19.20 kW",
+          "17.09 kW (89% eff.)",
+          "35.9 mi/hr",
+          "7.0 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "UL 2252 Supercharger Adapter, Destination AC & Extension Gear"
+    },
+    {
+      "type": "p",
+      "text": "Because the Sierra EV Denali draws massive total kilowatt-hours per stop, carrying certified adapters and heavy-duty accessories keeps every charging option open:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**V3/V4 Tesla Superchargers (DC only):** The **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC Fast Charging)** is **UL 2252 compliant** with dual-latch interlocks engineered to safely carry sustained high-current DC loads.",
+        "**Apartment & Resort Tesla Wall Connectors (AC only):** The **Lectron Tesla to J1772 Charging Adapter (48A / 250V AC)** (UL 2251 / IP65) delivers up to **11.5 kW** (48A) overnight at Destination Chargers—never usable on DC Superchargers.",
+        "**Crowded Complex Pedestals & Tire Discipline:** Add the **Lectron 20ft J1772 EV Extension Cable (40A Continuous)** (UL Cable / IP66) to reach shared apartment L2 stations around parked vehicles, and keep a **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI cordless) onboard so cold tire drops never trigger a 4%–8% rolling-resistance range penalty."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Thermal Protection & Right-to-Charge for Heavy Trucks",
+      "text": "Long 120 kWh DC fast-charge sessions push adapter pins continuously at 400A–500A—making **UL 2252 compliance** and thermal cutoffs non-negotiable. Meanwhile, multi-family renters driving large EVs in Right-to-Charge states (CA, NY, CO, OR, VA, MD, NJ, FL) can formally request dedicated metered Level 2 pedestals at assigned spots rather than paying **$0.56/kWh** peak fast-charging rates."
+    },
+    {
+      "type": "h2",
+      "text": "Sierra EV Denali Cost Per Mile & 1-Stop Membership Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "With **2.1 mi/kWh** efficiency and US **wall-to-wheel conversion losses** (85% L1, 89% L2, 94% DCFC), 1,000 mild miles pull **560.2 wall kWh** on Level 1, **535.0 wall kWh** on Level 2, and **506.6 wall kWh** on DCFC. Every **20%–80% DC stop (120.0 kWh stored)** bills **127.66 wall kWh**—meaning the **$12.99/month Tesla Supercharger Membership** ($0.38/kWh vs. $0.52/kWh standard) saves **$17.87 on stop #1 alone** ($48.51 vs. $66.38). Compare all charging tiers against an 18-mpg luxury V8 gas truck ($3.45/gal = **$0.1917/mi** or $191.67 per 1,000 miles) and a 28-mpg car ($0.1232/mi):"
+    },
+    {
+      "type": "table",
+      "caption": "GMC Sierra EV Denali Cost Per Mile, 1,000-Mile Monthly Bills & 20%–80% Stops",
+      "headers": [
+        "Charging Tier / Network",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (127.66 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0642/mi** ($64.21/mo)",
+          "$0.0726/mi ($72.55/mo)",
+          "$0.0822/mi ($82.18/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0910/mi** ($90.96/mo)",
+          "$0.1028/mi ($102.78/mo)",
+          "$0.1164/mi ($116.43/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.1552/mi** ($155.16/mo)",
+          "$0.1753/mi ($175.34/mo)",
+          "$0.1986/mi ($198.61/mo)",
+          "—"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1819/mi** ($181.92/mo)",
+          "$0.2056/mi ($205.56/mo)",
+          "$0.2329/mi ($232.85/mo)",
+          "—"
+        ],
+        [
+          "Supercharger Member ($0.38/kWh + $12.99)",
+          "94%",
+          "**$0.2055/mi** ($205.50/mo)",
+          "$0.2305/mi ($230.52/mo)",
+          "$0.2594/mi ($259.40/mo)",
+          "$48.51 (+$12.99/mo)"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1976/mi** ($197.57/mo)",
+          "$0.2233/mi ($223.25/mo)",
+          "$0.2529/mi ($252.89/mo)",
+          "$49.79 per stop"
+        ],
+        [
+          "Supercharger Non-Member ($0.52/kWh)",
+          "94%",
+          "**$0.2634/mi** ($263.43/mo)",
+          "$0.2977/mi ($297.68/mo)",
+          "$0.3372/mi ($337.19/mo)",
+          "$66.38 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.2837/mi** ($283.69/mo)",
+          "$0.3206/mi ($320.57/mo)",
+          "$0.3631/mi ($363.12/mo)",
+          "$71.49 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Charging Playbook for GMC Sierra EV Denali Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target 800V 350 kW CCS1 hubs for fastest road-trip stops",
+          "text": "Use Electrify America, EVgo, or IONNA 350 kW stations when available to unlock full 800V 350 kW charging rather than 400V V3 Supercharger splitting."
+        },
+        {
+          "name": "Turn on Supercharger or EA Pass+ before every trip",
+          "text": "At 127.66 billed kWh per 20%–80% fill, a $12.99 Tesla pass saves $17.87 on stop #1 alone."
+        },
+        {
+          "name": "Install 60A or 100A hardwired AC at home if possible",
+          "text": "Stepping up from 40A NEMA 14-50 (14.0 hrs for 20%–80%) to 80A hardwired (7.0 hrs) fits full overnight refills inside $0.12/kWh TOU windows."
+        },
+        {
+          "name": "Carry both UL 2252 DC and 48A AC adapters",
+          "text": "Keep the 500A Vortex Plug for V3/V4 Superchargers and the 48A Tesla-to-J1772 adapter for resort and apartment Wall Connectors."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Sierra EV Denali utility TOU rates, apartment L2 bills, and 1-stop DCFC membership savings in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the GMC Sierra EV Denali charge at Tesla Superchargers?",
+      "a": "Yes. Using a UL 2252-compliant 500A/1000V NACS-to-CCS1 DC adapter, the Sierra EV Denali connects to US V3 and V4 Tesla Superchargers. Legacy V2 Superchargers remain unsupported."
+    },
+    {
+      "q": "Why does the Sierra EV Denali charge slower on 400V V3 Superchargers than 350 kW CCS1 stations?",
+      "a": "The Denali's 200.0 kWh pack charges at 800V up to 350 kW on 800V CCS1 dispensers, whereas 400V V3 Superchargers require switching the pack into parallel 400V mode, capping output near ~180–190 kW."
+    },
+    {
+      "q": "How long does a 20%–80% charge take on a NEMA 14-50 vs. an 80A hardwired charger?",
+      "a": "Adding 120.0 kWh takes roughly 14.0 hours on a 40A residential NEMA 14-50 outlet (9.60 kW wall, 8.54 kW stored), 16.2 hours on a 208V apartment outlet, or 7.0 hours on an 80A (19.2 kW) hardwired EVSE."
+    },
+    {
+      "q": "Does the $12.99/month Tesla Supercharger Membership pay off on a Sierra EV Denali?",
+      "a": "Yes—on your very first stop. A 20%–80% charge bills 127.66 wall kWh, cutting your cost from $66.38 ($0.52/kWh) to $48.51 ($0.38/kWh)—a $17.87 single-stop savings that immediately exceeds the $12.99 monthly fee."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/cadillac-optiq-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/ford-mustang-mach-e-ext-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-ioniq-6-rwd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

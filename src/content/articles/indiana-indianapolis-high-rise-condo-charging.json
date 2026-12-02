@@ -1,0 +1,277 @@
+{
+  "slug": "indiana-indianapolis-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/indiana-indianapolis-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "indiana & indianapolis high rise condo charging ev",
+  "title": "Indiana & Indianapolis: High-Rise Condo & Tower Garage EV Charging Costs",
+  "seoTitle": "Indianapolis & Indiana High-Rise Condo EV Charging: Submeter vs. DCFC",
+  "metaDescription": "Indianapolis high-rise condo EV charging runs $0.047–$0.081/mi on AES Indiana vs. $0.139/mi DCFC & 28 MPG gas. Run our Home vs. Public Comparator.",
+  "excerpt": "Compare unit-meter tie-ins, ANSI C12.20 HOA submetering, load-sharing pedestals, and public DCFC alternatives for high-rise condominium owners in Indianapolis and across Indiana. See exact winter kWh losses, NEC 625.42 workarounds, and install payback math.",
+  "quickAnswer": "Charging a 3.6 mi/kWh electric SUV for 1,000 miles per month in an Indianapolis high-rise condo garage costs $46.82/mo ($0.047/mi) on an AES Indiana $0.15/kWh unit-meter tap—or $31.21/mo ($0.031/mi) on $0.10/kWh overnight TOU—versus $81.15/mo on $0.26/kWh shared HOA pedestals and $138.89/mo ($177.78/mo in 15°F–25°F winter) at $0.47/kWh public DC fast chargers. Even with a $2,200 condo conduit pull, direct residential metering saves $92.07/mo over local DCFC and clears Indiana's $242/year EV registration surcharge in under 3 months.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime photograph inside a multi-story concrete downtown Indianapolis condominium parking deck showing a dark blue electric sedan parked in an assigned stall beside a structural pillar with tidy painted EMT conduit and a weatherproof steel charger lockbox, clean architectural LED garage lighting, eye-level wide shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark blue electric sedan parked beside a structural pillar with a steel EV charger lockbox inside an Indianapolis condo garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "High-Rise Condo Garage Charging Economics in Indianapolis & Indiana"
+    },
+    {
+      "type": "p",
+      "text": "High-rise and mid-rise condominium owners around Downtown Indianapolis's Mile Square, Mass Ave, Fountain Square, Carmel, and Fort Wayne face a different cost curve than suburban driveway owners. Because Indiana has **no statewide Right-to-Charge law**, condo associations control common-element conduit routing, core drilling through concrete slabs, and electrical room tie-ins. Still, **Indiana Code § 8-1-2-1.3** explicitly allows condo associations and commercial property owners to resell electricity per kilowatt-hour for EV charging without being regulated as a public utility—opening the door to fair, metered garage solutions."
+    },
+    {
+      "type": "p",
+      "text": "To compare condo stall options fairly against downtown fast chargers or gasoline, every calculation must apply **wall-to-wheel conversion efficiency**: **85% efficiency** (15% loss) on 120V Level 1, **89% efficiency** (11% loss) on 240V Level 2, and **94% efficiency** (6% loss) on DC fast charging (DCFC). A benchmark **3.6 mi/kWh** electric SUV (`27.78` battery kWh per 100 miles) pulls **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC for 1,000 mild miles (`65°F–75°F`). During **15°F–25°F Indiana winter cold spells**, cabin heat and battery thermal conditioning trigger our **1.28x (+28%)** winter multiplier, lifting Level 2 draw to **399.5 wall kWh** and DCFC draw to **378.3 wall kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Indianapolis & Indiana High-Rise Condo Monthly Cost Comparison (3.6 mi/kWh EV, 1,000 Miles/Month)",
+      "headers": [
+        "Condo / Public Charging Option",
+        "Rate & Wall Eff.",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "Freezing Winter (+28%)",
+        "vs. $3.25/gal Gas (28 MPG = $116.07)"
+      ],
+      "rows": [
+        [
+          "AES Indiana / I&M Off-Peak EV TOU (Unit Meter L2)",
+          "$0.10/kWh (89%)",
+          "$0.0312/mi",
+          "$31.21/mo",
+          "$39.95/mo",
+          "Saves $84.86/mo mild"
+        ],
+        [
+          "AES Indiana Standard Residential (Unit Meter L2)",
+          "$0.15/kWh (89%)",
+          "$0.0468/mi",
+          "$46.82/mo",
+          "$59.93/mo",
+          "Saves $69.25/mo mild"
+        ],
+        [
+          "Tower Garage 120V Outlet (Res Rate L1)",
+          "$0.15/kWh (85%)",
+          "$0.0490/mi",
+          "$49.02/mo",
+          "$62.74/mo",
+          "Saves $67.05/mo mild"
+        ],
+        [
+          "HOA Submetered / Shared Condo L2 (Indy Avg)",
+          "$0.26/kWh (89%)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$103.87/mo",
+          "Saves $34.92/mo mild"
+        ],
+        [
+          "Commercial Managed Pedestal (US Apt Benchmark)",
+          "$0.29/kWh (89%)",
+          "$0.0905/mi",
+          "$90.51/mo",
+          "$115.86/mo",
+          "Saves $25.56/mo mild"
+        ],
+        [
+          "Public Curbside / Garage Retail L2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$135.83/mo",
+          "Saves $9.95/mo mild"
+        ],
+        [
+          "Public DCFC Off-Peak Tier",
+          "$0.39/kWh (94%)",
+          "$0.1152/mi",
+          "$115.25/mo",
+          "$147.52/mo",
+          "Saves $0.82/mo mild"
+        ],
+        [
+          "Indianapolis Local Public DCFC",
+          "$0.47/kWh (94%)",
+          "$0.1389/mi",
+          "$138.89/mo",
+          "$177.78/mo",
+          "+$22.82/mo mild (+$61.71 winter)"
+        ],
+        [
+          "National Peak Public DCFC",
+          "$0.56/kWh (94%)",
+          "$0.1655/mi",
+          "$165.48/mo",
+          "$211.82/mo",
+          "+$49.41/mo mild (+$95.75 winter)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Unit-Meter Tie-In vs. HOA Submetering vs. Load-Sharing Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "In multi-story Indianapolis towers, electrical meter closets are often grouped on lower garage levels or inside central riser shafts. How your stall connects to those meters determines whether you pay **$0.10–$0.15/kWh** residential rates or **$0.26–$0.29/kWh** commercial pedestal markups:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Direct Unit-Meter Tie-In ($0.10–$0.15/kWh):** Best for buildings where your unit's meter bank sits within 50–120 feet of your deeded stall. Every kilowatt-hour bills directly to your AES Indiana or Indiana Michigan Power (I&M) account, letting you enroll in **$0.10/kWh** off-peak EV TOU or AES Indiana Managed EV Charging Rewards.",
+        "**ANSI C12.20 Revenue Submetering ($0.18–$0.26/kWh):** When unit meters sit floors away, tapping the garage house panel through a revenue-grade sub-meter lets the HOA bill you per kWh under **IC § 8-1-2-1.3**. Even if the association adds a modest commercial tariff buffer up to **$0.26/kWh**, you still save **$57.74/mo** in mild weather (`$73.91/mo` in winter) compared to **$0.47/kWh** Indianapolis DCFC.",
+        "**Commercial Load-Sharing Pedestals ($0.26–$0.29/kWh + software fees):** Third-party managed networks split one 60A–100A breaker across 4 to 8 stalls and handle credit-card billing. Watch out for monthly SaaS platform markups and commercial utility **demand charges**, which can inflate host electricity bills if multiple residents plug in simultaneously between 4:00 p.m. and 8:00 p.m."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Clearing Indiana's $242/Year EV Registration Surcharge",
+      "text": "Indiana BMV charges a **$242/year** supplemental EV registration fee (**$81/year** for hybrids/PHEVs) plus a $15 TIIF fee. On an Indianapolis unit-meter tap at **$0.15/kWh ($46.82/mo)**, you save **$69.25/mo** vs. **$3.25/gal** gas (28 MPG) and **$92.07/mo** vs. **$0.47/kWh** public DCFC—paying off the entire $242 state fee in **2.6 to 3.5 months**. By contrast, relying 100% on **$0.47/kWh DCFC** costs **$22.82/mo mild** and **$61.71/mo winter** more than gas before even counting the registration fee."
+    },
+    {
+      "type": "h2",
+      "text": "Install Payback Math & NEC 625.42 Load-Sharing Workarounds"
+    },
+    {
+      "type": "p",
+      "text": "Concrete condo towers frequently reject 50A **NEMA 14-50** requests because the building's 208V/240V garage house panel lacks spare amperage—not because the board dislikes EVs. Under **NEC Article 625.42**, proposing an **Energy Management System (EMS)** load controller or stepping down to a **20A 240V NEMA 6-20 (16A continuous = 3.84 kW)** circuit cuts panel demand by 60% while still adding **~123 miles per 10-hour overnight park**."
+    },
+    {
+      "type": "table",
+      "caption": "Indianapolis Condo Stall Wiring Payback vs. $0.47/kWh Local DCFC & $3.25/gal Gas (1,000 Mi/Mo Mild)",
+      "headers": [
+        "Condo Installation Scope",
+        "Typical Quote",
+        "Monthly Bill ($0.15/kWh)",
+        "Monthly Savings vs. $0.47 DCFC",
+        "Payback vs. DCFC",
+        "Payback vs. $3.25/gal Gas"
+      ],
+      "rows": [
+        [
+          "NEMA 6-20 (240V/20A, 16A Cont.) Short Run",
+          "$1,400",
+          "$46.82/mo",
+          "$92.07/mo",
+          "15.2 months",
+          "20.2 months"
+        ],
+        [
+          "Long EMT Conduit Pull + Unit Meter Tie-In",
+          "$2,200",
+          "$46.82/mo",
+          "$92.07/mo",
+          "23.9 months",
+          "31.8 months"
+        ],
+        [
+          "NEC 625.42 Load Controller + Sub-Meter",
+          "$3,200",
+          "$46.82/mo",
+          "$92.07/mo",
+          "34.8 months",
+          "46.2 months"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F** Indiana winters, DCFC savings expand even faster: unit-metered **$0.15/kWh** power jumps only to **$59.93/mo** while **$0.47/kWh** DCFC surges to **$177.78/mo**, generating **$117.85/mo** in winter savings and shaving 3–5 months off real-world payback."
+    },
+    {
+      "type": "h2",
+      "text": "How to Secure Indianapolis HOA Approval & Protect Shared Garage Gear"
+    },
+    {
+      "type": "p",
+      "text": "Because Indiana condo boards face zero statutory approval deadlines, your architectural modification packet must eliminate every financial, fire-code, and aesthetic objection up front. Review our full [HOA and condo Right-to-Charge request guide](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/) and follow this five-step playbook:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify deeded vs. limited common element stall rights",
+          "text": "Pull your condo Master Deed and CC&Rs to confirm your parking bay is deeded or assigned as a limited common element, and locate the nearest electrical room on your garage level."
+        },
+        {
+          "name": "Obtain a NEC Article 220 load calculation from a licensed Indiana electrician",
+          "text": "Ask for two quotes: a 16A **NEMA 6-20** or 24A/32A **NEC 625.42** load-managed circuit, and confirm fire-stop putty or sleeves where EMT conduit penetrates concrete fire walls."
+        },
+        {
+          "name": "Cite Indiana Code § 8-1-2-1.3 for sub-metered billing",
+          "text": "If tying into an HOA house panel, attach IC § 8-1-2-1.3 showing the association can legally bill exact kWh reimbursement without becoming a regulated utility."
+        },
+        {
+          "name": "Specify lockable, UL/IP65 hardware & NEC 80% limits",
+          "text": "Commit to hardware housed inside a locked enclosure and capped at **80% of breaker rating** (16A on 20A, 24A on 30A, 40A on 50A) with zero dangling cords in drive aisles."
+        },
+        {
+          "name": "Deliver a Certificate of Insurance (COI) & removal agreement",
+          "text": "Include your contractor's general liability COI, an HO-6 condo policy endorsement naming the HOA as additional insured, and a move-out restoration covenant."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Public DCFC Fallback & High-Rise Garage Hardware Specs",
+      "text": "If your condo board restricts installations to shared receptacles, pair a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, swappable NEMA 5-15 & 14-50 plugs, FCC & IP65)** with a **Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, Cold-Rolled Steel / IP65)** on your garage column so neighbors cannot unplug or tamper with your cordset, and keep a **Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber)** handy if your stall borders a pedestrian walkway. Drivers forced onto I-65, I-70, or I-465 public fast chargers should cut **$0.47–$0.56/kWh** walk-up rates using **EA Pass+ ($7.00/mo, breaks even at 50 kWh/mo)** or **Tesla Supercharger Membership ($12.99/mo, breaks even at 93 kWh/mo)** paired with a **UL 2252** NACS-to-CCS1 adapter for non-Tesla CCS1 EVs."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Condo Garage Equipment & Public Backup Checklist"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Lets condo owners dial exact 16A, 24A, or 32A draw to match HOA-approved panel capacity and swap between 120V NEMA 5-15 and 240V NEMA 14-50 plugs.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, J1772 / NACS):** Secures plug-in EVSE bricks inside shared Indianapolis parking decks against unauthorized unplugging and dust/moisture.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope):** Protects cords routed along garage pedestrian lanes to satisfy condo slip-and-fall liability rules."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact AES Indiana rate, HOA submeter markup, and winter kWh penalty in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare condo wiring payback in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Indiana have a Right-to-Charge law forcing Indianapolis condo boards to approve EV chargers?",
+      "a": "No. Indiana does not have a statewide Right-to-Charge statute, so your condo Master Deed, CC&Rs, and architectural review rules govern approvals. However, Indiana Code § 8-1-2-1.3 allows HOAs and landlords to legally bill residents per kWh for EV electricity without becoming a regulated utility, which helps win board support for sub-metered installs."
+    },
+    {
+      "q": "Why does my condo HOA insist on a 16A or 24A charger instead of a 50A NEMA 14-50 outlet?",
+      "a": "Multi-story concrete towers often have limited spare capacity on garage house panels. Under NEC Article 625 continuous-load rules, a 50A circuit requires 40A continuous capacity, whereas a 240V 20A NEMA 6-20 draws just 16A continuous (3.84 kW) and adds roughly 123 miles per 10-hour night—avoiding costly transformer upgrades."
+    },
+    {
+      "q": "How much more does Indianapolis condo EV charging cost during freezing winter weather?",
+      "a": "At 15°F–25°F (+28% winter energy penalty), 1,000 miles in a 3.6 mi/kWh SUV rises from $46.82/mo to $59.93/mo on AES Indiana's $0.15/kWh residential rate, from $81.15/mo to $103.87/mo on $0.26/kWh shared HOA Level 2, and from $138.89/mo to $177.78/mo on $0.47/kWh public DC fast charging."
+    },
+    {
+      "q": "Are plug-in hybrids cheaper to fuel on gas or on a shared Indianapolis condo Level 2 charger?",
+      "a": "At $3.25/gal local gasoline, a 38 MPG Toyota RAV4 Prime costs $0.0855/mi in hybrid mode, putting its Level 2 electric parity at $0.221/kWh (89% efficiency). Charging on a $0.15/kWh unit meter ($0.0581/mi) saves 32% over gas, whereas a $0.26/kWh shared HOA pedestal ($0.1007/mi) costs slightly more per mile than running on gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/south-carolina-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/south-carolina-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/alabama-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

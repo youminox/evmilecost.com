@@ -1,0 +1,266 @@
+{
+  "slug": "hartford-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/hartford-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost hartford ct",
+  "title": "EV Charging Cost in Hartford, CT: Home vs. Public",
+  "seoTitle": "Hartford, CT EV Charging Cost: Eversource CT TOU vs. DCFC",
+  "metaDescription": "Hartford EV charging runs $0.059/mi ($59.30/mo) on Eversource CT TOU vs. $0.109/mi apartment L2 and $3.48/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Steep Eversource Connecticut supply-and-delivery tariffs paired with $3.48/gal gasoline and cold New England winters make off-peak timing critical in Hartford. Learn how Connecticut's Right-to-Charge law (SB 4 / CGS § 47-68a), freezing winter range draw, and PHEV break-evens affect your monthly fuel budget.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Hartford, CT costs $59.30/mo ($0.0593/mi) on Eversource CT's $0.19/kWh off-peak TOU rate, $87.39/mo ($0.0874/mi) on $0.28/kWh standard residential Level 2, and $109.24/mo ($0.1092/mi) on $0.35/kWh apartment shared Level 2 after 11% AC losses. All three mild-weather AC rates beat $3.48/gal gas ($124.29/mo at 28 MPG), yet a 28% freezing-winter penalty pushes apartment L2 to $139.83/mo and $0.56/kWh public DCFC climbs to $165.48/mo mild ($211.82/mo winter)—up to $87.53/mo pricier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter afternoon photograph of a slate blue electric crossover SUV parked beside a brick Victorian-era multifamily home in West Hartford, Connecticut, plugged into a driveway Level 2 charging unit with bare oak trees and light snow dusting the lawn, clean natural light, realistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Slate blue electric crossover charging in a brick multifamily driveway in West Hartford, Connecticut"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Eversource CT Rates vs. $3.48/gal Hartford Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Greater Hartford sits in one of the highest-rate electricity markets in the Lower 48: **Eversource CT** standard residential power averages **$0.28/kWh** all-in, while enrolling in off-peak Time-of-Use (**TOU**) cuts overnight charging to **$0.19/kWh**. Across Downtown Hartford, West Hartford, Glastonbury, and Manchester apartments, shared Level 2 garages typically bill **$0.35/kWh**, whereas walk-up public DC fast chargers (**DCFC**) along I-84 and I-91 average **$0.56/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "At **$0.28–$0.56/kWh**, **wall-to-wheel charging efficiency** meaningfully changes monthly totals. Standard **120V Level 1 outlets** run at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** reaches **94% efficiency** (6% loss). A **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`) requires **326.80 wall kWh** per 1,000 miles on Level 1, **312.11 wall kWh** on Level 2, and **295.51 wall kWh** on DCFC. With Hartford regular gasoline near **$3.48/gal**, a **28 MPG gas car** costs **$0.1243/mi ($124.29/mo)** and a **48 MPG hybrid** costs **$0.0725/mi ($72.50/mo)**."
+    },
+    {
+      "type": "h2",
+      "text": "Hartford EV Charging Cost Matrix by Tier & Freezing Winter Draw"
+    },
+    {
+      "type": "p",
+      "text": "Connecticut winters regularly drop into the **15°F–25°F** band, adding **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to EV consumption for cabin heat and cold-pack conditioning. Notice how freezing temperatures flip **$0.35/kWh** apartment Level 2 from a small savings into a slight premium over gasoline:"
+    },
+    {
+      "type": "table",
+      "caption": "Hartford, CT 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Eversource CT / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "Winter 15°F–25°F 1.28x ($/mi | $/mo)",
+        "Savings vs. $3.48/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.28/kWh (85%)",
+          "326.80 kWh",
+          "$0.0915/mi | $91.50/mo",
+          "$0.1171/mi | $117.12/mo",
+          "Saves $32.78 mild | $7.16 winter"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Eversource CT)",
+          "$0.19/kWh (89%)",
+          "312.11 kWh",
+          "$0.0593/mi | $59.30/mo",
+          "$0.0759/mi | $75.91/mo",
+          "Saves $64.98 mild | $48.38 winter"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.28/kWh (89%)",
+          "312.11 kWh",
+          "$0.0874/mi | $87.39/mo",
+          "$0.1119/mi | $111.86/mo",
+          "Saves $36.89 mild | $12.43 winter"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.35/kWh (89%)",
+          "312.11 kWh",
+          "$0.1092/mi | $109.24/mo",
+          "$0.1398/mi | $139.83/mo",
+          "Saves $15.05 mild | +$15.54 winter"
+        ],
+        [
+          "Public DC Fast Charging (DCFC)",
+          "$0.56/kWh (94%)",
+          "295.51 kWh",
+          "$0.1655/mi | $165.48/mo",
+          "$0.2118/mi | $211.82/mo",
+          "+$41.20 mild | +$87.53 winter"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark",
+          "$3.48/gal (ICE)",
+          "20.83 gal",
+          "$0.0725/mi | $72.50/mo",
+          "$0.0725/mi | $72.50/mo",
+          "Saves $51.79/mo vs. 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.398/kWh on Level 2 ($0.311/kWh in Freezing Winter)",
+      "text": "Against **$3.48/gal** gas (**$124.29/mo** at 28 MPG), a 3.6 mi/kWh Model Y breaks even at **$0.398/kWh** on Level 2 (`$0.421/kWh` on DCFC) in mild weather—and drops to **$0.311/kWh** on Level 2 (`$0.329/kWh` on DCFC) during **15°F–25°F** Hartford winters. That makes **$0.19/kWh** Eversource TOU (`$59.30–$75.91/mo`) the clear winner, while **$0.56/kWh** DCFC exceeds gas year-round."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Economics Across Hartford Powertrains"
+    },
+    {
+      "type": "p",
+      "text": "When electricity runs **$0.28–$0.35/kWh**, high `mi/kWh` efficiency separates modest bills from gas-level spending. Notice below how a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) keeps residential bills at **$76.73/mo**, whereas a **Ford F-150 Lightning ER** (`2.2 mi/kWh`) hits **$143.00/mo** on flat Eversource residential power—and plug-in hybrids (**PHEVs**) flip to gas parity much earlier:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Hartford (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Eversource TOU ($0.19)",
+        "Residential ($0.28)",
+        "Apartment L2 ($0.35)",
+        "Public DCFC ($0.56)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$52.07/mo ($0.0521/mi)",
+          "$76.73/mo ($0.0767/mi)",
+          "$95.92/mo ($0.0959/mi)",
+          "$145.30/mo ($0.1453/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$59.30/mo ($0.0593/mi)",
+          "$87.39/mo ($0.0874/mi)",
+          "$109.24/mo ($0.1092/mi)",
+          "$165.48/mo ($0.1655/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$62.79/mo ($0.0628/mi)",
+          "$92.53/mo ($0.0925/mi)",
+          "$115.66/mo ($0.1157/mi)",
+          "$175.22/mo ($0.1752/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$68.87/mo ($0.0689/mi)",
+          "$101.49/mo ($0.1015/mi)",
+          "$126.86/mo ($0.1269/mi)",
+          "$192.18/mo ($0.1922/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$97.04/mo ($0.0970/mi)",
+          "$143.00/mo ($0.1430/mi)",
+          "$178.75/mo ($0.1788/mi)",
+          "$270.79/mo ($0.2708/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$73.61/mo ($0.0736/mi)",
+          "$108.49/mo ($0.1085/mi)",
+          "$135.61/mo ($0.1356/mi)",
+          "AC Only (Gas = $0.0916/mi)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$53.37/mo ($0.0534/mi)",
+          "$78.65/mo ($0.0787/mi)",
+          "$98.31/mo ($0.0983/mi)",
+          "AC Only (Gas = $0.0669/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For Hartford PHEV drivers, **$3.48/gal** gas sets a 38 MPG **Toyota RAV4 Prime** at **$0.0916/mi ($91.58/mo)** and a 52 MPG **Toyota Prius Prime** at **$0.0669/mi ($66.92/mo)**. After 11% Level 2 losses, electricity breaks even at **$0.236/kWh** (`$0.185/kWh` in winter, `$0.226/kWh` on Level 1) for the RAV4 Prime and **$0.238/kWh** for the Prius Prime. That means **Eversource TOU ($0.19/kWh)** beats gas cleanly in mild weather, whereas **$0.28/kWh flat residential** and **$0.35/kWh apartment L2** cost **$12 to $44/mo more** than burning gasoline. Compare hybrid strategies in our [PHEV electric vs. gas cost guides](/phev-electric-vs-gas-costs/)."
+    },
+    {
+      "type": "h2",
+      "text": "Connecticut Right-to-Charge Law (SB 4 / CGS § 47-68a) & Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "Unlike states without renter protections, **Connecticut Right-to-Charge law (SB 4 / CGS § 47-68a)** protects both **apartment renters and condo owners** requesting Level 2 charging access at their own expense—and Connecticut imposes **$0/year** in extra EV road-use registration fees. Moving off **$0.56/kWh** DC fast stations onto an apartment Level 2 stall (**$0.35/kWh**) or residential TOU (**$0.19/kWh**) saves **$56.24 to $106.18/mo** in mild weather. Review renter request templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and state incentives in our [EV charging rebates and incentives hub](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rules & Winter-Ready Hardware for Hartford",
+      "text": "Under **CGS § 47-68a**, landlords and condo boards require code-compliant **NEC 80% continuous load** sizing: **12A max** on 15A 120V circuits, **24A max** on 30A dryer outlets, and **40A max** on 50A circuits. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** handles both **NEMA 5-15 and 14-50** plugs in freezing slush. For I-84/I-91 corridor travel, CCS1 EVs unlock **Tesla V3/V4 Superchargers** via a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS drivers using downtown ChargePoint, Blink, or FLO stalls need an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "4 Strategies to Keep Hartford Charging Below $80/Month"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in Eversource CT TOU ($0.19/kWh) or managed-charging rebates:** Cutting flat $0.28/kWh residential power down to $0.19/kWh saves **$28.09/mo** mild and **$35.95/mo** in freezing January weather.",
+        "**Precondition your cabin and battery on wall power:** Drawing winter heat from Eversource AC before unplugging minimizes the `1.28x` cold penalty on I-84/I-91 commutes.",
+        "**Carry a 25% DCFC pass for winter road trips:** At **$0.56/kWh**, a **$7/mo** discount pass drops rates to **$0.420/kWh** (saving **$0.140/kWh**), breaking even at just **50.0 wall kWh/mo**—barely **1.04 Model Y 20%–80% sessions** (47.9 wall kWh each).",
+        "**Benchmark Northeast neighbors:** Compare New England and Upstate NY utilities in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cite Connecticut SB 4 / CGS § 47-68a for apartment or condo Level 2",
+          "text": "Request a dedicated or submetered Level 2 circuit using Eversource CT's multifamily make-ready incentives to escape $0.56/kWh DCFC."
+        },
+        {
+          "name": "Schedule charging inside Eversource off-peak hours",
+          "text": "Keep Model Y fueling at $59.30/mo ($75.91/mo in winter) rather than $87.39–$111.86/mo on flat residential rates."
+        },
+        {
+          "name": "Run PHEVs on gas above $0.236/kWh",
+          "text": "Charge RAV4 Prime and Prius Prime PHEVs on $0.19/kWh TOU or free workplace stalls, and switch to hybrid gas at $0.28–$0.35/kWh."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Simulate Your Hartford EV or PHEV Budget"
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Eversource CT rate, winter mileage share, and vehicle efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. fast plazas in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Eversource CT EV charging cost per month in Hartford?",
+      "a": "For 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range (89% Level 2 efficiency), Eversource CT's $0.19/kWh off-peak TOU costs $59.30/mo ($0.0593/mi) mild and $75.91/mo in freezing winter, while $0.28/kWh flat residential runs $87.39/mo mild and $111.86/mo in winter—still under $3.48/gal gasoline ($124.29/mo at 28 MPG)."
+    },
+    {
+      "q": "Does Connecticut's Right-to-Charge law cover Hartford renters?",
+      "a": "Yes. Connecticut SB 4 (CGS § 47-68a) protects both residential tenants and condominium unit owners who request permission to install a Level 2 charger in an assigned space at their own expense, subject to reasonable electrical safety and landlord guidelines. Connecticut also charges $0/year in extra EV road-use fees."
+    },
+    {
+      "q": "Is $0.35/kWh apartment Level 2 cheaper than gas during a Hartford winter?",
+      "a": "Only in mild weather. At $3.48/gal gas ($124.29/mo at 28 MPG), $0.35/kWh apartment Level 2 costs $109.24/mo mild (saving $15.05/mo), but a 28% freezing-winter heating penalty pushes it to $139.83/mo—exceeding gas by $15.54/mo. Switching to Eversource $0.19/kWh TOU saves $48.38/mo even in winter."
+    },
+    {
+      "q": "Should Hartford PHEV owners plug in on flat $0.28/kWh Eversource residential power?",
+      "a": "No. With $3.48/gal gas, a 38 MPG RAV4 Prime costs $0.0916/mi ($91.58/mo) and a 52 MPG Prius Prime costs $0.0669/mi ($66.92/mo) on gasoline, setting Level 2 electricity break-even at $0.236–$0.238/kWh. Only $0.19/kWh TOU (or free/cheap workplace L2) beats gas in Hartford."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/albany-ev-charging-cost/",
+    "/city-ev-charging-costs/syracuse-ev-charging-cost/",
+    "/city-ev-charging-costs/wilmington-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

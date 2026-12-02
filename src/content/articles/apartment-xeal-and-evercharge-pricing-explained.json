@@ -1,0 +1,235 @@
+{
+  "slug": "apartment-xeal-and-evercharge-pricing-explained",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/apartment-xeal-and-evercharge-pricing-explained/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "xeal and evercharge apartment ev pricing",
+  "title": "Xeal & EverCharge Apartment EV Pricing Explained: How Submetered Billing Works",
+  "seoTitle": "Xeal & EverCharge Apartment EV Pricing Explained: Fees & Real $/Mi",
+  "metaDescription": "Xeal and EverCharge apartment EV pricing averages $0.25–$0.39/kWh plus idle or admin fees ($78–$122/1k mi). Run exact numbers in our EV Cost Calculator.",
+  "excerpt": "Understand how Xeal and EverCharge apartment charging systems meter electricity, pass through property markups, and handle underground cellular dead zones. Compare typical $/kWh tiers, monthly subscription add-ons, and winter $/mile costs against public DC fast charging.",
+  "quickAnswer": "Most US apartments running Xeal or EverCharge Level 2 chargers bill between $0.25 and $0.39/kWh (89% Level 2 efficiency)—translating to $78.03 to $121.72/month ($0.078–$0.122/mi) for 1,000 miles in a 3.6 mi/kWh SUV. When properties layer a $10–$15/month EverCharge admin fee onto a $0.29/kWh rate, your effective rate climbs to $0.32–$0.34/kWh ($100.51–$105.51/mo)—still cheaper than $0.56/kWh peak DC fast charging ($165.48/mo) but higher than 120V outlets ($55.56/mo).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior photograph of an underground US multifamily apartment garage showing a row of sleek wall-mounted smart Level 2 EV chargers wired in galvanized conduit along a painted concrete wall, a silver electric crossover plugged into one bay while a commuter opens the rear door, cool overhead LED fixtures, 35mm architectural view, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Row of wall-mounted submetered Level 2 EV chargers inside an underground US apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Apartments Choose Xeal and EverCharge Over Standard Public Networks"
+    },
+    {
+      "type": "p",
+      "text": "When apartment developers retrofit an existing concrete parking garage, two technical bottlenecks block standard public pedestals: **zero cell signal three floors underground** and **limited 100A–200A electrical sub-panels**. **Xeal** and **EverCharge** solve those exact multi-family pain points in different ways—which directly shapes how they bill residents every month."
+    },
+    {
+      "type": "p",
+      "text": "**Xeal** relies on a self-reliant **Bluetooth Low Energy (BLE) cryptographic token system** (Apollo protocol): your smartphone carries encrypted session credentials so the charger starts immediately in a concrete bunker with zero Wi-Fi or cellular bars. **EverCharge** specializes in **SmartPower dynamic load management**, allowing property owners to install 8 to 20 dedicated or shared Level 2 stations on an existing electrical feed by throttling output dynamically across active cars. Because properties pay software, hardware, and commercial utility bills on top of wholesale power, both platforms typically pass through **$0.25 to $0.39/kWh**—sometimes paired with monthly service fees or idle penalties."
+    },
+    {
+      "type": "h2",
+      "text": "Real $/kWh & Monthly Cost Math on Xeal and EverCharge"
+    },
+    {
+      "type": "p",
+      "text": "At **89% Level 2 AC charging efficiency**, driving **1,000 miles per month** in a **3.6 mi/kWh** electric SUV requires **312.11 billed kWh** (versus 277.8 net kWh stored in the battery). Unlike dedicated stall setups where you plug in overnight with zero move-car fines, shared-bay Xeal deployments may activate idle penalties, while dedicated-stall EverCharge setups often include a **$10–$20/month account or maintenance fee** or tiered kWh bundle:"
+    },
+    {
+      "type": "table",
+      "caption": "Xeal & EverCharge Apartment Billing Scenarios (3.6 mi/kWh SUV, 1,000 Miles/Month, 89% L2 Efficiency)",
+      "headers": [
+        "Property Billing Structure",
+        "Rate & Monthly Add-On",
+        "Billed kWh (1,000 mi)",
+        "Total Monthly Spend",
+        "Effective $/kWh",
+        "Cost / Mile",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "Low Utility Pass-Through ($0.25/kWh)",
+          "$0.25/kWh + $0 fee",
+          "312.1 kWh",
+          "$78.03/mo",
+          "$0.250/kWh",
+          "$0.078/mi",
+          "Saves $45.18/mo"
+        ],
+        [
+          "US Apartment L2 Benchmark ($0.29/kWh)",
+          "$0.29/kWh + $0 fee",
+          "312.1 kWh",
+          "$90.51/mo",
+          "$0.290/kWh",
+          "$0.091/mi",
+          "Saves $32.70/mo"
+        ],
+        [
+          "EverCharge Base + $15/mo Admin Fee",
+          "$0.29/kWh + $15.00/mo",
+          "312.1 kWh",
+          "$105.51/mo",
+          "$0.338/kWh",
+          "$0.106/mi",
+          "Saves $17.70/mo"
+        ],
+        [
+          "High-Cost Metro Submeter ($0.34/kWh)",
+          "$0.34/kWh + $0 fee",
+          "312.1 kWh",
+          "$106.12/mo",
+          "$0.340/kWh",
+          "$0.106/mi",
+          "Saves $17.09/mo"
+        ],
+        [
+          "Commercial Demand Markup ($0.39/kWh)",
+          "$0.39/kWh + $0 fee",
+          "312.1 kWh",
+          "$121.72/mo",
+          "$0.390/kWh",
+          "$0.122/mi",
+          "Saves $1.49/mo"
+        ],
+        [
+          "Shared Stall + 40 Min/Wk Idle ($0.30/min)",
+          "$0.29/kWh + $48.00/mo idle",
+          "312.1 kWh",
+          "$138.51/mo",
+          "$0.444/kWh",
+          "$0.139/mi",
+          "Costs $15.30/mo more"
+        ],
+        [
+          "Freezing Winter 15°F–25°F ($0.29/kWh)",
+          "$0.29/kWh (+28% kWh)",
+          "399.5 kWh",
+          "$115.85/mo",
+          "$0.290/kWh",
+          "$0.116/mi",
+          "Saves $7.36/mo"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for Fixed Monthly Bundles If You Drive Under 500 Miles/Month",
+      "text": "If an EverCharge building charges a **$15/month software fee** on top of $0.29/kWh and you only drive **450 miles/month** (140.5 kWh billed = $40.73 energy), that fixed fee adds **$0.107/kWh**, lifting your effective price to **$0.397/kWh ($55.73/mo)**. Check our [15-mile daily commute budget](/apartment-ev-charging-guides/15-mile-daily-commute-apartment-ev-cost/) before signing up for fixed-fee bundles."
+    },
+    {
+      "type": "h2",
+      "text": "How EverCharge SmartPower Load-Sharing Affects Charge Time"
+    },
+    {
+      "type": "p",
+      "text": "Load-managed apartment chargers rarely deliver a steady 9.6 kW or 11.5 kW all evening when neighbors plug in simultaneously. Between 6:00 PM and 10:00 PM, an EverCharge or load-managed Xeal bank might throttle each active vehicle down to **3.3 kW to 4.8 kW** until early vehicles finish, then ramp remaining cars back up to **7.2 kW** after midnight."
+    },
+    {
+      "type": "p",
+      "text": "Because **per-kWh billing** charges strictly for kilowatt-hours delivered—not minutes plugged in—temporary power throttling does not raise your electricity cost. Even at an average **3.8 kW**, a 10-hour overnight park (9:00 PM to 7:00 AM) delivers **33.8 kWh net (122 miles)** in a 3.6 mi/kWh SUV, plenty for a 30-to-75-mile daily commute. Only **hourly-billed** shared stations penalize you when load sharing cuts power in half."
+    },
+    {
+      "type": "h2",
+      "text": "Xeal vs. EverCharge for PHEV Renters & Winter Drivers"
+    },
+    {
+      "type": "p",
+      "text": "While BEV commuters comfortably beat **$0.56/kWh peak DC fast charging ($165.48/mo)** on Xeal or EverCharge, **plug-in hybrid (PHEV) drivers** face tight gas break-even thresholds. A **Toyota RAV4 Prime** (2.9 mi/kWh EV, **38 MPG hybrid**) drives on **$3.45/gal regular gasoline** for **$0.0908/mile**. Accounting for **89% Level 2 efficiency**, the RAV4 Prime breaks even with gas at **$0.234/kWh** in mild weather and **$0.183/kWh** in **15°F–25°F winters**. Paying $0.29–$0.39/kWh on a submetered garage charger costs **$0.112–$0.151/mile**—more expensive than filling the gas tank."
+    },
+    {
+      "type": "h2",
+      "text": "5 Checks Before Enrolling in Your Building's Submetered EV Plan"
+    },
+    {
+      "type": "p",
+      "text": "Property management companies set the actual retail markup inside Xeal and EverCharge dashboards. Verify these five terms before linking a payment card or paying a stall-activation deposit:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Ask whether the rate is flat per-kWh or Time-of-Use (TOU)",
+          "text": "Some properties mirror local utility TOU windows (for instance, $0.22/kWh from 9 PM–4 PM vs. $0.45/kWh from 4 PM–9 PM). Setting a 9:15 PM scheduled start inside your car saves $25–$40/month."
+        },
+        {
+          "name": "Check for monthly portal, admin, or stall-reservation fees",
+          "text": "Divide any $10–$25 monthly service fee by your expected monthly kWh to get your true all-in $/kWh before comparing against [smart 20A Orange or Pando outlets](/apartment-ev-charging-guides/orange-outlet-and-pando-electric-apartment-guide/)."
+        },
+        {
+          "name": "Confirm overnight idle-fee grace periods on shared stalls",
+          "text": "On shared Xeal banks, ask if idle fees ($0.25–$0.40/min) pause between 10 PM and 7 AM. If they run 24/7, cap sessions at 80% or charge during evening hours when you can move the car."
+        },
+        {
+          "name": "Verify whether the property pays utility rates or commercial demand markups",
+          "text": "Compare the posted rate against $0.39/kWh off-peak DCFC (94% efficiency = $115.25/mo for 1,000 mi). If your garage charges $0.42+/kWh, off-peak fast charging with a **UL 2252 NACS-to-CCS1 adapter** actually costs less."
+        },
+        {
+          "name": "Test app handoff in low-signal basement stalls",
+          "text": "Verify Bluetooth permissions stay enabled for Xeal underground, and confirm whether EverCharge requires Wi-Fi repeater coverage at your specific parking level."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Why Submetered Garages Still Require Safe Hardware Habits",
+      "text": "Submetered pedestals carry built-in **NEC Article 625** ground-fault protection, but shared stalls still invite cord friction and neighbor unplugging. Never force a J1772 handle, verify your adapter carries **UL 2252** or **FCC/IP65** safety ratings, and check our [75-mile daily commute apartment cost guide](/apartment-ev-charging-guides/75-mile-daily-commute-apartment-ev-cost/) if you drive over 2,000 miles/month."
+    },
+    {
+      "type": "h2",
+      "text": "Backup Hardware for Submetered Apartment Garages"
+    },
+    {
+      "type": "p",
+      "text": "Even in buildings equipped with Xeal or EverCharge pedestals, occupied stalls or blocked bays happen regularly. Keeping three compact accessories in the cargo well covers every contingency:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Bridges the gap when a neighbor's gas car or finished EV blocks the primary bay next to a shared Xeal pedestal.",
+        "**Public J1772-to-NACS Charger Lock Ring (2-Pack, Mechanical Lock, Reinforced Polymer):** Prevents passersby from detaching the J1772 handle from your NACS adapter while charging overnight in a multi-tenant garage.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Gives you an instant backup with swappable **NEMA 5-15** and **NEMA 14-50** plugs when traveling or using an approved auxiliary garage receptacle."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your building's Xeal or EverCharge $/kWh rate, monthly admin fee, and daily commute in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/) to compare against public fast charging."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How does Xeal work in an underground apartment garage with no cell service?",
+      "a": "Xeal stores encrypted authorization tokens directly on your smartphone via Bluetooth Low Energy (BLE) so you can tap or start the pedestal locally without cellular bars or garage Wi-Fi, syncing billing once your phone reconnects upstairs."
+    },
+    {
+      "q": "Why does EverCharge sometimes charge a monthly subscription or admin fee?",
+      "a": "EverCharge deployments often include SmartPower load-management software, dedicated-stall hardware amortization, and automated utility reimbursement billing. Property managers cover those fixed costs either through a $10–$20/month fee or a slightly higher $/kWh markup."
+    },
+    {
+      "q": "Does EverCharge load-sharing make my charging cost more per mile?",
+      "a": "No, provided the station bills per kWh rather than per hour. Throttling from 7.2 kW to 3.8 kW lengthens overnight plug-in duration slightly while still billing strictly for the kWh delivered at 89% Level 2 efficiency."
+    },
+    {
+      "q": "At what Xeal or EverCharge $/kWh rate is public DC fast charging cheaper?",
+      "a": "Because DCFC operates at 94% efficiency versus 89% on Level 2, $0.39/kWh off-peak DCFC ($115.25 per 1,000 miles) beats any shared apartment Level 2 station priced above $0.369/kWh—or above $0.32/kWh once a $15/month admin fee is added."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "nacs-charger-lock-ring-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/orange-outlet-and-pando-electric-apartment-guide/",
+    "/apartment-ev-charging-guides/15-mile-daily-commute-apartment-ev-cost/",
+    "/apartment-ev-charging-guides/75-mile-daily-commute-apartment-ev-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

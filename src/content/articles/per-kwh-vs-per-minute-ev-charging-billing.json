@@ -1,0 +1,255 @@
+{
+  "slug": "per-kwh-vs-per-minute-ev-charging-billing",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/per-kwh-vs-per-minute-ev-charging-billing/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "per kwh vs per minute ev charging cost",
+  "title": "Per-kWh vs. Per-Minute Fast Charging Billing: Why Slow EVs Overpay",
+  "seoTitle": "Per-kWh vs. Per-Minute EV Charging: Why Slow EVs & PHEVs Overpay",
+  "metaDescription": "Per-minute DCFC ($0.36-$0.44/min) costs fast 800V EVs $0.18/kWh while slow 38 kW EVs pay $0.57-$0.69/kWh. Run your rate in our Cost-Per-Mile Calculator.",
+  "excerpt": "Per-minute and per-hour EV chargers reward fast-curving 800V vehicles with $0.18/kWh bargains while punishing 50 kW EVs, cold winter batteries, and 3.7 kW PHEVs with effective rates above $0.60–$0.90/kWh. See the exact math across DCFC power tiers and hourly Level 2 garages.",
+  "quickAnswer": "Under per-minute DC fast charging ($0.36–$0.44/min), your effective $/kWh depends entirely on average charge speed: an 800V EV averaging 150 kW pulls 45.0 stored kWh (47.87 billed kWh at 94% DCFC) in 19.1 minutes for $8.43 ($0.176/billed kWh), whereas a cold-soaked or slow-curving EV averaging 38 kW needs 75.6 minutes and pays $27.21–$33.26 ($0.568–$0.695/kWh)—more than 3× higher per unit of energy. On $3.00/hour public Level 2 chargers, a 3.7 kW PHEV pays $0.911/stored kWh versus $0.293/kWh for an 11.5 kW BEV.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US highway travel plaza fast charger pedestal beside a sleek silver electric hatchback parked in brisk autumn afternoon light, charging cable plugged into front bumper port, clean concrete island and pine trees in background, 50mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric car connected to a US fast charger at an autumn highway travel plaza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Per-Minute & Per-Hour EV Charging Still Exists in the US"
+    },
+    {
+      "type": "p",
+      "text": "Although most US states have updated weights-and-measures statutes to allow **per-kWh billing ($0.38–$0.56/kWh DCFC, $0.25–$0.34/kWh Level 2)**, time-based EV charging remains common in two places: **legacy non-utility DC fast chargers** in jurisdictions restricting electricity resale by non-utilities (or older tiered-power state tariffs), and **municipal parking garages, hotels, and retail Level 2 stations** billed at **$2.00 to $5.00 per hour**."
+    },
+    {
+      "type": "p",
+      "text": "Per-kWh billing charges every driver identically for each kilowatt-hour leaving the dispenser (adjusted for **94% DCFC** or **89% Level 2** conversion efficiency). **Per-minute and per-hour billing**, by contrast, turns your vehicle's onboard charging speed into a massive price multiplier. Fast-charging 800V architectures win huge discounts; slower 400V models, winter-cold batteries, and plug-in hybrids get hammered."
+    },
+    {
+      "type": "table",
+      "caption": "Per-Minute DCFC Cost Comparison for 45.0 kWh Stored (47.87 Billed kWh @ 94% DCFC Efficiency)",
+      "headers": [
+        "Vehicle Charge Curve Example",
+        "Avg Power",
+        "Session Time",
+        "Per-Minute Tariff",
+        "Total Session Bill",
+        "Effective $/Billed kWh",
+        "vs. $0.56/kWh Standard ($26.81)"
+      ],
+      "rows": [
+        [
+          "800V EV (Ioniq 5 / EV6 / Taycan)",
+          "150 kW",
+          "19.1 min",
+          "$0.44/min (High Tier)",
+          "$8.43",
+          "$0.176/kWh",
+          "Saves $18.38 (-69%)"
+        ],
+        [
+          "400V Midsize EV (Stays <90 kW)",
+          "85 kW",
+          "33.8 min",
+          "$0.24/min (<90 kW Tier)",
+          "$8.11",
+          "$0.169/kWh",
+          "Saves $18.70 (-70%)"
+        ],
+        [
+          "400V Midsize EV (Flat Rate)",
+          "85 kW",
+          "33.8 min",
+          "$0.38/min (Flat)",
+          "$12.84",
+          "$0.268/kWh",
+          "Saves $13.97 (-52%)"
+        ],
+        [
+          "400V EV (Brief >90 kW Spike Trap)",
+          "85 kW avg",
+          "33.8 min",
+          "$0.44/min (Triggered 90+ Tier)",
+          "$14.87",
+          "$0.311/kWh",
+          "Saves $11.94 (-45%)"
+        ],
+        [
+          "Slow EV / Cold Winter Pack (Bolt / Leaf / Unpreheated)",
+          "38 kW",
+          "75.6 min",
+          "$0.36/min (Flat)",
+          "$27.21",
+          "$0.568/kWh",
+          "Overpays +$0.40 (+1%)"
+        ],
+        [
+          "Slow EV / Cold Pack (90+ kW Tier Jump)",
+          "38 kW avg",
+          "75.6 min",
+          "$0.44/min",
+          "$33.26",
+          "$0.695/kWh",
+          "Overpays +$6.45 (+24%)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 90 kW Tier-Jump Trap & Cold-Battery Winter Multiplier"
+    },
+    {
+      "type": "p",
+      "text": "Many per-minute DC fast chargers use **tiered pricing**—for example, **$0.24/min for 1–90 kW** and **$0.44/min for 90–350 kW**. On paper, that protects slower EVs. In practice, two failure modes regularly trap drivers into paying the upper tier for slow energy:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**The Brief Peak-Tier Spike:** If your 400V crossover peaks at **96 kW** for two minutes at 22% SoC before settling at **68 kW** through 80%, some stations lock the **entire session** into the **$0.44/min** bracket—raising your 33.8-minute bill from **$8.11 to $14.87** (+83%).",
+        "**Freezing Winter Cold-Soak Throttling (15°F–25°F):** Without active battery preconditioning, a cold-soaked lithium pack often caps intake at **25–42 kW** for the first 25 minutes while drawing **+28% more energy per winter mile**. At **$0.36–$0.44/min**, a winter session stretches past 75 minutes and costs **$0.57–$0.70/billed kWh ($0.61–$0.74/kWh stored)**.",
+        "**Charging Past 80% SoC on Per-Minute Stalls:** Above 80% SoC, even an 800V car drops to 20–35 kW. Paying **$0.44/min** while receiving **25 kW** equals **$1.06/kWh**—far pricier than per-kWh stations."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hourly Level 2 Chargers Destroy PHEV Economics",
+      "text": "At a **$3.00/hour** municipal or retail Level 2 charger (89% AC efficiency), an **11.5 kW BEV** pays **$0.261/billed kWh ($0.293/kWh stored)**. A **3.7 kW PHEV** (such as a RAV4 Prime or Escape PHEV) draws only 3.7 kW/hr and pays **$0.811/billed kWh ($0.911/kWh stored)**—over **$0.31/mile** at 2.9 mi/kWh, or **3.6× more expensive** than running on **$3.45/gallon regular gasoline ($0.086/mile at 40 MPG)**."
+    },
+    {
+      "type": "h2",
+      "text": "Hourly Level 2 Rate Matrix by Onboard Charger Size"
+    },
+    {
+      "type": "p",
+      "text": "Before tapping a time-billed Level 2 parking meter, divide the hourly price by your vehicle's actual AC intake rate (limited by whichever is smaller: the station's amperage or your car's onboard charger, then adjusted for **89% Level 2 efficiency**). Notice how **6.6 kW vs. 11.5 kW** cars pay nearly double at the exact same hourly pedestal:"
+    },
+    {
+      "type": "table",
+      "caption": "Effective $/kWh Stored on Hourly Level 2 Chargers (89% L2 Efficiency)",
+      "headers": [
+        "Vehicle AC Intake",
+        "Net Stored/Hr",
+        "$1.50/Hr Garage",
+        "$2.50/Hr Retail",
+        "$3.00/Hr Municipal",
+        "$4.50/Hr Downtown"
+      ],
+      "rows": [
+        [
+          "3.7 kW (Older PHEV / 16A L2)",
+          "3.29 kWh/hr",
+          "$0.456/kWh",
+          "$0.759/kWh",
+          "$0.911/kWh",
+          "$1.367/kWh"
+        ],
+        [
+          "6.6 kW (Modern PHEV / Older BEV)",
+          "5.87 kWh/hr",
+          "$0.255/kWh",
+          "$0.426/kWh",
+          "$0.511/kWh",
+          "$0.766/kWh"
+        ],
+        [
+          "9.6 kW (40A Shared Garage L2)",
+          "8.54 kWh/hr",
+          "$0.176/kWh",
+          "$0.293/kWh",
+          "$0.351/kWh",
+          "$0.527/kWh"
+        ],
+        [
+          "11.5 kW (48A Modern BEV)",
+          "10.24 kWh/hr",
+          "$0.147/kWh",
+          "$0.244/kWh",
+          "$0.293/kWh",
+          "$0.440/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Adapters & Network Switching Protect You From Bad Billing Models"
+    },
+    {
+      "type": "p",
+      "text": "The cleanest defense against punitive per-minute or hourly pricing is **network optionality**. If your local CCS1 corridor still bills per minute at $0.44/min and you drive a 50–75 kW EV, switching across the street to a **per-kWh Tesla V3/V4 Supercharger ($0.38/kWh member)** immediately cuts your bill by **30% to 45%**. Conversely, if you drive a fast-curving 800V EV in a per-minute state, seek out high-power per-minute CCS1 stalls over $0.56/kWh stations."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check Adapter Ratings Before Exploiting High-Speed Per-Minute Stalls",
+      "text": "If you use a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** or a **J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54)**, verify that your vehicle's onboard charger or thermal curve won't derate mid-session. On per-minute billing, any cable or adapter thermal throttling reduces kW intake while your per-minute meter keeps spinning at full speed."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Formula to Audit Any Per-Minute or Hourly Charger"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Convert time pricing to $/kWh before plugging in",
+          "text": "Multiply the per-minute rate by 60, then divide by your expected average kW (for example, **$0.38/min × 60 = $22.80/hr ÷ 85 kW = $0.268/kWh**)."
+        },
+        {
+          "name": "Precondition the battery 20 minutes prior in winter",
+          "text": "Warming the pack from 20°F to 70°F+ doubles initial intake from ~38 kW to 80+ kW, cutting your per-minute bill in half."
+        },
+        {
+          "name": "Unplug as soon as charging speed drops below your kWh break-even",
+          "text": "On a **$0.44/min ($26.40/hr)** stall, the moment your screen drops under **47 kW**, you are paying more than **$0.56/kWh**—stop the session immediately."
+        },
+        {
+          "name": "Keep PHEVs and 3.7–6.6 kW EVs on per-kWh Level 2 stations",
+          "text": "Only use hourly L2 if the fee covers parking you were already paying for, or if the rate is **under $1.50/hr** for 6.6+ kW vehicles."
+        },
+        {
+          "name": "Compare against nearby per-kWh memberships",
+          "text": "Carry a **UL 2252 NACS-to-CCS1** and **J1772 lock adapter** so you can jump to predictable **$0.25–$0.42/kWh** per-kWh networks whenever per-minute math turns against you."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Convert any local per-minute or hourly station fee into exact cost per mile—and compare PHEV electric break-even against gas—in our **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what charging speed is a per-minute DC fast charger cheaper than $0.56/kWh?",
+      "a": "At $0.36/minute ($21.60/hour), the break-even average power is 38.6 kW ($21.60 / $0.56). Any EV averaging faster than 39 kW pays less than $0.56/kWh, while an 800V EV averaging 150 kW pays just $0.144/kWh. At a $0.44/minute ($26.40/hour) high-speed tier, break-even shifts to 47.1 kW."
+    },
+    {
+      "q": "Why do PHEVs lose money on hourly public Level 2 chargers?",
+      "a": "Most PHEVs limit AC intake to 3.3 kW–6.6 kW. On a $3.00/hour public charger after 89% Level 2 conversion efficiency, a 3.7 kW PHEV stores just 3.29 kWh per hour—costing $0.911 per stored kWh ($0.31/mile at 2.9 mi/kWh), which is triple the cost of running on $3.45/gallon gas in hybrid mode."
+    },
+    {
+      "q": "Does per-minute billing still account for 94% DCFC wall-to-wheel losses?",
+      "a": "Yes. Because you pay for every minute connected while ~6% of dispenser power is lost to conversion and thermal cooling (94% DCFC efficiency), a 45.0 kWh battery gain still requires 47.87 kWh from the dispenser—meaning your total session time is ~6% longer than dividing battery kWh by kW."
+    },
+    {
+      "q": "Which US states still have per-minute public EV charging?",
+      "a": "Most US states now permit per-kWh billing, but isolated stations in states with legacy utility-resale restrictions or un-updated utility tariffs—along with thousands of municipal parking-garage Level 2 meters nationwide—still bill by the minute or hour. Always check the network app rate card before plugging in."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/how-to-stack-ev-charging-credit-card-rewards/",
+    "/public-charging-networks-and-memberships/evgo-autocharge-plus-setup-and-pricing/",
+    "/public-charging-networks-and-memberships/target-and-meijer-ev-charging-costs/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "slug": "blink-plus-membership-off-peak-hours-guide",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/blink-plus-membership-off-peak-hours-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "blink l2/dc off peak charging hours",
+  "title": "Blink L2/DC Off-Peak Hours & Overnight Discount Strategy",
+  "seoTitle": "Blink L2/DC Off-Peak Hours: Apartment & Overnight Strategy",
+  "metaDescription": "Blink L2/DC off-peak windows depend on host property rules, swinging apartment costs from $0.122/mi to $0.153/mi. Model your timing in our calculator.",
+  "excerpt": "How host-property Time-of-Use schedules work on Blink L2 and DC stations, why flat 24/7 apartment tariffs clash with idle fees, and how to time overnight or off-peak sessions across networks.",
+  "quickAnswer": "Unlike EVgo's standardized Early Bird windows, Blink L2/DC off-peak hours are set individually by each host property—often running flat 24/7 ($0.39/kWh member vs. $0.49/kWh guest) or offering overnight discounts (typically 9 PM–6 AM) tied to local utility TOU schedules. Pairing a Blink member rate ($0.39/kWh) with zero $0.35/min idle penalties keeps a 3.6 mi/kWh SUV at $121.72/month for 1,000 miles on L2 ($115.25 on DCFC).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic nighttime photograph of a US municipal parking lot with a sleek dark green electric SUV plugged into a public Blink-style pedestal under cool overhead lot lighting, faint glow from nearby downtown storefronts, crisp 35mm night exposure, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark green electric SUV charging overnight at a lit US municipal parking lot pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Blink Host-Set Time-of-Use (TOU) Pricing Differs from EVgo & Tesla"
+    },
+    {
+      "type": "p",
+      "text": "On national DC fast-charging networks like **EVgo** or **Tesla**, corporate pricing teams publish predictable regional windows (such as EVgo Early Bird 12 AM–8 AM). On **Blink Charging Plus / Apartment Shared L2 ($0/month)**, pricing control sits with the **site host**—your apartment management company, city parking authority, hospital, or retail landlord. As a result, Blink off-peak schedules fall into three distinct patterns across the US:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Flat 24/7 Property Tariff:** Most common in multifamily apartment garages, billing **$0.39/kWh (member)** or **$0.49/kWh (guest)** around the clock regardless of hour.",
+        "**Overnight Utility-Aligned Discount (9 PM–6 AM or 11 PM–7 AM):** Used by municipal lots and progressive residential hosts whose commercial meter drops into super-off-peak utility rates overnight.",
+        "**Daytime Peak / Overnight Idle-Waived Hybrid:** Charges standard $0.39/kWh daytime energy with strict **$0.35/min idle fees**, but pauses occupancy fines overnight so residents do not have to move cars at 3:00 AM."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Off-Peak Cost Math: Blink Member L2 vs. Blink DCFC vs. Competing Networks"
+    },
+    {
+      "type": "p",
+      "text": "Even when a Blink host keeps energy flat at **$0.39/kWh**, understanding **conversion efficiency (89% L2 vs. 94% DCFC)** and **idle-fee exposure ($0.35/min)** determines whether an overnight Blink session saves or loses money against off-peak fast chargers nearby:"
+    },
+    {
+      "type": "table",
+      "caption": "Off-Peak Charging Scenarios for a 3.6 mi/kWh SUV Driving 1,000 Miles/Month",
+      "headers": [
+        "Charging Timing & Network",
+        "Rate & Efficiency",
+        "Billed kWh / Mo",
+        "Idle / Plan Fees",
+        "Total Monthly Spend",
+        "Cost / Mile"
+      ],
+      "rows": [
+        [
+          "Blink L2 Member (Overnight / No Idle)",
+          "$0.39/kWh (89% L2)",
+          "312.1 kWh",
+          "$0.00",
+          "$121.72/mo",
+          "$0.122/mi"
+        ],
+        [
+          "Blink L2 Member + 30 Min/Wk Idle",
+          "$0.39/kWh (89% L2)",
+          "312.1 kWh",
+          "+$42.00 ($0.35/min)",
+          "$163.72/mo",
+          "$0.164/mi"
+        ],
+        [
+          "Blink Guest L2 (Tap / Flat Rate)",
+          "$0.49/kWh (89% L2)",
+          "312.1 kWh",
+          "$0.00",
+          "$152.93/mo",
+          "$0.153/mi"
+        ],
+        [
+          "Blink DCFC Member (94% Eff.)",
+          "$0.39/kWh (94% DC)",
+          "295.5 kWh",
+          "$0.00",
+          "$115.25/mo",
+          "$0.115/mi"
+        ],
+        [
+          "ChargePoint Public L2 (Host Off-Peak)",
+          "$0.28/kWh (89% L2)",
+          "312.1 kWh",
+          "$0.00",
+          "$87.39/mo",
+          "$0.087/mi"
+        ],
+        [
+          "EVgo PlusMAX Early Bird (12 AM–8 AM)",
+          "$0.39/kWh (94% DC)",
+          "295.5 kWh",
+          "+$12.99 plan",
+          "$128.24/mo",
+          "$0.128/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Overnight Blink Idle-Fee Trap in Apartment Garages",
+      "text": "Before plugging into an apartment Blink L2 pedestal at 10:00 PM for an overnight sleep, verify whether the host enforces **$0.35/minute ($21.00/hour) idle fees** 24/7! If your 75 kWh EV finishes charging from 30% to 80% in **5.5 hours at 6.6 kW (3:30 AM)** and idle billing starts at 4:00 AM, waking up at 7:00 AM costs **$63.00 in a single night**."
+    },
+    {
+      "type": "h2",
+      "text": "How to Use Scheduled Departure & Amp Throttling to Beat 24/7 Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "If your apartment's Blink station charges **$0.35/minute** whenever the car stops drawing current—with zero overnight grace exception—you have two smart controls built into most modern US EVs. First, set your car's **scheduled charging start time** in the infotainment screen (for example, starting at **2:30 AM** for a 3-hour top-up before your **6:30 AM** commute) so the car finishes right before you unplug. Note that some Blink pedestals cancel a session if the vehicle refuses power for more than 10–15 minutes after plugging in, so test your building's station firmware on a weekend first."
+    },
+    {
+      "type": "p",
+      "text": "Second, use your vehicle's **AC charge amperage slider** (for example, dropping from 32A down to **16A or 20A**, i.e. 3.3–4.4 kW) to stretch a 35 kWh overnight charge cleanly across a 7–8 hour sleep window without ever going idle—while staying safely inside the **NEC 80% continuous load rule** on shared garage wiring. Keep in mind that slower AC charging slightly increases auxiliary electronics overhead, so only throttle amps when it prevents steeper $0.35/min idle penalties."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Blink Off-Peak Against Nearby Off-Peak Fast Chargers"
+    },
+    {
+      "type": "p",
+      "text": "In winter (**15°F–25°F, +28% penalty**), a 3.6 mi/kWh SUV needs **399.5 billed kWh** per 1,000 miles on 89% Level 2 (**$155.81/month** at Blink's $0.39/kWh member rate). In **95°F+ summer heat (+13%)**, it needs **352.7 kWh ($137.55/month)**. Because Blink L2 runs at $0.39/kWh even during many hosts' best hours, shifting weekend errands to **$0.28/kWh ChargePoint L2 ($87.39/mo mild)** or **off-peak 94%-efficient DC fast chargers**—like [EVgo Plus Early Bird](/public-charging-networks-and-memberships/evgo-plus-off-peak-hours-guide/) or [Shell Recharge off-peak stations](/public-charging-networks-and-memberships/shell-recharge-cost-per-kwh-and-fees/)—can save $20–$45/month."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Strategy to Lock In Lowest-Cost Blink & Off-Peak Sessions"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit the exact Blink host schedule in the app",
+          "text": "Check every line of the station's pricing popup: energy $/kWh, time-of-day brackets, idle rate ($/min), and exact grace window minutes."
+        },
+        {
+          "name": "Test delayed vehicle scheduling vs. active session timeouts",
+          "text": "Confirm whether your Blink pedestal holds the handshake if your EV delays charging until 2:00 AM, or if lowering vehicle AC amps works more reliably."
+        },
+        {
+          "name": "Never leave a Blink plug idle past the 15–30 minute grace period",
+          "text": "Set a calendar alarm for 10 minutes before your car hits 80% SoC so **$0.35/min idle fines** stay at $0.00."
+        },
+        {
+          "name": "Request an overnight idle waiver or TOU resident code from management",
+          "text": "Many apartment property managers do not realize Blink's default template charges tenants $21/hour at 4 AM; ask them to disable overnight occupancy fees between 10 PM and 7 AM."
+        },
+        {
+          "name": "Pack dual DCFC adapters to capture off-peak Supercharger or CCS1 discounts",
+          "text": "If your Blink lot offers zero overnight discount, use off-peak DC fast chargers during a morning coffee or late-evening errand."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DC Fast-Charging Adapters for Off-Peak Rate Shopping"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Single-button release NACS-to-CCS1 DCFC adapter with dual temperature sensors letting CCS1 drivers shift away from flat-rate $0.39–$0.49/kWh Blink garages onto off-peak V3/V4 Superchargers.",
+        "**Lectron CCS1 to Tesla/NACS Adapter (500A Max / 1000V DC, CE / FCC / IP55):** Lets NACS vehicles fast charge at Electrify America, EVgo, IONNA, and state-funded CCS1 stations whenever nearby CCS1 Early Bird or Off-Peak rates beat local Blink stations."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Blink host rates against off-peak DCFC networks and home outlets using our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Blink Charging have fixed off-peak hours across the US?",
+      "a": "No. Unlike EVgo's regional Early Bird (12 AM–8 AM) schedule, Blink L2 and DC rates are configured by each site host (apartment complex, city, or employer). Many apartment Blink chargers bill a flat 24/7 rate, while municipal lots sometimes discount 9 PM–6 AM hours."
+    },
+    {
+      "q": "Do Blink idle fees apply overnight?",
+      "a": "Often yes, unless the property host explicitly disabled overnight occupancy fees in Blink's host portal. Leaving an EV idle for 3 hours at $0.35/min adds $63.00 to one overnight session—always verify the station's exact idle rules before sleeping."
+    },
+    {
+      "q": "Can lowering my EV's AC amperage prevent Blink overnight idle fees?",
+      "a": "Yes, if your Blink unit charges per kWh rather than per hour. Reducing AC charge current from 32A to 16A slows charging so a 35 kWh fill finishes closer to 7:00 AM instead of going idle at 3:00 AM."
+    },
+    {
+      "q": "When is off-peak DC fast charging cheaper than Blink L2 at the same $0.39/kWh rate?",
+      "a": "Always. At $0.39/kWh, 94%-efficient DCFC requires 295.5 billed kWh ($115.25) per 1,000 miles in a 3.6 mi/kWh SUV, whereas 89%-efficient Level 2 requires 312.1 billed kWh ($121.72)—saving $6.47/month plus hours of wait time."
+    }
+  ],
+  "amazonProductIds": [
+    "a2z-typhoon-pro-nacs-to-ccs1",
+    "tesla-ccs1-to-nacs-adapter"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/chargepoint-network-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/chargepoint-network-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/shell-recharge-cost-per-kwh-and-fees/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

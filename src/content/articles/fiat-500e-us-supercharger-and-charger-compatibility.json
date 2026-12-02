@@ -1,0 +1,284 @@
+{
+  "slug": "fiat-500e-us-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/fiat-500e-us-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "fiat 500e tesla supercharger and nacs compatibility",
+  "title": "Fiat 500e Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Fiat 500e Charging Port, Supercharger & Adapter Guide",
+  "metaDescription": "Fiat 500e uses CCS1 (11.0 kW AC, 85 kW DC) with Magic Dock & destination Tesla access. Adds 4.8 mi/hr on 120V. Costs $0.035–$0.153/mi. Run our tool.",
+  "excerpt": "Verify exact CCS1 charging specs (11.0 kW AC, 85 kW DC) and destination-only Tesla Supercharger access for the 37.3 kWh Fiat 500e. Learn why a standard 120V apartment outlet is genuinely practical at 4.8 mi/hr and compare real cost per mile.",
+  "quickAnswer": "The US Fiat 500e uses a native CCS1 port (11.0 kW AC max, 85 kW DC max) with destination-only Tesla access—meaning it charges on Tesla AC Wall Connectors via a UL 2251 Tesla-to-J1772 adapter and at Magic Dock Superchargers with built-in CCS1 couplers, not standard V3/V4 Superchargers via third-party NACS-to-CCS1 adapters. Because its 37.3 kWh battery rates 3.9 mi/kWh, a 20%–80% fill (22.4 kWh stored, 25.17 kWh L2 wall-metered) takes just 18.3 hours on a 120V NEMA 5-15 outlet (adding 48–58 miles overnight) or 2.6 hours on a 240V NEMA 14-50, costing $0.035/mi at $0.12/kWh home off-peak, $0.084/mi at $0.29/kWh apartment L2, or $0.153/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear side photograph of a bright red compact electric city hatchback parked beside a brick apartment building driveway holding an outdoor Level 1 / Level 2 portable charger plugged into a clean J1772 rear passenger-side port, soft morning daylight, tidy coiled cord on pavement, crisp detail, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Fiat 500e compact electric city hatchback charging beside a residential apartment brick wall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Fiat 500e Port Specs & Urban Battery Advantage"
+    },
+    {
+      "type": "p",
+      "text": "The US **Fiat 500e** features a **CCS1** charging inlet on the passenger-side rear quarter panel paired with a compact **37.3 kWh** usable lithium-ion battery. Its onboard AC charger accepts a full **11.0 kW** (~46A at 240V), while DC fast charging peaks at **85 kW**—moving the battery from 20% to 80% (**22.4 kWh** stored) in about 24–28 minutes on almost any public CCS1 dispenser."
+    },
+    {
+      "type": "p",
+      "text": "Because the Fiat 500e caps DC intake at **85 kW**, urban drivers gain a practical advantage at crowded fast-charging plazas: you do not need to wait for scarce 350 kW cabinets. Standard 100 kW and 150 kW CCS1 dispensers on **Electrify America**, **EVgo**, **ChargePoint Express**, **IONNA**, and **Tesla Magic Dock** deliver 100% of the car's peak charging speed. At **3.9 mi/kWh** EPA (**25.6 kWh/100 mi**), a 20%–80% fill yields **87.4 mild miles** or **68.2 freezing-winter miles**."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger & NACS Compatibility: Destination-Only Rules"
+    },
+    {
+      "type": "p",
+      "text": "Under its current **destination-only** Tesla access status, the US Fiat 500e is **not** authorized for third-party NACS-to-CCS1 DC adapters at standard Tesla V3 and V4 Superchargers. Tesla DC fast charging is available exclusively at **Magic Dock** stalls equipped with integrated CCS1 couplers unlocked through the Tesla app."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Skip DC NACS Adapters—Pair Magic Dock With a UL 2251 AC Adapter",
+      "text": "Hold off on buying a DC NACS-to-CCS1 adapter while the Fiat 500e remains **destination-only**. Instead, carry an AC **Tesla-to-J1772 adapter (48A continuous / 250V AC, UL 2251 / IP65)** so you can plug into Tesla Wall Connectors at apartments, workplaces, and hotels at up to **11.0 kW** AC—restoring 20%–80% in just **2.3 hours**! Remember that [DC NACS-to-CCS1 adapters cannot charge on AC Tesla Destination stations](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & 120V Apartment Charging Math (NEC 80% Rule)"
+    },
+    {
+      "type": "p",
+      "text": "This is where the Fiat 500e shines for apartment renters without dedicated 240V garages. Under **NEC Article 625** (`80%` continuous breaker limit), real conversion efficiencies (`85%` on 120V Level 1, `89%` on 240V/208V Level 2), and the **13.3% 208V commercial garage voltage drop**, the Fiat 500e's **3.9 mi/kWh** efficiency and **22.4 kWh** 20%–80% refill make even a basic wall outlet work:"
+    },
+    {
+      "type": "table",
+      "caption": "Fiat 500e (37.3 kWh) Charging Speeds by NEMA Outlet & Hardwired Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (22.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "4.8 mi/hr",
+          "18.3 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "6.4 mi/hr",
+          "13.7 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "13.3 mi/hr",
+          "6.6 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "20.0 mi/hr",
+          "4.4 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "28.9 mi/hr",
+          "3.0 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "33.3 mi/hr",
+          "2.6 hours"
+        ],
+        [
+          "Hardwired EVSE (Max 11.0 kW)",
+          "60A breaker / 48A max (capped 45.8A)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "38.2 mi/hr",
+          "2.3 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a standard **120V NEMA 5-15** apartment outlet, the Fiat 500e adds **4.8 mi/hr**—recovering **48 to 58 miles** over a 10–12 hour overnight plug-in and completing a full 20%–80% refill in **18.3 hours**. If you have access to a 24A **NEMA 14-30** dryer outlet (`20.0 mi/hr`, `4.4 hours`) or a 40A **NEMA 14-50** pedestal (`33.3 mi/hr` at 240V / `28.9 mi/hr` on [208V commercial apartment power](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)), it tops back up to 80% in the span of a dinner and movie."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Mild vs. Freezing Winter"
+    },
+    {
+      "type": "p",
+      "text": "Because conversion losses add **11%** on Level 2 (`89%` efficiency) and **6%** on DC fast chargers (`94%` efficiency), a 20%–80% Fiat 500e fill (`22.4 kWh` stored) bills **25.17 kWh** at an apartment/home L2 meter or **23.83 kWh** at a DC fast dispenser. Under freezing 15°F–25°F winter driving (**28% penalty**), economy shifts from `3.90 mi/kWh` (`87.4 miles`) to `3.05 mi/kWh` (**68.2 miles** per 20%–80% fill)."
+    },
+    {
+      "type": "table",
+      "caption": "Fiat 500e Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "25.17 kWh",
+          "$3.02",
+          "$0.035/mi",
+          "$0.044/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "25.17 kWh",
+          "$4.28",
+          "$0.049/mi",
+          "$0.063/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "25.17 kWh",
+          "$7.30",
+          "$0.084/mi",
+          "$0.107/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "25.17 kWh",
+          "$8.56",
+          "$0.098/mi",
+          "$0.125/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "23.83 kWh",
+          "$9.29",
+          "$0.106/mi",
+          "$0.136/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "23.83 kWh",
+          "$13.34",
+          "$0.153/mi",
+          "$0.196/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gas Break-Even & Membership Warning for Small-Pack EVs",
+      "text": "Against a 28 MPG city car burning **$3.45/gal regular gasoline ($0.123/mi)**, the Fiat 500e stays cheaper up to **$0.428/kWh** on Level 2 and **$0.452/kWh** on DCFC in mild weather. Watch out for DCFC subscriptions, though: because one 20%–80% fill meters only **23.83 kWh**, you need at least **three** monthly fast-charge fills (**71.49 kWh**) to clear EA Pass+'s **50.0 kWh** break-even mark (`$7.00/mo`)—otherwise pay-as-you-go or free/low-cost L2 is cheaper. Also keep a **1000A 12V UL 2743 lithium jump starter** onboard in winter to prevent 12V lockouts."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Portable Charger & Apartment Gear for the Fiat 500e"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**16A–40A Portable Level 1/Level 2 EVSE (NEMA 5-15 & 14-50, FCC & IP65):** Unlocks everyday 12A 120V apartment charging (4.8 mi/hr) and rapid 40A 240V refills (33.3 mi/hr).",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V AC, IP65):** Turns hotel and apartment Tesla Wall Connectors into 2.3-hour 20%–80% Level 2 refills.",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66):** Bridges shared apartment Level 2 pedestals when an adjacent vehicle blocks access to the passenger-side rear port.",
+        "**UL 2743 1000A 12V Lithium Jump Starter & 150 PSI Cordless Tire Inflator:** Prevents cold-morning 12V contactor lockouts and stops 4%–8% rolling-resistance range loss on compact city tires."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Setup for Low-Cost Fiat 500e Apartment Charging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test a 120V NEMA 5-15 apartment outlet first",
+          "text": "With 4.8 mi/hr recovery (48–58 miles overnight), verify whether a standard 15A 120V circuit set to 12A covers your entire weekly commute before paying for Level 2 upgrades."
+        },
+        {
+          "name": "Use 100–150 kW CCS1 & Magic Dock dispensers",
+          "text": "Because the Fiat 500e peaks at 85 kW DC, skip waiting for 350 kW cabinets and use open 100–150 kW CCS1 or Tesla Magic Dock stalls."
+        },
+        {
+          "name": "Carry a UL 2251 AC adapter for Tesla Wall Connectors",
+          "text": "Avoid DC NACS adapters while the 500e is destination-only, and pack a 48A/250V Tesla-to-J1772 adapter for AC Destination sites."
+        },
+        {
+          "name": "Skip DCFC monthly passes unless charging 3+ times per month",
+          "text": "At 23.83 kWh metered per 20%–80% stop, one or two fills fall short of EA Pass+ break-even—verify exact counts in our [Fiat 500e fast charging guide](/ev-cost-per-mile-by-model/fiat-500e-us-fast-charging-cost/) and [Fiat 500e cost per mile](/ev-cost-per-mile-by-model/fiat-500e-us-cost-per-mile/)."
+        },
+        {
+          "name": "Keep cold tire PSI and 12V backup topped up",
+          "text": "Inflate tires monthly with a cordless 150 PSI gauge and keep a UL 2743 1000A jump pack in the hatch for sub-freezing mornings."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Fiat 500e 120V Level 1 overnight math, 208V apartment Level 2 rates, and DCFC membership break-even in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Fiat 500e charge at Tesla Superchargers?",
+      "a": "With destination-only Tesla support, the US Fiat 500e can DC fast charge only at Tesla Superchargers equipped with built-in Magic Dock CCS1 adapters. Standard V3 and V4 Superchargers will not authorize it via third-party NACS-to-CCS1 adapters."
+    },
+    {
+      "q": "Can I rely on a regular 120V apartment outlet for a Fiat 500e?",
+      "a": "Yes—unlike large 100+ kWh SUVs, the 37.3 kWh Fiat 500e gains 4.8 miles per hour at 12A continuous (1.44 kW wall / 1.22 kW stored at 85% efficiency), restoring 48 to 58 miles in 10–12 hours overnight and finishing 20%–80% in 18.3 hours."
+    },
+    {
+      "q": "Which adapter lets a Fiat 500e charge at Tesla Destination Chargers?",
+      "a": "Use an AC-only Tesla-to-J1772 adapter rated for 48A continuous / 250V AC (UL 2251 / IP65). It allows the Fiat 500e to pull up to its full 11.0 kW AC ceiling—recharging 20%–80% in 2.3 hours."
+    },
+    {
+      "q": "Does an Electrify America Pass+ membership pay off for a Fiat 500e?",
+      "a": "Only if you fast charge three or more times per month. Because a 20%–80% Fiat 500e fill meters just 23.83 kWh at 94% DCFC efficiency, two monthly stops total 47.66 kWh ($6.67 saved at $0.14/kWh discount), falling slightly short of EA Pass+'s $7.00 monthly fee."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/dodge-charger-daytona-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-wagoneer-s-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/toyota-prius-prime-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

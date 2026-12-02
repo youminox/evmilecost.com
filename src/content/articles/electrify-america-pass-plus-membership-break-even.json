@@ -1,0 +1,240 @@
+{
+  "slug": "electrify-america-pass-plus-membership-break-even",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/electrify-america-pass-plus-membership-break-even/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ea pass+ membership worth it break even",
+  "title": "Is EA Pass+ Membership Worth It? Monthly Break-Even Math",
+  "seoTitle": "EA Pass+ Membership Break-Even: 50 kWh & Session Thresholds",
+  "metaDescription": "EA Pass+ ($7.00/mo) breaks even at 50.0 billed kWh—just 1–2 sessions on 60–100 kWh EVs, saving $34.37/mo at 1,000 mi. Run your numbers in our calculator.",
+  "excerpt": "Calculate the exact break-even kilowatt-hours and monthly 20%–80% charging sessions required to profit from Electrify America Pass+ ($7.00/month) across 60 kWh, 75 kWh, and 100 kWh EVs. See when to keep Pass+ year-round versus pausing it between road trips.",
+  "quickAnswer": "Electrify America Pass+ ($7.00/month) cuts charging from $0.56 to $0.42/kWh ($0.14/kWh savings), breaking even at exactly 50.0 billed kWh per month (47.0 kWh stored at 94% DCFC efficiency). That equals 2 sessions/month (20%–80%) for a 60 kWh compact EV (38.30 billed kWh/session) or 75 kWh crossover (47.87 billed kWh/session), and just 1 single session for a 100 kWh SUV or truck (63.83 billed kWh/session).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter exterior view of a dark blue 75 kWh electric crossover SUV connected to an urban public DC fast charger dispenser beside a modern apartment complex walkway, soft morning overcast daylight, crisp pavement markings, 50mm lens, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Dark blue electric crossover SUV fast charging near a modern US apartment building"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact EA Pass+ Break-Even Formula: 50.0 Billed kWh"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating whether **Electrify America Pass+ ($7.00/month)** pays for itself requires one clean equation: divide the monthly subscription price by the per-kWh discount. Because Pass+ trims the benchmark standard rate from **$0.56/kWh** down to **$0.42/kWh** (**$0.14/kWh saved**, or roughly 25% off) with **$0.00 session fees** on both plans, the break-even volume is **$7.00 ÷ $0.14/kWh = 50.00 billed kWh per month**."
+    },
+    {
+      "type": "p",
+      "text": "Remember that EA dispensers meter **wall-to-wheel energy at 94% DCFC efficiency** (6% conversion and cable cooling loss). Delivering **50.00 billed kWh** adds **47.00 kWh** into your battery pack—enough for roughly **169 miles** of mild-weather driving in a **3.6 mi/kWh** SUV. Above that 50 kWh threshold, every extra kilowatt-hour saves a pure **$0.14** straight to your pocket."
+    },
+    {
+      "type": "table",
+      "caption": "EA Pass+ Break-Even Thresholds by EV Battery Size (20%–80% Sessions, 94% DCFC Efficiency)",
+      "headers": [
+        "EV Pack Class",
+        "20%–80% Stored kWh",
+        "Billed kWh / Session (94% Eff)",
+        "Exact Break-Even Sessions",
+        "Profitable At",
+        "Net Savings at 4 Sessions/Mo"
+      ],
+      "rows": [
+        [
+          "60 kWh Compact EV (e.g., Model 3 / Kona / Niro)",
+          "36.0 kWh",
+          "38.30 kWh",
+          "1.31 sessions",
+          "2 sessions/mo (76.6 kWh)",
+          "+$14.45/mo saved ($173/yr)"
+        ],
+        [
+          "75 kWh Midsize SUV (e.g., Ioniq 5 / Model Y / ID.4)",
+          "45.0 kWh",
+          "47.87 kWh",
+          "1.04 sessions",
+          "2 sessions/mo (95.7 kWh)",
+          "+$19.81/mo saved ($238/yr)"
+        ],
+        [
+          "100 kWh Large SUV / Truck (e.g., Rivian / EV9 / Prologue)",
+          "60.0 kWh",
+          "63.83 kWh",
+          "0.78 sessions",
+          "1 session/mo (63.8 kWh)",
+          "+$28.74/mo saved ($345/yr)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Session-by-Session Profit Ledger for a 75 kWh Apartment Crossover"
+    },
+    {
+      "type": "p",
+      "text": "Notice how forgiving EA Pass+'s low **$7.00/month** price is compared with **$12.99/month** plans on Tesla Superchargers or EVgo PlusMAX. Even a single 20%–80% charge on a 75 kWh crossover (**47.87 billed kWh**) leaves you only **$0.30** shy of breaking even—and a second session immediately locks in net cash savings:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Cash Flow: Standard Pass ($0.56/kWh) vs. EA Pass+ ($7.00 + $0.42/kWh) for a 75 kWh EV (47.87 Billed kWh/Session)",
+      "headers": [
+        "Monthly 20%–80% Sessions",
+        "Monthly Billed kWh",
+        "Standard Pass Cost ($0.56)",
+        "EA Pass+ Total ($7 + $0.42)",
+        "Net Monthly Savings",
+        "Verdict"
+      ],
+      "rows": [
+        [
+          "1 session (~162 mi)",
+          "47.87 kWh",
+          "$26.81",
+          "$27.11",
+          "-$0.30",
+          "Virtually even (cancel if 1x/mo)"
+        ],
+        [
+          "2 sessions (~324 mi)",
+          "95.74 kWh",
+          "$53.61",
+          "$47.21",
+          "+$6.40",
+          "Profitable"
+        ],
+        [
+          "3 sessions (~486 mi)",
+          "143.62 kWh",
+          "$80.43",
+          "$67.32",
+          "+$13.11",
+          "Profitable"
+        ],
+        [
+          "4 sessions (~648 mi)",
+          "191.49 kWh",
+          "$107.23",
+          "$87.43",
+          "+$19.81",
+          "Strong savings"
+        ],
+        [
+          "6 sessions (~972 mi)",
+          "287.23 kWh",
+          "$160.85",
+          "$127.64",
+          "+$33.21",
+          "High renter savings"
+        ],
+        [
+          "8 sessions (~1,296 mi)",
+          "382.98 kWh",
+          "$214.47",
+          "$167.85",
+          "+$46.62",
+          "Saves $559/year"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why EA Pass+ Beats $12.99/Mo Plans for Light-to-Moderate Public Chargers",
+      "text": "Tesla's Non-Tesla Membership (**$12.99/mo**) requires **92.79 billed kWh/month** to break even, and **EVgo PlusMAX ($12.99/mo)** requires **81.19 kWh** (or 2 sessions with $0.99 fees waived). Because **EA Pass+ only costs $7.00/mo**, apartment drivers who charge lightly at DC fast chargers (**55–120 kWh/month**, backed up by workplace or grocery L2) turn a profit faster on EA Pass+ than any rival paid tier."
+    },
+    {
+      "type": "h2",
+      "text": "When EA Pass+ Is NOT Worth It (3 Common Traps)"
+    },
+    {
+      "type": "p",
+      "text": "Despite the low 50 kWh break-even bar, paying $7.00/month still wastes money in four clear situations:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Free Automaker Charging Credits Still Active:** Many Hyundai, Kia, VW, Ford, and BMW leases include complimentary EA kWh or 2-year session bundles. Pass+ does not reduce a $0.00 promotional session, so wait until free credits expire before subscribing.",
+        "**Home or Apartment Level 2 Covers 90%+ of Miles:** If your building offers **$0.29/kWh** shared Level 2 ($0.091/mi at 89% efficiency) and you only visit EA once every two months for a weekend errand, paying $7.00/month every month drains **$84/year** for zero return.",
+        "**Driving a Plug-In Hybrid (PHEV):** Most PHEVs lack DC fast-charging ports entirely (apart from select Mitsubishi Outlander PHEV or Range Rover trims) and cost less per mile on **$3.45/gal gasoline** (**48 MPG = $0.072/mi**) than on **$0.42/kWh** electricity.",
+        "**Frequent 10-Minute Idle Fines:** One **18-minute idle penalty ($0.40/min = $7.20)** wipes out an entire month of subscription savings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Using Telemetry & Cross-Network Adapters to Maximize Monthly ROI"
+    },
+    {
+      "type": "p",
+      "text": "Smart apartment drivers monitor exact kWh consumption and keep cross-network options open so they never subscribe blindly or get stuck paying peak guest pricing on another network during a trip:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, Overvoltage Safe):** Streams live state-of-charge, real Wh/mi, and battery pack temperature into A Better Routeplanner (ABRP) so you know precisely when your monthly EA demand crosses 50.0 kWh.",
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Keeps your CCS1 EV flexible during holiday road trips—letting you cancel EA Pass+ in quiet months or compare a **1-month Tesla Non-Tesla pass ($12.99)** when interstate Superchargers outnumber EA sites."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Toggle EA Pass+ Seasonally Around Road Trips"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Subscribe 5 minutes before a 100+ kWh road-trip weekend",
+          "text": "If you rarely fast-charge locally, turn on EA Pass+ right before two 20%–80% highway stops (95+ kWh total). Even a single weekend trip saves **$6.40–$14.00 net** after the $7.00 fee."
+        },
+        {
+          "name": "Account for +13% summer and +28% winter kWh inflation",
+          "text": "A commuter who barely draws 42 kWh/month in mild 70°F spring weather often jumps to **54 kWh/month** in **15°F–25°F winter cold (+28%)**—pushing winter months across the 50.0 kWh break-even threshold automatically."
+        },
+        {
+          "name": "Cancel renewal immediately before the next billing date if travel stops",
+          "text": "EA Pass+ runs month-to-month with no annual lock-in; your discounted **$0.42/kWh** access stays active through the end of the paid 30-day cycle."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Compare Stored vs. Billed kWh When Checking Your App History",
+      "text": "Your EV dashboard estimates energy added to the battery, whereas EA Pass+ discounts apply to **dispensed kWh on your receipt**. For a **75 kWh** car adding 45.0 kWh (20%–80%), your EA receipt shows **~47.9 billed kWh** (94% efficiency), meaning just **1.04 standard sessions** puts you at break-even."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your battery pack size, local EA standard vs. Pass+ rates, and monthly sessions in our [Membership Break-Even Calculator](/ev-charging-membership-calculator/) to see your exact monthly profit."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh do I need to charge per month to break even on EA Pass+?",
+      "a": "At the benchmark $0.14/kWh savings ($0.56/kWh standard vs. $0.42/kWh Pass+), you break even at 50.0 billed kWh per month ($7.00 ÷ $0.14 = 50.0 kWh). At 94% DCFC efficiency, that equals 47.0 kWh stored in your vehicle's battery."
+    },
+    {
+      "q": "How many 20%–80% sessions does EA Pass+ take to pay for itself?",
+      "a": "A 60 kWh compact EV (38.30 billed kWh per 20%–80% stop) and a 75 kWh midsize SUV (47.87 billed kWh) both turn profitable on session 2 each month. A 100 kWh truck or large SUV (63.83 billed kWh) breaks even on a single 20%–80% session."
+    },
+    {
+      "q": "Can I subscribe to Electrify America Pass+ for just one road trip month and cancel?",
+      "a": "Yes. Electrify America Pass+ is a month-to-month plan with no contract or cancellation fee. You can activate it right before a highway trip, save $0.14/kWh on every stop above 50 kWh, and turn off auto-renewal before the 30-day cycle ends."
+    },
+    {
+      "q": "Which is easier to break even on: EA Pass+ or Tesla Supercharger Membership?",
+      "a": "EA Pass+ breaks even significantly earlier—50.0 kWh/month ($7.00 ÷ $0.14) versus 92.8 kWh/month ($12.99 ÷ $0.14) for Tesla's Non-Tesla Supercharger Membership. That makes EA Pass+ much better for light apartment fast-chargers doing 2 sessions a month."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "obdlink-cx-obd2-abrp-scanner"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-membership-break-even/",
+    "/public-charging-networks-and-memberships/evgo-plusmax-off-peak-hours-guide/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

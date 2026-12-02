@@ -1,0 +1,204 @@
+{
+  "slug": "connecticut-right-to-charge-law",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/connecticut-right-to-charge-law/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "connecticut right to charge law ev",
+  "title": "Connecticut Right-to-Charge Law (PA 22-25): Condo & Renter EV Guide",
+  "seoTitle": "Connecticut EV Right-to-Charge Law: PA 22-25 Condo & Renter Math",
+  "metaDescription": "Connecticut PA 22-25 Right-to-Charge rules (CGS 47-261g & 47a-13b), 60-day approvals & $0.087/mi vs $0.165/mi DCFC math in our Home vs. Public Comparator.",
+  "excerpt": "Understand Connecticut's statutory Right-to-Charge protections under Public Act 22-25 (C.G.S. § 47-261g for condos and § 47a-13b for renters), including 60-day deemed approvals and Eversource/UI incentives. Compare home Level 2 vs. $0.56/kWh DC fast charging costs.",
+  "quickAnswer": "Connecticut Public Act 22-25 grants strong statutory Right-to-Charge protections to both condo owners (C.G.S. § 47-261g and § 47-90h, with 30-day acknowledgment and 60-day deemed approval) and residential renters with dedicated spaces (C.G.S. § 47a-13b). Installing a unit-metered Level 2 charger cuts 1,000-mile/month fueling from $165.48/month ($0.165/mi) on $0.56/kWh CT DCFC to $87.39/month ($0.087/mi) at $0.28/kWh residential—or $59.30/month ($0.059/mi) with $0.19/kWh off-peak TOU rates.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp morning photograph of a classic New England brick townhouse condominium courtyard in Connecticut with a navy blue electric SUV parked in an assigned parking stall beside a tidy wall-mounted Level 2 charger in a steel lockbox, bare winter-edge maple trees, soft natural sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Navy blue electric SUV plugged into a lockbox-protected Level 2 charger at a Connecticut condominium courtyard"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Connecticut Public Act 22-25 Guarantees for Condos and Renters"
+    },
+    {
+      "type": "p",
+      "text": "Connecticut enacted one of the strongest multi-family EV charging laws in New England through **Public Act 22-25 (SB 4, the Connecticut Clean Air Act)**, effective October 1, 2022. Unlike states that only protect condo homeowners, Connecticut created parallel statutory protections for **both condominium unit owners and apartment tenants** while mandating EV readiness in large new developments:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Condos & Common Interest Communities (C.G.S. § 47-261g & § 47-90h):** Any declaration, bylaw, or association rule that prohibits or unreasonably restricts installing an EV charger in a unit parking space or exclusive-use limited common element is **void and unenforceable**. Boards must acknowledge applications in writing within **30 days** and issue a written decision within **60 days**—otherwise the request is **deemed approved**.",
+        "**Residential Renters (C.G.S. § 47a-13b):** Tenants with a dedicated parking spot under their lease have the legal right to submit a written request for a Level 2 charger. Landlords are exempt only if the property has **fewer than 5 total parking spaces**, parking is excluded from the rental agreement, the building is **LIHTC or housing-authority affordable housing**, or at least **10% of spaces** already feature EV chargers.",
+        "**New Multifamily Mandate:** Newly constructed commercial or multifamily buildings with **30 or more parking spaces** (post-January 1, 2023) must equip at least **10% of stalls** with Level 2 or DC fast chargers."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Connecticut Cost-Per-Mile Math: Why Off-Peak & Make-Ready Matter"
+    },
+    {
+      "type": "p",
+      "text": "Connecticut drivers face some of the highest retail electricity rates in the continental United States—averaging **$0.28/kWh** across Hartford and New Haven (**Eversource CT** and **United Illuminating**) and **$0.29/kWh** in Stamford. Using a **3.6 mi/kWh** EV driven **1,000 miles per month** at **85% Level 1**, **89% Level 2**, and **94% DCFC** efficiency, plus Connecticut's **+28% freezing winter penalty (15°F–25°F)**, unit-metered charging still beats **$0.56/kWh** public fast charging and **$3.48/gallon** regular gas (**$124.29/month** at 28 MPG) when managed carefully:"
+    },
+    {
+      "type": "table",
+      "caption": "Connecticut Apartment & Condo EV Fuel Cost (3.6 mi/kWh EV, 1,000 Mi/Mo, Local Gas $3.48/Gal)",
+      "headers": [
+        "CT Charging Tier & Rate",
+        "Mild Wall kWh (1.0x)",
+        "Mild Cost/Mo ($/Mi)",
+        "Freezing Winter kWh (1.28x)",
+        "Winter Cost/Mo ($/Mi)"
+      ],
+      "rows": [
+        [
+          "CT Off-Peak / Managed TOU L2 ($0.19/kWh)",
+          "312.1 kWh",
+          "$59.30/mo ($0.059/mi)",
+          "399.5 kWh",
+          "$75.91/mo ($0.076/mi)"
+        ],
+        [
+          "Stamford Off-Peak TOU L2 ($0.20/kWh)",
+          "312.1 kWh",
+          "$62.42/mo ($0.062/mi)",
+          "399.5 kWh",
+          "$79.90/mo ($0.080/mi)"
+        ],
+        [
+          "Eversource / UI Residential L2 ($0.28/kWh)",
+          "312.1 kWh",
+          "$87.39/mo ($0.087/mi)",
+          "399.5 kWh",
+          "$111.86/mo ($0.112/mi)"
+        ],
+        [
+          "Eversource / UI Residential L1 120V ($0.28/kWh)",
+          "326.8 kWh",
+          "$91.50/mo ($0.092/mi)",
+          "418.3 kWh",
+          "$117.12/mo ($0.117/mi)"
+        ],
+        [
+          "CT Apartment Shared Garage L2 ($0.35/kWh)",
+          "312.1 kWh",
+          "$109.24/mo ($0.109/mi)",
+          "399.5 kWh",
+          "$139.83/mo ($0.140/mi)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "312.1 kWh",
+          "$106.12/mo ($0.106/mi)",
+          "399.5 kWh",
+          "$135.83/mo ($0.136/mi)"
+        ],
+        [
+          "CT Public DC Fast ($0.56/kWh)",
+          "295.5 kWh",
+          "$165.48/mo ($0.165/mi)",
+          "378.3 kWh",
+          "$211.82/mo ($0.212/mi)"
+        ],
+        [
+          "Stamford Peak DC Fast ($0.58/kWh)",
+          "295.5 kWh",
+          "$171.39/mo ($0.171/mi)",
+          "378.3 kWh",
+          "$219.39/mo ($0.219/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the break-even lines: at Connecticut's **$0.28/kWh** standard rate, residential Level 2 (**$87.39/mo** mild, **$111.86/mo** winter) saves **$78.09/month ($937.08/year)** compared with **$0.56/kWh** DCFC (**$165.48/mo**), paying back a **$1,500** circuit installation in **19.2 months**—or **14.1 months** when pairing **$0.19/kWh** off-peak TOU (**$59.30/mo**, saving **$106.18/mo**). By contrast, a **$0.35/kWh** shared apartment pedestal reaches **$139.83/month** in freezing winter weather—exceeding **$3.48/gal** 28 MPG gas (**$124.29/mo**)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "2026 Eversource & UI Rebate Shift: Use Commercial Make-Ready & Managed Charging",
+      "text": "Since January 1, 2026, upfront Eversource and United Illuminating residential EV rebates (up to $1,500) are restricted to households at or below 300% of the Federal Poverty Level or in designated HPLO census tracts. However, ALL residential customers can still earn a $100 enrollment bonus plus $120–$300/year via Managed Charging—and condo boards or landlords with 5+ units still qualify for Commercial Make-Ready grants covering up to 100% of electrical infrastructure and up to 50% of smart L2 hardware."
+    },
+    {
+      "type": "h2",
+      "text": "Owner & Tenant Obligations: Insurance, Bonds, and 60-Day Timelines"
+    },
+    {
+      "type": "p",
+      "text": "Under **C.G.S. § 47-261g** and **§ 47a-13b**, Right-to-Charge gives you legal leverage, **not free labor**. Both condo unit owners and tenants pay **100% of purchase, installation, electricity, maintenance, and eventual removal costs**, must hire a **licensed and insured Connecticut electrical contractor**, and must satisfy municipal electrical permits. Landlords may also require a **surety bond or restoration withholding** to guarantee the space returns to its original state upon lease end, plus a **Certificate of Insurance (COI)** naming the landlord or HOA as an additional insured."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Document your exclusive or dedicated parking stall",
+          "text": "Confirm your deeded unit spot or written lease stall assignment (and verify your rental property has 5+ spaces and fewer than 10% existing EV-equipped stalls under C.G.S. § 47a-13b)."
+        },
+        {
+          "name": "Submit a complete PA 22-25 written application",
+          "text": "Attach your contractor's load calculation, NEC 80% continuous load spec, conduit diagram, and COI endorsement—starting the statutory 30-day acknowledgment and 60-day decision clock for condos."
+        },
+        {
+          "name": "Pitch Eversource or UI Commercial Make-Ready to your board",
+          "text": "If multiple residents want chargers, show your landlord or HOA board how Make-Ready covers up to 100% of shared panel/conduit costs instead of pulling one-off individual lines."
+        },
+        {
+          "name": "Enroll your completed station in CT Managed Charging",
+          "text": "Link your smart EVSE or vehicle telematics to Eversource or UI Managed Charging to earn the $100 sign-up reward and $120–$300/year in off-peak credits, offsetting high Connecticut kWh rates."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Code-Ready Charging Gear for Connecticut Condo & Rental Stalls"
+    },
+    {
+      "type": "p",
+      "text": "When your Connecticut landlord or association approves an outlet-based stall installation rather than a commercial pedestal, these hardware specs keep your setup compliant, lockable, and portable if you move:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Dual-voltage swappable plugs and adjustable amperage simplify NEC 80% compliance on 20A, 30A, or 50A circuits and let renters take the EVSE to their next lease.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, Cold-Rolled Steel / IP65, J1772 / NACS):** Protects approved exterior receptacles and plug-in chargers from theft and coastal Connecticut sleet.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber, Universal Cord):** Satisfies landlord walkway safety conditions wherever an approved cord crosses a shared footpath."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Eversource or UI residential rates, Managed Charging rewards, and **$0.56/kWh** fast charging payback in our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator** before filing your PA 22-25 request."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What happens if my Connecticut condo board ignores my EV charger application?",
+      "a": "Under Public Act 22-25 (C.G.S. § 47-261g and § 47-90h), the association board must acknowledge your written application within 30 days and approve or deny it in writing within 60 days. If the board fails to deny your compliant application in writing within 60 days, it is legally deemed approved."
+    },
+    {
+      "q": "Are all Connecticut apartment landlords required to allow tenant EV chargers?",
+      "a": "No. Under C.G.S. § 47a-13b, landlords are exempt if the building has fewer than 5 total parking spaces, parking is not included in the lease, the property is LIHTC/housing-authority affordable housing, or 10% or more of parking spaces already have EV charging stations."
+    },
+    {
+      "q": "Why does Connecticut shared apartment charging cost more than gas in winter?",
+      "a": "At $0.35/kWh shared apartment L2 rates and 89% charging efficiency, a 3.6 mi/kWh EV taking a 1.28x freezing winter penalty draws 399.5 kWh per 1,000 miles—costing $139.83/month versus $124.29/month for a 28 MPG car on $3.48/gal regular gas. Enrolling a unit-metered charger in Managed Charging or TOU rates drops winter costs back to $75.91–$111.86/month."
+    },
+    {
+      "q": "Does Connecticut law let a condo board require liability insurance for my charger?",
+      "a": "Yes. Connecticut condo associations and landlords can require you to maintain liability coverage naming the association or landlord as an additional insured, alongside licensed contractor installation and code permits."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/rhode-island-right-to-charge-law/",
+    "/apartment-ev-charging-guides/rhode-island-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/hawaii-high-rise-condo-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

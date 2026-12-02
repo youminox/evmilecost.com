@@ -1,0 +1,290 @@
+{
+  "slug": "nashville-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/nashville-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost nashville tn",
+  "title": "EV Charging Cost in Nashville, TN: Home vs. Public",
+  "seoTitle": "Nashville EV Charging Cost: NES Rates, Apt L2 & Gas Math",
+  "metaDescription": "Nashville EV charging runs $0.031/mi on NES $0.10/kWh TOU ($31.21/mo) vs $0.133/mi DCFC & $2.98/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Low TVA-powered Nashville Electric Service rates give Middle Tennessee home and apartment EV drivers huge fueling savings even against $2.98/gal gasoline. Compare NES TOU, residential Level 1/2, apartment garages, and $0.45/kWh public DCFC break-even.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Nashville, TN costs $31.21/mo ($0.0312/mi) on Nashville Electric Service $0.10/kWh off-peak Time-of-Use rates, $37.45/mo ($0.0375/mi) on $0.12/kWh flat residential L2, and $74.91/mo ($0.0749/mi) in $0.24/kWh apartment shared Level 2 garages. Even against cheap $2.98/gal local gas ($106.43/mo at 28 MPG), home TOU saves $75.22/mo—but $0.45/kWh public DC fast charging ($132.98/mo) costs $26.55/mo more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm golden-hour photograph of a shaded Nashville apartment carport and contemporary craftsman townhomes surrounded by green oak trees, a metallic silver electric crossover plugged into a 240V garage wall outlet with a portable Level 2 cable coiled neatly on pavement, crisp natural lighting, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric crossover charging in a shaded Nashville apartment carport at golden hour"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Nashville Electric Service Tariffs vs. $2.98/Gal Gas: The Real $/Mile Baseline"
+    },
+    {
+      "type": "p",
+      "text": "Middle Tennessee benefits from **Tennessee Valley Authority (TVA)** wholesale power, keeping **Nashville Electric Service (NES)** tariffs among the lowest in the United States at **$0.12/kWh** flat residential and **$0.10/kWh** off-peak Time-of-Use. However, Nashville regular gasoline also sits near **$2.98/gal**, creating a sharper contrast between home charging and public fast chargers than drivers see on either coast. Factoring in real wall-to-wheel losses—**85% efficiency** on 120V Level 1 (`326.8 wall kWh`), **89% efficiency** on Level 2 (`312.1 wall kWh`), and **94% efficiency** on DCFC (`295.5 wall kWh`) per **1,000 miles**—home electricity wins effortlessly while DCFC loses to the pump."
+    },
+    {
+      "type": "p",
+      "text": "At **$2.98/gal**, a **28 MPG gas vehicle** spends **$0.1064/mi ($106.43/mo)** and a **48 MPG hybrid** spends **$0.0621/mi ($62.08/mo)**. For our benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`), the gas break-even ceiling sits at **$0.341/kWh** for Level 2 and **$0.360/kWh** for DC fast charging. NES residential (`$0.12/kWh`), TOU (`$0.10/kWh`), and **$0.24/kWh apartment garages** all beat gasoline cleanly—while **$0.45/kWh public DCFC ($132.98/mo)** runs **$26.55/mo above 28 MPG gas**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Nashville Gas Break-Even: $0.341/kWh L2 ($0.202/kWh for 38 MPG PHEVs)",
+      "text": "On NES **$0.10/kWh TOU ($31.21/mo)** or **$0.12/kWh flat residential ($37.45/mo)**, Nashville EV drivers save **$68.98 to $75.22/mo** against $2.98/gal gas ($106.43/mo), and **$0.24/kWh apartment L2 ($74.91/mo)** saves **$31.52/mo**. Yet for a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG` hybrid gas at **$0.0784/mi**), L2 electricity breaks even at **$0.202/kWh**—so home AC (`$0.0387–$0.0465/mi`) crushes gas, while `$0.24/kWh` apartment L2 (`$0.0930/mi`) slightly exceeds hybrid gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Nashville EV Charging Cost Table by Tier & Seasonal Weather"
+    },
+    {
+      "type": "p",
+      "text": "Nashville's mild winters preserve EPA range most of the year, while **95°F+ humid summer traffic** on I-24, I-40, and I-65 adds a **10%–14%** A/C load (`1.13x`). Compare every NES and public charging tier across seasonal temperatures below:"
+    },
+    {
+      "type": "table",
+      "caption": "Nashville, TN Charging Cost per Mile & Monthly Spend (1,000 mi/mo Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier & Rate",
+        "Wall Eff.",
+        "Mild $/mi (Mo)",
+        "Hot Summer 95°F+",
+        "Freezing 15°F–25°F",
+        "vs. 28 MPG Gas ($106.43)"
+      ],
+      "rows": [
+        [
+          "NES Off-Peak TOU ($0.10/kWh)",
+          "89%",
+          "**$0.0312/mi** ($31.21)",
+          "$0.0353/mi ($35.27)",
+          "$0.0400/mi ($39.95)",
+          "Saves $75.22/mo"
+        ],
+        [
+          "NES Flat Residential L2 ($0.12/kWh)",
+          "89%",
+          "**$0.0375/mi** ($37.45)",
+          "$0.0423/mi ($42.32)",
+          "$0.0479/mi ($47.94)",
+          "Saves $68.98/mo"
+        ],
+        [
+          "NES Flat Residential 120V L1 ($0.12/kWh)",
+          "85%",
+          "**$0.0392/mi** ($39.22)",
+          "$0.0443/mi ($44.31)",
+          "$0.0502/mi ($50.20)",
+          "Saves $67.21/mo"
+        ],
+        [
+          "Nashville Apartment Shared L2 ($0.24/kWh)",
+          "89%",
+          "**$0.0749/mi** ($74.91)",
+          "$0.0846/mi ($84.64)",
+          "$0.0959/mi ($95.88)",
+          "Saves $31.52/mo"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1061/mi** ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Even in mild (-$0.31/mo)"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh)",
+          "94%",
+          "**$0.1152/mi** ($115.25)",
+          "$0.1302/mi ($130.23)",
+          "$0.1475/mi ($147.52)",
+          "+$8.82/mo vs. gas"
+        ],
+        [
+          "Nashville Peak Public DCFC ($0.45/kWh)",
+          "94%",
+          "**$0.1330/mi** ($132.98)",
+          "$0.1503/mi ($150.27)",
+          "$0.1702/mi ($170.21)",
+          "+$26.55 to +$43.84/mo"
+        ],
+        [
+          "28 MPG Regular Gas / 48 MPG Hybrid ($2.98/gal)",
+          "—",
+          "**$0.1064/mi** / $0.0621/mi",
+          "$106.43 / $62.08 mo",
+          "$106.43 / $62.08 mo",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Popular EV & PHEV Monthly Costs in Nashville (1,000 Miles/Month)"
+    },
+    {
+      "type": "p",
+      "text": "From commuter sedans in East Nashville to electric crossovers and pickups in Franklin and Brentwood, NES's `$0.10–$0.12/kWh` pricing slashes monthly fuel budgets across every vehicle class:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost Across Popular EVs & PHEVs in Nashville (Mild Weather, 1,000 mi/mo)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "NES TOU ($0.10)",
+        "NES Res L2 ($0.12)",
+        "Apt Garage L2 ($0.24)",
+        "Public DCFC ($0.45)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh, NACS)",
+          "$0.0261/mi ($26.13)",
+          "$0.0314/mi ($31.36)",
+          "$0.0627/mi ($62.71)",
+          "$0.1113/mi ($111.33)"
+        ],
+        [
+          "Tesla Model Y Long Range AWD (3.6 mi/kWh, NACS)",
+          "$0.0312/mi ($31.21)",
+          "$0.0375/mi ($37.45)",
+          "$0.0749/mi ($74.91)",
+          "$0.1330/mi ($132.98)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh, CCS1)",
+          "$0.0330/mi ($33.05)",
+          "$0.0397/mi ($39.66)",
+          "$0.0793/mi ($79.31)",
+          "$0.1408/mi ($140.80)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh, CCS1)",
+          "$0.0362/mi ($36.25)",
+          "$0.0435/mi ($43.49)",
+          "$0.0870/mi ($86.99)",
+          "$0.1544/mi ($154.43)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh, CCS1)",
+          "$0.0511/mi ($51.07)",
+          "$0.0613/mi ($61.29)",
+          "$0.1226/mi ($122.57)",
+          "$0.2176/mi ($217.60)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh EV / 38 MPG)",
+          "$0.0387/mi ($38.74)",
+          "$0.0465/mi ($46.49)",
+          "$0.0930/mi ($92.99)",
+          "$0.1744/mi ($174.35)*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note: PHEVs use AC charging only; RAV4 Prime hybrid gas at $2.98/gal costs **$0.0784/mi ($78.42/mo)**, beating $0.24/kWh apartment L2. Review Tennessee registration fees and utility incentives in our [Tennessee EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/tennessee-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Renters, HOA Rules & Multifamily Workarounds in Nashville"
+    },
+    {
+      "type": "p",
+      "text": "Tennessee has no statewide tenant Right-to-Charge mandate, so Nashville apartment and townhome renters save the most by negotiating access to existing **120V NEMA 5-15 carport outlets** or choosing complexes with **$0.24/kWh** shared Level 2 pedestals. Even on an 85%-efficient 120V outlet billed at NES's `$0.12/kWh` residential rate, 1,000 miles costs just **$39.22/mo** (`$0.0392/mi`)—saving **$67.21/mo** against $2.98/gal gasoline and **$93.76/mo** against `$0.45/kWh` fast charging."
+    },
+    {
+      "type": "p",
+      "text": "Whenever plugging into a garage or townhome receptacle, obey **NEC 80% continuous-load limits**: draw at most **12A (1.44 kW)** on a dedicated 15A 120V circuit (or **8A** if lighting shares the breaker) and **40A (9.6 kW)** on a 50A **NEMA 14-50** receptacle. Explore lease-negotiation templates in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Nashville Apartment Circuit Safety & Public Network Adapter Specs",
+      "text": "Landlords in Nashville approve portable chargers faster when amperage can be dialed down to match older garage wiring. A **Lectron Portable Level 1 & Level 2 EV Charger (110V–240V Dual, 16A–40A Adjustable, SAE J1772, FCC & IP65)** with swappable **NEMA 5-15 and NEMA 14-50** plugs covers both 120V townhome outlets and 240V garage receptacles safely. When renters must rely on public DCFC along I-40 or I-65, CCS1 drivers should carry a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** to access Tennessee **Tesla V3/V4 Superchargers**, while NACS drivers using free or discounted office J1772 stalls should keep an **80A / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Climate Impact & Public Fast-Charging Membership Math"
+    },
+    {
+      "type": "p",
+      "text": "Nashville's long, humid summers and low `$2.98/gal` gas floor put a spotlight on summer cooling loads and public DCFC membership pricing:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hot summer A/C load (`95°F+`):** Afternoon cooling adds **10%–14%** (`1.13x`), lifting NES TOU only slightly from **$31.21/mo to $35.27/mo** and apartment L2 from **$74.91/mo to $84.64/mo**, while pushing `$0.45/kWh` DCFC from **$132.98/mo to $150.27/mo**—**$43.84/mo more than 28 MPG gas**.",
+        "**Public DCFC membership break-even:** At `$0.45/kWh` walk-up DCFC, an **Electrify America Pass+ ($7.00/mo)** or **Tesla Supercharger / EVgo PlusMAX ($12.99/mo)** plan cutting session rates by **$0.11–$0.14/kWh** breaks even around **60 to 105 wall kWh/month** and drops fast charging down near **$0.31–$0.34/kWh**—below Nashville's `$0.360/kWh` gas break-even.",
+        "**Precondition before leaving covered parking:** Cooling the cabin while plugged into a `$0.10–$0.12/kWh` NES outlet keeps peak afternoon efficiency higher without touching expensive DCFC stations. See full tier comparisons in our [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lower Your Nashville EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in NES Time-of-Use or off-peak scheduling",
+          "text": "Charging overnight on $0.10/kWh TOU drops 1,000-mile fueling costs to $31.21/mo—saving $75.22/mo vs. $2.98/gal gasoline."
+        },
+        {
+          "name": "Prioritize 120V carport outlets or $0.24/kWh apartment L2 over DCFC",
+          "text": "Even an 85%-efficient 120V residential outlet ($39.22/mo) beats $0.45/kWh public fast charging ($132.98/mo) by $93.76/mo."
+        },
+        {
+          "name": "Check PHEV break-even before swiping at shared apartment pedestals",
+          "text": "At $2.98/gal gas, a 38 MPG RAV4 Prime breaks even at $0.202/kWh—making home outlets cheaper than gas, but $0.24/kWh shared L2 slightly costlier."
+        },
+        {
+          "name": "Pair a DCFC membership with off-peak sessions on road trips",
+          "text": "Using a UL 2252 NACS-to-CCS1 adapter or EA Pass+ pulls fast-charging down toward Nashville's $0.360/kWh break-even."
+        },
+        {
+          "name": "Model your exact monthly mix in our calculators",
+          "text": "Combine your NES rate, summer A/C share, and public DCFC habits in the EV Cost-Per-Mile Calculator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Nashville Electric Service savings in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare renter garages in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass payback in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV in Nashville, TN?",
+      "a": "For 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range, Nashville Electric Service costs $31.21/mo ($0.0312/mi) on $0.10/kWh off-peak TOU, $37.45/mo ($0.0375/mi) on $0.12/kWh flat residential L2 ($39.22/mo on 120V L1), and $74.91/mo on $0.24/kWh apartment L2. All three beat $2.98/gal 28 MPG gas ($106.43/mo), whereas $0.45/kWh public DCFC ($132.98/mo) costs $26.55/mo more than gas."
+    },
+    {
+      "q": "Why is public fast charging costlier than gasoline in Nashville?",
+      "a": "Because $2.98/gal regular gas equals just $0.1064/mi in a 28 MPG car, setting a Model Y DCFC break-even of $0.360/kWh (94% efficiency). Walk-up $0.45/kWh Nashville fast chargers run $0.1330/mi ($132.98/mo), exceeding gasoline unless discounted with a pass or shifted to home/apartment AC charging."
+    },
+    {
+      "q": "Is $0.24/kWh apartment Level 2 worth it for a PHEV in Nashville?",
+      "a": "In a 38 MPG Toyota RAV4 Prime PHEV, $2.98/gal gasoline costs $0.0784/mi, putting the Level 2 electricity break-even at $0.202/kWh. NES TOU ($0.10/kWh = $0.0387/mi) and residential ($0.12/kWh = $0.0465/mi) save strongly, whereas $0.24/kWh apartment L2 ($0.0930/mi) runs slightly higher than hybrid gas."
+    },
+    {
+      "q": "What outlets and safety rules should Nashville apartment renters check before plugging in?",
+      "a": "Check whether your carport has a dedicated 15A 120V NEMA 5-15 or 50A 240V NEMA 14-50 outlet and obey NEC 80% continuous-load limits (12A max on 15A circuits, 40A max on 50A circuits) with an adjustable FCC/IP65 portable EVSE. Avoid household extension cords and carry a UL 2252 NACS-to-CCS1 adapter if your EV uses CCS1."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/las-vegas-ev-charging-cost/",
+    "/city-ev-charging-costs/memphis-ev-charging-cost/",
+    "/city-ev-charging-costs/milwaukee-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

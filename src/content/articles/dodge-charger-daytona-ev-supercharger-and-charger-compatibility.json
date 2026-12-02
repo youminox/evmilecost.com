@@ -1,0 +1,288 @@
+{
+  "slug": "dodge-charger-daytona-ev-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/dodge-charger-daytona-ev-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "dodge charger daytona r/t tesla supercharger and nacs compatibility",
+  "title": "Dodge Charger Daytona R/T Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Dodge Charger Daytona R/T Supercharger, CCS1 & Adapter Guide",
+  "metaDescription": "Dodge Charger Daytona R/T uses CCS1 (11 kW AC, 183 kW DC) with destination-only Tesla access; costs $0.050–$0.221/mi. Run our EV Calculator.",
+  "excerpt": "Verify Tesla Supercharger access limits for the CCS1-equipped Dodge Charger Daytona R/T, calculate why its 93.9 kWh battery demands 240V Level 2 over 120V outlets, and avoid AC vs. DC adapter mistakes. Includes 80% NEC amp rules and exact $/mile math.",
+  "quickAnswer": "The Dodge Charger Daytona R/T uses a native CCS1 port (11.0 kW max AC, 183 kW max DC) with destination-only Tesla access: standard V3/V4 Superchargers do not authorize Stellantis CCS1 VINs yet, whereas Tesla Magic Dock CCS1 stalls and AC Tesla Wall Connectors (with a UL 2251 Tesla-to-J1772 adapter) charge reliably. Because its 93.9 kWh usable battery rates 2.7 mi/kWh, a 120V NEMA 5-15 outlet adds just 3.3 miles/hr (46.00 hrs for 20%–80%), while a 40A NEMA 14-50 outlet completes 20%–80% (56.3 kWh) in 6.59 hours ($7.59 on $0.12/kWh TOU).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic low-angle rear three-quarter photograph of a wide-body metallic grey electric muscle coupe parked at dusk in a US residential driveway plugged into a sleek black Level 2 charger cord connected to a NEMA 14-50 garage wall box, warm amber porch glow contrasting against cool twilight sky, clean asphalt, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dodge Charger Daytona R/T electric muscle coupe charging overnight on a 240V Level 2 driveway unit"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dodge Charger Daytona R/T Port Specs & Tesla Supercharger Reality"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating **dodge charger daytona r/t tesla supercharger and nacs compatibility** starts with its STLA Large electrical hardware. Built around a **93.9 kWh usable battery** (**2.7 mi/kWh**, or **37.0 kWh/100 mi**), the Charger Daytona R/T ships with a North American **CCS1** charging inlet rated for **11.0 kW AC** on Level 2 and **183 kW peak DC** on 400V-class fast chargers."
+    },
+    {
+      "type": "p",
+      "text": "At present, the Charger Daytona R/T has **destination-only** access across Tesla's US network. Before buying any charging adapters for road trips or apartment garages, know how each Tesla hardware tier responds:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Standard V3 & V4 Tesla Superchargers (Locked Out):** Even with a UL 2252 NACS-to-CCS1 DC adapter, Tesla's server handshake blocks unapproved Stellantis CCS1 vehicles at standard V3/V4 Supercharger posts until official Dodge network onboarding activates.",
+        "**Tesla Magic Dock Superchargers (Works Today):** Select Supercharger hubs equipped with built-in Magic Dock CCS1 couplers authenticate via the Tesla app and fast-charge the Daytona R/T toward its **183 kW DC** peak.",
+        "**Tesla Wall Connectors & Destination Chargers (Works at 11.0 kW AC):** Apartment, hotel, and office NACS AC units deliver full **11.0 kW** (48A max) Level 2 charging through a **UL 2251 Tesla-to-J1772 AC adapter**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why You Should Not Use a DC NACS-to-CCS1 Adapter on AC Wall Connectors",
+      "text": "A DC NACS-to-CCS1 adapter bypasses the top J1772 AC pins completely and only wires the bottom high-voltage DC pins. On an AC Tesla Destination Charger, it will do nothing—and on a standard V3/V4 Supercharger, Tesla's server still blocks the Daytona R/T. Keep a **48A UL 2251 Tesla-to-J1772 AC adapter** in your frunk instead."
+    },
+    {
+      "type": "h2",
+      "text": "Why 93.9 kWh at 2.7 mi/kWh Demands 240V Outlets & 80% NEC Rules"
+    },
+    {
+      "type": "p",
+      "text": "A 93.9 kWh muscle coupe pulling **37.0 kWh per 100 miles** behaves very differently on household receptacles than a compact commuter EV. Under **NEC Article 625**, continuous EV charging is capped at **80% of circuit breaker ampacity**: **12A** on a 15A 120V NEMA 5-15 outlet, **24A** on a 30A NEMA 14-30 dryer outlet, **40A** on a 50A NEMA 14-50 outlet, and **48A** only on a hardwired 60A circuit (matching the Daytona R/T's **11.0 kW** AC ceiling)."
+    },
+    {
+      "type": "table",
+      "caption": "Dodge Charger Daytona R/T (93.9 kWh Usable) Charge Speed & Time by US Outlet",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "20%–80% Time (56.3 kWh)",
+        "0%–100% Time (93.9 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.3 mi/hr",
+          "46.00 hrs",
+          "76.72 hrs"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "4.4 mi/hr",
+          "34.50 hrs",
+          "57.54 hrs"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "13.8 mi/hr",
+          "10.98 hrs",
+          "18.32 hrs"
+        ],
+        [
+          "Apartment 208V Pedestal (40A cont.)",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "20.0 mi/hr",
+          "7.60 hrs",
+          "12.68 hrs"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "23.1 mi/hr",
+          "6.59 hrs",
+          "10.99 hrs"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "11.00 kW (car cap)",
+          "9.79 kW (89% eff.)",
+          "26.4 mi/hr",
+          "5.75 hrs",
+          "9.59 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the **120V NEMA 5-15** row: recovering **3.3 miles/hour** (just **33 to 40 miles** in a 10–12 hour night) means a 20%–80% cycle takes **46 hours**. By contrast, even on a commercial **208V apartment Level 2 pedestal**—which runs **13.3% slower** than residential 240V (**8.32 kW** vs. **9.60 kW** at 40A)—a 20%–80% fill wraps up in **7.60 hours**, while a **40A NEMA 14-50** finishes in **6.59 hours**."
+    },
+    {
+      "type": "h2",
+      "text": "183 kW CCS1 Fast Charging & Real Cost Per Mile vs. Gas"
+    },
+    {
+      "type": "p",
+      "text": "On highways, the Charger Daytona R/T plugs directly into **Electrify America, EVgo, ChargePoint, Ionna, and Tesla Magic Dock** CCS1 stalls at up to **183 kW DC**. A 20%–80% fast charge adds **56.3 kWh** to the cells (**59.89 kWh billed** at **94% DCFC efficiency**). Combined with **85% L1** and **89% L2** conversion efficiencies, here is what every 100 miles and 1,000 miles actually cost:"
+    },
+    {
+      "type": "table",
+      "caption": "Dodge Charger Daytona R/T Cost Per Mile & Monthly Spend Across Charging Tiers",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / 100 mi",
+        "Cost / Mile (Mild)",
+        "20%–80% Fill (56.3 kWh)",
+        "1,000 mi/mo (Mild / Winter 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "41.61 kWh",
+          "$0.0499/mi",
+          "$7.59",
+          "$49.94 / $63.92"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "43.57 kWh",
+          "$0.0741/mi",
+          "$11.26",
+          "$74.07 / $94.81"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "41.61 kWh",
+          "$0.0707/mi",
+          "$10.75",
+          "$70.74 / $90.55"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "41.61 kWh",
+          "$0.1207/mi",
+          "$18.34",
+          "$120.68 / $154.47"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "41.61 kWh",
+          "$0.1415/mi",
+          "$21.51",
+          "$141.49 / $181.11"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh · 94%",
+          "39.40 kWh",
+          "$0.1537/mi",
+          "$23.36",
+          "$153.66 / $196.69"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh · 94%",
+          "39.40 kWh",
+          "$0.2206/mi",
+          "$33.54",
+          "$220.65 / $282.43"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Against **$3.45/gal regular gas at 28 MPG ($0.1232/mi)** and **$4.15/gal premium gas at 28 MPG ($0.1482/mi)**, **$0.12/kWh home TOU ($0.0499/mi)** and **$0.29/kWh apartment L2 ($0.1207/mi)** beat regular gas, while **$0.34/kWh retail L2 ($0.1415/mi)** still undercuts premium-fuel sports coupes. Conversely, **$0.56/kWh peak DCFC ($0.2206/mi mild; $0.2824/mi in 15°F–25°F winters)** rivals fueling a V8—making an off-peak DCFC membership worthwhile after just **one 20%–80% charge (59.89 billed kWh)** per month."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Industrial NEMA 14-50 Outlets & Apartment Right-to-Charge Rules",
+      "text": "Because the Daytona R/T pulls 40A continuously for 6.5–11 hours on a NEMA 14-50 plug, cheap builder-grade range receptacles can overheat and melt. Insist on an industrial EV-rated NEMA 14-50 receptacle on a 50A circuit—or hardwire on a 60A breaker to avoid nuisance trips with NEC-mandated GFCI outlet breakers. Renters in Right-to-Charge states (such as CA, CO, NY, OR, FL, and VA) can also request permission for dedicated L2 hardware in assigned stalls."
+    },
+    {
+      "type": "h2",
+      "text": "Best Portable Chargers, Adapters & Trunk Kit for the Charger Daytona R/T"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**40A Dual-Voltage Portable EVSE:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** switches between NEMA 5-15 emergency plugs and 40A (9.60 kW) NEMA 14-50 garage plugs—delivering 87% of the car's 11.0 kW AC ceiling.",
+        "**Tesla Wall Connector Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** taps into full 11.0 kW AC power at apartment and hotel Tesla Destination Chargers.",
+        "**20ft J1772 Reach Extender:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66)** helps long-wheelbase wide-body coupes reach shared apartment pedestals when neighboring spaces are occupied.",
+        "**12V Backup & Tire PSI Gear:** Keep a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (12V Lithium, UL 2743)** for winter 12V contactor lockouts and a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, Auto Shutoff ±1 PSI)** to protect 2.7 mi/kWh efficiency on wide tires."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charger Daytona R/T Charging Compatibility Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target CCS1 & Magic Dock DC sites—not V3/V4 Superchargers",
+          "text": "Plan highway routes around 180–350 kW Electrify America, EVgo, Ionna, or Magic Dock stations until Stellantis activates native NACS Supercharger access."
+        },
+        {
+          "name": "Prioritize 40A–48A 240V/208V Level 2 over 120V outlets",
+          "text": "A 93.9 kWh pack requires 46 hours for 20%–80% on 120V vs. 6.59–7.60 hours overnight on 40A Level 2."
+        },
+        {
+          "name": "Carry a UL 2251 Tesla-to-J1772 adapter for AC Destination stalls",
+          "text": "Unlock 11.0 kW overnight hotel and apartment NACS Wall Connectors without buying a premature DC adapter."
+        },
+        {
+          "name": "Match breaker amperage strictly to the 80% NEC cap",
+          "text": "Dial portable chargers to 24A on 30A dryer plugs or 40A on 50A NEMA 14-50 outlets; never exceed 80% continuous draw."
+        },
+        {
+          "name": "Use DCFC memberships on travel months",
+          "text": "A single 59.89-kWh 20%–80% fast charge clears the 50-kWh break-even threshold on a $7/mo pass saving $0.14/kWh."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your Dodge Charger Daytona R/T cost per mile across 208V apartment garages, home TOU plans, and DC fast chargers in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Dodge Charger Daytona R/T use Tesla Superchargers with a NACS-to-CCS1 adapter?",
+      "a": "Only at Tesla Magic Dock Superchargers (which supply their own built-in CCS1 adapter). Standard V3 and V4 Tesla Superchargers do not currently authorize Dodge/Stellantis CCS1 vehicles even with a third-party UL 2252 NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "Can the Charger Daytona R/T charge at Tesla Destination Chargers or Wall Connectors?",
+      "a": "Yes. Using a dedicated AC Tesla-to-J1772 adapter rated for 48A / 250V AC (UL 2251), the Charger Daytona R/T accepts up to its full 11.0 kW AC limit at apartment, office, and hotel Tesla Wall Connectors."
+    },
+    {
+      "q": "How long does a 20%–80% charge take on a NEMA 14-50 vs. a 208V apartment Level 2 charger?",
+      "a": "On a 240V 40A NEMA 14-50 plug (9.60 kW wall / 8.54 kW net at 89% efficiency), adding 56.3 kWh (20%–80%) takes 6.59 hours. On a 208V commercial apartment pedestal at 40A (8.32 kW wall / 7.40 kW net), the same refill takes 7.60 hours—about 13.3% slower."
+    },
+    {
+      "q": "Is 120V Level 1 enough for a Dodge Charger Daytona R/T in an apartment?",
+      "a": "Only for low-mileage routines under 33–40 miles per day. A 120V/15A NEMA 5-15 outlet capped at 12A (1.44 kW wall / 1.22 kW net) adds just 3.3 miles per hour, requiring 46.00 hours for a 20%–80% fill."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/toyota-rav4-prime-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/toyota-prius-prime-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/chrysler-pacifica-hybrid-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

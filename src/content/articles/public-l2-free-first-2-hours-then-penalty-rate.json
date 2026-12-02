@@ -1,0 +1,204 @@
+{
+  "slug": "public-l2-free-first-2-hours-then-penalty-rate",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/public-l2-free-first-2-hours-then-penalty-rate/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "public l2 free 2 hours then penalty rate",
+  "title": "How 'Free First 2 Hours' Retail Chargers Spike to $5/Hr After Hour 2",
+  "seoTitle": "Free First 2 Hours Public L2 Charging: $5/Hr Penalty Rate Math",
+  "metaDescription": "Free first 2 hours retail L2 spikes from $0/mi to $0.118–$0.224/mi once $5/hr dwell fees hit in hours 3–4. Check break-even limits in our Calculator.",
+  "excerpt": "Break down the exact cost-per-mile curve of retail, grocery, and municipal Level 2 chargers that offer free or base-rate charging for the first 2 hours before triggering a $5.00/hour dwell penalty. Includes 6.6 kW vs. 3.3 kW power-sharing math and 28 MPG gas break-even times.",
+  "quickAnswer": "A 6.6 kW public Level 2 charger offering 2 free hours ($0.00 for 42.3 miles in a 3.6 mi/kWh EV) followed by a $5.00/hour penalty spikes to $0.079/mi at Hour 3 ($5.00), $0.118/mi at Hour 4 ($10.00), and $0.142/mi at Hour 5 ($15.00)—surpassing a 28 MPG gas car ($0.123/mi). If the station also bills $0.34/kWh base energy plus $5.00/hour after Hour 2, a 4-hour stay costs $18.98 ($0.719/kWh, $0.224/mi).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon photograph of a sleek red electric SUV plugged into a shopping-center retail Level 2 charging pedestal in a striped US grocery parking lot with storefront trees in soft background, crisp natural sunlight, three-quarter front angle, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Red electric SUV parked at a US retail shopping center Level 2 charger with time-limit signage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Hosts Use the 2-Hour Cliff—and How Fast the Math Turns Against You"
+    },
+    {
+      "type": "p",
+      "text": "Shopping centers, Whole Foods/Target lots, fitness clubs, and municipal garages frequently deploy **public l2 free 2 hours then penalty rate** pricing to reward quick errands while forcing stall turnover. During Hours 1 and 2, charging feels like a steal—either **$0.00 total** or your local **$0.34/kWh retail rate**."
+    },
+    {
+      "type": "p",
+      "text": "The trap springs at **minute 121**, when a **$5.00/hour dwell fee** ($0.083/minute) activates—even if your vehicle is still actively drawing power. On a typical **6.6 kW** public post delivering **5.87 net kWh/hour** at **89% Level 2 efficiency** (**21.15 miles/hour** in a 3.6 mi/kWh EV), every extra hour beyond Hour 2 carries an extra **$5.00 surcharge ($0.758/kWh marginal rate during that hour)**."
+    },
+    {
+      "type": "table",
+      "caption": "Session Cost & $/Mile by Stay Duration on 6.6 kW Public L2 With $5.00/Hr Penalty After Hour 2 (3.6 mi/kWh EV, 89% Eff.)",
+      "headers": [
+        "Session Duration & Scenario",
+        "Billed kWh (Miles Added)",
+        "Total Session Bill",
+        "Effective $/kWh",
+        "Effective $/Mile",
+        "vs. 28 MPG Gas ($0.123/mi)"
+      ],
+      "rows": [
+        [
+          "2.0 Hrs — Free 2 Hrs ($0 + $0)",
+          "13.2 kWh (42.3 mi)",
+          "$0.00",
+          "$0.000/kWh",
+          "$0.000/mi",
+          "Free (-$0.123/mi)"
+        ],
+        [
+          "3.0 Hrs — Free 2 Hrs + 1 Hr @ $5/hr",
+          "19.8 kWh (63.4 mi)",
+          "$5.00",
+          "$0.253/kWh",
+          "$0.079/mi",
+          "Saves $0.044/mi"
+        ],
+        [
+          "4.0 Hrs — Free 2 Hrs + 2 Hrs @ $5/hr",
+          "26.4 kWh (84.6 mi)",
+          "$10.00",
+          "$0.379/kWh",
+          "$0.118/mi",
+          "Near break-even"
+        ],
+        [
+          "5.0 Hrs — Free 2 Hrs + 3 Hrs @ $5/hr",
+          "33.0 kWh (105.7 mi)",
+          "$15.00",
+          "$0.455/kWh",
+          "$0.142/mi",
+          "Costs +$0.019/mi"
+        ],
+        [
+          "2.0 Hrs — $0.34/kWh Base (No Penalty)",
+          "13.2 kWh (42.3 mi)",
+          "$4.49",
+          "$0.340/kWh",
+          "$0.106/mi",
+          "Saves $0.017/mi"
+        ],
+        [
+          "3.0 Hrs — $0.34/kWh + 1 Hr @ $5/hr",
+          "19.8 kWh (63.4 mi)",
+          "$11.73",
+          "$0.593/kWh",
+          "$0.185/mi",
+          "Costs +$0.062/mi"
+        ],
+        [
+          "4.0 Hrs — $0.34/kWh + 2 Hrs @ $5/hr",
+          "26.4 kWh (84.6 mi)",
+          "$18.98",
+          "$0.719/kWh",
+          "$0.224/mi",
+          "Costs +$0.101/mi"
+        ],
+        [
+          "4.0 Hrs — $0.34/kWh + $5/hr @ 3.3 kW Split",
+          "13.2 kWh (42.3 mi)",
+          "$14.49",
+          "$1.098/kWh",
+          "$0.343/mi",
+          "2.8x gas (+$0.220/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Model A vs. Model B: Why Base Energy Changes Your Break-Even Clock"
+    },
+    {
+      "type": "p",
+      "text": "Notice the critical difference between truly **free-first-2-hours** stations (Model A) and **base-kWh + dwell-fee** stations (Model B). Under Model A ($0 for Hours 1–2), staying for **Hour 3 ($5.00 total)** still works out to a reasonable **$0.253/kWh ($0.079/mi)** across the whole session, and your 28 MPG gas break-even doesn't cross until **Hour 4.2 ($0.123/mi)**."
+    },
+    {
+      "type": "p",
+      "text": "Under Model B (**$0.34/kWh** from minute one plus **$5.00/hour** after Hour 2), you have **zero grace cushion**. Staying just 60 minutes past the two-hour threshold jumps your session from **$4.49 ($0.106/mi) to $11.73 ($0.593/kWh, $0.185/mi)**—more expensive than **$0.56/kWh Peak DCFC ($0.165/mi)**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Dual-Port 3.3 kW & Full-Battery Idle Double Whammy",
+      "text": "Two hidden triggers destroy the math even faster. First, if another EV plugs into the second cord and splits output from **6.6 kW to 3.3 kW**, staying 4 hours under Model B nets only **42.3 miles** for **$14.49 ($1.098/kWh, $0.343/mi)**. Second, if your EV hits its 80%–100% charge limit at Hour 3 and sits **idle for 2 hours**, you collect zero extra miles while paying **$10.00 more**—driving total session cost above **$0.90/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "What About PHEVs and Slow 3.3 kW Onboard Chargers?"
+    },
+    {
+      "type": "p",
+      "text": "If you drive a plug-in hybrid with a **3.3 kW–3.7 kW** onboard AC charger, **Model A (truly free for 2 hours)** adds ~6.6 billed kWh (~17–20 EV miles for **$0.00**)—making it worthwhile for a quick grocery trip as long as you unplug at **1 hr 55 min**. Under **Model B ($0.34/kWh + $5/hr)**, however, even one overstay hour pushes PHEV effective energy cost past **$0.85/kWh ($0.32/mi)**, nearly four times costlier than burning **$3.45/gallon** gas at 40 MPG."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Cold-Weather Effect on Time-Gated Public Level 2"
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F** freezing winters (**+28% consumption penalty**), the **42.3 mild-weather miles** added during two free hours shrink to roughly **33.0 real-world winter miles**. Meanwhile, staying to Hour 4 in Model B ($18.98 for 23.5 net kWh) yields a painful **$0.287/winter mile**—making it far smarter to unplug right at Hour 2 and take any remaining need to an off-peak **$0.39/kWh DCFC** stall."
+    },
+    {
+      "type": "h2",
+      "text": "4 Habits to Capture Free Hours Without Ever Paying the $5/Hr Penalty"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Set a 1-Hour-50-Minute Phone Alarm at Plug-In",
+          "text": "Never trust store errand estimates—a movie, dinner wait, or slow restaurant service easily runs 2.5 hours. A 110-minute timer gives you a 10-minute walk back before minute 121 triggers."
+        },
+        {
+          "name": "Check the App for Per-Hour vs. Per-kWh + Dwell Rules Before Walking Away",
+          "text": "Open the ChargePoint, Blink, or Volta/Shell Recharge session screen and verify whether the $5.00/hour penalty starts after a fixed **2-hour clock** or only **after charging completes** (true idle fee)."
+        },
+        {
+          "name": "Inspect the Neighboring Cord for Dual-Port Sharing",
+          "text": "Confirm real-time kW in your EV app within 2 minutes of plugging in; if a shared pedestal drops you to **3.3 kW**, skip Model B ($0.34 + $5/hr) stalls entirely."
+        },
+        {
+          "name": "Replace Errand-Clock Stress With Residential Outlet Access",
+          "text": "When visiting family or moving into a townhouse/condo, using a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** on a 120V/240V outlet or a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** at **$0.12–$0.17/kWh** removes dwell-fee anxiety completely."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model timed dwell penalties, shared 3.3 kW throttling, and gas break-even duration inside our **Home vs. Public Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At a 'free first 2 hours, then $5/hr' public L2 charger, when does it become cheaper to buy gas?",
+      "a": "If the first 2 hours are truly $0.00 on a 6.6 kW post, your session crosses a 28 MPG gas car ($0.123/mi at $3.45/gal) just after Hour 4 ($10.00 for 84.6 miles = $0.118/mi; Hour 5 hits $0.142/mi). If the station also bills $0.34/kWh from minute one, Hour 3 already jumps to $0.185/mi—50% costlier than gas."
+    },
+    {
+      "q": "Does a $5/hour dwell fee apply while the car is still charging or only when full?",
+      "a": "Both exist. 'Idle fees' only start 10–30 minutes after your battery stops drawing power, whereas 'overstay' or 'time-of-stay' penalties (common at retail malls and municipal garages) trigger at the 2-hour or 4-hour mark regardless of whether your car is still charging."
+    },
+    {
+      "q": "Why did my '2 free hours' session deliver only 20 miles instead of 42 miles?",
+      "a": "Either another EV plugged into the shared dual-port pedestal (splitting 6.6 kW down to 3.3 kW), your vehicle is a PHEV/older EV capped at 3.3–3.7 kW AC intake, or cold weather diverted early kW into battery heating."
+    },
+    {
+      "q": "Is unplugging after 2 free hours and replugging immediately allowed?",
+      "a": "Most network hosts enforce a 30-to-60-minute cooldown window per vehicle/account on the same station—and unplugging just to hog a retail stall violates posted lot etiquette and can result in account blocks or towing."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/mountain-elevation-climbing-ev-kwh-cost/",
+    "/home-vs-public-charging-comparisons/stop-and-go-city-traffic-vs-highway-ev-cost/",
+    "/home-vs-public-charging-comparisons/all-season-vs-ev-low-rolling-resistance-tires-kwh/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

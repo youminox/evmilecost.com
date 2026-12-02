@@ -1,0 +1,255 @@
+{
+  "slug": "how-many-kwh-to-charge-120-kwh-ev-20-to-80",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-120-kwh-ev-20-to-80/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many kwh to charge 120 kwh ev 20 to 80",
+  "title": "How Many kWh to Charge a 120 kWh EV From 20% to 80%? Exact Wall kWh & Cost",
+  "seoTitle": "120 kWh EV 20%–80% Charge: Wall kWh, Pickup Cost & Time",
+  "metaDescription": "A 120 kWh EV takes 72.0 net kWh (80.90 kWh on Level 2, 76.60 kWh on DCFC) from 20% to 80%, costing $9.71–$42.89. Compare pickup rates in our calculator.",
+  "excerpt": "See the exact net battery energy and metered kilowatt-hours needed to charge a 120 kWh electric truck or flagship SUV from 20% to 80% across home, apartment, and fast-charging tiers. Learn why single-stop DCFC subscriptions pay back instantly at 76.60 billed kWh.",
+  "quickAnswer": "Charging a 120 kWh EV from 20% to 80% stores 72.0 net kWh inside the pack, but wall-to-battery losses lift metered billing to 84.71 kWh on 120V Level 1 (85% efficiency), 80.90 kWh on 240V Level 2 (89% efficiency), and 76.60 kWh on public DC fast chargers (94% efficiency). That 60% refill costs $9.71 at $0.12/kWh overnight home rates, $13.75 at the $0.17/kWh US residential average, $23.46 on $0.29/kWh apartment shared Level 2, or $42.89 at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide three-quarter front photograph of a brushed stainless-steel full-size electric pickup truck parked at a spacious US suburban highway DC fast-charging plaza at crisp morning light, clean concrete curbing and desert-southwest landscaping in soft focus, 28mm lens, photorealistic photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Full-size electric pickup truck charging at a highway DC fast-charging plaza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "72.0 Net kWh vs. Wall-Metered Energy on a 120 kWh EV Truck or SUV"
+    },
+    {
+      "type": "p",
+      "text": "One hundred twenty kilowatt-hours marks the entry into full-size electric pickups and ultra-long-range flagship SUVs—exemplified by the **Tesla Cybertruck AWD (123.0 usable kWh)** and bridging directly up toward the **Ford F-150 Lightning Extended Range (131.0 kWh)**. Replenishing **20% to 80% state of charge** transfers **72.0 net kWh** (`120.0 × 0.60`) into the battery."
+    },
+    {
+      "type": "p",
+      "text": "Upstream wall meters and public fast-charging terminals bill more than 72.0 kWh because every session sheds heat in AC-to-DC conversion, cables, and active liquid thermal management. A **120V Level 1 outlet (85% efficiency)** pulls **84.71 kWh**; a **240V Level 2 station (89% efficiency)** bills **80.90 kWh**; and a **DC fast charger (94% efficiency)** meters **76.60 kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "120 kWh EV (20%–80% / 72.0 Net kWh): Billed kWh & Session Cost Across US Tiers",
+      "headers": [
+        "Charging Tier",
+        "Posted Rate ($/kWh)",
+        "Efficiency (Loss)",
+        "Metered / Billed kWh",
+        "20%–80% Session Cost",
+        "True Cost / Stored kWh"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89% (11% loss)",
+          "80.90 kWh",
+          "$9.71",
+          "$0.135"
+        ],
+        [
+          "US Residential Avg (Level 2)",
+          "$0.17",
+          "89% (11% loss)",
+          "80.90 kWh",
+          "$13.75",
+          "$0.191"
+        ],
+        [
+          "US Residential Avg (Level 1, 120V)",
+          "$0.17",
+          "85% (15% loss)",
+          "84.71 kWh",
+          "$14.40",
+          "$0.200"
+        ],
+        [
+          "Apartment Shared Garage Level 2",
+          "$0.29",
+          "89% (11% loss)",
+          "80.90 kWh",
+          "$23.46",
+          "$0.326"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89% (11% loss)",
+          "80.90 kWh",
+          "$27.51",
+          "$0.382"
+        ],
+        [
+          "Public DC Fast Off-Peak (DCFC)",
+          "$0.39",
+          "94% (6% loss)",
+          "76.60 kWh",
+          "$29.87",
+          "$0.415"
+        ],
+        [
+          "Public DC Fast Peak (DCFC)",
+          "$0.56",
+          "94% (6% loss)",
+          "76.60 kWh",
+          "$42.89",
+          "$0.596"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 120 kWh Pickups Demand 48A Home Power & Immediate DCFC Plans"
+    },
+    {
+      "type": "p",
+      "text": "At **80.90 wall kWh**, a 120 kWh electric truck outstrips casual charging hardware. Plugged into a **120V / 15A household outlet (1.44 kW at 12A)**, pulling 84.71 kWh takes **58.8 continuous hours** (2.45 straight days). On a **32A Level 2 portable unit (7.68 kW)**, 80.90 kWh takes **10.53 hours**, while a **24A dryer-circuit setup (5.76 kW)** stretches to **14.05 hours**—meaning only a **48A hardwired 11.52 kW charger (7.02 hours)** finishes 20%–80% cleanly inside an 8-hour off-peak utility schedule."
+    },
+    {
+      "type": "p",
+      "text": "On public DC fast chargers, **76.60 billed kWh** unlocks a rare single-stop membership guarantee: **every major US monthly subscription pays for itself on your very first 20%–80% stop** on EVgo PlusMAX and EA Pass+!"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Single-Stop Membership Payback at 76.60 Billed kWh",
+      "text": "On **EVgo PlusMAX ($12.99/mo)**, one 76.60 kWh session waives the **$0.99 session fee** and cuts $0.55 to $0.39/kWh (**$12.26 energy discount**), saving **$13.25 in ONE stop** (+$0.26 net profit immediately!). **EA Pass+ ($7.00/mo)** saves **$10.72 in one stop** (+$3.72 net profit), and **Tesla Non-Tesla ($12.99/mo)** saves **$10.72 per stop** (breaking even at 1.21 stops/month)."
+    },
+    {
+      "type": "h2",
+      "text": "Range Added & Cost Per Mile vs. 18–21 mpg Gas Pickups"
+    },
+    {
+      "type": "p",
+      "text": "Using a representative **2.4 mi/kWh (41.7 kWh/100 mi)** full-size electric pickup efficiency—matching the **Tesla Cybertruck AWD**—the 72.0 net kWh added between 20% and 80% yields **173 miles** (172.8 exact) in **65°F–75°F mild weather**, **153 miles** in **95°F+ summer heat** (1.13x multiplier), and **135 miles** in **15°F–25°F freezing winters** (1.28x multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "120 kWh Electric Pickup (41.7 kWh/100 mi): Range & Cost/Mile vs. Gas Trucks",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F, 173 mi)",
+        "Hot Summer 95°F+ (153 mi)",
+        "Freezing 15°F–25°F (135 mi)",
+        "vs. 20 mpg Gas Pickup ($0.173/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak ($0.12/kWh L2)",
+          "$0.056/mi",
+          "$0.064/mi",
+          "$0.072/mi",
+          "58%–68% cheaper than 20 mpg truck"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2)",
+          "$0.080/mi",
+          "$0.090/mi",
+          "$0.102/mi",
+          "41%–54% cheaper than 20 mpg truck"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "$0.136/mi",
+          "$0.154/mi",
+          "$0.174/mi",
+          "Beats 20 mpg truck in mild/summer; tie in winter"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "$0.159/mi",
+          "$0.180/mi",
+          "$0.204/mi",
+          "8% cheaper in mild; +18% in winter"
+        ],
+        [
+          "DCFC Off-Peak ($0.39/kWh)",
+          "$0.173/mi",
+          "$0.195/mi",
+          "$0.221/mi",
+          "Exact tie in mild; 28% costlier in winter"
+        ],
+        [
+          "DCFC Peak ($0.56/kWh)",
+          "$0.248/mi",
+          "$0.281/mi",
+          "$0.318/mi",
+          "43%–84% costlier than 20 mpg gas truck"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Evaluating an electric pickup fairly requires comparing against a **20 mpg full-size gas truck** (**$0.173/mi** at $3.45/gal regular gas) rather than a 28 mpg car ($0.123/mi). At **$0.12–$0.17/kWh residential Level 2**, a 120 kWh EV truck spends **$0.056–$0.102/mi**, slicing fuel costs roughly in half. Even **$0.29/kWh apartment Level 2 ($0.136/mi mild)** undercuts a 20 mpg gas truck—until **$0.56/kWh peak DCFC ($0.248–$0.318/mi)** reverses those savings dramatically."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Stall Fit & 800V Dispenser Considerations for 120 kWh Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Apartment renters operating a 120 kWh pickup face two practical garage hurdles beyond per-kWh pricing: physical cable reach and shared pedestal throttling. Many multifamily garages mount Level 2 pedestals at the nose of the bay with 16- to 18-foot cords; if your truck's port sits at the rear driver-side fender, backing in becomes mandatory to avoid straining connectors."
+    },
+    {
+      "type": "p",
+      "text": "Additionally, 800V-class 120 kWh trucks (such as the Cybertruck on V4 325 kW cabinets) achieve much faster 20%–80% DCFC times than 400V dispensers, though on **per-kWh US networks** a 350 kW and 150 kW stall bill the identical rate for **76.60 kWh**. Always verify whether a downtown garage adds **$3.00–$5.00/hour** parking fees, which penalize slower 50–150 kW stops."
+    },
+    {
+      "type": "h2",
+      "text": "Precision Monitoring Tools for High-Capacity Packs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure 120V trickle draw accurately in shared garages",
+          "text": "If you use a 120V outlet strictly to cover standby vampire drain or overnight 20-mile commutes, plug an ETL-listed **Heavy-Duty 120V Inline kWh Power Meter (15A / 1875W Max, NEMA 5-15)** inline with a 12A cord to track exact wall-drawn kWh."
+        },
+        {
+          "name": "Stream live Wh/mi and towing/payload consumption via OBD-II",
+          "text": "Use an **OBDLink CX Bluetooth 5.1 OBD2 Adapter** (BLE 5.1, overvoltage-safe for CCS1, J1772, and NACS EVs) paired with A Better Routeplanner (ABRP) to adjust fast-charge stops dynamically when hauling gear, running winter tires, or facing headwinds."
+        },
+        {
+          "name": "Enroll in a DCFC plan before any road trip month",
+          "text": "Because just ONE 20%–80% session bills **76.60 kWh**, toggling on EA Pass+ ($7/mo) or EVgo PlusMAX ($12.99/mo) for a single road-trip month guarantees net savings before you finish charging."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your 120 kWh electric truck against a 20 mpg gas pickup across home, apartment, and highway DCFC rates in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), or verify single-stop membership payback in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a 120 kWh EV need to charge from 20% to 80%?",
+      "a": "Sixty percent of a 120 kWh battery equals 72.0 net kWh stored. Including wall-to-battery losses, you will be billed for 76.60 kWh at a DC fast charger (94% efficiency), 80.90 kWh on 240V Level 2 (89% efficiency), or 84.71 kWh on a 120V Level 1 outlet (85% efficiency)."
+    },
+    {
+      "q": "How much does it cost to charge a 120 kWh electric truck from 20% to 80%?",
+      "a": "On Level 2 power (80.90 wall kWh), a 20%–80% fill costs $9.71 at $0.12/kWh overnight TOU, $13.75 at the $0.17/kWh US residential average, and $23.46 at $0.29/kWh apartment shared Level 2. On DC fast chargers (76.60 billed kWh), it costs $29.87 off-peak ($0.39/kWh) or $42.89 peak ($0.56/kWh)."
+    },
+    {
+      "q": "Does EVgo PlusMAX or EA Pass+ pay off in a single 20%–80% stop on a 120 kWh EV?",
+      "a": "Yes—both do. At 76.60 billed kWh, EA Pass+ ($7.00/mo, $0.14/kWh off) saves $10.72 in one stop (+$3.72 net), while EVgo PlusMAX ($12.99/mo, $0.99 fee waived + $0.16/kWh off) saves $13.25 in one single stop (+$0.26 net)."
+    },
+    {
+      "q": "How long does 20%–80% take on a 120 kWh EV at home vs. 120V Level 1?",
+      "a": "On a 120V / 12A outlet (1.44 kW), drawing 84.71 wall kWh takes 58.8 continuous hours. On 240V Level 2 (80.90 wall kWh), a 32A charger (7.68 kW) takes 10.53 hours, a 40A charger (9.60 kW) takes 8.43 hours, and a 48A hardwired unit (11.52 kW) finishes in 7.02 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "kill-a-watt-120v-ev-meter"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-75-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-100-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-175-miles-in-an-ev/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

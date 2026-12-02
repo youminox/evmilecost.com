@@ -1,0 +1,221 @@
+{
+  "slug": "plug-and-charge-iso-15118-explained",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/plug-and-charge-iso-15118-explained/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "plug and charge iso 15118 explained",
+  "title": "Plug & Charge (ISO 15118): Setup, Networks & App Rate Caveats",
+  "seoTitle": "Plug & Charge (ISO 15118): Setup, Autocharge+ & $0.56/kWh App Traps",
+  "metaDescription": "Learn how ISO 15118 Plug & Charge & Autocharge+ authenticate EVs automatically—and how to avoid $0.56/kWh (17.9¢/mi) rack-rate traps in our calculator.",
+  "excerpt": "ISO 15118 Plug & Charge turns public DC fast charging into a plug-in-and-walk-away experience using encrypted digital certificates—but it hides a costly billing trap. See how true ISO 15118 compares with EVgo Autocharge+ and how triggering default OEM billing instead of an app membership can cost you $54/month extra.",
+  "quickAnswer": "Plug & Charge (ISO 15118) lets your EV authenticate and bill automatically through encrypted TLS digital certificates sent over the charging cable's Control Pilot wire—no phone app, QR code, or RFID card required. The hidden catch is pricing: default Plug & Charge often bills standard pay-as-you-go rack rates ($0.56/kWh peak, or 17.9¢/mile on a 30 kWh/100 mi EV at 94% DCFC efficiency) instead of discounted $0.39–$0.42/kWh membership rates (12.4¢–13.4¢/mile). For a 1,000-mile/month driver, letting Plug & Charge silently bill $0.56/kWh instead of $0.39/kWh wastes $54.25 every month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Close-up realistic outdoor photograph of an electric SUV plugged into a sleek public DC fast charger dispenser at dusk in a US retail plaza, subtle illuminated green LED ring around the charge port showing active Plug and Charge session without anyone holding a phone or credit card, clean realistic reflections, photorealistic, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric SUV authenticating an automated ISO 15118 Plug and Charge session at a public DC fast charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How ISO 15118 Plug & Charge Works Under the Hood"
+    },
+    {
+      "type": "p",
+      "text": "Traditional J1772 and older CCS1 fast chargers rely on analog PWM square-wave signals or basic unencrypted DIN 70121 handshakes, which force you to pull out a phone app, tap an RFID card, or swipe a credit card before high-voltage contactors close. **ISO 15118** (specifically ISO 15118-2 and newer ISO 15118-20) upgrades that same Control Pilot pin into a high-speed Power Line Communication (PLC) data link capable of running **TLS encryption and Public Key Infrastructure (PKI) certificates**."
+    },
+    {
+      "type": "p",
+      "text": "When you enroll your vehicle in an automaker or network Plug & Charge program (such as Ford BlueOval Charge Network, Rivian, Mercedes me Charge, GM Energy, or Electrify America), a **Provisioning Certificate** and a **Contract Certificate** tied to your payment method are downloaded over the air into your car's charging ECU. The moment you plug in—even through a passive **UL 2252 NACS-to-CCS1 adapter** like the Lectron Vortex Plug on an open V3/V4 Supercharger—the charger verifies the certificate chain in seconds and starts delivering power automatically."
+    },
+    {
+      "type": "h2",
+      "text": "ISO 15118 Plug & Charge vs. EVgo Autocharge+ vs. Tesla VIN Handshake"
+    },
+    {
+      "type": "p",
+      "text": "Not every automatic charging experience in the US uses true ISO 15118 PKI cryptography. Understanding which protocol each network runs explains why some vehicles enroll instantly while others fail or drop off."
+    },
+    {
+      "type": "table",
+      "caption": "Automatic EV Authentication Methods Across Major US Fast-Charging Networks",
+      "headers": [
+        "Method / Standard",
+        "Networks Using It",
+        "How It Identifies Your EV",
+        "Works With Adapters?",
+        "Key Limitations"
+      ],
+      "rows": [
+        [
+          "ISO 15118 Plug & Charge",
+          "Electrify America, Shell Recharge, Ionna, Mercedes/Ford",
+          "Encrypted TLS Contract Certificate in EV ECU",
+          "Yes (passive NACS-to-CCS1 passes PLC wire)",
+          "May default to OEM rack rate if network pass is not linked"
+        ],
+        [
+          "EVgo Autocharge+",
+          "EVgo & GM Energy public stalls",
+          "Fixed vehicle MAC address over DIN 70121 / PLC",
+          "Yes (including CCS-enabled Teslas)",
+          "Fails on EVs that randomize MAC addresses (VW, Audi, Porsche)"
+        ],
+        [
+          "Tesla VIN / Vehicle-ID",
+          "Tesla V3 & V4 Superchargers",
+          "Tesla native ID or ISO 15118 + App authorization",
+          "Yes for NACS partners (Ford, Rivian, GM, Hyundai, Kia)",
+          "Non-Teslas often need app start unless OEM Plug & Charge is active"
+        ],
+        [
+          "App / RFID Tap Start",
+          "All US DCFC & L2 networks",
+          "Manual user token before or upon plug-in",
+          "Yes (AC & DC)",
+          "Takes 15–30 seconds, but guarantees your exact membership rate"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Silent $0.56/kWh Rack-Rate Trap in OEM Plug & Charge",
+      "text": "If you enable Plug & Charge through an automaker wallet (such as Ford BlueOval or Mercedes me) and ALSO pay for a monthly Electrify America Pass+ or Tesla Supercharger membership in the network's own app, simply plugging in can bypass your discounted pass and charge the full $0.56/kWh rack rate automatically. Always disable OEM auto-billing or initiate the session in the discounted network app BEFORE latching the cable."
+    },
+    {
+      "type": "h2",
+      "text": "The Real Monthly Cost of Default Auto-Billing vs. App Initiation"
+    },
+    {
+      "type": "p",
+      "text": "Skipping a 20-second app tap feels effortless, yet for apartment renters who depend on public DC fast chargers for 1,000 miles per month, automatic rack-rate billing quietly turns EV ownership pricier than gasoline. Consider a **30 kWh/100 mi EV** drawing **300 kWh/month** into the battery pack—which requires **319.1 billed kWh** from a DC fast charger at **94% efficiency**, or **337.1 billed kWh** from an apartment Level 2 station at **89% efficiency**."
+    },
+    {
+      "type": "table",
+      "caption": "1,000-Mile Monthly Cost Comparison: Auto Plug & Charge Rack Rate vs. App-Initiated Discounts",
+      "headers": [
+        "Billing Path",
+        "Meter Rate ($/kWh)",
+        "Monthly Billed kWh (1,000 mi)",
+        "Mild Cost/Mile",
+        "Monthly Spend",
+        "Annual Extra Cost vs. Off-Peak DCFC"
+      ],
+      "rows": [
+        [
+          "Default OEM Plug & Charge (Peak Rack)",
+          "$0.56/kWh",
+          "319.1 kWh (94% DCFC)",
+          "17.9¢/mi",
+          "$178.72/mo",
+          "+$651.00/year (+$54.25/mo)"
+        ],
+        [
+          "App-Initiated Membership Tier (Est. 25% Off)",
+          "$0.42/kWh + $7/mo",
+          "319.1 kWh (94% DCFC)",
+          "13.4¢/mi",
+          "$141.04/mo",
+          "+$198.84/year (incl. pass)"
+        ],
+        [
+          "App-Timed Off-Peak DCFC",
+          "$0.39/kWh",
+          "319.1 kWh (94% DCFC)",
+          "12.4¢/mi",
+          "$124.47/mo",
+          "Baseline ($0.00 penalty)"
+        ],
+        [
+          "Apartment Shared Level 2 (AC Adapter / J1772)",
+          "$0.29/kWh",
+          "337.1 kWh (89% L2)",
+          "9.8¢/mi",
+          "$97.75/mo",
+          "Saves $320.64/year vs. off-peak DCFC"
+        ],
+        [
+          "US Regular Gas Car (28 MPG @ $3.45/gal)",
+          "$3.45/gal",
+          "35.7 gallons",
+          "12.3¢/mi",
+          "$123.21/mo",
+          "Undercuts peak Plug & Charge by $55.51/mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Set Up Plug & Charge Without Losing Membership Discounts"
+    },
+    {
+      "type": "p",
+      "text": "You do not have to abandon Plug & Charge convenience altogether—you just need to control which wallet holds the active Contract Certificate and verify your receipt after the first session."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check whether your automaker wallet passes through network memberships",
+          "text": "Some automaker portals now let you link an active Electrify America or Tesla membership, while others strictly charge standard pay-as-you-go rates."
+        },
+        {
+          "name": "Enroll in EVgo Autocharge+ directly inside the EVgo app",
+          "text": "Because Autocharge+ ties your vehicle MAC address to your EVgo account rather than an OEM wallet, it automatically applies your EVgo membership discount and time-of-use off-peak pricing."
+        },
+        {
+          "name": "Disable OEM Plug & Charge if you juggle multiple discount apps",
+          "text": "Turning off OEM Plug & Charge inside your vehicle touchscreen prevents the dispenser from auto-charging the wrong card before you tap Start Charge in your membership app."
+        },
+        {
+          "name": "Verify your first receipt's $/kWh rate immediately",
+          "text": "Check the emailed receipt to confirm you were billed $0.39–$0.42/kWh instead of $0.56/kWh before relying on auto-authentication for an entire month."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why ISO 15118 Matters for AC Apartment Garages & Adapters"
+    },
+    {
+      "type": "p",
+      "text": "While most apartment Level 2 stations still authenticate via QR code or RFID fob today, newer ISO 15118-20 wallboxes are starting to bring Plug & Charge to shared multifamily garages—enabling tenant-specific sub-metering without cell reception inside underground concrete decks. Neither a **48A AC Tesla-to-J1772 adapter** nor a **500A/1000V UL 2252 NACS-to-CCS1 adapter** interferes with ISO 15118 because both pass the Control Pilot wire straight through. For deeper setup guidance, review our [Tesla Model 3 Supercharger compatibility guide](/ev-connector-standards-and-compatibility/tesla-model-3-long-range-supercharger-and-charger-compatibility/) and [J1772 vs. NEMA 14-50 extension safety breakdown](/ev-connector-standards-and-compatibility/j1772-extension-cable-vs-nema-extension-cord/)."
+    },
+    {
+      "type": "cta",
+      "text": "Check whether an Electrify America, EVgo, or Tesla Supercharger membership beats pay-as-you-go Plug & Charge for your monthly miles using our Membership Break-Even and Cost-Per-Mile Calculators."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does using a NACS-to-CCS1 adapter break ISO 15118 Plug & Charge at Tesla Superchargers?",
+      "a": "No. A quality passive NACS-to-CCS1 adapter such as the Lectron Vortex Plug passes the Control Pilot, Proximity, and Ground pins straight through without altering the PLC signal, so Ford, Rivian, GM, and other enabled NACS partners can still use Plug & Charge."
+    },
+    {
+      "q": "Why does EVgo Autocharge+ say my Volkswagen ID.4 or Audi Q4 e-tron is not eligible?",
+      "a": "EVgo Autocharge+ authenticates vehicles by reading a static hardware MAC address over the PLC link. Several European automakers—including VW, Audi, and Porsche—randomize their vehicle MAC address for privacy, which prevents Autocharge+ from recognizing the car between sessions (though true ISO 15118 Plug & Charge still works on supported networks)."
+    },
+    {
+      "q": "Can I keep Plug & Charge active and still get my Electrify America Pass+ rate?",
+      "a": "Only if your automaker explicitly syncs Pass+ or you open the Electrify America app and swipe to start the charger BEFORE plugging the cable into your car. If you plug in first while OEM Plug & Charge is active, the pedestal usually locks onto the OEM certificate and bills standard rack rates."
+    },
+    {
+      "q": "Does ISO 15118 change charging efficiency or charging speed?",
+      "a": "No. ISO 15118 only handles digital authentication, TLS security, and billing messages (plus future bi-directional V2G commands in ISO 15118-20). DC fast charging efficiency remains roughly 94% regardless of whether you start with Plug & Charge, RFID, or a phone app."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/extension-cord-awg-gauge-rules-for-ev-charging/",
+    "/ev-connector-standards-and-compatibility/j1772-extension-cable-vs-nema-extension-cord/",
+    "/ev-connector-standards-and-compatibility/tesla-model-3-long-range-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "slug": "phev-texas-off-peak-vs-cheap-gas",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-texas-off-peak-vs-cheap-gas/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev texas electricity vs cheap gas cost",
+  "title": "Texas PHEV Math: $0.13/kWh Off-Peak vs. $2.90/Gal Gas",
+  "seoTitle": "Texas PHEV Math: $0.13/kWh Off-Peak vs. $2.90/Gal Gas (2026)",
+  "metaDescription": "Texas PHEV math at $2.90/gal gas sets a tight $0.18–$0.21/kWh break-even—$0.13 off-peak wins ($0.037–$0.050/mi), $0.26 apt L2 loses. Try our calculator.",
+  "excerpt": "Texas flips the usual plug-in hybrid equation upside down: cheap $2.90/gal gasoline narrows your electricity break-even ceiling below $0.21/kWh, especially under 95°F+ summer A/C loads. See where $0.08–$0.14/kWh ERCOT and municipal plans win while $0.26/kWh apartment chargers lose badly.",
+  "quickAnswer": "At $2.90/gal Texas regular gasoline ($2.95/gal metro benchmark), a Prius Prime (52 MPG) breaks even on 89%-efficient Level 2 electricity at just $0.199/kWh ($0.176/kWh in 95°F+ Texas summer A/C), and a Toyota RAV4 Prime (38 MPG) breaks even at $0.197/kWh ($0.174/kWh in summer). Charging overnight at $0.13/kWh off-peak costs $0.0365/mi on a Prius Prime and $0.0504/mi on a RAV4 Prime—saving $19 to $26 per 1,000 EV miles vs. $2.90/gal gas—whereas $0.26/kWh Texas apartment shared Level 2 stations ($0.0730–$0.1007/mi) lose money on every mile.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial late-afternoon photograph of a modern plug-in hybrid crossover parked under a covered Texas apartment carport with warm limestone and brick exteriors, plugged into a residential 120V portable J1772 charging cord, bright Lone Star State sunlight casting crisp shadows, realistic asphalt, 35mm lens, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Plug-in hybrid crossover charging from a portable cord under a sunny Texas apartment carport"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Cheap $2.90/Gal Texas Gasoline Tightens Your PHEV Ceiling"
+    },
+    {
+      "type": "p",
+      "text": "Compared to California's `$4.80/gal` pump prices, Texas drivers enjoy **$2.90 to $2.95/gal regular gasoline**—meaning a high-MPG [plug-in hybrid](/phev-electric-vs-gas-costs/) already drives remarkably cheaply without ever touching a wall outlet. A **52 MPG Toyota Prius Prime** spends just **$0.0558/mi** on `$2.90/gal` gasoline (`$55.77` per 1,000 miles), while a **38 MPG Toyota RAV4 Prime** spends **$0.0763/mi** (`$76.32` per 1,000 miles)."
+    },
+    {
+      "type": "p",
+      "text": "That low gasoline floor slashes your **Level 2 electricity break-even threshold** (`(Gas Price ÷ Hybrid MPG) × EV mi/kWh × 0.89`). Across mainstream regular-fuel PHEVs at `$2.90/gal`, mild-weather break-even sits tightly between **$0.183/kWh and $0.213/kWh** (`$0.186–$0.217/kWh` at `$2.95/gal`). Even more importantly, Texas's relentless `95°F+` summer heat imposes a **13% A/C energy penalty (`1.13x` consumption)**, dragging summer break-even ceilings down to **$0.162–$0.188/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "Texas Utility Rates vs. $2.90/Gal Gas Across 5 Popular PHEVs"
+    },
+    {
+      "type": "p",
+      "text": "Fortunately, Texas also boasts some of the lowest residential electricity rates in the US—from **Austin Energy and CPS Energy (`$0.08/kWh` off-peak TOU, `$0.12/kWh` standard)** to **Oncor/CenterPoint retail plans (`$0.09/kWh` TOU, `$0.14/kWh` residential)** and **$0.13/kWh off-peak EV tariffs**. The table below compares mild `65°F–75°F` cost per mile across five PHEVs against `$2.90/gal` gas."
+    },
+    {
+      "type": "table",
+      "caption": "Texas PHEV Electric Cost Per Mile vs. $2.90/gal Regular Gas (Mild 65°F–75°F, 89% L2 Unless Noted)",
+      "headers": [
+        "Texas Utility / Charging Tier",
+        "Rate ($/kWh)",
+        "Prius Prime (Gas: $0.0558/mi)",
+        "Kia Niro PHEV (Gas: $0.0604/mi)",
+        "Ford Escape PHEV (Gas: $0.0725/mi)",
+        "RAV4 Prime (Gas: $0.0763/mi)",
+        "Wrangler 4xe (Gas: $0.1450/mi)"
+      ],
+      "rows": [
+        [
+          "Austin / San Antonio CPS TOU",
+          "$0.08 L2",
+          "$0.0225/mi (Wins)",
+          "$0.0264/mi (Wins)",
+          "$0.0272/mi (Wins)",
+          "$0.0310/mi (Wins)",
+          "$0.0599/mi (Wins)"
+        ],
+        [
+          "Dallas Oncor / Houston TOU",
+          "$0.09 L2",
+          "$0.0253/mi (Wins)",
+          "$0.0297/mi (Wins)",
+          "$0.0306/mi (Wins)",
+          "$0.0349/mi (Wins)",
+          "$0.0674/mi (Wins)"
+        ],
+        [
+          "Texas Off-Peak EV Rate (L2)",
+          "$0.13 L2",
+          "$0.0365/mi (Wins)",
+          "$0.0430/mi (Wins)",
+          "$0.0443/mi (Wins)",
+          "$0.0504/mi (Wins)",
+          "$0.0974/mi (Wins)"
+        ],
+        [
+          "Texas Off-Peak EV Rate (120V L1)",
+          "$0.13 L1 (85%)",
+          "$0.0382/mi (Wins)",
+          "$0.0450/mi (Wins)",
+          "$0.0463/mi (Wins)",
+          "$0.0527/mi (Wins)",
+          "$0.1020/mi (Wins)"
+        ],
+        [
+          "Houston / Dallas Residential Avg",
+          "$0.14 L2",
+          "$0.0393/mi (Wins)",
+          "$0.0463/mi (Wins)",
+          "$0.0477/mi (Wins)",
+          "$0.0542/mi (Wins)",
+          "$0.1049/mi (Wins)"
+        ],
+        [
+          "Texas Apartment Shared Garage",
+          "$0.26 L2",
+          "$0.0730/mi (Loses)",
+          "$0.0859/mi (Loses)",
+          "$0.0885/mi (Loses)",
+          "$0.1007/mi (Loses)",
+          "$0.1948/mi (Loses)"
+        ],
+        [
+          "Texas Public Retail Curbside L2",
+          "$0.34 L2",
+          "$0.0955/mi (Loses)",
+          "$0.1124/mi (Loses)",
+          "$0.1158/mi (Loses)",
+          "$0.1317/mi (Loses)",
+          "$0.2547/mi (Loses)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Texas Apartment Shared Level 2 ($0.25–$0.26/kWh) Always Loses to $2.90 Gas",
+      "text": "Across Houston, Dallas, Austin, and San Antonio, third-party apartment garage Level 2 stations typically charge **$0.25 to $0.26/kWh**. Because `$2.90/gal` Texas gas puts every PHEV's mild-weather break-even ceiling at **$0.183–$0.213/kWh**, plugging into a `$0.26/kWh` apartment charger costs **31% to 42% more per mile** than running hybrid gasoline (`$0.1007/mi` vs. `$0.0763/mi` on a RAV4 Prime). Only renters with a metered outlet on `$0.08–$0.14/kWh` residential tariffs save money plugging in."
+    },
+    {
+      "type": "h2",
+      "text": "95°F+ Texas Summer A/C Penalty: Monthly 1,000-Mile Budget Impact"
+    },
+    {
+      "type": "p",
+      "text": "From May through September across Dallas-Fort Worth, Houston, Austin, and San Antonio, sustained `95°F+` cabin cooling boosts PHEV electricity draw by **13% (`1.13x`)**. The table below models **1,000 miles per month** at an **80% EV / 20% gas split** versus **0% EV (all gas)** at `$2.90/gal`."
+    },
+    {
+      "type": "table",
+      "caption": "Texas 1,000-Mile/Month PHEV Budget: Mild vs. 95°F+ Summer A/C ($2.90/gal Regular Gas)",
+      "headers": [
+        "Charging Tier (80% EV / 20% Gas)",
+        "Prius Prime (Mild / 95°F+)",
+        "Ford Escape PHEV (Mild / 95°F+)",
+        "RAV4 Prime (Mild / 95°F+)",
+        "Break-Even L2 Ceiling (RAV4 Mild / Summer)"
+      ],
+      "rows": [
+        [
+          "Oncor / CenterPoint TOU ($0.09 L2)",
+          "$31.38 / $34.01",
+          "$39.01 / $42.20",
+          "$43.17 / $46.80",
+          "$0.197 / $0.174/kWh"
+        ],
+        [
+          "Texas Off-Peak ($0.13 L2)",
+          "$40.37 / $44.17",
+          "$49.91 / $54.52",
+          "$55.56 / $60.81",
+          "$0.197 / $0.174/kWh"
+        ],
+        [
+          "Texas Off-Peak ($0.13 120V L1)",
+          "$41.75 / $45.73",
+          "$51.58 / $56.40",
+          "$57.46 / $62.95",
+          "$0.188 / $0.166/kWh (L1)"
+        ],
+        [
+          "Houston / Dallas Res ($0.14 L2)",
+          "$42.62 / $46.71",
+          "$52.64 / $57.60",
+          "$58.65 / $64.31",
+          "$0.197 / $0.174/kWh"
+        ],
+        [
+          "0% EV All-Gas Hybrid ($2.90/gal)",
+          "$55.77 / $55.77",
+          "$72.50 / $72.50",
+          "$76.32 / $76.32",
+          "Gasoline Baseline"
+        ],
+        [
+          "Texas Apt Shared L2 ($0.26 L2)",
+          "$69.58 / $77.18",
+          "$85.32 / $94.53",
+          "$95.85 / $106.34",
+          "Loses by $14–$30/mo vs. gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even in brutal `95°F+` Dallas or Houston heat, **$0.13/kWh off-peak electricity** keeps an 80% EV RAV4 Prime at **$60.81/month** (`$15.51/month` ahead of `$2.90/gal` gas) and a Prius Prime at **$44.17/month** (`$11.60/month` ahead). By contrast, `$0.26/kWh` apartment garage L2 spikes a summer RAV4 Prime to **$106.34/month**—costing **$30/month more** than driving on gas alone."
+    },
+    {
+      "type": "h2",
+      "text": "Texas Renter Reality: No Right-to-Charge Law, But ERCOT Free Nights"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**No statewide Right-to-Charge mandate:** Unlike [California](/phev-electric-vs-gas-costs/phev-california-electric-rates-vs-gas/), Texas has no statewide statute forcing apartment landlords to approve tenant charger installations. Renters should verify attached-garage 120V NEMA 5-15 outlets before signing a lease.",
+        "**Deregulated ERCOT Free Nights plans (Dallas/Houston):** Renters in detached townhomes or attached apartment garages billed on their own retail electric meter can select deregulated **Free Nights EV plans** (`$0.00/kWh` overnight from 9 PM–6 AM) and run a delayed departure timer on a **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)**—just check that higher daytime rates do not inflate summer central A/C bills.",
+        "**Cord length & heat durability:** Attached Texas garages often place 120V outlets near the rear wall rather than the front fender. A **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, 28 ft, SAE J1772, ETL Listed)** spans 28 feet safely without risky extension cords, while a **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary office or hotel Tesla Wall Connectors."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Five Steps to Optimize Texas PHEV Fuel & Electricity Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cap paid Texas charging at $0.17/kWh in summer ($0.19/kWh mild)",
+          "text": "With `$2.90/gal` regular gas, never plug a regular-fuel PHEV into `$0.25–$0.34/kWh` apartment or retail chargers; stay in Hybrid mode unless charging at work for free."
+        },
+        {
+          "name": "Precondition your cabin while plugged into 120V/240V power",
+          "text": "Running cabin A/C for 10 minutes on wall power before unplugging in `95°F+` Texas heat preserves 3 to 5 miles of initial battery range."
+        },
+        {
+          "name": "Check ERCOT retail plan total bill impact before choosing Free Nights",
+          "text": "Because PHEVs only draw `250–350 kWh/month`, a higher daytime kWh rate on your apartment's central A/C can outweigh free overnight car charging compared to a flat `$0.13–$0.14/kWh` plan."
+        },
+        {
+          "name": "Leverage free workplace or retail L2 with a J1772/NACS kit",
+          "text": "Keep a UL 2251 Tesla-to-J1772 AC adapter in your glovebox so `$0.00/kWh` office charging cuts your bill to under `$20/month`—see our [free workplace charging savings math](/phev-electric-vs-gas-costs/phev-free-workplace-charging-savings/)."
+        },
+        {
+          "name": "Compare a PHEV vs. full BEV before leasing without a garage",
+          "text": "If you cannot get a metered outlet in Texas, compare `$0.056–$0.076/mi` hybrid gas against `$0.12–$0.18/mi` public DC fast charging in our [PHEV vs. full BEV renter guide](/phev-electric-vs-gas-costs/phev-vs-full-bev-for-apartment-renters/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your exact Texas retail electricity rate (`$/kWh`), `$2.90/gal` pump price, and summer climate setting in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare metered 120V outlets against `$0.26/kWh` apartment pedestals in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a PHEV worth plugging in at $0.13/kWh in Texas when gas is $2.90/gal?",
+      "a": "Yes. At $0.13/kWh (89% Level 2 efficiency), a Prius Prime runs $0.0365/mi vs. $0.0558/mi on $2.90/gal gas, and a RAV4 Prime runs $0.0504/mi vs. $0.0763/mi on gas—saving roughly 34% per electric mile even before counting Free Nights or municipal $0.08–$0.09/kWh TOU discounts."
+    },
+    {
+      "q": "Why do $0.26/kWh Texas apartment garage chargers lose money for PHEVs?",
+      "a": "Because $2.90/gal Texas gasoline sets a tight mild-weather break-even limit of $0.183–$0.213/kWh (dropping to $0.162–$0.188/kWh in 95°F+ summers). Paying $0.26/kWh on an apartment L2 pedestal costs $0.1007/mi on a RAV4 Prime—32% more than burning $2.90/gal gas ($0.0763/mi)."
+    },
+    {
+      "q": "How much does 95°F+ Texas summer A/C lower PHEV break-even rates?",
+      "a": "Heavy summer A/C adds roughly 13% to electric energy draw (1.13x factor). For a RAV4 Prime at $2.90/gal gas, the Level 2 break-even rate falls from $0.197/kWh in mild weather to $0.174/kWh during peak Texas summer months."
+    },
+    {
+      "q": "Can Texas apartment renters force landlords to let them install a PHEV charger?",
+      "a": "No. Texas has no statewide tenant Right-to-Charge law. Renters should look for units with an attached garage containing an existing 120V NEMA 5-15 outlet wired to the tenant's own retail electric meter, where a 12A Level 1 portable cord refills a PHEV overnight."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/phev-vs-full-bev-for-apartment-renters/",
+    "/phev-electric-vs-gas-costs/phev-3-3kw-vs-6-6kw-onboard-charger-cost/",
+    "/phev-electric-vs-gas-costs/phev-highway-road-trip-fuel-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

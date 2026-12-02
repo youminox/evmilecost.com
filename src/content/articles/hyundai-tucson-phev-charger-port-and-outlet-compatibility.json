@@ -1,0 +1,288 @@
+{
+  "slug": "hyundai-tucson-phev-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/hyundai-tucson-phev-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hyundai tucson plug-in hybrid charger port and supercharger compatibility",
+  "title": "Hyundai Tucson Plug-In Hybrid J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Hyundai Tucson PHEV J1772 Port, 7.2 kW AC & Tesla L2 Guide",
+  "metaDescription": "Hyundai Tucson PHEV uses AC-only J1772 (7.2 kW, 0 kW DC): 1.81 hrs L2, 9.48 hrs 120V, and $0.246/kWh vs. gas. Run our EV Cost Calculator.",
+  "excerpt": "See why the Hyundai Tucson Plug-In Hybrid uses an AC-only J1772 port locked out of DC Superchargers, how fast its 11.6 kWh battery fills across 120V, 208V, and 7.2 kW 240V outlets, and the exact $0.246/kWh ceiling against 35 MPG gas. Includes NEC 80% caps and winter cost math.",
+  "quickAnswer": "The Hyundai Tucson Plug-In Hybrid uses an AC-only SAE J1772 port (7.2 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. Using a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at full 7.2 kW speed, refilling its 11.6 kWh usable battery (33 EPA electric miles) in 1.81 hours ($2.22 at $0.17/kWh) versus 9.48 hours on 120V ($2.32). Above $0.246/kWh on Level 2, $3.45/gal regular gas (35 MPG, $0.0986/mi) is cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear angle of a metallic graphite-gray compact plug-in hybrid SUV parked inside a modern US suburban garage bay with a sleek 240V Level 2 J1772 connector plugged into the rear-quarter charging port and cable neatly routed to a wallbox, bright morning sunlight through an open garage door, clean concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Hyundai Tucson Plug-In Hybrid compact SUV charging on a 240V Level 2 J1772 wall unit"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Hyundai Tucson Plug-In Hybrid J1772 Port & Supercharger Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "Drivers checking **hyundai tucson plug-in hybrid charger port and supercharger compatibility** should separate Hyundai's all-electric Ioniq lineup from its plug-in hybrid SUVs. Behind the passenger-side rear quarter door sits a 5-pin **SAE J1772 AC-only inlet** wired to a **7.2 kW max AC** onboard charger (~30A at 240V) and **0 kW DC** hardware feeding an **11.6 kWh usable battery** (**33 EPA electric miles** at **2.8 mi/kWh**, or **35.7 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Because the inlet lacks lower DC fast-charging pins and high-voltage DC bypass contactors, Tesla and public US network compatibility breaks down cleanly between AC and DC hardware:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals deliver high-voltage DC only. Neither connector fits J1772, and a DC NACS-to-CCS1 adapter cannot convert DC to AC or latch onto the car.",
+        "**Electrify America / EVgo CCS1 Fast Chargers (Incompatible):** The twin high-current bottom pins on a CCS1 connector physically block insertion into the Tucson PHEV's J1772 socket.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 7.2 kW AC):** Pairing a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC) lets the Tucson PHEV pull its full **7.2 kW AC** rate at apartment, hotel, and workplace Tesla Wall Connectors."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why NACS-to-CCS1 Adapters Will Not Work on a Tucson PHEV",
+      "text": "Never purchase a DC NACS-to-CCS1 Supercharger adapter for a Hyundai Tucson Plug-In Hybrid. It cannot step down DC Supercharger power into AC and will not fit a 5-pin J1772 inlet. Carry an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251) strictly for AC Tesla Destination Chargers."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Caps & 208V Apartment Pedestal Speed"
+    },
+    {
+      "type": "p",
+      "text": "Having a **7.2 kW AC** onboard inverter makes the Tucson PHEV more than twice as fast on 240V circuits as 3.3 kW compact PHEVs. Under **NEC Article 625**, continuous EV charging loads cap at **80% of breaker ampacity**—limiting a 15A 120V NEMA 5-15 outlet to **12A (1.44 kW)**, a 20A 120V NEMA 5-20 to **16A (1.92 kW)**, a 20A 240V NEMA 6-20 to **16A (3.84 kW)**, and a 30A NEMA 14-30 dryer outlet to **24A (5.76 kW)**. A 50A NEMA 14-50 circuit (**40A / 9.60 kW** limit) effortlessly hits the Tucson's **7.20 kW** ceiling."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Tucson Plug-In Hybrid (11.6 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (11.6 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.4 mi/hr",
+          "9.48 hrs",
+          "+6.9 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "4.6 mi/hr",
+          "7.11 hrs",
+          "+9.1 miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "9.6 mi/hr",
+          "3.39 hrs",
+          "+19.1 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "14.4 mi/hr",
+          "2.26 hrs",
+          "+28.7 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "6.24 kW",
+          "5.55 kW (89% eff.)",
+          "15.6 mi/hr",
+          "2.09 hrs",
+          "+31.1 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "7.20 kW (car cap)",
+          "6.41 kW (89% eff.)",
+          "17.9 mi/hr",
+          "1.81 hrs",
+          "+33.0 miles (Full)"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "7.20 kW (car cap)",
+          "6.41 kW (89% eff.)",
+          "17.9 mi/hr",
+          "1.81 hrs",
+          "+33.0 miles (Full)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you have an ordinary **120V NEMA 5-15** outlet in a rented garage, plugging in at 9:00 PM restores all **33 electric miles** by 6:30 AM (**9.48 hours**, **3.4 mi/hr**). Upgrading to **240V Level 2 at 7.2 kW (1.81 hours)** or using a **208V 30A apartment pedestal (2.09 hours)** allows rapid evening resets between errands—making it realistic to drive 50–60 electric miles per day without burning gas."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 35 MPG Hybrid Gas: Exact $/kWh Break-Even & Winter Penalties"
+    },
+    {
+      "type": "p",
+      "text": "Because the Tucson PHEV consumes **2.8 mi/kWh (35.7 kWh/100 mi)** on battery and averages **35 MPG** in hybrid gas mode, **$3.45/gal regular unleaded costs $0.0986/mile** ($98.57 per 1,000 miles). Applying **85% Level 1** (**13.65 wall kWh** per full fill) and **89% Level 2** (**13.03 wall kWh** per full fill) wall-to-wheel efficiencies reveals the exact break-even tariff:"
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Tucson Plug-In Hybrid Electric Cost Per Mile vs. 35 MPG Regular Gas ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (33 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 35 MPG Gas ($0.0986/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "13.03 kWh",
+          "$1.56",
+          "$0.0482/mi",
+          "Saves $0.0504/mi (51% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "13.65 kWh",
+          "$2.32",
+          "$0.0714/mi",
+          "Saves $0.0272/mi (28% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "13.03 kWh",
+          "$2.22",
+          "$0.0682/mi",
+          "Saves $0.0304/mi (31% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.246/kWh · 89%",
+          "13.03 kWh",
+          "$3.20",
+          "$0.0986/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "13.03 kWh",
+          "$3.78",
+          "$0.1164/mi",
+          "Costs +$0.0178/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "13.03 kWh",
+          "$4.43",
+          "$0.1364/mi",
+          "Costs +$0.0378/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff.)**, electricity beats **$3.45/gal regular gas** only below **$0.246/kWh** (**$0.235/kWh** on 85% 120V Level 1). Off-peak home power (**$0.0482/mi**) saves more than 50% per mile, whereas **$0.29/kWh apartment L2 ($0.1164/mi)** and **$0.34/kWh public L2 ($0.1364/mi)** cost more than filling up with regular gas. Weather shifts this margin too: **95°F+ hot summer A/C (1.13x factor)** lifts `$0.17/kWh` L2 to **$0.0771/mi**, while **15°F–25°F freezing winters (1.28x factor)** push `$0.17/kWh` L2 to **$0.0873/mi** and `$0.29/kWh` apartment L2 to **$0.1490/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Apartment 120V Safety & NEC 80% Continuous Circuit Limits",
+      "text": "Always set portable 120V chargers to 12A max on 15A apartment outlets per NEC Article 625, and avoid consumer extension cords across garage stalls. Renters in Right-to-Charge states (CA, CO, NY, OR, FL, VA) should verify whether building L2 pedestals are billed below $0.246/kWh before paying installation or access fees."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cords & Adapters for Tucson PHEV"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Long-Reach Dual-Voltage Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** spans 28 feet to reach rear-quarter J1772 inlets from front-wall apartment outlets and delivers 3.84 kW on NEMA 6-20 plugs.",
+        "**Simple 120V Wall Outlet Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles effortless 9.48-hour overnight refills on standard 15A outlets.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary hotel and office Tesla Wall Connectors at full **7.2 kW** speed.",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges blocked apartment Level 2 stalls, while a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** provides cold-weather 12V auxiliary battery recovery."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Hyundai Tucson Plug-In Hybrid Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Bypass Tesla Superchargers and CCS1 fast-charging stalls",
+          "text": "Your J1772 port accepts AC only (0 kW DC); use the 35 MPG hybrid engine on highway trips."
+        },
+        {
+          "name": "Carry a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Complimentary hotel and office Tesla Wall Connectors refill all 33 electric miles in 1.81 hours at 7.2 kW."
+        },
+        {
+          "name": "Avoid paid Level 2 stations above $0.246/kWh",
+          "text": "At $3.45/gal regular gas ($0.0986/mi), paying $0.29–$0.34/kWh costs more per mile than gasoline."
+        },
+        {
+          "name": "Use overnight 120V NEMA 5-15 charging if you park for 10+ hours",
+          "text": "A 12A 120V plug completes a full 11.6 kWh charge in 9.48 hours without wiring upgrades."
+        },
+        {
+          "name": "Respect NEC 80% continuous caps on every rental circuit",
+          "text": "Cap draw at 12A on 15A 120V outlets or 24A on 30A NEMA 14-30 dryer receptacles."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your Hyundai Tucson PHEV electricity vs. gas numbers with local utility and pump rates in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare home 120V vs. apartment L2 in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Hyundai Tucson Plug-In Hybrid charge at a Tesla Supercharger?",
+      "a": "No. The Tucson PHEV uses an AC-only SAE J1772 inlet with 0 kW DC fast-charging hardware, so it cannot plug into V3/V4 Tesla Superchargers, Magic Dock stalls, or CCS1 DC chargers with any adapter."
+    },
+    {
+      "q": "Can a Hyundai Tucson Plug-In Hybrid use Tesla Destination Chargers?",
+      "a": "Yes. With a UL 2251 AC Tesla-to-J1772 adapter (48A / 250V AC), the Tucson PHEV charges at Tesla Wall Connectors and Destination Chargers at its full 7.2 kW AC ceiling, finishing 0%–100% in 1.81 hours."
+    },
+    {
+      "q": "How long does a Hyundai Tucson PHEV take to charge on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), a full 11.6 kWh refill takes 9.48 hours. On 240V Level 2 at 7.2 kW (6.41 kW net at 89% efficiency), it takes 1.81 hours."
+    },
+    {
+      "q": "At what rate does public charging cost more than gas for a Tucson PHEV?",
+      "a": "At $3.45/gal regular gasoline (35 MPG, $0.0986/mi), Level 2 electricity breaks even at $0.246/kWh (89% efficiency). Paid $0.29/kWh apartment L2 ($0.1164/mi) or $0.34/kWh retail L2 ($0.1364/mi) costs more than hybrid gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-xc60-recharge-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-xc90-recharge-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/nacs-vs-ccs1-vs-j1772-explained/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

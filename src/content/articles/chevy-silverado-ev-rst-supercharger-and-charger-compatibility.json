@@ -1,0 +1,281 @@
+{
+  "slug": "chevy-silverado-ev-rst-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/chevy-silverado-ev-rst-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chevrolet silverado ev rst tesla supercharger and nacs compatibility",
+  "title": "Chevrolet Silverado EV RST Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Chevy Silverado EV RST Port, 350 kW Supercharger & Adapter Guide",
+  "metaDescription": "Chevrolet Silverado EV RST uses CCS1 (19.2 kW AC, 350 kW DC 800V) + NACS adapter at $0.0642/mi home TOU & $48.51 member DC stops. Run our calculator.",
+  "excerpt": "Master the 200.0 kWh Chevrolet Silverado EV RST's CCS1 port, 19.2 kW AC ceiling, and 800V 350 kW CCS1 vs. 400V V3 Supercharger speed trade-offs. See exact NEMA 80% NEC speeds, 1-stop membership break-even math, and UL 2252 adapter requirements.",
+  "quickAnswer": "The Chevrolet Silverado EV RST features a native CCS1 port on its rear-left bedside supporting 19.2 kW AC (80A hardwired) and up to 350 kW DC on 800V CCS1 stations, while accessing Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 adapter (typically capped around 180–190 kW on 400V V3 dispensers). Rated at 2.1 mi/kWh (47.6 kWh/100 mi) across its 200.0 kWh pack, 1,000 mild miles cost $64.21 ($0.0642/mi) on $0.12/kWh home TOU power, and a single 20%–80% DC stop (127.66 wall kWh) pays off the $12.99/mo Supercharger membership immediately ($48.51 vs. $66.38).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear-left view of a black full-size electric pickup truck backed up at a US interstate DC fast charging plaza with a compact NACS-to-CCS1 adapter plugged into the driver-side rear fender charge port, late afternoon sunlight, clean concrete lot, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Chevrolet Silverado EV RST full-size electric truck fast charging via NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Silverado EV RST CCS1 Port, 19.2 kW AC & 800V vs. 400V DC Math"
+    },
+    {
+      "type": "p",
+      "text": "Equipped with a colossal **200.0 kWh usable battery pack** and rated at **2.1 mi/kWh** (**47.6 kWh/100 mi**), the **Chevrolet Silverado EV RST** houses a **native CCS1 / SAE J1772 port** on the rear-left bedside—the exact same corner as a Tesla. That placement makes backing into Supercharger stalls straightforward once you account for the pickup's wheelbase overhang. Inside, GM fitted a commercial-grade **19.2 kW (80A @ 240V)** onboard AC charger and a dual-layer battery pack capable of **800V series operation up to 350 kW DC**."
+    },
+    {
+      "type": "p",
+      "text": "Here is the crucial network nuance for **adapter-based Tesla Supercharger access**: while 800V CCS1 chargers (Electrify America, EVgo, IONNA) deliver up to **350 kW** straight into the 800V pack, existing 400V Tesla V3 Superchargers prompt the Silverado EV's pack contactors to switch into parallel 400V mode—limiting draw to the V3 cabinet's ~500A ceiling (~180–190 kW real-world peak). True 800V V4 Supercharger cabinets remove that 400V ceiling as they roll out nationwide, whereas legacy V2 Superchargers remain off-limits."
+    },
+    {
+      "type": "h2",
+      "text": "200.0 kWh NEMA Outlet Speeds: 40A Portable vs. 80A Hardwired"
+    },
+    {
+      "type": "p",
+      "text": "Refilling **120.0 kWh (20%–80%)** or **200.0 kWh (0%–100%)** exposes the gap between everyday outlets and the Silverado EV RST's 19.2 kW hardware. A standard 120V/12A NEMA 5-15 cord adds only **2.6 miles per hour** (**26–31 miles** overnight). Even a **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (FCC & IP65) on a 50A NEMA 14-50 receptacle tops out at **40A (9.60 kW wall, 8.54 kW stored)** under the **NEC 80% rule**, requiring **14.0 hours** for a 20%–80% fill. Only a dedicated hardwired **100A circuit (80A continuous)** unlocks full **19.2 kW** speed:"
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Silverado EV RST AC Charging Speeds by Circuit (NEC 80% Limit)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (120.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.6 mi/hr",
+          "98.0 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "7.2 mi/hr",
+          "35.1 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "10.8 mi/hr",
+          "23.4 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "17.9 mi/hr",
+          "14.0 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "15.6 mi/hr",
+          "16.2 hours"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A)",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "21.5 mi/hr",
+          "11.7 hours"
+        ],
+        [
+          "Hardwired 100A EVSE (240V / 100A)",
+          "80A",
+          "19.20 kW",
+          "17.09 kW (89% eff.)",
+          "35.9 mi/hr",
+          "7.0 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "UL 2252 DC Adapter, AC Wall Connector Limits & Extension Reach"
+    },
+    {
+      "type": "p",
+      "text": "Because the Silverado EV RST pulls sustained 450A–500A current during long 120 kWh Supercharger stops, hardware thermal ratings matter far more than on smaller passenger cars:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**For V3/V4 Tesla Superchargers (DC only):** Use the **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC Fast Charging)** (**UL 2252 compliant**) with dual-latch interlocks engineered for sustained high-amperage DC transfer.",
+        "**For Apartment & Hotel Tesla Wall Connectors (AC only):** The **Lectron Tesla to J1772 Charging Adapter (48A / 250V AC)** (UL 2251 / IP65) delivers up to **11.5 kW** (48A)—plenty for overnight top-ups, though capped below the RST's 80A maximum.",
+        "**For Blocked Shared Bays & Heavy Tire PSI:** Keep the **Lectron 20ft J1772 EV Extension Cable (40A Continuous)** (UL Cable / IP66) for crowded apartment L2 pedestals and a **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI cordless) to hold high load-range truck PSI and prevent 4%–8% rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Supercharger Membership Pays Off on Stop #1",
+      "text": "A single 20%–80% DC fast charge on the Silverado EV RST adds **120.0 kWh** and bills **127.66 wall kWh** at 94% DCFC efficiency. Paying **$0.38/kWh** with the **$12.99/month Tesla Supercharger Membership** ($48.51/stop) instead of the **$0.52/kWh** walk-up tariff ($66.38/stop) saves **$17.87 on your very first session**—clearing the $12.99 monthly fee immediately."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile Breakdown: Home TOU vs. Apartment & Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "At **2.1 mi/kWh**, 1,000 mild miles pull **560.2 wall kWh** on Level 1 (85% eff.), **535.0 wall kWh** on Level 2 (89% eff.), or **506.6 wall kWh** on DCFC (94% eff.). Against a 28-mpg passenger car ($0.1232/mi) or an 18-mpg full-size V8 gas pickup ($3.45/gal = **$0.1917/mi** or $191.67 per 1,000 miles), overnight Level 2 electricity cuts fuel spend by two-thirds—while **$0.56/kWh** peak DCFC hits **$283.69/month** ($363.12 in freezing winter):"
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Silverado EV RST Cost Per Mile, 1,000-Mile Monthly Bills & 20%–80% Stops",
+      "headers": [
+        "Charging Tier / Network",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (127.66 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0642/mi** ($64.21/mo)",
+          "$0.0726/mi ($72.55/mo)",
+          "$0.0822/mi ($82.18/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0910/mi** ($90.96/mo)",
+          "$0.1028/mi ($102.78/mo)",
+          "$0.1164/mi ($116.43/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.1552/mi** ($155.16/mo)",
+          "$0.1753/mi ($175.34/mo)",
+          "$0.1986/mi ($198.61/mo)",
+          "—"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1819/mi** ($181.92/mo)",
+          "$0.2056/mi ($205.56/mo)",
+          "$0.2329/mi ($232.85/mo)",
+          "—"
+        ],
+        [
+          "Supercharger Member ($0.38/kWh + $12.99)",
+          "94%",
+          "**$0.2055/mi** ($205.50/mo)",
+          "$0.2305/mi ($230.52/mo)",
+          "$0.2594/mi ($259.40/mo)",
+          "$48.51 (+$12.99/mo)"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1976/mi** ($197.57/mo)",
+          "$0.2233/mi ($223.25/mo)",
+          "$0.2529/mi ($252.89/mo)",
+          "$49.79 per stop"
+        ],
+        [
+          "Supercharger Non-Member ($0.52/kWh)",
+          "94%",
+          "**$0.2634/mi** ($263.43/mo)",
+          "$0.2977/mi ($297.68/mo)",
+          "$0.3372/mi ($337.19/mo)",
+          "$66.38 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.2837/mi** ($283.69/mo)",
+          "$0.3206/mi ($320.57/mo)",
+          "$0.3631/mi ($363.12/mo)",
+          "$71.49 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Charging Strategy for Silverado EV RST Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize 800V CCS1 dispensers on road trips",
+          "text": "Electrify America, EVgo, and IONNA 350 kW stations run your pack in 800V mode up to 350 kW—roughly twice as fast as 400V V3 Superchargers."
+        },
+        {
+          "name": "Enroll in Pass+ or Supercharger Membership before Stop #1",
+          "text": "At 127.66 wall kWh per 20%–80% fill, a $12.99 Tesla membership saves $17.87 on the very first stop ($48.51 vs. $66.38)."
+        },
+        {
+          "name": "Size home wiring to 60A–100A when possible",
+          "text": "A 48A (11.52 kW) or 80A (19.20 kW) hardwired EVSE refills 120.0 kWh in 7.0 to 11.7 hours inside cheap $0.12/kWh TOU windows."
+        },
+        {
+          "name": "Keep cold truck tire PSI matched to door-jamb spec",
+          "text": "Preventing 4%–8% underinflation drag saves dozens of kWh per month on a 200.0 kWh pickup."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run exact Silverado EV RST utility vs. DC fast-charging bills and 1-stop membership savings in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the Chevrolet Silverado EV RST charge faster at 350 kW CCS1 stations than at V3 Tesla Superchargers?",
+      "a": "The Silverado EV RST's 200.0 kWh pack charges at 800V up to 350 kW on 800V CCS1 stations (Electrify America, EVgo, IONNA). Existing 400V V3 Tesla Superchargers force the pack into 400V mode, capping speed near ~180–190 kW."
+    },
+    {
+      "q": "How long does a 200.0 kWh Silverado EV RST take to charge on a NEMA 14-50 outlet?",
+      "a": "At the NEC 80% cap of 40A on 240V (9.60 kW wall, 8.54 kW stored at 89% efficiency), adding 120.0 kWh (20%–80%) takes roughly 14.0 hours—or 16.2 hours on a 208V commercial apartment outlet."
+    },
+    {
+      "q": "Can I pull full 19.2 kW AC power through a Tesla-to-J1772 adapter?",
+      "a": "Not with a standard 48A adapter. A 48A Tesla-to-J1772 adapter caps AC charging at 11.5 kW (48A). To reach 19.2 kW AC, you need an 80A-rated hardwired J1772 EVSE (or 80A AC adapter on an 80A Wall Connector) wired on a 100A circuit."
+    },
+    {
+      "q": "How much does one 20%–80% DC fast-charge stop cost on a Silverado EV RST?",
+      "a": "Adding 120.0 kWh bills 127.66 wall kWh after 6% DCFC loss—costing $49.79 at $0.39/kWh off-peak, $71.49 at $0.56/kWh peak, or $48.51 at $0.38/kWh with the $12.99/mo Tesla Supercharger Membership (saving $17.87 on stop #1 vs. $0.52/kWh walk-up)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/cadillac-lyriq-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/cadillac-optiq-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-ioniq-5-lr-rwd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

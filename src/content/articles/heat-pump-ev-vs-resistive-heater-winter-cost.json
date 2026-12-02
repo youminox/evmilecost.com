@@ -1,0 +1,241 @@
+{
+  "slug": "heat-pump-ev-vs-resistive-heater-winter-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/heat-pump-ev-vs-resistive-heater-winter-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "heat pump vs resistive heater ev winter cost",
+  "title": "Heat Pump EVs vs. Older Resistive Heaters: Winter $/Mile Gap",
+  "seoTitle": "Heat Pump vs. Resistive Heater EV Winter Cost Per Mile (15°F–25°F)",
+  "metaDescription": "At 15°F–25°F, a heat-pump EV runs $0.062/mi ($61.55/mo) vs. $0.073/mi ($73.22/mo) for resistive PTC heat at $0.17/kWh—saving $13–$36/mo on public DCFC.",
+  "excerpt": "Quantify how much money and winter range a vapor-injection heat pump saves compared with an older resistive PTC heater at 15°F–25°F across home, apartment, and public fast-charging rates. Includes sub-zero break-even limits and used-EV buying advice.",
+  "quickAnswer": "At 15°F–25°F, a heat pump extracts ambient and drivetrain waste heat at a 2.0–2.5 Coefficient of Performance (COP), holding total winter efficiency loss on a 3.60 mi/kWh EV crossover near +16% (3.10 mi/kWh) versus +38% (2.61 mi/kWh) for a resistive PTC heater (COP 1.0). Over 1,000 winter miles/month, a heat-pump EV bills 362.05 kWh on Level 2—costing $61.55/month ($0.062/mi) at $0.17/kWh US average versus $73.22/month ($0.073/mi) for resistive heat, and saving $19.91/month on $0.29/kWh apartment L2 or $36.41/month on $0.56/kWh peak DCFC.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic winter afternoon US suburban street scene with two compact electric crossovers parked beside a residential driveway covered in light snow, subtle frosty breath in cold 20-degree air, crisp winter sunlight, 35mm documentary shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Two electric crossovers parked on a snowy US suburban street in freezing winter weather"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "COP 1.0 vs. COP 2.3: Why Cabin Heating Hardware Splits Winter EV Bills"
+    },
+    {
+      "type": "p",
+      "text": "When shoppers compare used or new electric vehicles across northern US states, **heat pump vs. resistive heater** is one of the highest-leverage efficiency specs on the window sticker. Every EV faces unavoidable non-cabin winter physics in **15°F–25°F** weather: **denser cold air** increases aerodynamic drag, cold tire rubber adds rolling resistance, and lithium-ion internal resistance rises—adding roughly **10%–12%** propulsion draw regardless of heater design."
+    },
+    {
+      "type": "p",
+      "text": "On top of that baseline, **older resistive Positive Temperature Coefficient (PTC) heaters** convert electricity into heat at a strict **1.0 Coefficient of Performance (COP)**—putting 1 kWh of heat into the cabin for every 1 kWh drawn from the pack. By contrast, a **heat pump** works like a reverse air conditioner, scavenging low-grade heat from outside air plus **motor, inverter, and battery thermal loops** to deliver **2.0 to 2.5 kWh of cabin warmth per 1 kWh of electricity** down into the teens Fahrenheit. That cuts cabin-heating draw roughly in half, keeping total freezing-winter penalty near **+16% (3.10 mi/kWh)** compared with **+38% (2.61 mi/kWh)** for resistive PTC cars (straddling our **+28% fleet-average freezing benchmark**)."
+    },
+    {
+      "type": "h2",
+      "text": "1,000 Miles/Month Winter Cost Matrix at 15°F–25°F"
+    },
+    {
+      "type": "p",
+      "text": "Using a **3.60 mi/kWh** mild-weather crossover baseline (**277.78 kWh stored** per 1,000 miles) and accounting for **89% Level 2 efficiency** and **94% DCFC efficiency**, compare monthly winter charging bills across all six US pricing tiers:"
+    },
+    {
+      "type": "table",
+      "caption": "1,000 Miles/Month Cost at 15°F–25°F: Heat Pump vs. Resistive PTC vs. Mild Baseline",
+      "headers": [
+        "Thermal System & Climate (mi/kWh)",
+        "Stored / L2 Billed kWh",
+        "Home Off-Peak ($0.12 L2)",
+        "US Avg ($0.17 L2)",
+        "Apt Shared L2 ($0.29 L2)",
+        "DCFC Off-Peak ($0.39)",
+        "DCFC Peak ($0.56)"
+      ],
+      "rows": [
+        [
+          "Mild 65°F–75°F Baseline (3.60 mi/kWh)",
+          "277.78 / 312.11 kWh",
+          "$37.45 ($0.037/mi)",
+          "$53.06 ($0.053/mi)",
+          "$90.51 ($0.091/mi)",
+          "$115.25 ($0.115/mi)",
+          "$165.48 ($0.165/mi)"
+        ],
+        [
+          "Heat Pump EV @ 15°F–25°F (+16%, 3.10 mi/kWh)",
+          "322.22 / 362.05 kWh",
+          "$43.45 ($0.043/mi)",
+          "$61.55 ($0.062/mi)",
+          "$104.99 ($0.105/mi)",
+          "$133.69 ($0.134/mi)",
+          "$191.96 ($0.192/mi)"
+        ],
+        [
+          "Fleet Average Winter (+28%, 2.81 mi/kWh)",
+          "355.56 / 399.50 kWh",
+          "$47.94 ($0.048/mi)",
+          "$67.92 ($0.068/mi)",
+          "$115.86 ($0.116/mi)",
+          "$147.52 ($0.148/mi)",
+          "$211.82 ($0.212/mi)"
+        ],
+        [
+          "Resistive PTC EV @ 15°F–25°F (+38%, 2.61 mi/kWh)",
+          "383.33 / 430.71 kWh",
+          "$51.69 ($0.052/mi)",
+          "$73.22 ($0.073/mi)",
+          "$124.91 ($0.125/mi)",
+          "$159.04 ($0.159/mi)",
+          "$228.37 ($0.228/mi)"
+        ],
+        [
+          "Monthly Heat-Pump Savings vs. PTC",
+          "-68.66 kWh L2",
+          "$8.24/mo saved",
+          "$11.67/mo saved",
+          "$19.91/mo saved",
+          "$25.35/mo saved",
+          "$36.41/mo saved"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Over a four-month freezing US winter (December through March at 1,000 miles/month), a heat pump trims electricity spend by **$32.96/winter** at $0.12/kWh home off-peak, **$46.68/winter** at $0.17/kWh US average, **$79.64/winter** on **$0.29/kWh apartment L2**, and **$145.64/winter** for drivers who fast-charge on **$0.56/kWh peak DCFC**. Equally important for renters without home plugs, saving **61.11 stored kWh/month** avoids roughly **1.3 extra public fast-charging stops every winter month**."
+    },
+    {
+      "type": "h2",
+      "text": "Which US EVs Have Heat Pumps vs. Resistive Heaters (and Gas Crossover)"
+    },
+    {
+      "type": "p",
+      "text": "Buying used requires careful trim-year verification because manufacturers added heat pumps in stages:"
+    },
+    {
+      "type": "table",
+      "caption": "4-Month Winter Fuel Cost & Used-EV Trim Comparison (4,000 Winter Miles Total)",
+      "headers": [
+        "Vehicle Example / Thermal Hardware",
+        "Winter Efficiency (15°F–25°F)",
+        "Home $0.17/kWh (4-Mo)",
+        "Apt $0.29/kWh (4-Mo)",
+        "DCFC $0.56/kWh (4-Mo)"
+      ],
+      "rows": [
+        [
+          "Heat-Pump Crossover (e.g., 2021+ Model Y, Ioniq 5/EV6 AWD, Equinox EV)",
+          "3.10 mi/kWh",
+          "$246.20 ($0.062/mi)",
+          "$419.96 ($0.105/mi)",
+          "$767.84 ($0.192/mi)"
+        ],
+        [
+          "Resistive PTC EV (e.g., Chevy Bolt EV, 2018–2020 Model 3, Base ID.4 RWD)",
+          "2.61 mi/kWh",
+          "$292.88 ($0.073/mi)",
+          "$499.64 ($0.125/mi)",
+          "$913.48 ($0.228/mi)"
+        ],
+        [
+          "48 MPG Hybrid ($3.45/gal, Winter ~42 MPG)",
+          "42 MPG",
+          "$328.57 ($0.082/mi)",
+          "$328.57 ($0.082/mi)",
+          "$328.57 ($0.082/mi)"
+        ],
+        [
+          "28 MPG Gas Crossover ($3.45/gal, Winter ~25 MPG)",
+          "25 MPG",
+          "$552.00 ($0.138/mi)",
+          "$552.00 ($0.138/mi)",
+          "$552.00 ($0.138/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Apartment L2 Crossover: Heat Pump Stays Below 28 MPG Gas, PTC Barely Ties",
+      "text": "On **$0.29/kWh apartment shared Level 2**, a heat-pump EV runs **$0.105/mile** in freezing 15°F–25°F weather—staying safely below a **28 MPG winter gas car ($0.138/mi, ~25 MPG)**. A resistive PTC EV climbs to **$0.125/mile**, narrowing the gas savings cushion to just **$0.013/mile**, while on **$0.34/kWh public L2 ($0.146/mi)** a resistive heater actually loses to regular gasoline!"
+    },
+    {
+      "type": "h2",
+      "text": "When Sub-Zero Cold (< 0°F) Shrinks the Heat Pump Advantage"
+    },
+    {
+      "type": "p",
+      "text": "Heat pumps are not magic at extreme Upper Midwest or Rocky Mountain temperatures below **0°F to -10°F**. As outside air loses thermal energy, standard vapor-compression heat pumps lose efficiency toward **COP 1.1–1.3**, and most EVs engage supplementary **resistive PTC strips** (or intentional motor-stator heat waste) to keep the windshield clear and warm the pack before DC fast charging. At **-10°F**, a heat-pump EV still retains a small edge from scavenging drivetrain waste heat, but both architectures converge near **2.1–2.4 mi/kWh**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "DC Fast-Charging Preconditioning Still Burns Extra Winter kWh",
+      "text": "On freezing highway trips, navigating to a **150–350 kW DC fast charger** triggers automated battery pack heating (up to 4–7 kW) for 20–35 minutes so the cells reach ~70°F for rapid charging. That consumes **2 to 3.5 extra kWh ($1.12–$1.96 at $0.56/kWh)** on top of cabin heating—regardless of whether your EV uses a heat pump."
+    },
+    {
+      "type": "h2",
+      "text": "4 Smart Moves for Freezing-Weather EV & Apartment Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Heat-Pump Equipment Before Buying a Used EV",
+          "text": "In cold-winter states, check the exact model year and drivetrain: for instance, **Tesla added heat pumps in 2021 Model 3/Y**, **Hyundai/Kia include heat pumps on AWD trims** of Ioniq 5/EV6 (and recent Niro/Kona trims), whereas **Chevy Bolt EV/EUV** relies on resistive heating across all model years."
+        },
+        {
+          "name": "Schedule Departure Preheating on a 240V Off-Peak Wallbox",
+          "text": "Using a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** warms both cabin and battery from **$0.12/kWh** grid power, closing much of the gap if you already own a resistive PTC vehicle."
+        },
+        {
+          "name": "Keep a Dual-Voltage Portable Charger for 120V/240V Overnight Recovery",
+          "text": "Even if an apartment only provides a **120V/15A outlet**, plugging in a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** overnight keeps the battery warmer than open-air cold-soak and recovers 30–40 winter miles while you sleep."
+        },
+        {
+          "name": "Lean on Heated Seats When Running Errands in Resistive EVs",
+          "text": "Replacing a **3,000W PTC heater** with **60W–160W heated seats and steering wheel** recovers nearly **90 kWh/month**—cutting a resistive EV's winter bill below a heat-pump car running full cabin air!"
+        }
+      ]
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**NEC 80% Continuous Charging Rule:** Under **NEC Article 625**, a 50A **NEMA 14-50** plug-in circuit limits continuous EVSE draw to **40A (9.6 kW)**; higher **48A–50A** output requires hardwiring on a **60A–70A** circuit.",
+        "**PHEV Winter Caveat:** Nearly all PHEVs lack electric heat pumps outside specific trims like the **Toyota RAV4 Prime** and **Prius Prime** (which feature heat pumps down to ~14°F before switching to engine heat).",
+        "**Compare Cabin Contact Heating:** Read our exact [Heated Seats vs. Cabin Heater kWh Cost](/home-vs-public-charging-comparisons/heated-seats-vs-cabin-heater-kwh-cost/) math to offset resistive winter losses."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your winter climate multiplier, heat-pump savings, and home-versus-public DCFC rates in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much money does a heat pump actually save in an EV each winter?",
+      "a": "At 15°F–25°F over 1,000 miles/month, a heat pump cuts total charging energy by roughly 61 stored kWh/month (68.7 kWh billed on Level 2) versus a resistive PTC heater. That saves $8.24/month at $0.12/kWh home off-peak, $11.67/month at $0.17/kWh US average, $19.91/month on $0.29/kWh apartment L2, and $36.41/month on $0.56/kWh peak DCFC."
+    },
+    {
+      "q": "Why does a heat-pump EV still lose ~16% range in freezing weather?",
+      "a": "Even with a heat pump running at COP 2.0–2.5, freezing 15°F–25°F weather increases aerodynamic drag (colder air is denser), raises tire rolling resistance, limits regenerative braking when the battery is cold, and still requires 1,000–1,400W to maintain cabin temperature."
+    },
+    {
+      "q": "Do EV heat pumps stop working below zero degrees Fahrenheit?",
+      "a": "They don't break, but as outside air drops below 0°F–10°F, heat-pump efficiency falls toward COP 1.1–1.3 and vehicles blend in resistive PTC heaters or waste motor heat to keep cabins warm and defrost windshields. Around -10°F, winter efficiency between heat-pump and PTC EVs narrows significantly."
+    },
+    {
+      "q": "Is a used resistive-heater EV like a Chevy Bolt still cheaper than gas in winter?",
+      "a": "At home electricity rates ($0.12–$0.17/kWh), yes—a resistive EV at 2.61 mi/kWh costs $0.052–$0.073/mile, handily beating a 28 MPG winter gas car (~$0.138/mile at $3.45/gal). However, if you rely on $0.34/kWh public Level 2 ($0.146/mi) or $0.56/kWh peak DCFC ($0.228/mi), a resistive EV costs more per winter mile than gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1000-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1500-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-12-cents-kwh-1500-miles/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

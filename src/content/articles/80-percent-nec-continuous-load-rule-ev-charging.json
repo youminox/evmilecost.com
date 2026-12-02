@@ -1,0 +1,212 @@
+{
+  "slug": "80-percent-nec-continuous-load-rule-ev-charging",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/80-percent-nec-continuous-load-rule-ev-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "80 percent nec continuous load rule ev charging",
+  "title": "The 80% NEC Continuous Load Rule: Safe Amps on 15A–60A EV Circuits",
+  "seoTitle": "80% NEC Continuous Load Rule for EV Charging: 15A–60A Breaker Math",
+  "metaDescription": "80% NEC continuous load rule for EV charging: 12A–48A safe limits, 208V apartment drop, 85%–89% efficiency & $0.06/mi math. Compare rates in our calculator.",
+  "excerpt": "Master the National Electrical Code (NEC Article 625) 80% continuous load rule before plugging into any apartment, dryer, or garage outlet. See exact safe amperages, 208V vs. 240V kW delivery, and cents-per-mile math across 15A to 100A circuits.",
+  "quickAnswer": "Under NEC Article 625, EV charging is a continuous load lasting three hours or longer, so continuous current must never exceed 80% of the circuit breaker rating (equivalent to sizing wiring and breakers at 125% of load). That caps a 15A outlet at 12A (1.44 kW, ~4.1 mi/hr), a 20A 240V circuit at 16A (3.84 kW, ~11.4 mi/hr), a 30A dryer outlet at 24A (5.76 kW, ~17.1 mi/hr), and a 50A NEMA 14-50 at 40A (9.60 kW, ~28.5 mi/hr)—dropping 13.3% on 208V apartment power.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Clean close-up editorial photograph of an open US residential electrical breaker panel beside a garage wall with labeled 20A, 30A, and 50A dual-pole circuit breakers next to a coiled Level 2 EV charging cord, crisp natural daylight, photorealistic, zero readable text, zero words, zero logos, zero watermarks",
+    "alt": "US residential electrical breaker panel showing dual-pole circuits beside an EV charging cable"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why NEC Article 625 Treats EV Charging as a Continuous Load"
+    },
+    {
+      "type": "p",
+      "text": "Most household appliances draw heavy current in short bursts. A 1,500-watt microwave runs for three minutes; an electric clothes dryer cycles its heating element on and off as clothes tumble; an oven thermostat clicks off once preheated. An electric vehicle battery, by contrast, pulls maximum steady amperage for **4 to 14 hours straight** overnight."
+    },
+    {
+      "type": "p",
+      "text": "Because thermal stress builds steadily inside breaker lugs, Romex copper conductors, and receptacle spring clips after three hours of sustained current, **National Electrical Code (NEC) Article 625.41 and 625.42** classify EV supply equipment (EVSE) as a **continuous load**. Standard thermal-magnetic breakers are designed to carry 100% of their rating only briefly and 80% continuously. Mathematically, NEC requires overcurrent devices and branch-circuit wire to be sized at **125% of the continuous EV load**—and dividing 1 by 1.25 equals exactly **80%**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "The 125% / 80% Rule in One Formula",
+      "text": "Never match your charger amperage to the number printed on the breaker handle. Multiply the breaker rating by 0.80 to find your safe continuous limit: 15A × 0.80 = 12A; 20A × 0.80 = 16A; 30A × 0.80 = 24A; 40A × 0.80 = 32A; 50A × 0.80 = 40A; 60A × 0.80 = 48A. Exceeding 80% invites nuisance breaker trips, heat-oxidized terminals, and melted wall outlets."
+    },
+    {
+      "type": "h2",
+      "text": "Master 80% NEC Charging Table: 15A to 100A Circuits (240V vs. 208V)"
+    },
+    {
+      "type": "p",
+      "text": "To calculate real range added per hour, you must account for two real-world deductions beyond the 80% breaker cap: **voltage** (single-family homes run **240V**, whereas multi-family apartments typically deliver **208V** three-phase power, cutting wattage by 13.3%) and **wall-to-battery efficiency** (**85%** on 120V Level 1 and **89%** on 208V/240V Level 2). The table below maps every common US residential and apartment circuit using a baseline **30 kWh/100 mi** EV."
+    },
+    {
+      "type": "table",
+      "caption": "Complete 80% NEC Amperage, Wall kW, Battery kW & Speed Table (30 kWh/100 mi EV)",
+      "headers": [
+        "Breaker & Common Outlet",
+        "Max 80% Amps",
+        "240V/120V Wall Power",
+        "208V Apartment Power",
+        "Battery Power (85% L1 / 89% L2)",
+        "Range Added (240V / 208V)"
+      ],
+      "rows": [
+        [
+          "15A / 120V (NEMA 5-15)",
+          "12A",
+          "1.44 kW",
+          "1.44 kW (L-N)",
+          "1.22 kW (85% eff.)",
+          "~4.1 mi/hr"
+        ],
+        [
+          "20A / 120V (NEMA 5-20)",
+          "16A",
+          "1.92 kW",
+          "1.92 kW (L-N)",
+          "1.63 kW (85% eff.)",
+          "~5.4 mi/hr"
+        ],
+        [
+          "20A / 240V (NEMA 6-20)",
+          "16A",
+          "3.84 kW",
+          "3.33 kW",
+          "3.42 kW / 2.96 kW",
+          "~11.4 / ~9.9 mi/hr"
+        ],
+        [
+          "30A / 240V (NEMA 14-30 / 10-30)",
+          "24A",
+          "5.76 kW",
+          "4.99 kW",
+          "5.13 kW / 4.44 kW",
+          "~17.1 / ~14.8 mi/hr"
+        ],
+        [
+          "40A / 240V (Hardwired / 14-50)",
+          "32A",
+          "7.68 kW",
+          "6.66 kW",
+          "6.84 kW / 5.92 kW",
+          "~22.8 / ~19.7 mi/hr"
+        ],
+        [
+          "50A / 240V (NEMA 14-50)",
+          "40A",
+          "9.60 kW",
+          "8.32 kW",
+          "8.54 kW / 7.40 kW",
+          "~28.5 / ~24.7 mi/hr"
+        ],
+        [
+          "60A / 240V (Hardwired EVSE)",
+          "48A",
+          "11.52 kW",
+          "9.98 kW",
+          "10.25 kW / 8.89 kW",
+          "~34.2 / ~29.6 mi/hr"
+        ],
+        [
+          "100A / 240V (Hardwired Truck EVSE)",
+          "80A",
+          "19.20 kW",
+          "16.64 kW",
+          "17.09 kW / 14.81 kW",
+          "~57.0 / ~49.4 mi/hr"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "NEC 625.42 Adjustable Amperage Trap: Software Caps vs. Hardware Locks"
+    },
+    {
+      "type": "p",
+      "text": "Many renters buy a 40A NEMA 14-50 portable charger, connect a dryer adapter to a 30A NEMA 14-30 outlet, and plan to lower the charging amps inside the car's touchscreen. **NEC Article 625.42 prohibits relying on user-accessible car menus or open phone apps to down-rate an EVSE for a smaller circuit.** An over-the-air vehicle software update, a dead 12V reset, or a spouse's driver profile can silently revert the car back to 32A or 40A—instantly overloading a 30A breaker and 10 AWG wire."
+    },
+    {
+      "type": "p",
+      "text": "To satisfy code and protect rental wiring, current limiting must happen inside the EVSE using **restricted-access hardware**—either internal physical DIP switches behind a screwed-down cover, an installer-PIN locked app setting, or a dedicated fixed-amperage cordset (such as a 24A fixed NEMA 14-30 unit or a smart adapter tail whose molded resistor automatically tells the charger to cap output at 16A or 24A)."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Climate Math: Does Faster Amperage Save Money?"
+    },
+    {
+      "type": "p",
+      "text": "A higher-amp circuit saves time, yet jumping from **120V Level 1 (85% efficiency)** to **240V Level 2 (89% efficiency)** also cuts wasted heat and vehicle wake-load overhead by roughly **4.5%**. At the US residential average of **$0.17/kWh**, a 30 kWh/100 mi EV costs **$0.060/mi** on a 12A NEMA 5-15 outlet versus **$0.057/mi** on any 240V Level 2 circuit—and drops to **$0.040/mi** if a faster 24A or 40A charger finishes completely inside an overnight **$0.12/kWh** off-peak Time-of-Use (TOU) window."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**TOU window savings:** If your utility's off-peak rate ($0.12/kWh) runs only from midnight to 6:00 AM (6 hours), a 12A Level 1 cord delivers just 7.34 kWh stored (~24 miles), forcing spillover into expensive daytime tiers. A 24A NEMA 14-30 or 40A NEMA 14-50 delivers 30.8 to 51.3 kWh in those same 6 hours, capturing 100% off-peak pricing.",
+        "**Winter battery warming penalty (+28%):** At 15°F–25°F, a 30 kWh/100 mi EV burns 38.4 kWh/100 mi. Worse, on a 12A 120V outlet (1.44 kW), the battery thermal heater can consume 300W–1,000W just keeping cells above freezing, leaving almost zero net charge. Even a modest 16A 240V NEMA 6-20 (3.84 kW) easily outpowers winter pack warming.",
+        "**Public AC and DC adapter compatibility:** When traveling or charging away from your breaker-limited stall, pair a UL 2251 48A Tesla-to-J1772 AC adapter for apartment/hotel Wall Connectors ($0.29/kWh = $0.098/mi) with a UL 2252 500A NACS-to-CCS1 DC adapter for $0.39/kWh off-peak V3/V4 Superchargers ($0.124/mi)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to Audit Any Apartment or Garage Circuit Before Plugging In"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Read the breaker handle, not just the outlet faceplate",
+          "text": "Confirm the exact ampacity stamped on the circuit breaker (15A, 20A, 30A, 40A, or 50A) and ensure the receptacle matches wire gauge."
+        },
+        {
+          "name": "Check whether the circuit is dedicated or shared",
+          "text": "On shared 15A garage circuits running a door opener or freezer, dial your portable charger down to 8A (0.96 kW) or 10A so simultaneous starts do not trip the breaker."
+        },
+        {
+          "name": "Verify 208V vs. 240V in apartment garages",
+          "text": "Expect 13.3% slower kW delivery on 208V commercial panels and plan your overnight charge window accordingly."
+        },
+        {
+          "name": "Monitor plug warmth after the first 30 minutes",
+          "text": "Under steady 80% continuous load, a healthy plug feels slightly warm at most—if the outlet face or plug blades become hot to the touch, unplug immediately and downgrade amperage or replace worn residential receptacles with EV-grade hardware."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your breaker size, utility rate, and winter climate multiplier into the EV Cost-Per-Mile Calculator or compare home NEMA charging against public DC fast networks."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I safely run a 32A EV charger on a 30A dryer outlet if the breaker doesn't trip right away?",
+      "a": "No. Thermal-magnetic breakers allow brief overloads before tripping, meaning 32A on a 30A breaker and 10 AWG wire can bake terminal insulation for hours without tripping. Under NEC Article 625, a 30A circuit is strictly limited to 24A continuous (5.76 kW at 240V)."
+    },
+    {
+      "q": "Why does a 60A circuit give 48A charging when a NEMA 14-50 outlet only gives 40A?",
+      "a": "A NEMA 14-50 receptacle is physically rated for 50A maximum, capping continuous EV loads at 80% (40A / 9.60 kW). Because no standard 60A residential plug exists for EVSEs, reaching 48A (11.52 kW) requires hardwiring the wall charger directly to a 60A breaker with 6 AWG copper wire."
+    },
+    {
+      "q": "Does the 80% NEC rule apply to 120V standard wall outlets too?",
+      "a": "Yes. Standard household NEMA 5-15 outlets sit on 15A breakers, capping continuous EV draw at 12A (1.44 kW). NEMA 5-20 T-slot outlets on true 20A circuits allow 16A continuous (1.92 kW), provided you use a genuine NEMA 5-20P plug."
+    },
+    {
+      "q": "How do commercial 208V apartment outlets affect NEC continuous amp limits?",
+      "a": "The 80% amp limit stays identical (40A on a 50A breaker, 24A on a 30A breaker), because heating depends on current squared. However, lower voltage (208V vs. 240V) lowers output wattage by 13.3%—reducing 40A from 9.60 kW to 8.32 kW wall power (7.40 kW stored at 89% efficiency)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/nema-6-20-outlet-ev-charging-speed/",
+    "/ev-connector-standards-and-compatibility/nema-14-30-dryer-outlet-ev-charging-guide/",
+    "/ev-connector-standards-and-compatibility/nema-tt-30-rv-outlet-ev-wiring-warning/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

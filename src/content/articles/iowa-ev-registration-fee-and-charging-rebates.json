@@ -1,0 +1,175 @@
+{
+  "slug": "iowa-ev-registration-fee-and-charging-rebates",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/iowa-ev-registration-fee-and-charging-rebates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "iowa ev registration fee and charging rebates",
+  "title": "Iowa EV Registration Fee ($130/Yr), kWh Excise Tax & Charging Rebates",
+  "seoTitle": "Iowa EV Registration Fee ($130/Yr), kWh Tax & Utility Rebates",
+  "metaDescription": "Iowa's $130/yr EV fee ($65 PHEV) + $0.026/kWh public tax add 1.08¢–1.96¢/mi. Compare MidAmerican $0.08/kWh TOU vs. $0.46/kWh DCFC & $3.08/gal gas. Run tool.",
+  "excerpt": "Iowa layers a $130 annual EV registration fee ($65 for PHEVs) with a $0.026/kWh commercial public charging excise tax—from which residential home charging is completely exempt. See how MidAmerican Energy's wind-powered $0.08/kWh TOU rates offset both state taxes and freezing winter range losses.",
+  "quickAnswer": "Iowa's $130/year EV fee adds $0.011/mi (1.08¢/mi) at 12,000 miles/year ($0.022/mi at 6,000 mi/yr), equivalent to +$0.032/kWh at 30 kWh/100 mi and 89% Level 2 efficiency—while Iowa's $0.026/kWh public charging excise tax adds another $99.57/yr (0.83¢/mi) if you fast-charge exclusively. Charging at home (exempt from the kWh tax) on MidAmerican Energy's $0.08/kWh TOU plan totals just $453.60/year all-in ($0.038/mi), beating a 48 MPG hybrid on $3.08/gal gas ($770.00/yr) by $316.40/year.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp winter afternoon photograph of a Des Moines Iowa craftsman home detached garage with frost on the driveway, a midsize electric SUV plugged into a smart Level 2 EV charger mounted near the exterior electric meter, distant wind turbines barely visible on the flat horizon under pale blue winter sky, wide angle, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric SUV plugged into a residential Level 2 charger outside a Des Moines Iowa garage in winter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Iowa's $130 EV Fee, $65 PHEV Fee & $0.026/kWh Public Excise Tax"
+    },
+    {
+      "type": "p",
+      "text": "Iowa taxes electric vehicles through a **two-part road-funding system**: a **$130 annual supplemental registration fee for all-electric vehicles** (**$65/year for PHEVs**) collected alongside weight-and-value county registration, PLUS a **$0.026 per kWh electric fuel excise tax** on non-residential commercial and public charging stations. Crucially, **residential home charging is exempt from the $0.026/kWh excise tax**, creating an immediate tax arbitrage favoring home and exempt residential setups over public fast-charging networks."
+    },
+    {
+      "type": "table",
+      "caption": "Iowa $130/Yr EV Fee + $0.026/kWh Public Tax Converted to Cents/Mile (30 kWh/100 mi)",
+      "headers": [
+        "Annual Miles Driven",
+        "BEV Reg Fee ($130/Yr)",
+        "Home Charging Tax Impact",
+        "100% Public L2 w/ $0.026/kWh Tax",
+        "100% Public DCFC w/ $0.026/kWh Tax"
+      ],
+      "rows": [
+        ["6,000 mi/yr (Urban Renter)", "2.17¢/mi ($0.022/mi)", "2.17¢/mi ($130 total)", "3.04¢/mi ($182.58 total)", "3.00¢/mi ($179.79 total)"],
+        ["12,000 mi/yr (US Baseline)", "1.08¢/mi ($0.011/mi)", "1.08¢/mi ($130 total)", "1.96¢/mi ($235.17 total)", "1.91¢/mi ($229.57 total)"],
+        ["15,000 mi/yr (Metro Commuter)", "0.87¢/mi ($0.009/mi)", "0.87¢/mi ($130 total)", "1.74¢/mi ($261.46 total)", "1.70¢/mi ($254.47 total)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the gap at 12,000 miles/year: a home-charging Iowa EV driver pays **$130/year** in road tax (**+$0.032/kWh equivalent** on 4,045 wall kWh at 89% Level 2 efficiency). An apartment renter relying 100% on commercial public stations pays that same $130 registration fee **plus $99.57 to $105.17/year in $0.026/kWh electric fuel excise taxes**—nearly **$230–$235/year in combined EV road taxes** before buying a single kilowatt-hour of grid energy. Learn more in our [state public kWh excise tax guide](/ev-charging-rebates-and-incentives/how-state-kwh-public-charging-excise-taxes-work/)."
+    },
+    {
+      "type": "h2",
+      "text": "MidAmerican Energy Rates vs. $3.08/Gal Iowa Gas & Winter Cold"
+    },
+    {
+      "type": "p",
+      "text": "Fortunately, wind-rich generation keeps Iowa's utility kWh rates among the lowest in the Midwest. In Des Moines and across **MidAmerican Energy** territory, flat residential electricity averages **$0.13/kWh**, while off-peak Time-of-Use rates drop near **$0.08/kWh**. Shared apartment Level 2 setups average **$0.24/kWh**, and public DC fast chargers average **$0.46/kWh**—all measured against **$3.08/gal Iowa regular gasoline**."
+    },
+    {
+      "type": "table",
+      "caption": "Iowa Annual Fuel + $130 EV Fee vs. $3.08/Gal Gas & Hybrid (12,000 mi/yr, 30 kWh/100 mi)",
+      "headers": [
+        "Charging Tier (Iowa / MidAmerican Benchmark)",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Annual Fuel Bill",
+        "Total w/ $130 Fee",
+        "All-In Cost/Mile"
+      ],
+      "rows": [
+        ["MidAmerican Off-Peak TOU (L2, Tax-Exempt)", "$0.08", "89% (4,045 kWh)", "$323.60", "$453.60", "$0.038/mi"],
+        ["MidAmerican Standard Res (L2, Tax-Exempt)", "$0.13", "89% (4,045 kWh)", "$525.84", "$655.84", "$0.055/mi"],
+        ["Home 120V Outlet (L1, 15% Loss)", "$0.13", "85% (4,235 kWh)", "$550.59", "$680.59", "$0.057/mi"],
+        ["Apartment Shared Garage (L2)", "$0.24", "89% (4,045 kWh)", "$970.79", "$1,100.79", "$0.092/mi"],
+        ["Public DCFC ($0.46 Base + $0.026 Tax)", "$0.486 eff.", "94% (3,830 kWh)", "$1,861.28", "$1,991.28", "$0.166/mi"],
+        ["28 MPG Gas Car ($3.08/gal)", "Gas", "428.6 gal", "$1,320.00", "$1,320.00", "$0.110/mi"],
+        ["48 MPG Non-Plug-In Hybrid ($3.08/gal)", "Gas", "250.0 gal", "$770.00", "$770.00", "$0.064/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The contrast could not be sharper: **$0.08/kWh off-peak TOU** ($453.60/yr all-in) beats a 48 MPG hybrid ($770.00/yr) by **$316.40/year** and a 28 MPG gas car ($1,320.00/yr) by **$866.40/year**. Conversely, relying 100% on **$0.46/kWh public DCFC** ($1,891.70/yr with registration fee alone, or **$1,991.28/yr** if the $0.026/kWh excise tax is added at the pump) costs **$571.70–$671.28/year MORE** than driving a 28 MPG gas car—and freezing Iowa winters (**15°F–25°F, 1.28x consumption penalty**) push residential fuel from $525.84/yr to **$673.08/yr** ($0.056/mi before the $130 fee). Explore local metrics in our [Des Moines EV charging cost guide](/city-ev-charging-costs/des-moines-ev-charging-cost/)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Home & Exempt Apartment L2 Charging Saves Double in Iowa",
+      "text": "Every kilowatt-hour you charge on a residential meter avoids both the **$0.33/kWh DCFC markup** AND Iowa's **$0.026/kWh commercial electric fuel tax**. Moving 12,000 miles from public DCFC ($1,991.28/yr all-in with tax) to **$0.08/kWh home TOU** ($453.60/yr all-in) saves **$1,537.68 per year**."
+    },
+    {
+      "type": "h2",
+      "text": "MidAmerican, Alliant Energy, Co-Op Rebates & Federal 30C"
+    },
+    {
+      "type": "p",
+      "text": "Iowa's investor-owned utilities—**MidAmerican Energy** and **Alliant Energy**—focus residential EV incentives on off-peak Time-of-Use tariffs and commercial/workplace guidance rather than broad permanent single-family cash rebates, while several **Iowa electric cooperatives and municipal utilities** offer **$200–$500 Level 2 smart charger rebates** for off-peak program enrollment. Because large portions of rural and small-town Iowa sit inside eligible non-urban census tracts, single-family homeowners and multifamily landlords can frequently claim the **Federal Section 30C credit (30% up to $1,000 residential; up to 30% / $100,000 commercial)** via IRS Form 8911. Browse broader programs in our [EV charging rebates hub](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Renters, Cold-Weather Hardware & NEC 80% Limits"
+    },
+    {
+      "type": "p",
+      "text": "Without a statewide tenant Right-to-Charge mandate in Iowa, renters in Des Moines, Cedar Rapids, and Iowa City rely on landlord negotiation for 240V NEMA 14-50 outlets or shared Level 2 stalls. Upgrading from a 120V Level 1 cord (85% efficiency, $550.59/yr at $0.13/kWh) to a 240V Level 2 unit (89% efficiency, $525.84/yr) saves **$24.75/year** in heat losses and delivers enough power to precondition packs in January cold snaps, while adhering to **NEC Article 625 80% continuous-load limits** (40A max on a 50A/240V receptacle, 32A on 40A, 12A on 15A/120V)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Sub-Zero Flexibility & TOU Sync:** The **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 plug-in, 16A–50A on 240V AC, SAE J1772, UL Listed / ENERGY STAR)** keeps its 23-ft cable pliable below 0°F and automates MidAmerican or Alliant overnight TOU charging.",
+        "**Outdoor NEMA 4 & Renter kWh Tracking:** The **Emporia Smart Level 2 EV Charger (NEMA 14-50, 6A–48A on 240V AC, SAE J1772, UL 2594 / ENERGY STAR)** combines a watertight **NEMA 4 enclosure** for open carports with exact per-session kWh and $/mile tracking to reimburse landlords fairly.",
+        "**Co-Op Rebate Readiness:** Both chargers hold **UL and ENERGY STAR certifications**, meeting utility and cooperative telemetry rules if your local provider launches or updates an EVSE rebate."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook for Iowa EV & PHEV Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Keep at least 85%–100% of charging off public DCFC",
+          "text": "Home and residential-meter charging avoids both $0.46/kWh DCFC pricing and Iowa's $0.026/kWh commercial electric fuel excise tax."
+        },
+        {
+          "name": "Enroll in MidAmerican or Alliant Energy off-peak TOU",
+          "text": "Dropping from $0.13/kWh to $0.08/kWh saves $202.25/year—completely paying off Iowa's $130 BEV registration fee with $72 to spare."
+        },
+        {
+          "name": "Check municipal utility and REC cooperative EVSE rebates",
+          "text": "Before buying hardware, confirm if your local Iowa co-op or municipal utility pays $200–$500 for ENERGY STAR smart wallboxes."
+        },
+        {
+          "name": "Run your address on the Federal 30C census-tract map",
+          "text": "Most non-urban Iowa counties qualify for the 30% up-to-$1,000 federal residential credit on hardware and dedicated 240V wiring."
+        },
+        {
+          "name": "Pair winter preconditioning with a 240V Level 2 plug-in",
+          "text": "Preheating while plugged into 240V power minimizes the 28% freezing-winter range penalty during 15°F–25°F Iowa commutes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Factor Iowa's $130 BEV or $65 PHEV fee, $0.026/kWh public tax, and MidAmerican rates into one exact number with our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test home vs. DCFC splits in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Iowa's $0.026/kWh EV excise tax apply to home charging?",
+      "a": "No. Iowa's $0.026/kWh electric fuel excise tax applies exclusively to non-residential commercial and public EV charging stations. Electricity drawn on your residential utility meter at home is exempt, saving a 12,000-mile driver $99.57–$105.17/year in state excise taxes compared to 100% public charging."
+    },
+    {
+      "q": "What is the annual EV and PHEV registration fee in Iowa?",
+      "a": "Iowa charges a $130 annual supplemental fee for all-electric battery vehicles and $65 per year for plug-in hybrid electric vehicles, collected in addition to standard weight- and list-price-based vehicle registration fees."
+    },
+    {
+      "q": "How does MidAmerican Energy's $0.08/kWh TOU compare to $3.08/gal gas in Iowa?",
+      "a": "At 12,000 miles/year (30 kWh/100 mi, 89% Level 2 efficiency), $0.08/kWh TOU electricity costs $323.60/yr—or $453.60/yr including the $130 EV fee ($0.038/mi). That saves $866.40/year over a 28 MPG gas car ($1,320.00/yr) and $316.40/year over a 48 MPG hybrid ($770.00/yr)."
+    },
+    {
+      "q": "Why does 100% public DC fast charging cost more than gas in Iowa?",
+      "a": "Because Iowa regular gasoline averages $3.08/gal ($0.110/mi at 28 MPG) while $0.46/kWh DCFC costs $0.147/mi before taxes. Adding the $130 annual EV fee and $0.026/kWh public excise tax pushes all-in DCFC driving to $1,991.28/year ($0.166/mi)—$671.28/year above a 28 MPG gas car."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/louisiana-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/maine-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/michigan-ev-registration-fee-and-charging-rebates/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

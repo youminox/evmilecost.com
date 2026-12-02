@@ -1,0 +1,197 @@
+{
+  "slug": "texas-garden-apartment-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/texas-garden-apartment-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "texas garden apartment charging ev",
+  "title": "Texas Garden Apartment EV Charging: Dryer Splitters, 120V Garages & Summer Math",
+  "seoTitle": "Texas Garden Apartment EV Charging: Dryer Splitters, 120V & L2 Math",
+  "metaDescription": "Texas garden apartment EV charging: compare $0.14/kWh dryer splitters ($0.044/mi) & 120V outlets vs $0.46/kWh DCFC in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Low-rise garden-style apartments and attached-garage townhomes across Dallas-Fort Worth, Houston, Austin, and San Antonio frequently include existing 120V outlets or 240V laundry circuits. Compare safe dryer-splitter charging, 95°F+ summer heat losses, and ERCOT off-peak rates against $0.46/kWh Texas DC fast charging.",
+  "quickAnswer": "Charging a 3.6 mi/kWh EV 1,000 miles per month via a Texas garden-apartment 240V dryer splitter on a $0.14/kWh Oncor or CenterPoint residential rate costs $43.70/month ($0.044/mi) at 89% Level 2 efficiency—or $28.09/month ($0.028/mi) on a $0.09/kWh ERCOT off-peak plan—versus $135.93/month ($0.136/mi) on $0.46/kWh public DCFC. Even using a basic 120V garage outlet (85% L1 efficiency) costs just $45.75/month mild and $51.70/month in 95°F+ summer heat, saving over $100/month against summer fast charging ($153.61/month).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon photograph of a two-story suburban Texas garden-style apartment and townhome complex in Austin with limestone siding and attached ground-floor garages, a dark blue electric crossover parked in front of an open single-car garage bay plugged into an adjustable portable Level 2 charger mounted inside a steel lockbox, warm Texas sunlight, crisp 35mm architectural photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark blue electric crossover charging outside an attached ground-floor garage at a Texas garden-style apartment complex"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Texas Garden Apartments Make Home Charging Easier Than High-Rises"
+    },
+    {
+      "type": "p",
+      "text": "Because **Texas has no statewide tenant Right-to-Charge statute**, choosing the right apartment floor plan matters more in Dallas, Houston, Austin, and San Antonio than almost anywhere else. Fortunately, sprawling two- and three-story Texas garden-style complexes widely offer **attached ground-floor garages, breezeway storage closets, and assigned covered carports** wired directly to the tenant's own apartment meter."
+    },
+    {
+      "type": "p",
+      "text": "That direct meter connection is the financial linchpin. On Oncor or CenterPoint **$0.14/kWh** residential electricity (or **$0.12/kWh** in Austin and San Antonio), even a standard **120V NEMA 5-15 garage outlet** (`85%` L1 efficiency = `326.80` wall kWh per 1,000 mi) fuels an EV for **$45.75/month ($0.046/mi)**—less than half the **$105.36/month** cost of fueling a 28 MPG gasoline car at **$2.95/gallon** and **$90.18/month cheaper** than **$0.46/kWh** public DC fast charging (`$135.93/mo`)."
+    },
+    {
+      "type": "table",
+      "caption": "Texas Garden Apartment EV Charging Cost Matrix (3.6 mi/kWh EV, 1,000 Mi/Mo)",
+      "headers": [
+        "Texas Garden Apartment Setup",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild Wall kWh",
+        "Mild Monthly Cost",
+        "95°F+ Summer Cost (1.13x)",
+        "Savings vs. $0.46 TX DCFC (Summer)"
+      ],
+      "rows": [
+        [
+          "Austin / San Antonio Off-Peak TOU Dryer L2",
+          "$0.08/kWh",
+          "89% (L2)",
+          "312.11 kWh",
+          "$24.97/mo",
+          "$28.21/mo",
+          "$125.40/mo"
+        ],
+        [
+          "DFW / Houston ERCOT Off-Peak REP Dryer L2",
+          "$0.09/kWh",
+          "89% (L2)",
+          "312.11 kWh",
+          "$28.09/mo",
+          "$31.74/mo",
+          "$121.87/mo"
+        ],
+        [
+          "DFW / Houston Standard Res Dryer L2",
+          "$0.14/kWh",
+          "89% (L2)",
+          "312.11 kWh",
+          "$43.70/mo",
+          "$49.38/mo",
+          "$104.23/mo"
+        ],
+        [
+          "DFW / Houston Standard 120V Garage Outlet (L1)",
+          "$0.14/kWh",
+          "85% (L1)",
+          "326.80 kWh",
+          "$45.75/mo",
+          "$51.70/mo",
+          "$101.91/mo"
+        ],
+        [
+          "Complex Shared Carport / Garage Pedestal L2",
+          "$0.26/kWh",
+          "89% (L2)",
+          "312.11 kWh",
+          "$81.15/mo",
+          "$91.70/mo",
+          "$61.91/mo"
+        ],
+        [
+          "Texas Public DC Fast Charging (Average)",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "295.51 kWh",
+          "$135.93/mo",
+          "$153.61/mo",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "120V Garage Outlets vs. 240V Dryer-Splitter Charging Under NEC 80% Rules"
+    },
+    {
+      "type": "p",
+      "text": "Many Texas garden apartments place the full-size washer/dryer alcove right inside the attached garage or immediately behind the shared garage wall. Before tapping a laundry receptacle, verify both the outlet type (**3-prong NEMA 10-30** in older complexes vs. **4-prong grounded NEMA 14-30** in newer builds) and the **NEC 80% continuous load limit**."
+    },
+    {
+      "type": "p",
+      "text": "A 30A/240V dryer circuit supports **24A continuous max (5.76 kW)**—restoring roughly **19–20 miles of range per hour** without tripping breakers. Never use an unswitched passive Y-cord: only use a **UL-listed automatic load-sharing smart splitter** that cuts power to your EV charger whenever the clothes dryer turns on. If your garage only has a **15A/120V outlet** (12A continuous max = 1.44 kW), expect **4–5 miles per hour** overnight (40–50 miles in 10 hours), which covers typical 25–35 mile metro commutes and all PHEVs without touching the laundry circuit."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Check Garage Outlet Age & 120V Breaker Sharing First",
+      "text": "Builder-grade 120V garage outlets in Texas apartments often share a 15A circuit with garage door openers, exterior floodlights, or a second refrigerator. Set your portable charger to **12A max** (never 16A on a 15A breaker) and inspect 240V dryer plugs monthly for discoloration—especially during 105°F Texas summer afternoons."
+    },
+    {
+      "type": "h2",
+      "text": "95°F+ Texas Summer Heat (1.13x): Cooling Penalty & Thermal Safety"
+    },
+    {
+      "type": "p",
+      "text": "Across Texas, summer afternoon highs above **95°F–103°F** run from May through September, pushing cabin A/C and battery thermal management up by **13% (1.13x)**. On a 1,000-mile/month schedule, Level 2 wall draw increases from `312.11 kWh` to `352.68 kWh`, nudging `$0.14/kWh` residential L2 costs up slightly from `$43.70/mo` to **`$49.38/mo`**—while public `$0.46/kWh` DC fast charging jumps from `$135.93/mo` to **`$153.61/mo`**."
+    },
+    {
+      "type": "p",
+      "text": "Unconditioned Texas garages also trap heat around charging bricks. Scheduling charging for **11:00 PM to 6:00 AM** lowers ambient garage temperatures, avoids peak ERCOT grid pricing, and prevents thermal throttling on plug-in portable EVSEs."
+    },
+    {
+      "type": "h2",
+      "text": "Carport Weatherproofing, Cable Ramps & Hardware Setup"
+    },
+    {
+      "type": "p",
+      "text": "When your Texas garden apartment provides an exterior carport outlet or ground-floor patio receptacle rather than an enclosed garage, lease compliance depends on neat cord routing, weather sealing, and theft prevention:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs plus stepped amperage let you charge safely at 12A on a 120V garage outlet or dial to 16A–24A on an approved 240V dryer-splitter circuit.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, Cold-Rolled Steel / IP65):** Shields your charger control box from Texas hailstorms, sprinkler spray, and neighbor tampering when mounted under an open carport.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber):** Prevents trip hazards and cord crushing where management approves routing a cable across a private apartment sidewalk or shared carport apron."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Negotiating Unmetered Carports & PHEV vs. Gas Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "If your apartment has an outdoor 120V outlet tied to the complex's common-area house meter rather than your unit meter, approach management with exact consumption math: at **$0.14/kWh**, 500 EV miles/month on 120V consumes only **163.40 kWh (`$22.88/month`)**. Offering a **$30–$40/month** flat electricity addendum backed by your charger app's kWh export makes approval easy without requiring an electrician."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Texas PHEV Math: Home Outlet Saves Money, Public DCFC Does Not",
+      "text": "With Texas regular gas near **$2.95/gal** (`$0.105/mi` at 28 MPG, `$0.061/mi` at 48 MPG), plugging a PHEV or BEV into your apartment's `$0.14/kWh` 120V or dryer outlet (`$0.044–$0.046/mi`) beats gasoline handily. By contrast, paying `$0.34/kWh` public L2 (`$0.106/mi`) or `$0.46/kWh` DCFC (`$0.136/mi`) eliminates any fuel savings over gasoline."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact DFW, Houston, Austin, or San Antonio monthly savings across 120V outlets, dryer splitters, and REP plans using our **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a dryer splitter in a Texas garden apartment without violating my lease?",
+      "a": "Only use a UL-listed automatic load-sharing smart splitter plugged directly into your in-unit laundry receptacle, capped at 24A continuous (80% of a 30A breaker). Never drill holes through fire-rated garage drywall or run cords under closed garage doors in ways that damage weatherstripping or violate fire codes."
+    },
+    {
+      "q": "Is a 120V garage outlet enough for an EV in a Texas apartment?",
+      "a": "Yes for many commuters. At 12A (1.44 kW, 85% efficiency), a 120V outlet adds roughly 4–5 miles/hour—recovering 40–50 miles in a 10-hour overnight plug-in at just $45.75/month for 1,000 miles on a $0.14/kWh Texas residential rate."
+    },
+    {
+      "q": "Do I need a UL 2252 adapter if my Texas apartment has no outlet at all?",
+      "a": "If you drive a CCS1 EV and rely on public fast charging between leases, a UL 2252 certified NACS-to-CCS1 adapter unlocks Tesla V3/V4 Superchargers—giving you off-peak pricing options that help avoid $0.46–$0.56/kWh peak retail DCFC stations."
+    },
+    {
+      "q": "How much does 95°F+ Texas summer heat raise apartment EV charging bills?",
+      "a": "Running heavy A/C and battery cooling adds roughly 13% (1.13x) to energy use—raising a $0.14/kWh Level 2 bill from $43.70/mo to $49.38/mo per 1,000 miles, while raising $0.46/kWh public DCFC from $135.93/mo to $153.61/mo."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/florida-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/illinois-chicago-right-to-charge-law/",
+    "/apartment-ev-charging-guides/washington-seattle-right-to-charge-law/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "des-moines-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/des-moines-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost des moines ia",
+  "title": "EV Charging Cost in Des Moines, IA: Home vs. Public",
+  "seoTitle": "Des Moines, IA EV Charging Cost: MidAmerican TOU vs. DCFC",
+  "metaDescription": "Des Moines EV charging hits $0.025/mi ($24.97/mo) on MidAmerican TOU vs. $0.136/mi DCFC and $3.08/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Wind-powered MidAmerican Energy rates cut Des Moines overnight EV charging to $0.08/kWh—delivering huge savings even against $3.08/gal Iowa gasoline. Compare apartment Level 2 costs, freezing Midwest winter impacts, and I-80/I-35 fast-charging break-evens.",
+  "quickAnswer": "Driving 1,000 miles per month in Des Moines, IA in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $24.97/mo ($0.0250/mi) on MidAmerican Energy's $0.08/kWh off-peak TOU rate or $40.57/mo ($0.0406/mi) on $0.13/kWh standard residential Level 2—saving $69.43 to $85.03/mo over $3.08/gal local gas ($110.00/mo at 28 MPG). Apartment shared Level 2 ($0.24/kWh) runs $74.91/mo ($0.0749/mi), while $0.46/kWh public DCFC climbs to $135.93/mo mild and $173.99/mo in freezing winter cold.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Late-afternoon winter photograph of a white electric sedan plugged into a residential garage Level 2 wall connector in Des Moines, Iowa, light snow flurries over a clean suburban driveway and bare oak trees, warm amber porch lighting, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric sedan charging in a snowy residential driveway in Des Moines, Iowa"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "MidAmerican Energy Rates vs. $3.08/gal Des Moines Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "**MidAmerican Energy** leverages Iowa's massive wind fleet to keep Central Iowa electricity among the lowest-priced in the Midwest: **$0.13/kWh** on standard residential service and **$0.08/kWh** during overnight off-peak Time-of-Use (TOU) hours. At the same time, Des Moines regular gasoline averages **$3.08/gal**, putting a **28 MPG gas vehicle at $0.1100/mi ($110.00 per 1,000 miles)** and a **48 MPG hybrid at $0.0642/mi ($64.17/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Real-world **wall-to-wheel charging efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DC fast chargers) means a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** (L1), **312.1 wall kWh** (L2), or **295.5 wall kWh** (DCFC). Even after conversion losses, MidAmerican's `$0.08/kWh` TOU tariff fuels 1,000 miles for **$24.97/mo**—77% below 28 MPG gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Des Moines EV Charging Cost by Tier and Freezing Winter Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Because Polk County winters routinely bring **15°F–25°F** winds along I-80 and I-35, cabin heating and battery preconditioning add **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to winter energy consumption. Notice how `$3.08/gal` gas compresses public margins: home TOU stays at **$31.96/mo** in January, whereas un-discounted `$0.46/kWh` DCFC jumps to **$173.99/mo**—**$63.99/mo higher than gas**."
+    },
+    {
+      "type": "table",
+      "caption": "Des Moines, IA 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (MidAmerican / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "Freezing Winter 1.28x ($/mi | $/mo)",
+        "Mild Savings vs. $3.08/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.13/kWh (85%)",
+          "326.8 kWh",
+          "$0.0425/mi | $42.48/mo",
+          "$0.0544/mi | $54.37/mo",
+          "Saves $67.52/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (MidAmerican)",
+          "$0.08/kWh (89%)",
+          "312.1 kWh",
+          "$0.0250/mi | $24.97/mo",
+          "$0.0320/mi | $31.96/mo",
+          "Saves $85.03/mo"
+        ],
+        [
+          "Home L2 Standard Res",
+          "$0.13/kWh (89%)",
+          "312.1 kWh",
+          "$0.0406/mi | $40.57/mo",
+          "$0.0519/mi | $51.93/mo",
+          "Saves $69.43/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.24/kWh (89%)",
+          "312.1 kWh",
+          "$0.0749/mi | $74.91/mo",
+          "$0.0959/mi | $95.88/mo",
+          "Saves $35.09/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.1061/mi | $106.12/mo",
+          "$0.1358/mi | $135.83/mo",
+          "Saves $3.88/mo"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.1153/mi | $115.25/mo",
+          "$0.1475/mi | $147.52/mo",
+          "Costs $5.25/mo more"
+        ],
+        [
+          "Local Public DC Fast Charging",
+          "$0.46/kWh (94%)",
+          "295.5 kWh",
+          "$0.1359/mi | $135.93/mo",
+          "$0.1740/mi | $173.99/mo",
+          "Costs $25.93/mo more"
+        ],
+        [
+          "28 MPG Gas / 48 MPG Hybrid ($3.08/gal)",
+          "—",
+          "—",
+          "$0.1100/mi | $110.00/mo (Hybrid $64.17)",
+          "$110.00/mo (Hybrid $64.17)",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.352/kWh on L2 vs. $0.372/kWh on DCFC",
+      "text": "With **$3.08/gal** gas putting a 28 MPG vehicle at **$110.00/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.352/kWh** on Level 2 and **$0.372/kWh** on DC fast charging. Un-discounted **$0.46/kWh** Des Moines DCFC (`$135.93/mo` mild, **$173.99/mo** in freezing winter) runs **$25.93 to $63.99/mo higher than gas**—making home TOU (`$24.97–$31.96/mo`) or `$0.24/kWh` apartment Level 2 (`$74.91/mo` mild) decisive."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Economics in Des Moines"
+    },
+    {
+      "type": "p",
+      "text": "Across popular EV models, MidAmerican's `$0.08/kWh` TOU tier powers a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) for **$21.92/mo** and a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) for **$40.86/mo**—versus **$222.44/mo** on `$0.46/kWh` fast stations. For Des Moines plug-in hybrid drivers, `$3.08/gal` gas sets an L2 break-even of **$0.209/kWh** for a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = `$0.0811/mi`) and **$0.211/kWh** for a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.0592/mi`). Home MidAmerican power (`$0.08–$0.13/kWh`) beats gas comfortably, whereas `$0.24/kWh` apartment Level 2 is pricier per mile than running on gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular EVs & PHEVs in Des Moines (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "MidAmerican TOU ($0.08)",
+        "Residential ($0.13)",
+        "Apartment L2 ($0.24)",
+        "Public DCFC ($0.46)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$21.92/mo ($0.0219/mi)",
+          "$35.63/mo ($0.0356/mi)",
+          "$65.77/mo ($0.0658/mi)",
+          "$119.36/mo ($0.1194/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$24.97/mo ($0.0250/mi)",
+          "$40.57/mo ($0.0406/mi)",
+          "$74.91/mo ($0.0749/mi)",
+          "$135.93/mo ($0.1359/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo ($0.0264/mi)",
+          "$42.96/mo ($0.0430/mi)",
+          "$79.31/mo ($0.0793/mi)",
+          "$143.93/mo ($0.1439/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo ($0.0290/mi)",
+          "$47.12/mo ($0.0471/mi)",
+          "$86.99/mo ($0.0870/mi)",
+          "$157.86/mo ($0.1579/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo ($0.0409/mi)",
+          "$66.39/mo ($0.0664/mi)",
+          "$122.57/mo ($0.1226/mi)",
+          "$222.44/mo ($0.2224/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.0811/mi)",
+          "$31.00/mo ($0.0310/mi)",
+          "$50.37/mo ($0.0504/mi)",
+          "$92.99/mo (gas cheaper)",
+          "Gas ($81.05/mo) cheaper above $0.209/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0592/mi)",
+          "$22.47/mo ($0.0225/mi)",
+          "$36.52/mo ($0.0365/mi)",
+          "$67.42/mo (gas cheaper)",
+          "Gas ($59.23/mo) cheaper above $0.211/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Des Moines Renters, NEC 80% Load Rules & Cold-Weather Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Iowa has no statewide apartment Right-to-Charge mandate, making garage negotiations in the East Village, West Des Moines, and Ankeny all about low power costs: even a plain 120V garage outlet on MidAmerican's `$0.13/kWh` residential rate costs just **$42.48/mo** (`$0.0425/mi`)—saving **$93.45/mo** compared to `$0.46/kWh` fast charging. Shared `$0.24/kWh` apartment Level 2 saves **$61.02/mo** versus public DCFC in mild weather and **$78.11/mo** during freezing January cold. Review state registration fees and utility rebates in our [Iowa EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/iowa-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Outlet Caps & Hardware Specs for Iowa Winters",
+      "text": "Always enforce **NEC 80% continuous load limits** on detached-garage or carport outlets: **12A max** on a 15A 120V plug, **24A max** on a 30A 240V dryer outlet, and **40A max** on a 50A NEMA 14-50 receptacle. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** with swappable **NEMA 5-15 and 14-50 plugs** adjusts safely to older garage circuits. For I-80 and I-35 highway drives toward Omaha or Davenport, CCS1 EVs should carry a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** for Tesla V3/V4 Superchargers, while NACS drivers using municipal ChargePoint or FLO stalls should pack an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**. See our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "4 Tactics to Cut Your Des Moines Charging Costs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in MidAmerican Energy TOU:** Shifting charging overnight slashes Model Y Level 2 costs from `$40.57/mo` (`$0.13/kWh`) to **$24.97/mo** (`$0.08/kWh`), saving `$15.60/mo` (`$187/yr`).",
+        "**Buy a 25% DCFC pass for road-trip months:** On `$0.46/kWh` fast chargers, a **$7/mo** membership trims rates by **$0.115/kWh** (down to `~$0.345/kWh`), breaking even at **60.9 wall kWh/mo** (~**1.27 Model Y 20%–80% sessions** of 47.9 wall kWh) and dipping back under the `$0.372/kWh` gas threshold.",
+        "**Run PHEVs on gas above $0.21/kWh:** At `$3.08/gal` gas, RAV4 Prime and Prius Prime drivers save money by burning gasoline rather than paying `$0.24/kWh` at apartment Level 2 pedestals.",
+        "**Compare Midwest peers:** Check neighboring metro rates in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch your home meter to MidAmerican off-peak TOU",
+          "text": "Use your vehicle's departure scheduler so charging occurs overnight at $0.08/kWh rather than peak daytime rates."
+        },
+        {
+          "name": "Cap portable L1/L2 draw to 80% of the garage circuit",
+          "text": "Select 12A on 15A 120V outlets or 24A on 30A dryer plugs to prevent breaker trips during cold winter nights."
+        },
+        {
+          "name": "Precondition cabin and pack while plugged in before January drives",
+          "text": "Drawing initial heat from wall power instead of the battery preserves highway range against I-80 crosswinds."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Model Your Exact Des Moines EV or PHEV Budget"
+    },
+    {
+      "type": "cta",
+      "text": "Test your MidAmerican Energy rate tier and winter draw in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run fast-charging pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How low is MidAmerican Energy's off-peak EV rate in Des Moines?",
+      "a": "MidAmerican Energy's off-peak TOU rate sits near $0.08/kWh. At 89% Level 2 efficiency (312.1 wall kWh per 1,000 miles), a 3.6 mi/kWh Model Y Long Range costs $24.97/mo ($0.0250/mi) in mild weather and $31.96/mo in freezing winter—saving over $78/mo vs. $3.08/gal gas."
+    },
+    {
+      "q": "Why does public DC fast charging cost more than gas in Des Moines?",
+      "a": "Because $3.08/gal Iowa gasoline puts a 28 MPG car at $110.00/mo, a Model Y breaks even at $0.372/kWh on DCFC (94% efficiency). Un-discounted $0.46/kWh public fast chargers run $135.93/mo mild ($25.93/mo above gas) and $173.99/mo in freezing winter ($63.99/mo above gas)."
+    },
+    {
+      "q": "How much does an Iowa winter raise Des Moines EV charging costs?",
+      "a": "Sustained 15°F–25°F Midwest cold adds 22% to 28% (1.28x multiplier) for cabin and battery heating. That lifts MidAmerican TOU from $24.97/mo to $31.96/mo and $0.24/kWh apartment L2 from $74.91/mo to $95.88/mo."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at a Des Moines apartment?",
+      "a": "At $3.08/gal gas, a 38 MPG RAV4 Prime ($0.0811/mi) and 52 MPG Prius Prime ($0.0592/mi) break even at $0.209–$0.211/kWh on Level 2. Home MidAmerican rates ($0.08–$0.13/kWh) beat gas, while $0.24/kWh apartment L2 costs more than running on gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/shreveport-ev-charging-cost/",
+    "/city-ev-charging-costs/fremont-ev-charging-cost/",
+    "/city-ev-charging-costs/grand-rapids-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

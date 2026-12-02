@@ -1,0 +1,296 @@
+{
+  "slug": "hyundai-kona-electric-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/hyundai-kona-electric-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hyundai kona electric long range tesla supercharger and nacs compatibility",
+  "title": "Hyundai Kona Electric Long Range Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Hyundai Kona Electric Supercharger, NACS Adapter & 100 kW Guide",
+  "metaDescription": "Hyundai Kona Electric LR (CCS1, 64.8 kWh) Supercharger adapter, 400V 100 kW DC & 11 kW AC guide: $0.036/mi home TOU vs. $0.161/mi DCFC. Run our calculator.",
+  "excerpt": "Check exact CCS1 port specs, why the 400V Hyundai Kona Electric Long Range hits full 100 kW speed at Tesla V3 Superchargers with an adapter, and how 11.0 kW AC performs across 120V and 208V apartment outlets. Compare seasonal cost per mile and hardware specs.",
+  "quickAnswer": "The Hyundai Kona Electric Long Range uses a native CCS1 port, supports 11.0 kW AC and up to 100 kW DC fast charging on a 400V-native pack, and accesses Tesla V3/V4 Superchargers via a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC) with zero voltage step-up throttling. At 3.7 mi/kWh (27.0 kWh/100 mi), mild-weather charging costs $0.036/mile on $0.12/kWh home TOU, $0.088/mile on $0.29/kWh apartment Level 2, and $0.161/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a vibrant sage green Hyundai Kona Electric Long Range subcompact SUV parked at a sunny US public DC fast charging station, nose-mounted front CCS1 port open with a NACS-to-CCS1 adapter connected to the charger cord, clean concrete parking spot, crisp daylight, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Sage green Hyundai Kona Electric Long Range charging via its front CCS1 port with a NACS adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 11.0 kW Onboard AC & 100 kW 400V DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "The **Hyundai Kona Electric Long Range** mounts its North American **CCS1** charging port cleanly on the **front nose fascia**—making head-in parking intuitive at both apartment garages and highway plazas. Its upper **SAE J1772** inlet feeds an **11.0 kW onboard AC charger** (46A at 240V on a 60A circuit), delivering **9.79 kW net** into the **64.8 kWh usable battery** after 11% Level 2 loss—adding **36.2 miles per hour** at **3.7 mi/kWh (27.0 kWh/100 mi)**."
+    },
+    {
+      "type": "p",
+      "text": "On DC fast chargers, the Kona Electric peaks at **100 kW**. Crucially, unlike Hyundai's 800V E-GMP models (Ioniq 5, Ioniq 6, EV6, EV9), the Kona Electric uses a **400V-native battery architecture**. Filling from **20% to 80% stores 38.9 kWh** (**41.38 kWh billed at 94% DCFC efficiency**), restoring **143.9 mild-weather miles** in roughly 38 to 43 minutes on any 100+ kW CCS1 or V3/V4 Supercharger pedestal."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access: Full 100 kW Speed & Nose-Port Alignment"
+    },
+    {
+      "type": "p",
+      "text": "With Hyundai's Supercharger access enabled, Kona Electric Long Range drivers can plug into open **Tesla V3 and V4 Superchargers** using a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 Superchargers (150 kW, identifiable by silver collars at the cable base) do not support non-Tesla CCS1 vehicles."
+    },
+    {
+      "type": "p",
+      "text": "Because the Kona Electric operates natively at **400V**, it suffers **zero voltage step-up bottleneck** at 400V **Tesla V3 Superchargers**—achieving its full **100 kW DC peak** just as fast as at a 350 kW Electrify America cabinet. Better yet, its **front-nose charge port** makes pulling nose-in at short-cord V3 Superchargers straightforward without awkward diagonal parking, while **V4 Superchargers** offer generous cable slack from any angle."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & Never Cross AC and DC Adapters",
+      "text": "Even at a 100 kW DC peak, a 400V session still pulls **250+ amps continuously** through the connector latch. Always use a **UL 2252-compliant NACS-to-CCS1 DC adapter** (500A / 1,000V DC) for Tesla Superchargers. Never plug a DC NACS-to-CCS1 adapter into an AC Tesla Wall Connector or hotel Destination Charger—carry a separate **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65) for Level 2 Tesla hardware."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging cannot exceed **80% of the circuit breaker rating**. With a compact **64.8 kWh pack** and **3.7 mi/kWh efficiency**, the Kona Electric Long Range is an ideal apartment vehicle: even a standard 120V wall outlet adds meaningful overnight range, while commercial **208V apartment Level 2 pedestals** (**13.3% slower** than 240V) still deliver **27.4 miles per hour**."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Kona Electric LR Charging Speeds Across Outlets & DC Networks (3.7 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (38.9 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "4.5 mi/hr",
+          "31.8 hrs (~45.3 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "6.0 mi/hr",
+          "23.8 hrs (~60.4 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "12.6 mi/hr",
+          "11.4 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "19.0 mi/hr",
+          "7.6 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "27.4 mi/hr",
+          "5.3 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "31.6 mi/hr",
+          "4.6 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 46A (60A breaker)",
+          "11.00 kW",
+          "9.79 kW",
+          "36.2 mi/hr",
+          "4.0 hrs"
+        ],
+        [
+          "Tesla V3–V4 Supercharger / 100+ kW CCS1 (94% eff.)",
+          "400V DC (up to 100 kW)",
+          "Up to 100 kW",
+          "Up to 94 kW",
+          "~210–250 mi/hr avg",
+          "~38–43 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Apartment Level 1 & Dryer-Outlet Sweet Spot",
+      "text": "On a 120V / 15A NEMA 5-15 outlet (12A continuous, 1.22 kW net), the Kona Electric Long Range adds **45.3 miles over a 10-hour overnight plug-in** in mild weather. Renters with access to a 30A NEMA 14-30 dryer circuit (capped at 24A / 5.76 kW) go from 20% to 80% in just **7.6 hours** overnight."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Spend Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **27.0 kWh/100 mi**, wall draw equals **31.8 wall kWh per 100 miles on Level 1 (85%)**, **30.3 wall kWh on Level 2 (89%)**, and **28.7 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC stop (38.9 kWh stored, 41.38 kWh billed)** adds **143.9 mild miles** for **$15.73** on Tesla Membership ($0.38/kWh), **$16.14** off-peak ($0.39/kWh), **$17.38** on Electrify America Pass+ ($0.42/kWh), **$21.52** at non-member Superchargers ($0.52/kWh), or **$23.17** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Kona Electric LR Cost Per Mile & 1,000-Mile Monthly Spend by Season",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.036/mi",
+          "$0.041/mi",
+          "$0.047/mi",
+          "$36.40"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.052/mi",
+          "$0.058/mi",
+          "$0.066/mi",
+          "$51.57"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.088/mi",
+          "$0.099/mi",
+          "$0.113/mi",
+          "$87.98"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.103/mi",
+          "$0.117/mi",
+          "$0.132/mi",
+          "$103.15"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.112/mi",
+          "$0.127/mi",
+          "$0.143/mi",
+          "$112.02"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.161/mi",
+          "$0.182/mi",
+          "$0.206/mi",
+          "$160.85"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compared with a **28 MPG regular-gas car at $3.45/gal ($0.123/mi)**, the Kona Electric Long Range beats gasoline at every Level 2 rate—plus **$0.38/kWh Tesla Member ($0.109/mi)**, **$0.39/kWh off-peak DCFC ($0.112/mi)**, and **$0.42/kWh EA Pass+ ($0.121/mi)**. Because each 20%–80% fill pulls **41.38 wall kWh**, **EA Pass+ ($7.00/mo)** breaks even at **2 sessions/month**, while **Tesla Membership ($12.99/mo)** pays off at **3 sessions/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Checklist & 4-Step Compatibility Routine"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks full 100 kW speed at Tesla V3 and V4 Superchargers.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Opens hotel and apartment Tesla Destination Chargers up to 11.0 kW AC.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Dual NEMA 5-15 and 14-50 cords handle both 120V overnight trickle and 240V garage outlets.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Useful when you have to park nose-out or one bay away from an apartment Level 2 pedestal.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Keeps rolling resistance low so cold weather does not erode your 3.7 mi/kWh rating."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull Nose-In Cleanly at V3 Superchargers",
+          "text": "Use the front-nose CCS1 port to reach short V3 Supercharger cords easily without blocking adjacent bays."
+        },
+        {
+          "name": "Enforce NEC 80% Limits on Rental Outlets",
+          "text": "Keep portable EVSEs at 12A on 15A 120V outlets, 24A on 30A NEMA 14-30 dryer outlets, or 40A on 50A NEMA 14-50 outlets."
+        },
+        {
+          "name": "Enable Memberships When Fast-Charging 2+ Times Monthly",
+          "text": "Activate EA Pass+ at 2 fills/month or Tesla Membership at 3 fills/month inside each network app to drop rates from $0.52–$0.56/kWh to $0.38–$0.42/kWh."
+        },
+        {
+          "name": "Unplug at 80% on Public Stalls",
+          "text": "Stopping at 80% avoids steep top-end tapering and prevents $0.40–$1.00/minute station idle charges."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Hyundai Kona Electric Long Range charging costs across 120V apartment outlets, 208V Level 2, and Supercharger vs. EA memberships in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Hyundai Kona Electric Long Range charge at Tesla Superchargers?",
+      "a": "Yes. The Kona Electric Long Range has a native CCS1 port and can charge at compatible Tesla V3 and V4 Superchargers using a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC). Legacy V2 Superchargers are not compatible."
+    },
+    {
+      "q": "Does the Kona Electric Long Range slow down at 400V Tesla V3 Superchargers?",
+      "a": "No. Unlike 800V EVs that experience voltage step-up limits on 400V V3 stalls, the Kona Electric Long Range uses a 400V-native battery pack and achieves its full 100 kW DC peak directly at V3 and V4 Superchargers."
+    },
+    {
+      "q": "Is a standard 120V apartment outlet enough for a Hyundai Kona Electric?",
+      "a": "For commutes up to 40–45 miles per day, yes. At 3.7 mi/kWh, a 12A / 120V NEMA 5-15 outlet (1.22 kW net after 15% Level 1 conversion loss) restores 4.5 miles per hour—about 45.3 miles in a 10-hour overnight plug-in."
+    },
+    {
+      "q": "Can a NACS-to-CCS1 adapter work on a Tesla Destination Charger?",
+      "a": "No. A DC NACS-to-CCS1 adapter only connects the lower DC pins and leaves the upper J1772 AC pins disconnected. You need a dedicated 48A / 250V AC Tesla-to-J1772 adapter for Tesla Wall Connectors and Destination Chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-niro-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/genesis-gv60-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/rivian-r1t-dual-large-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

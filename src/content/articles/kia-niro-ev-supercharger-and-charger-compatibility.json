@@ -1,0 +1,285 @@
+{
+  "slug": "kia-niro-ev-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/kia-niro-ev-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia niro ev tesla supercharger and nacs compatibility",
+  "title": "Kia Niro EV Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Kia Niro EV Supercharger, CCS1 Port & NACS Adapter Compatibility",
+  "metaDescription": "Kia Niro EV Supercharger & charger compatibility: 85 kW DC via UL 2252 NACS adapter ($0.1123/mi member), 11 kW AC NEMA math & our cost calculator.",
+  "excerpt": "See how the 64.8 kWh Kia Niro EV connects to Tesla V3/V4 Superchargers, Tesla Destination Chargers, and US apartment NEMA outlets. Compare real 85%–94% wall-to-wheel charging speeds, NEC 80% continuous amperage limits, and exact cost per mile.",
+  "quickAnswer": "The Kia Niro EV uses a native CCS1 port in its front grille nose (with SAE J1772 AC pins) rated for 11.0 kW AC and 85 kW DC fast charging, and unlocks Tesla V3/V4 Superchargers with a UL 2252 NACS-to-CCS1 adapter. Because its 400V-class pack avoids 800V voltage-boost throttling, it holds full ~85 kW peak speed at V3/V4 Superchargers—delivering 20%–80% (38.9 kWh) for $15.73 wall-adjusted ($0.1123/mi) on Tesla's $0.38/kWh member plan, versus $0.0531/mi on $0.17/kWh home Level 2.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Front three-quarter view of a matte slate gray compact electric crossover parked nose-in at an American highway charging plaza with a matte black NACS-to-CCS1 adapter plugged into its open front grille charge port, late afternoon golden sunlight, clean concrete island, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Kia Niro EV parked nose-in at a US fast charger with a NACS-to-CCS1 adapter connected to its front grille port"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Kia Niro EV Native Charging Port & Tesla Supercharger Status"
+    },
+    {
+      "type": "p",
+      "text": "Every US-market **Kia Niro EV** ships with a **Combined Charging System (CCS1)** inlet centered behind a flip door in the front grille nose. That single port combines the upper five-pin **SAE J1772** interface for Level 1 (120V) and Level 2 (240V/208V) alternating current with two heavy lower DC pins rated for fast charging up to **85 kW DC**. For **kia niro ev tesla supercharger and nacs compatibility**, that means you cannot plug a Tesla NACS handle straight into the bumper—you need an approved **NACS-to-CCS1 DC adapter** for Superchargers and a separate **NACS-to-J1772 AC adapter** for Tesla Wall Connectors."
+    },
+    {
+      "type": "p",
+      "text": "Once Kia's network authorization is active on your vehicle and app account, the Niro EV can initiate DC fast sessions across tens of thousands of **Tesla V3 and V4 Supercharger** stalls nationwide. Just avoid legacy **V2 Superchargers** (150 kW cabinets with silver collars at the cable base): those older stalls use proprietary Tesla CAN signaling rather than ISO/DIN PLC communication and never authenticate non-Tesla CCS1 vehicles, even with an adapter."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "AC vs. DC NACS Adapters Are Strictly Single-Purpose",
+      "text": "A **NACS-to-CCS1 DC adapter** bridges only the two bottom DC fast-charging pins and leaves the top J1772 AC pins unconnected—meaning it will never charge at an apartment or hotel Tesla Wall Connector. Conversely, an **AC Tesla-to-J1772 adapter** lacks DC pins and cannot pass 500A Supercharger current. Carry both adapters if you rely on mixed public and apartment charging."
+    },
+    {
+      "type": "h2",
+      "text": "Why the 400V Niro EV Hits Full Speed at V3 & V4 Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "Many shoppers confuse the Niro EV with Kia's 800V E-GMP models (EV6 and EV9), which throttle around 95–105 kW on 400V Tesla V3 Superchargers because their onboard inverter must step voltage upward. The **64.8 kWh Kia Niro EV** runs on a **400V-class battery architecture** with an **85 kW peak DC fast-charging rate**. Because V3 and V4 Superchargers output 400V–500V natively up to 500A, the Niro EV achieves its full ~85 kW curve on both V3 and V4 pedestals—completing a **20%–80% session (38.9 kWh battery added)** in roughly **40 to 45 minutes** in mild 65°F–75°F weather."
+    },
+    {
+      "type": "p",
+      "text": "Physical stall alignment is another bright spot for Niro EV drivers. Because the CCS1 door sits in the **center-front nose**, pulling straight forward into a standard Tesla V3 stall places the charge port within easy reach of short liquid-cooled V3 cords—unlike side-fender EVs that sometimes force drivers onto rightmost end stalls or adjacent bays. Note that in freezing **15°F–25°F winters**, cold-soaked lithium cells can cap intake under 45 kW unless you trigger battery preconditioning by routing to the DC charger in Kia's built-in navigation system."
+    },
+    {
+      "type": "h2",
+      "text": "AC Onboard Charger, NEC 80% Limits & 208V Apartment Voltage"
+    },
+    {
+      "type": "p",
+      "text": "For everyday commuting, the Kia Niro EV includes an **11.0 kW onboard AC charger** (roughly 45.8A at 240V). That is plenty of headroom for almost every apartment, townhome, or residential circuit, provided you respect **National Electrical Code (NEC Article 625) 80% continuous load rules**: continuous EV charging cannot exceed 80% of a breaker's ampacity."
+    },
+    {
+      "type": "p",
+      "text": "Real utility bills also reflect **wall-to-wheel conversion losses**—**15% loss (85% efficiency)** on 120V Level 1 and **11% loss (89% efficiency)** on 240V/208V Level 2. Refilling the **38.9 kWh** 20%–80% window pulls **45.76 kWh** at a 120V wall outlet or **43.71 kWh** on Level 2, restoring **140.0 miles** at **3.6 mi/kWh (27.8 kWh/100 mi)**. Remember too that commercial apartment garages typically supply **208V three-phase power** rather than residential 240V split-phase, trimming Level 2 amperage delivery by **13.3%** (`208V / 240V`)."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Niro EV AC Charging Compatibility, Speeds & 20%–80% Costs (38.9 kWh Battery / 140.0 Mi Mild)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "80% NEC Amps",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A",
+          "1.44 kW",
+          "31.8 hrs",
+          "~4.4 mi/hr",
+          "$7.78 ($0.0556/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A",
+          "3.84 kW",
+          "11.4 hrs",
+          "~12.3 mi/hr",
+          "$7.43 ($0.0531/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A",
+          "5.76 kW",
+          "7.6 hrs",
+          "~18.5 mi/hr",
+          "$7.43 ($0.0531/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (40A Pedestal, 89% eff.)",
+          "40A",
+          "8.32 kW",
+          "5.3 hrs",
+          "~26.7 mi/hr",
+          "$12.68 ($0.0905/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "40A",
+          "9.60 kW",
+          "4.6 hrs",
+          "~30.8 mi/hr",
+          "$5.24 ($0.0375/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "48A (11.0 kW car cap)",
+          "11.00 kW",
+          "4.0 hrs",
+          "~35.2 mi/hr",
+          "$14.86 ($0.1061/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Public DCFC Network Compatibility, 20%–80% Bills & Seasonal $/Mile"
+    },
+    {
+      "type": "p",
+      "text": "At **3.6 mi/kWh**, the Kia Niro EV is frugal enough that smart DC fast-charging plans stay competitive with gasoline—even when apartment life forces occasional public fills. Applying **94% DCFC efficiency (6% thermal and rectifier overhead)**, a **38.9 kWh** 20%–80% charge bills **41.38 kWh** at the dispenser. In **95°F+ summer heat (+13% energy penalty, 3.19 mi/kWh)**, those 38.9 kWh carry you **123.9 miles**; in **15°F–25°F winter cold (+28% penalty, 2.81 mi/kWh)**, range added drops to **109.4 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Niro EV Public DCFC & Supercharger Compatibility Matrix (38.9 kWh Pack / 41.38 kWh Metered)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Peak Niro Speed",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (3.6)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "~85 kW",
+          "$14.78 / $15.73",
+          "$0.1123/mi",
+          "$0.1437/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1",
+          "~85 kW",
+          "$15.17 / $16.14",
+          "$0.1152/mi",
+          "$0.1475/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1",
+          "~85 kW",
+          "$16.34 / $17.38",
+          "$0.1241/mi",
+          "$0.1589/mi"
+        ],
+        [
+          "IONNA Rechargery Standard ($0.44)",
+          "Native CCS1",
+          "~85 kW",
+          "$17.12 / $18.21",
+          "$0.1300/mi",
+          "$0.1665/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "~85 kW",
+          "$20.23 / $21.52",
+          "$0.1537/mi",
+          "$0.1967/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1",
+          "~85 kW",
+          "$21.78 / $23.17",
+          "$0.1655/mi",
+          "$0.2118/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare those numbers against the US **$3.45/gallon** regular-gasoline benchmark: a 28 MPG crossover pays **$0.1232/mile**, and a 48 MPG hybrid pays **$0.0719/mile**. At **$0.1123/mile** on Tesla Member Superchargers or **$0.1241/mile** on EA Pass+, the Niro EV essentially matches or beats a 28 MPG gas car—provided you hit each plan's monthly break-even (**2 stops/month** for EA Pass+ at 50.0 kWh, or **3 stops/month** for Tesla's $12.99 plan at 92.8 kWh). Remember idle penalties too: Tesla charges up to **$1.00/minute** and Electrify America bills **$0.40/minute** once grace expires."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Apartment Right-to-Charge & 120V Shared-Breaker Reality",
+      "text": "In Right-to-Charge states like California, Colorado, New York, Florida, and Virginia, apartment renters and condo owners often hold statutory paths to install or use dedicated charging circuits. Because the Niro EV achieves 3.6 mi/kWh, even a standard **12A / 120V NEMA 5-15** outlet adds **~4.4 miles/hour** (~44 miles over a 10-hour night)—enough for most US commutes. If your garage outlet shares a circuit with lighting or openers, dial a portable EVSE down to 8A–12A so breakers never trip."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Adapters & Portable Gear for Niro EV Drivers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**DC Supercharger unlock:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) safely delivers the Niro EV's full 85 kW DC curve on Tesla V3 and V4 stalls with dual-latch interlocks and thermal protection.",
+        "**Apartment & hotel Tesla AC backup:** Keep the **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) in the glovebox to tap apartment Tesla Wall Connectors and hotel Destination Chargers at up to 11.0 kW.",
+        "**Dual-voltage apartment & dryer EVSE:** The **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) swaps between NEMA 5-15 120V outlets and 240V NEMA 14-50 receptacles while letting you limit amperage on older wiring.",
+        "**Shared-garage reach:** A **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) bridges adjacent apartment stalls if an ICE vehicle parks in the bay directly next to a short Level 2 pedestal cord.",
+        "**Range-loss protection:** Underinflated tires add 4%–8% rolling drag; verify cold PSI monthly with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Compatibility Playbook for the Kia Niro EV"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Supercharger access in the Tesla & Kia apps",
+          "text": "Set your vehicle profile to Kia Niro EV with NACS adapter enabled so only compatible V3/V4 Superchargers appear on your route map."
+        },
+        {
+          "name": "Inspect UL 2252 latching before starting DC sessions",
+          "text": "Seat the NACS-to-CCS1 adapter firmly onto the Supercharger handle until it clicks, then plug straight into the front grille CCS1 port with zero cable twist."
+        },
+        {
+          "name": "Activate memberships only in high-mile months",
+          "text": "Toggle EA Pass+ when taking **2+ stops/month** (saving $5.44 per 38.9 kWh stop) and Tesla Membership only when planning **3+ Supercharger stops/month**."
+        },
+        {
+          "name": "Use overnight 120V/240V AC for daily commutes",
+          "text": "Adding 44 miles overnight on a 12A 120V cordset ($0.0556/mi) or 30+ mi/hr on a 40A NEMA 14-50 ($0.0375–$0.0531/mi) beats public DCFC by 50%–70%."
+        },
+        {
+          "name": "Set an 80% stop timer to dodge taper and idle fees",
+          "text": "Above 80%, the Niro EV drops below 25 kW; unplug around 40–45 minutes to avoid $0.40–$1.00/minute idle billing."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact local utility rate, apartment Level 2 mix, and Supercharger membership break-even in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Kia Niro EV use Tesla Superchargers without an adapter?",
+      "a": "No. The US Kia Niro EV has a native CCS1 port in its front grille, so it requires a UL 2252 compliant NACS-to-CCS1 DC adapter (500A / 1000V DC) to charge at V3 and V4 Tesla Superchargers—except at the small number of Magic Dock stalls that include a built-in adapter."
+    },
+    {
+      "q": "Does the Kia Niro EV slow down on 400V Tesla V3 Superchargers like 800V Kias?",
+      "a": "No. Unlike 800V E-GMP models (EV6 and EV9) that throttle on 400V V3 Superchargers, the Kia Niro EV uses a 400V-class pack with an 85 kW peak DC rating. It pulls its full ~85 kW curve on both V3 and V4 stalls, completing 20%–80% (38.9 kWh) in about 40–45 minutes."
+    },
+    {
+      "q": "What amperage can the Kia Niro EV pull safely from apartment NEMA outlets?",
+      "a": "Under the NEC 80% continuous load rule, limit charging to 12A (1.44 kW) on a 15A NEMA 5-15 outlet, 24A (5.76 kW) on a 30A NEMA 14-30 dryer outlet, and 40A (9.60 kW at 240V, or 8.32 kW on 208V apartment power) on a 50A NEMA 14-50 circuit. The Niro EV's onboard AC charger caps at 11.0 kW."
+    },
+    {
+      "q": "How much does a Kia Niro EV cost per mile across home vs. Supercharger charging?",
+      "a": "At 3.6 mi/kWh in mild weather with wall-to-wheel losses included (89% L2, 94% DCFC), the Niro EV costs $0.0375/mi at $0.12/kWh home off-peak, $0.0531/mi at $0.17/kWh US residential average, $0.0905/mi at $0.29/kWh apartment L2, $0.1123/mi on Tesla's $0.38/kWh member tier, and $0.1655/mi on $0.56/kWh peak DCFC."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/rivian-r1s-dual-large-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/rivian-r1t-dual-large-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/volkswagen-id4-pro-rwd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

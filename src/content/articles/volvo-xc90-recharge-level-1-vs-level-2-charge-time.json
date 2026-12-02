@@ -1,0 +1,175 @@
+{
+  "slug": "volvo-xc90-recharge-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/volvo-xc90-recharge-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "volvo xc90 recharge phev level 1 vs level 2 charge time",
+  "title": "Volvo XC90 Recharge PHEV Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Volvo XC90 Recharge Level 1 vs. Level 2 Charge Time & Cost",
+  "metaDescription": "Volvo XC90 Recharge (14.9 kWh) charges in 12.2 hrs on 120V L1 (85% eff.) vs. 4.7 hrs on 3.6 kW L2 (89% eff.). Compare speeds & bills in our calculator.",
+  "excerpt": "Compare exact 0%–100% charging hours, wall-to-wheel energy losses, and monthly utility bills between 120V Level 1 and 3.6 kW Level 2 charging on a Volvo XC90 Recharge PHEV. See why a 48A wallbox offers zero speed benefit over a 16A 240V cord.",
+  "quickAnswer": "A Volvo XC90 Recharge PHEV (14.9 kWh usable) charges from 0% to 100% in 12.17 hours on a 120V/12A Level 1 outlet (85% efficiency, 17.53 wall kWh) versus 4.65 hours on a 240V Level 2 station capped by its 3.6 kW onboard charger (89% efficiency, 16.74 wall kWh). Because that 4% efficiency difference adds just $0.13 per full fill at $0.17/kWh ($4.28/month over 1,000 EV miles), 120V Level 1 beats upgrading unless you need midday turnarounds or tight TOU windows.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up editorial view of an open J1772 charge port on a dark blue Volvo XC90 style three-row luxury plug-in hybrid SUV parked inside a neat US residential garage beside both a 120V duplex wall outlet and a 240V Level 2 portable charger, natural daylight from open garage door, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Dark blue three-row plug-in hybrid SUV charge port beside 120V and 240V chargers in a US garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Time Breakdown: 120V Level 1 vs. 3.6 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "With **14.9 kWh of usable battery capacity** (**32 EPA electric miles** at **2.1 mi/kWh**) and an **SAE J1772 inlet capped at 3.6 kW AC** (`maxDcKw: 0`), the **Volvo XC90 Recharge PHEV** follows predictable charging math. Plugged into a **120V / 15A residential receptacle** at **12A continuous** (`1.44 kW wall draw`, `1.224 kW net` into the cells at **85% efficiency**), a full 0%–100% recharge finishes in **12.17 hours**—adding **2.63 electric miles per hour**."
+    },
+    {
+      "type": "p",
+      "text": "Upgrading to **240V Level 2** improves charging efficiency to **89%** (cutting pump and computer standby overhead from 15% down to 11%) and hits the XC90's **3.60 kW wall maximum** (`3.204 kW net`), completing 0%–100% in **4.65 hours** (**6.88 electric miles per hour**). Because **3.6 kW at 240V equals just 15 amps**, a modest **16A 240V portable cord** on a 20A NEMA 6-20 outlet delivers the **exact same 4.65-hour charge time** as an expensive 48A hardwired garage wallbox."
+    },
+    {
+      "type": "table",
+      "caption": "Volvo XC90 Recharge Charge Speed, Wall Energy & Full-Fill Cost (14.9 kWh Usable)",
+      "headers": [
+        "Charger Voltage & Current",
+        "Wall kW / Net kW",
+        "Wall Eff.",
+        "0%–100% Time (EV mi/hr)",
+        "Wall kWh Drawn",
+        "Full Fill ($0.12 / $0.17 / $0.29)"
+      ],
+      "rows": [
+        ["Level 1 · 120V at 8A (Shared Circuit)", "0.96 kW / 0.816 kW", "85%", "18.26 hrs (1.75 mi/hr)", "17.53 kWh", "$2.10 / $2.98 / $5.08"],
+        ["Level 1 · 120V at 12A (Standard 15A)", "1.44 kW / 1.224 kW", "85%", "12.17 hrs (2.63 mi/hr)", "17.53 kWh", "$2.10 / $2.98 / $5.08"],
+        ["Level 2 · 240V at 16A (NEMA 6-20)", "3.60 kW* / 3.204 kW", "89%", "4.65 hrs (6.88 mi/hr)", "16.74 kWh", "$2.01 / $2.85 / $4.86"],
+        ["Level 2 · 240V at 32A–48A Wallbox", "3.60 kW* / 3.204 kW", "89%", "4.65 hrs (6.88 mi/hr)", "16.74 kWh", "$2.01 / $2.85 / $4.86"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Real Dollar Gap Between 85% Level 1 and 89% Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Keeping onboard thermal pumps and battery controllers running for 12 hours instead of 4.65 hours creates a **15% wall-to-battery loss on Level 1** versus **11% on Level 2**. Over a full 14.9 kWh refill, that 4-point difference adds just **0.79 kWh** (`17.53 wall kWh` vs. `16.74 wall kWh`)."
+    },
+    {
+      "type": "p",
+      "text": "At the **$0.17/kWh US residential average**, Level 1 mild-weather driving costs **$0.0952/mi** (`56.02 wall kWh/100 mi`) compared to **$0.0910/mi** on Level 2 (`53.50 wall kWh/100 mi`)—a gap of **$0.0042/mi**, or **$0.13 per full 32-mile fill**. Over **1,000 pure electric miles/month**, Level 1 adds **$4.28/month** (`$95.24` vs. `$90.96`), shrinking to **$3.02/month** on **$0.12/kWh overnight TOU**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Payback Math: Efficiency Savings Alone Take 23 Years to Repay $1,200",
+      "text": "Saving **$4.28/month** ($51.36/year) in Level 2 efficiency losses takes **23.4 years** to break even on a $1,200 electrician installation—and the XC90's 3.6 kW charger ignores any amperage above 15A/240V. Upgrade to 240V only when **speed**, **short TOU utility windows**, or **midday top-ups** add electric miles."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Spend: 900 EV Miles/Month on Level 1 vs. Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Even under **95°F+ summer A/C** (`1.13x` penalty, `1.86 mi/kWh`) and **15°F–25°F freezing winters** (`1.28x` penalty, `1.64 mi/kWh`), the monthly conversion-loss gap for a 90% electric commuter (**900 EV miles/month**) stays under **$5.00/month**."
+    },
+    {
+      "type": "table",
+      "caption": "XC90 Recharge Level 1 vs. Level 2 Monthly Bill for 900 EV Miles/Month ($0.17/kWh Avg)",
+      "headers": [
+        "Climate Scenario",
+        "Real EV Eff.",
+        "L1 Wall kWh / Mo",
+        "L1 Monthly Cost",
+        "L2 Wall kWh / Mo",
+        "L2 Monthly Cost",
+        "L2 Savings / Mo"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F, 1.00x)", "2.10 mi/kWh", "504.2 kWh", "$85.71", "481.5 kWh", "$81.86", "$3.85/mo"],
+        ["Hot Summer A/C (95°F+, 1.13x)", "1.86 mi/kWh", "569.7 kWh", "$96.86", "544.1 kWh", "$92.50", "$4.36/mo"],
+        ["Freezing Winter (15°F–25°F, 1.28x)", "1.64 mi/kWh", "645.4 kWh", "$109.71", "616.4 kWh", "$104.78", "$4.93/mo"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When 240V Level 2 Actually Earns Its Keep for XC90 Households"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Double-shift family errands:** Morning school drop-offs followed by a 2.5-hour midday break at home restore just **6.6 miles on 120V Level 1** versus **17.2 miles on 3.6 kW Level 2**—cutting afternoon gasoline use by **$2.64/day** against $4.15/gal premium fuel.",
+        "**Strict 5- or 6-hour TOU utility tiers:** Utilities offering **$0.12/kWh** super-off-peak power strictly from midnight to 6:00 AM penalize 12.17-hour Level 1 sessions that spill 6+ hours into **$0.30+/kWh** morning rates. A 4.65-hour Level 2 cycle finishes cleanly inside the cheap tier.",
+        "**Winter preheating from the wall:** At 15°F–25°F (`$0.1164/mi` L2 vs. `$0.1219/mi` L1 at `$0.17/kWh`), 240V power runs cabin and seat heaters directly off grid power before you unplug, preserving all 32 cold-weather electric miles."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Circuit Sizing Rules for 120V and 240V Outlets",
+      "text": "National Electrical Code continuous-load rules cap sustained EV charging at **80% of breaker capacity**: **12A** on a 15A/120V outlet (`1.44 kW`), **16A** on a 20A/240V NEMA 6-20 outlet (`3.84 kW` limit, saturating the XC90's `3.60 kW` onboard charger), and **32A** on a 40A/240V breaker."
+    },
+    {
+      "type": "h2",
+      "text": "How to Choose the Right Hardware for Your XC90 Recharge"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match one dual-voltage 16A cord to both 120V and 240V",
+          "text": "A Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, SAE J1772, ETL Listed) handles standard 120V outlets today and runs at the XC90's full 3.6 kW (4.65-hour) ceiling if you plug into a 20A/240V outlet."
+        },
+        {
+          "name": "Keep a compact 120V travel cord onboard",
+          "text": "A Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, FCC / IP65) provides straightforward plug-and-play convenience for overnight driveway charging."
+        },
+        {
+          "name": "Carry a Tesla Destination adapter and J1772 extension",
+          "text": "Pair a Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65) with a Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66) for hotel Wall Connectors and shared apartment stalls."
+        },
+        {
+          "name": "Stay protected against winter 12V lockouts",
+          "text": "Keep a NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743) in the cargo compartment so a weak 12V battery never interrupts overnight charging."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 120V Level 1 vs. 240V Level 2 monthly utility bills under your exact rate plan in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or evaluate home vs. workplace charging in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does a Volvo XC90 Recharge take to charge on 120V vs. 240V?",
+      "a": "From 0% to 100% (14.9 kWh usable), a standard 120V/12A Level 1 outlet (85% efficiency, 1.224 kW net) takes 12.17 hours (2.63 EV miles/hour), or 18.26 hours at 8A. On 240V Level 2, the XC90's 3.6 kW max AC charger (89% efficiency, 3.204 kW net) finishes in 4.65 hours (6.88 EV miles/hour)."
+    },
+    {
+      "q": "Does installing a 48A Level 2 wallbox speed up Volvo XC90 Recharge charging?",
+      "a": "No. The XC90 Recharge PHEV caps AC charging power at 3.6 kW (15A at 240V). A 16A 240V portable cord on a 20A circuit hits the exact same 4.65-hour fill time as a 48A hardwired wallbox."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 per month at $0.17/kWh?",
+      "a": "Switching from 85%-efficient Level 1 to 89%-efficient Level 2 saves 0.79 kWh per full charge ($0.13 at $0.17/kWh). Over 900 mild EV miles/month, Level 2 costs $81.86/month versus $85.71/month on Level 1—saving $3.85/month."
+    },
+    {
+      "q": "Can I plug my XC90 Recharge into a 240V dryer outlet safely?",
+      "a": "Only with a UL/ETL-listed 16A 240V portable charger matching the receptacle type (staying within the NEC 80% continuous load limit of the circuit breaker) and without forcing loose plugs or unrated adapters."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/bmw-x5-xdrive50e-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/bmw-x5-xdrive50e-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/mitsubishi-outlander-phev-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

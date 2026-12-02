@@ -1,0 +1,304 @@
+{
+  "slug": "hyundai-ioniq-6-rwd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/hyundai-ioniq-6-rwd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hyundai ioniq 6 long range rwd tesla supercharger and nacs compatibility",
+  "title": "Hyundai Ioniq 6 Long Range RWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Hyundai Ioniq 6 LR RWD Supercharger, NACS & 235 kW 800V Guide",
+  "metaDescription": "Hyundai Ioniq 6 LR RWD (CCS1, 77.4 kWh) Supercharger adapter, 800V 235 kW DC & 11 kW AC guide: $0.032/mi home TOU vs. $0.142/mi DCFC. Try our EV calculator.",
+  "excerpt": "Understand exact CCS1 connector specs, Tesla Supercharger adapter speed differences (800V vs. 400V), and 11.0 kW AC versus 235 kW DC charging rates for the ultra-efficient 77.4 kWh Hyundai Ioniq 6 Long Range RWD. Compare 120V/208V apartment charging and real $/mile costs.",
+  "quickAnswer": "The Hyundai Ioniq 6 Long Range RWD uses a native CCS1 port, supports 11.0 kW AC and up to 235 kW DC fast charging on its 800V E-GMP platform, and accesses Tesla V3/V4 Superchargers via a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC). Rated at an exceptional 4.2 mi/kWh (23.8 kWh/100 mi), it costs $0.032/mile on $0.12/kWh home TOU, $0.078/mile on $0.29/kWh apartment Level 2, and $0.142/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic low-angle rear three-quarter photograph of a serene blue Hyundai Ioniq 6 Long Range RWD electric streamliner sedan parked at a US fast-charging plaza, passenger-side rear CCS1 charge port open with a compact NACS-to-CCS1 adapter plugged into the charger handle, soft morning sunlight, crisp asphalt shadows, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Sleek Hyundai Ioniq 6 Long Range RWD sedan fast charging using a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 11.0 kW Onboard AC & 235 kW 800V DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "The **Hyundai Ioniq 6 Long Range RWD** features a North American **CCS1** charging port on the passenger-side rear quarter panel. Its upper **SAE J1772** inlet supports up to **11.0 kW AC** (46A continuous on a 60A 240V hardwired breaker), putting **9.79 kW net** into the **77.4 kWh usable battery** after 11% Level 2 conversion loss—an impressive **41.1 miles per hour** thanks to the sedan's **4.2 mi/kWh (23.8 kWh/100 mi)** aerodynamic efficiency."
+    },
+    {
+      "type": "p",
+      "text": "On 800V-native **350 kW CCS1 fast chargers**, the bottom DC pins draw up to **235 kW**, replenishing **20% to 80% (46.4 kWh stored, 49.36 kWh billed at 94% efficiency)**—good for **194.9 mild-weather miles**—in roughly **18 minutes**. That combination of ultra-low drag and 800V charging speed makes the Ioniq 6 RWD one of the lowest-cost highway EVs in the United States."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access: 400V V3 Step-Up Physics vs. 800V Stalls"
+    },
+    {
+      "type": "p",
+      "text": "Hyundai CCS1 models have authorized access to compatible **Tesla V3 and V4 Superchargers** using a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 Superchargers (150 kW, silver sleeves near the cord base) do not support non-Tesla CCS1 communication and will not initiate charging."
+    },
+    {
+      "type": "p",
+      "text": "Because **400V Tesla V3 Superchargers** output roughly half the Ioniq 6's ~600V–800V pack voltage, the car's rear motor inverter must boost voltage upward during the session—typically capping V3 speeds near **~97–100 kW** (~32 minutes for 20%–80%). That means **350 kW 800V CCS1 stations** (Electrify America, EVgo, IONNA) charge nearly twice as fast (~18 minutes at 235 kW), while V3 Superchargers serve as a reliable backup or cost play when $0.38/kWh member rates beat nearby CCS1 pricing. At V3 pedestals, use an end stall or V4 cabinet so the cable reaches the passenger-side rear fender cleanly."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 DC Adapter Safety & Separate AC Destination Adapter",
+      "text": "Only plug into Tesla V3/V4 Superchargers using a **UL 2252-compliant NACS-to-CCS1 DC adapter** rated for **500A / 1,000V DC** with thermal protection and dual-latch locks. A DC NACS-to-CCS1 adapter leaves the top J1772 AC pins unwired and **will not work on AC Tesla Wall Connectors**. Keep a separate **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65) for apartment or hotel Tesla Level 2 chargers."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (80% NEC Limits)"
+    },
+    {
+      "type": "p",
+      "text": "Every NEMA wall outlet must follow **NEC Article 625's 80% continuous load limit**. Because the Ioniq 6 Long Range RWD achieves **4.2 mi/kWh**, even a humble 120V apartment wall outlet delivers viable daily range—while commercial **208V three-phase apartment pedestals** (which drop Level 2 output by **13.3%**) still add **31.1 miles per hour**."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Ioniq 6 LR RWD Charging Speeds Across Outlets & DC Networks (4.2 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (46.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "5.1 mi/hr",
+          "37.9 hrs (~51.4 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "6.9 mi/hr",
+          "28.4 hrs (~68.5 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "14.4 mi/hr",
+          "13.6 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "21.5 mi/hr",
+          "9.1 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "31.1 mi/hr",
+          "6.3 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "35.9 mi/hr",
+          "5.4 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 46A (60A breaker)",
+          "11.00 kW",
+          "9.79 kW",
+          "41.1 mi/hr",
+          "4.7 hrs"
+        ],
+        [
+          "Tesla V3 Supercharger w/ Adapter (94% eff.)",
+          "400V DC (~97–100 kW)",
+          "~100 kW",
+          "~94 kW",
+          "~350–390 mi/hr avg",
+          "~32 min"
+        ],
+        [
+          "350 kW 800V CCS1 Cabinet (94% eff.)",
+          "800V DC (up to 235 kW)",
+          "Up to 235 kW",
+          "Up to 221 kW",
+          "~600–650 mi/hr avg",
+          "~18 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Apartment Level 1 Standout: 51.4 Miles in 10 Hours Overnight",
+      "text": "Thanks to **4.2 mi/kWh** efficiency, a basic 120V / 15A NEMA 5-15 outlet (1.22 kW net at 85% efficiency) restores **51.4 miles in 10 hours overnight**—or **61.7 miles in 12 hours**—covering most US urban commutes without touching a 240V panel upgrade or expensive DC fast chargers."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Spend Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **23.8 kWh/100 mi**, wall draw equals **28.0 wall kWh per 100 miles on Level 1 (85%)**, **26.7 wall kWh on Level 2 (89%)**, and **25.3 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC stop (46.4 kWh stored, 49.36 kWh billed)** adds **194.9 mild miles** for **$18.76** on Tesla Membership ($0.38/kWh), **$19.25** off-peak ($0.39/kWh), **$20.73** on Electrify America Pass+ ($0.42/kWh), **$25.67** at non-member Superchargers ($0.52/kWh), or **$27.64** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Ioniq 6 LR RWD Cost Per Mile & 1,000-Mile Monthly Spend by Season",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.032/mi",
+          "$0.036/mi",
+          "$0.041/mi",
+          "$32.09"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.045/mi",
+          "$0.051/mi",
+          "$0.058/mi",
+          "$45.46"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.078/mi",
+          "$0.088/mi",
+          "$0.099/mi",
+          "$77.55"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.091/mi",
+          "$0.103/mi",
+          "$0.116/mi",
+          "$90.92"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.099/mi",
+          "$0.112/mi",
+          "$0.126/mi",
+          "$98.74"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.142/mi",
+          "$0.160/mi",
+          "$0.181/mi",
+          "$141.79"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compared with our **28 MPG regular-gas benchmark ($3.45/gal = $0.123/mi)** and **48 MPG hybrid benchmark ($0.072/mi)**, the Ioniq 6 RWD beats a regular gas car on every rate up to **$0.39/kWh off-peak DCFC ($0.099/mi)** and **$0.42/kWh EA Pass+ ($0.106/mi)**. Both **EA Pass+ ($7.00/mo)** and **Tesla Membership ($12.99/mo)** break even at **2 sessions per month** (49.36 kWh billed per stop, saving $6.91 per fill)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware & 4-Step Fast-Charging Strategy"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks Tesla V3/V4 Superchargers when CCS1 stations are crowded or pricey.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Opens hotel and apartment Tesla Destination Chargers up to 11.0 kW AC.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Swappable NEMA 5-15 and 14-50 cords capitalize on the Ioniq 6's 51+ mi/night L1 efficiency.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Reaches the rear passenger port across blocked apartment Level 2 spaces.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Protects the 4.2 mi/kWh rating from 4%–8% underinflation losses."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize 350 kW 800V CCS1 Cabinets for Speed",
+          "text": "Use 350 kW Electrify America, EVgo, or IONNA stalls for ~18-minute 20%–80% stops at 235 kW, saving V3 Superchargers (~32 min) for backup or $0.38/kWh off-peak pricing."
+        },
+        {
+          "name": "Verify 80% NEC Amperage on Rental Outlets",
+          "text": "Run 12A on 15A 120V NEMA 5-15 outlets, 24A on 30A NEMA 14-30 dryer circuits, or 40A on 50A NEMA 14-50 receptacles."
+        },
+        {
+          "name": "Precondition Battery Temperature in Winter",
+          "text": "Select your fast charger in Hyundai navigation 20–30 minutes ahead in 15°F–25°F weather to avoid slow cold-battery curves."
+        },
+        {
+          "name": "Unplug at 80% to Dodge Taper & Idle Fees",
+          "text": "Disconnect at 80% state of charge before taper slows charging and $0.40–$1.00/minute idle penalties start."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your Hyundai Ioniq 6 Long Range RWD electricity rates, 120V vs. 208V apartment charging times, and DCFC pass break-even math in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Hyundai Ioniq 6 Long Range RWD charge at Tesla Superchargers?",
+      "a": "Yes. The CCS1-equipped Hyundai Ioniq 6 Long Range RWD can charge at compatible Tesla V3 and V4 Superchargers using a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC). Older V2 Superchargers are not compatible."
+    },
+    {
+      "q": "Why does the Ioniq 6 charge slower on a V3 Supercharger than on Electrify America?",
+      "a": "The Ioniq 6 runs an 800V-class E-GMP battery pack capable of 235 kW (~18 minutes for 20%–80%) on 800V 350 kW CCS1 stations. On 400V Tesla V3 Superchargers, the car's rear motor inverter must boost voltage upward, capping charging around ~97–100 kW (~32 minutes for 20%–80%)."
+    },
+    {
+      "q": "Can I rely on a standard 120V apartment outlet for a Hyundai Ioniq 6 Long Range RWD?",
+      "a": "For commutes under 45–50 miles/day, yes. At 4.2 mi/kWh, a 12A / 120V NEMA 5-15 outlet (1.22 kW net after 15% Level 1 loss) adds 5.1 miles per hour—or 51.4 miles over 10 hours overnight in mild weather."
+    },
+    {
+      "q": "Can I use my NACS-to-CCS1 adapter on an apartment Tesla Wall Connector?",
+      "a": "No. A DC NACS-to-CCS1 adapter connects only the bottom DC pins and leaves the top J1772 AC pins unconnected. Use a separate 48A / 250V AC Tesla-to-J1772 adapter for AC Tesla Wall Connectors."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-ev9-light-lr-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-niro-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/rivian-r1s-dual-large-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

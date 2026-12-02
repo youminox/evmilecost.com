@@ -1,0 +1,189 @@
+{
+  "slug": "mitsubishi-outlander-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/mitsubishi-outlander-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mitsubishi outlander phev level 1 vs level 2 charge time",
+  "title": "Mitsubishi Outlander PHEV Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Mitsubishi Outlander PHEV Level 1 vs. Level 2 Charge Time & Cost",
+  "metaDescription": "Mitsubishi Outlander PHEV (16.5 kWh) takes 13.5 hrs on 120V L1 (85% eff.) vs. 5.3 hrs on 3.5 kW L2 (89% eff.). Compare times & bills in our calculator.",
+  "excerpt": "Compare 120V Level 1 outlet charging losses (15%) against 3.5 kW Level 2 speed, charge times, and monthly electricity bills for a Mitsubishi Outlander PHEV. See why a 48A wallbox cannot speed up this 16.5 kWh SUV.",
+  "quickAnswer": "With a 16.5 kWh usable battery and a 3.5 kW maximum AC onboard charger, the Mitsubishi Outlander PHEV charges from 0% to 100% in 13.48 hours on a 120V/12A Level 1 outlet (85% efficiency, 19.41 wall kWh) versus 5.30 hours on any 16A+ 240V Level 2 station (89% efficiency, 18.54 wall kWh). At $0.17/kWh, Level 1 adds just $0.15 per full fill ($3.30 vs. $3.15)—meaning overnight 120V charging saves money unless midday 5.3-hour turnarounds or short TOU windows matter.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up editorial shot of a slate gray Mitsubishi Outlander PHEV front quarter panel J1772 charge port connected inside a clean US residential garage showing both a 120V duplex wall receptacle and a 240V Level 2 EVSE box, natural afternoon sunlight through the open garage door, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Mitsubishi Outlander PHEV J1772 charge port plugged in inside a US residential garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Time Comparison: 120V Level 1 vs. 3.5 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Before paying an electrician for a dedicated 240V circuit, **Mitsubishi Outlander PHEV** owners need to check one critical hardware ceiling: the SUV's **J1772** onboard AC charger tops out at **3.5 kW** (`~14.6A` at `240V`, `0 kW DC`). Even if you plug into a 48A commercial Level 2 pedestal, the Outlander's **16.5 kWh usable battery** (`38 miles` EPA electric range at **2.3 mi/kWh**, or **43.5 kWh/100 mi**) still draws only 3.5 kW from the wall."
+    },
+    {
+      "type": "p",
+      "text": "On a standard **120V / 15A household outlet** delivering **12A continuous** (**1.44 kW wall draw**, **1.22 kW net into the pack** at **85% efficiency**), a depleted Outlander reaches 100% in **13.48 hours**, adding **2.82 electric miles per hour** (or **28.2 miles** in a 10-hour overnight plug-in). If shared garage loads force **8A throttling** (`0.96 kW` wall / `0.82 kW` net), full fill time stretches to **20.22 hours**. Stepping up to any **16A or higher 240V Level 2 cord** (**3.50 kW wall cap / 3.12 kW net** at **89% efficiency**) cuts full-charge time to **5.30 hours** (**7.17 EV mi/hr**)."
+    },
+    {
+      "type": "table",
+      "caption": "Mitsubishi Outlander PHEV Charge Time, Wall Draw & Session Cost (16.5 kWh Usable, 3.5 kW Max AC)",
+      "headers": [
+        "Charger Voltage & Current",
+        "Wall Power / Net kW",
+        "Wall Eff.",
+        "0%–100% Time (EV mi/hr)",
+        "Wall kWh Drawn",
+        "Full Fill ($0.12 / $0.17 / $0.29)"
+      ],
+      "rows": [
+        [
+          "Level 1 · 120V at 8A (Throttled Shared Line)",
+          "0.96 kW / 0.82 kW",
+          "85%",
+          "**20.22 hrs** (1.88 mi/hr)",
+          "19.41 kWh",
+          "$2.33 / $3.30 / $5.63"
+        ],
+        [
+          "Level 1 · 120V at 12A (Standard 15A Circuit)",
+          "1.44 kW / 1.22 kW",
+          "85%",
+          "**13.48 hrs** (2.82 mi/hr)",
+          "19.41 kWh",
+          "$2.33 / $3.30 / $5.63"
+        ],
+        [
+          "Level 2 · 240V at 16A (NEMA 6-20 / Portable)",
+          "3.50 kW* / 3.12 kW",
+          "89%",
+          "**5.30 hrs** (7.17 mi/hr)",
+          "18.54 kWh",
+          "$2.22 / $3.15 / $5.38"
+        ],
+        [
+          "Level 2 · 240V at 32A–48A (Wallbox / Public L2)",
+          "3.50 kW* / 3.12 kW",
+          "89%",
+          "**5.30 hrs** (7.17 mi/hr)",
+          "18.54 kWh",
+          "$2.22 / $3.15 / $5.38"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Because the Outlander PHEV caps onboard AC intake at 3.5 kW, a 16A 240V portable cord (`3.84 kW` rated) delivers the exact same 5.30-hour charge speed as an expensive hardwired 48A wallbox."
+    },
+    {
+      "type": "h2",
+      "text": "How Much Does the 15% Level 1 Loss Actually Cost Per Month?"
+    },
+    {
+      "type": "p",
+      "text": "Running battery cooling pumps and control modules for 13.5 hours instead of 5.3 hours lowers **120V Level 1 efficiency to 85%** (15% AC-to-DC loss) compared to **89% on 240V Level 2** (11% loss). Across an entire 16.5 kWh empty-to-full cycle, Level 1 draws **0.87 extra wall kWh** (`19.41` vs. `18.54 kWh`)."
+    },
+    {
+      "type": "p",
+      "text": "At the **$0.17/kWh US residential average**, that 4-point efficiency gap adds **$0.15 per full charge**—or **$0.0870/mi** on Level 1 versus **$0.0830/mi** on Level 2 in mild `65°F–75°F` weather. Over **1,000 monthly miles at a 75% EV split** (750 electric miles plus 250 miles at $3.45/gal regular gas / 26 MPG), total monthly energy spend is **$98.39/month** on 120V Level 1 (`$65.22` electric + `$33.17` gas) versus **$95.46/month** on 240V Level 2 (`$62.29` electric + `$33.17` gas). That difference is only **$2.93/month** (**$35.16/year**)—and on **$0.12/kWh off-peak TOU**, the gap shrinks to **$2.07/month**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 28-Year Electrician Payback Trap",
+      "text": "Paying **$1,000 to $1,400** to wire a new 240V outlet solely to recover Level 1's 4% efficiency loss ($35.16/year at $0.17/kWh) takes **28 to 40 years to break even**. Stick with an existing 120V outlet unless you already have a 240V garage receptacle, qualify for utility rebates, or need 5.3-hour turnarounds between errands."
+    },
+    {
+      "type": "h2",
+      "text": "When 3.5 kW Level 2 Still Pays Off for Outlander Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Although raw energy efficiency barely moves the needle, cutting charge time by **8.18 hours** creates real savings in three specific scenarios:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Midday family turnarounds:** Parking at home for 2.5 hours between morning school drop-off and evening sports adds only **7.1 EV miles** on 120V Level 1, compared to **17.9 EV miles** on 3.5 kW Level 2. Capturing an extra 18 electric miles 15 days per month replaces 270 gas miles, saving **$13.41/month** net at $0.17/kWh (or **$20.00/month** at $0.12/kWh TOU).",
+        "**Strict 5-to-6-hour utility super-off-peak windows:** Time-of-Use plans offering **$0.08–$0.12/kWh** from midnight to 6:00 AM accommodate a full **5.30-hour** 240V fill cleanly, whereas a **13.48-hour** 120V session spills over half its draw into **$0.28–$0.40/kWh** daytime rates.",
+        "**Freezing winter cabin preheating (15°F–25°F):** During cold mornings where driving consumption jumps **28%** (`$0.1113/mi` L1 vs. `$0.1063/mi` L2 at `$0.17/kWh`), 240V power runs the cabin defroster straight from the wall without draining the battery."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "NEC 80% Continuous Load Rules & Right-Sized Portable Cords"
+    },
+    {
+      "type": "p",
+      "text": "Follow **NEC 80% continuous-load limits** on every outlet: cap a **15A 120V circuit at 12A continuous** (`1.44 kW`) and a **20A 240V circuit at 16A** (`3.84 kW` max, easily feeding the Outlander's 3.5 kW draw). Avoid indoor household extension cords on 120V runs."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Right-Sizing Hardware Without Overpaying for 48A Wallboxes",
+      "text": "An **ETL-listed 16A dual-voltage (120V/240V) portable J1772 cord (28 ft)** gives you 120V overnight charging today and full **5.30-hour 3.5 kW Level 2** on a 240V outlet later. Pair a **12A–15A 120V NEMA 5-15 portable cord** for daily trunk storage, a **UL 2251 48A NACS-to-J1772 AC adapter** for Tesla Destination/apartment chargers, a **40A 20-foot J1772 extension cable** for blocked stalls, and a **1000A 12V lithium jump starter (UL 2743)** for winter backup."
+    },
+    {
+      "type": "h2",
+      "text": "Three-Step Decision Check: Level 1 vs. Level 2"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure your overnight dwell window",
+          "text": "If the Outlander parks 10–13.5 hours nightly for one daily 28–38 mile loop, 12A 120V Level 1 covers your routine with zero installation spend."
+        },
+        {
+          "name": "Check utility Time-of-Use hours",
+          "text": "If off-peak rates last only 5–7 hours overnight, step up to a 16A 240V Level 2 cord (5.30 hours full) so zero kWh bill at peak pricing."
+        },
+        {
+          "name": "Skip 40A–48A wallbox upgrades unless future-proofing",
+          "text": "Because the Outlander tops out at 3.5 kW AC, any 16A 240V EVSE delivers maximum charging speed."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 120V Level 1 against 240V Level 2 monthly bills with your exact utility rate in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or evaluate apartment vs. home charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Mitsubishi Outlander PHEV on Level 1 vs. Level 2?",
+      "a": "From 0% to 100% (16.5 kWh usable), a standard 120V/12A Level 1 outlet (85% efficiency, 1.22 kW net) takes 13.48 hours—or 20.22 hours at 8A. Any 16A+ 240V Level 2 charger hits the Outlander's 3.5 kW onboard AC ceiling (3.12 kW net at 89% efficiency) and finishes in 5.30 hours."
+    },
+    {
+      "q": "Does a 40A or 48A Level 2 wall charger charge an Outlander PHEV faster than a 16A 240V cord?",
+      "a": "No. The Mitsubishi Outlander PHEV's onboard AC charger caps intake at 3.5 kW (~14.6A at 240V). Both a 16A 240V portable EVSE and a hardwired 48A wallbox complete a 0%–100% charge in the exact same 5.30 hours."
+    },
+    {
+      "q": "How much more does 120V Level 1 charging cost per month than Level 2?",
+      "a": "At $0.17/kWh, Level 1's 15% loss draws 19.41 wall kWh ($3.30) per full fill versus 18.54 wall kWh ($3.15) on Level 2—just $0.15 extra per full charge, or $2.93/month across 750 electric miles."
+    },
+    {
+      "q": "Can a 10-hour overnight plug-in on 120V cover a daily commute in an Outlander PHEV?",
+      "a": "Yes for commutes under 28 miles. At 12A on 120V (2.82 EV miles per hour), 10 hours overnight adds roughly 28.2 electric miles without requiring any 240V electrical work."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/why-phevs-cannot-use-dc-fast-chargers/",
+    "/phev-electric-vs-gas-costs/phev-hourly-public-charging-trap/",
+    "/phev-electric-vs-gas-costs/phev-25-percent-vs-80-percent-electric-split/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

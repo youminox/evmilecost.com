@@ -1,0 +1,211 @@
+{
+  "slug": "california-right-to-charge-law",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/california-right-to-charge-law/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "california right to charge law ev",
+  "title": "California: Right-to-Charge Law for Apartment Renters & Condos",
+  "seoTitle": "California Right-to-Charge Law: Tenant & HOA EV Charger Rights",
+  "metaDescription": "California Civil Code 1947.6 & 4745 let tenants and condo owners install EV chargers—cutting $0.165/mi DCFC to $0.059/mi TOU. Check payback in our Comparator.",
+  "excerpt": "Understand how California Civil Code § 1947.6 and § 4745 protect apartment tenants and condo owners requesting dedicated EV charging in assigned stalls. Review statutory exemptions, NRTL insurance waivers, 60-day HOA approval clocks, and real payback math against California fast-charging rates.",
+  "quickAnswer": "California Civil Code § 1947.6 (tenants) and § 4745 (condo/HOA owners) bar landlords and associations from unreasonably blocking EV charger installs in assigned stalls. Shifting 1,000 miles/month in a 3.6 mi/kWh EV from $0.56/kWh peak public DCFC ($165.48/month) onto $0.19/kWh LADWP/SCE TOU ($59.30/month, $0.059/mi) or $0.23/kWh PG&E EV2-A TOU ($71.79/month, $0.072/mi) saves $93.69–$106.18/month—paying back a $1,400 outlet install in 13.2 to 14.9 months.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic sunlit late-afternoon photograph of a California stucco apartment carport in Los Angeles or San Jose with palm shadows across clean asphalt, showing a white electric crossover parked in an assigned numbered bay beside a newly mounted steel lockbox and painted gray electrical conduit leading neatly to the meter bank, 35mm architectural lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric crossover charging inside an assigned California apartment carport with conduit and steel lockbox"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Tenant vs. Condo Rights: California Civil Code § 1947.6 and § 4745"
+    },
+    {
+      "type": "p",
+      "text": "California maintains two distinct **Right-to-Charge** statutes—one covering residential apartment renters and one covering condominium and HOA homeowners—and confusing them often weakens a driver's written request:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**California Civil Code § 1947.6 (Apartment Renters):** For residential leases executed, extended, or renewed on or after July 1, 2015 (and including **rent-controlled units** signed, renewed, or extended on or after January 1, 2019 under **AB 1796**), landlords must approve a tenant's written request to install an EV charging station in an allotted parking space, provided the tenant covers equipment, licensed installation, permits, electricity, and end-of-lease removal if requested.",
+        "**California Civil Code § 4745 & § 4745.1 (Condos & HOAs):** Prohibitions or unreasonable restrictions—rules that significantly increase charger cost or cut performance—on installing an EV charger in a **deeded parking space** or **exclusive-use common area** are void and unenforceable. HOAs must process applications under architectural review timelines and issue a written decision within **60 days**, or the request is **automatically deemed approved**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Statutory Exemptions, Liability Insurance & the NRTL Safety Waiver"
+    },
+    {
+      "type": "p",
+      "text": "Right-to-Charge does not mean zero conditions. Landlords under **§ 1947.6(b)** are exempt if the property has **fewer than 5 total parking spaces**, if **10% or more** of designated parking spaces already provide working EV charging stations, or if parking is not included in the lease. Where the law applies, landlords may still enforce reasonable aesthetic routing, city electrical permits, and proof of licensed-electrician installation."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "The California Tenant Insurance Waiver Rule (§ 1947.6)",
+      "text": "Under **Civil Code § 1947.6**, a landlord may generally require a tenant to maintain personal liability insurance covering EV charger property damage (up to **10× annual rent**)—**EXCEPT** that insurance demand is **waived** when the EVSE is certified by an OSHA-approved **Nationally Recognized Testing Laboratory (NRTL)** such as **UL or ETL** *and* electrical alterations are performed by a **licensed California C-10 electrician**. On the HOA side, **SB 770 / SB 638** updates to **§ 4745** eliminated the rigid statutory mandate forcing condo owners to name the HOA as an \"additional insured\" on personal policies—though owners remain responsible for charger damage and permit compliance."
+    },
+    {
+      "type": "h2",
+      "text": "California Utility Rates & Charger Installation Payback Math"
+    },
+    {
+      "type": "p",
+      "text": "With California regular gasoline averaging **$4.75/gal** (**$169.64/month** at **28 MPG**—far above the **$3.45/gal** / **$123.21/mo** US benchmark) and urban DC fast chargers charging **$0.56–$0.61/kWh**, shifting onto an off-peak utility Time-of-Use (TOU) schedule inside your assigned stall delivers massive monthly savings for a **3.6 mi/kWh** SUV driving **1,000 miles/month** (**277.78 battery kWh**):"
+    },
+    {
+      "type": "table",
+      "caption": "California Right-to-Charge Install Payback vs. Public DCFC & $4.75/Gal Gas (3.6 mi/kWh EV, 1,000 Mi/Mo)",
+      "headers": [
+        "California Utility / Charging Tier",
+        "Wall Eff.",
+        "Monthly Fuel Spend",
+        "Cost / Mile",
+        "Savings vs. $0.56 Peak DCFC ($165.48)",
+        "$1,400 Outlet Payback",
+        "$3,200 Submeter Pull Payback"
+      ],
+      "rows": [
+        [
+          "LADWP / SCE Off-Peak EV TOU ($0.19/kWh)",
+          "89% (L2)",
+          "$59.30/mo",
+          "$0.059/mi",
+          "Saves $106.18/mo ($110.34 vs. CA gas)",
+          "13.2 months",
+          "30.1 months"
+        ],
+        [
+          "PG&E EV2-A Off-Peak TOU ($0.23/kWh)",
+          "89% (L2)",
+          "$71.79/mo",
+          "$0.072/mi",
+          "Saves $93.69/mo ($97.85 vs. CA gas)",
+          "14.9 months",
+          "34.2 months"
+        ],
+        [
+          "CA Apartment Network / Submeter ($0.38/kWh)",
+          "89% (L2)",
+          "$118.60/mo",
+          "$0.119/mi",
+          "Saves $46.88/mo ($51.04 vs. CA gas)",
+          "29.9 months",
+          "68.3 months"
+        ],
+        [
+          "CA Off-Peak Public DCFC ($0.42/kWh)",
+          "94% (DCFC)",
+          "$124.11/mo",
+          "$0.124/mi",
+          "Saves $41.37/mo ($45.53 vs. CA gas)",
+          "No install",
+          "No install"
+        ],
+        [
+          "Public DCFC Peak Benchmark ($0.56/kWh)",
+          "94% (DCFC)",
+          "$165.48/mo",
+          "$0.165/mi",
+          "Baseline ($4.16 under CA gas)",
+          "Baseline",
+          "Baseline"
+        ],
+        [
+          "SF / LA Urban Peak DCFC ($0.61/kWh)",
+          "94% (DCFC)",
+          "$180.26/mo",
+          "$0.180/mi",
+          "Costs $14.78/mo more ($10.62 over CA gas)",
+          "Payback ~11.6–12.9 mos*",
+          "Payback ~26.5–29.5 mos*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Against **$0.61/kWh** urban peak DCFC (**$180.26/mo**), a **$1,400** near-panel **NEMA 6-20** or **14-50** install pays back in just **11.6 months** on LADWP/SCE TOU and **12.9 months** on PG&E EV2-A TOU—easily clearing a standard 24-month California apartment lease."
+    },
+    {
+      "type": "h2",
+      "text": "How to Submit a Compliant California Right-to-Charge Request"
+    },
+    {
+      "type": "p",
+      "text": "Landlords and HOA boards frequently delay casual emails. Submit a complete, code-ready packet referencing our [HOA and condo Right-to-Charge packet framework](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/) and [landlord outlet proposal template](/apartment-ev-charging-guides/how-to-ask-apartment-landlord-for-ev-outlet/):"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify stall assignment & statutory eligibility",
+          "text": "Confirm your lease or deed grants exclusive use of a numbered stall, count total building parking spaces (5+ for § 1947.6), and verify fewer than 10% of spaces already have EV chargers."
+        },
+        {
+          "name": "Get a California C-10 electrician load calculation & NEC 80% plan",
+          "text": "Propose a **16A continuous NEMA 6-20 (3.84 kW)** circuit or **NEC 625.42** load-sharing controller rather than a 50A circuit if the property panel is tight—staying safely inside **80% continuous breaker limits**."
+        },
+        {
+          "name": "Include NRTL hardware specs & submetering option",
+          "text": "Attach UL/ETL documentation for the EVSE or enclosure and note whether the circuit ties directly to your unit meter (as covered in our [Los Angeles EV cost guide](/city-ev-charging-costs/los-angeles-ev-charging-cost/)) or uses an **ANSI C12.20** utility submeter."
+        },
+        {
+          "name": "Send written notice and track the 60-day statutory review window",
+          "text": "Deliver via email and certified mail so your **60-day** HOA deemed-approved clock (§ 4745) or tenant review timeline starts cleanly on a documented date."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Code-Compliant Hardware for California Carports & Assigned Stalls"
+    },
+    {
+      "type": "p",
+      "text": "In open California carports or shared condo garages, landlords and HOAs routinely require lockable enclosures and trip-free walkway protection for any plug-in charger installation:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Lets you step charging amperage down to 16A, 24A, or 32A inside older California apartment panel limits while swapping cleanly between 120V and 240V outlets.",
+        "**Weatherproof Steel EV Charger Lockbox (Universal Fit, Cold-Rolled Steel / IP65, Combination Key Lock, NEMA 3R):** Encloses your wall charger or NEMA receptacle inside an assigned carport or garage bay, preventing tampering or unauthorized electricity use by neighbors.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (11,000 lb Load, ADA Slope / Rubber, 2-Pack):** Protects charging cords crossing private apartment garage walkways or shared driveways while maintaining an ADA-compliant ramp profile (note: still avoid public city sidewalks)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your California C-10 electrician quote against **PG&E, SCE, or LADWP TOU tariffs** and local **$0.56–$0.61/kWh** DC fast charging in our **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does California Civil Code § 1947.6 apply to rent-controlled apartments?",
+      "a": "Yes, for modern leases. While the original 2015 statute exempted rent-controlled properties, California Assembly Bill 1796 removed the rent-control exemption for any residential lease executed, extended, or renewed on or after January 1, 2019—meaning most rent-stabilized tenants in Los Angeles, San Francisco, and Santa Monica are covered unless the building has under 5 spaces or already has 10%+ EV stalls."
+    },
+    {
+      "q": "Can my California landlord force me to buy a $1,000,000 EV charger insurance policy?",
+      "a": "Under Civil Code § 1947.6, a landlord can normally ask for personal liability coverage up to 10 times annual rent, EXCEPT that requirement is waived if the charging station is certified by an OSHA-approved NRTL (such as UL or ETL) and any electrical system alterations are installed by a licensed California electrician."
+    },
+    {
+      "q": "How does the 60-day automatic approval work for California condo HOAs under § 4745?",
+      "a": "Once a condo owner submits a complete architectural application for an EV charger in their deeded or exclusive-use space, the HOA must approve or deny it in writing within 60 days. Unless the board issues a valid written denial (or reasonable request for missing specs) before day 60, the application is legally deemed approved."
+    },
+    {
+      "q": "Should a California apartment renter pay $3,200 to pull a sub-metered line on a 12-month lease?",
+      "a": "Usually no—at $93.69–$106.18/month in savings versus $0.56/kWh peak DCFC, a $3,200 pull takes 30 to 34 months to pay back. If your electrician quotes over $1,500, ask the landlord to split the permanent conduit cost, propose a cheaper 16A NEMA 6-20 line near an existing panel, or stick to a 70/30 public L2/DCFC blend."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/new-york-city-right-to-charge-law/",
+    "/apartment-ev-charging-guides/new-york-city-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/texas-high-rise-condo-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

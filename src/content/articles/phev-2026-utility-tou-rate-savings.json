@@ -1,0 +1,282 @@
+{
+  "slug": "phev-2026-utility-tou-rate-savings",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-2026-utility-tou-rate-savings/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev utility time of use savings",
+  "title": "Programming a PHEV Charge Timer for Midnight TOU Utility Rates",
+  "seoTitle": "PHEV 2026 Utility TOU Rate Savings & Charge Timer Guide",
+  "metaDescription": "PHEV 2026 utility TOU rates cut charging to $0.031–$0.047/mi ($0.08–$0.12/kWh) and save $209–$558/yr over flat rates, beating $3.45/gal gas. Check yours.",
+  "excerpt": "Enrolling in an overnight utility Time-of-Use (TOU) tariff and setting your PHEV charge timer slashes electric driving costs by 36% to 50%, saving $209 to $558 per year across major US utilities. Learn why 120V outlets often spill past 7-hour super-off-peak windows and how to avoid daytime peak HVAC bill shock.",
+  "quickAnswer": "Shifting 9,000 annual PHEV electric miles (75% of 12,000 mi/yr on a 2.9 mi/kWh Toyota RAV4 Prime at 89% Level 2 efficiency) from standard flat residential rates ($0.14–$0.39/kWh) to midnight Time-of-Use (TOU) rates ($0.08–$0.23/kWh) saves $209 to $558 per year—and flips high-rate metros like New York ($0.27 flat vs. $0.16 TOU), Boston ($0.30 vs. $0.21), and San Francisco ($0.39 vs. $0.23) from losing money against gasoline back into $92–$323/year net gas savings. However, because 120V Level 1 outlets need 8.9 to 12.1 hours for a full PHEV refill, plugging in on 120V inside a 7-hour midnight TOU window spills 21% to 42% of your charge into expensive peak rates unless you use a 240V portable cord.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic night photograph of a suburban US garage exterior with a plug-in hybrid crossover connected to a smart portable J1772 charger beside a glowing digital electric utility meter under cool porch light, midnight stars visible above roofline, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Plug-in hybrid crossover charging overnight in a US residential driveway during off-peak utility hours"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Flat Residential Rates vs. Midnight TOU Savings Across 8 Major US Utilities"
+    },
+    {
+      "type": "p",
+      "text": "For battery electric vehicle owners, switching to an overnight Time-of-Use (TOU) utility rate lowers an existing electric bill. For plug-in hybrid drivers, a midnight TOU rate often determines **whether plugging in saves money over gasoline at all**. Because a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38.74 wall kWh/100 mi` at 89% Level 2 efficiency, `38 MPG` hybrid) breaks even at **$0.234/kWh** against $3.45/gal regular gas, standard flat residential tariffs in coastal and Northeast utilities already exceed the price of pumping unleaded."
+    },
+    {
+      "type": "p",
+      "text": "Benchmarking **9,000 annual electric miles** (750 EV miles/month, or 75% of a 12,000-mile year) across eight major US utility territories exposes how dramatically a programmed midnight charge timer restores plug-in savings:"
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Utility Flat Rate vs. Off-Peak TOU Savings (RAV4 Prime, 9,000 EV mi/yr, 89% L2 Eff.)",
+      "headers": [
+        "US Metro & Utility",
+        "Flat Rate ($/kWh)",
+        "TOU Off-Peak ($/kWh)",
+        "Local Gas ($/gal)",
+        "Flat vs. Gas (9k EV mi)",
+        "TOU vs. Gas (9k EV mi)",
+        "Annual TOU Gain vs. Flat"
+      ],
+      "rows": [
+        [
+          "Chicago, IL (ComEd)",
+          "$0.16 ($0.0620/mi)",
+          "$0.08 ($0.0310/mi)",
+          "$3.65 ($0.0961/mi)",
+          "Saves $306.55/yr",
+          "Saves $585.51/yr",
+          "+$278.96/yr"
+        ],
+        [
+          "Atlanta, GA (Georgia Power)",
+          "$0.14 ($0.0542/mi)",
+          "$0.08 ($0.0310/mi)",
+          "$3.08 ($0.0811/mi)",
+          "Saves $241.29/yr",
+          "Saves $450.51/yr",
+          "+$209.22/yr"
+        ],
+        [
+          "Phoenix, AZ (APS / SRP)",
+          "$0.15 ($0.0581/mi)",
+          "$0.09 ($0.0349/mi)",
+          "$3.45 ($0.0908/mi)",
+          "Saves $294.05/yr",
+          "Saves $503.27/yr",
+          "+$209.22/yr"
+        ],
+        [
+          "Detroit, MI (DTE Energy)",
+          "$0.19 ($0.0736/mi)",
+          "$0.12 ($0.0465/mi)",
+          "$3.38 ($0.0889/mi)",
+          "Saves $137.99/yr",
+          "Saves $382.08/yr",
+          "+$244.09/yr"
+        ],
+        [
+          "New York, NY (Con Edison)",
+          "$0.27 ($0.1046/mi)",
+          "$0.16 ($0.0620/mi)",
+          "$3.55 ($0.0934/mi)",
+          "Loses -$100.71/yr",
+          "Saves $282.87/yr",
+          "+$383.57/yr"
+        ],
+        [
+          "Boston, MA (Eversource)",
+          "$0.30 ($0.1162/mi)",
+          "$0.21 ($0.0814/mi)",
+          "$3.48 ($0.0916/mi)",
+          "Loses -$221.90/yr",
+          "Saves $91.94/yr",
+          "+$313.83/yr"
+        ],
+        [
+          "Los Angeles, CA (LADWP / SCE)",
+          "$0.30 ($0.1162/mi)",
+          "$0.19 ($0.0736/mi)",
+          "$4.75 ($0.1250/mi)",
+          "Saves $78.89/yr",
+          "Saves $462.47/yr",
+          "+$383.57/yr"
+        ],
+        [
+          "San Francisco, CA (PG&E)",
+          "$0.39 ($0.1511/mi)",
+          "$0.23 ($0.0891/mi)",
+          "$4.75 ($0.1250/mi)",
+          "Loses -$234.94/yr",
+          "Saves $322.99/yr",
+          "+$557.92/yr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at New York, Boston, and San Francisco in the table above: charging a RAV4 Prime on standard flat residential power actually loses **$101 to $235 per year** compared to buying gasoline! Simply enrolling in Con Edison, Eversource, or PG&E off-peak TOU and delaying charging until midnight flips every single kilowatt-hour back into the black, generating **$314 to $558/year** in electricity savings."
+    },
+    {
+      "type": "h2",
+      "text": "The 7-Hour Midnight TOU Trap: Why 120V Level 1 Spills Into Peak Rates"
+    },
+    {
+      "type": "p",
+      "text": "Many US utilities confine their cheapest super-off-peak pricing ($0.08–$0.12/kWh) to a narrow **7-hour overnight window**, typically **11:00 PM to 6:00 AM** or **12:00 AM to 7:00 AM**. That creates a hidden bottleneck for PHEV owners relying on a standard 120V/12A wall outlet (`1.44 kW` wall, **85% Level 1 efficiency**)."
+    },
+    {
+      "type": "p",
+      "text": "Inside 7 hours, a 120V/12A outlet delivers at most **10.08 wall kWh**. On a **14.5 kWh RAV4 Prime** (`17.06 wall kWh` for a 0%–100% refill), 120V finishes only **59.1%** of the fill before 6:00 AM. If you set a departure timer without a charge-stop cutoff, the remaining **6.98 kWh** spills into morning shoulder or peak tariffs (often **$0.42/kWh**)—doubling your overnight fill cost from **$2.05** (`$0.12/kWh`) to **$4.14** and erasing your savings over **$3.81** gasoline!"
+    },
+    {
+      "type": "table",
+      "caption": "Fitting a Full PHEV Charge Inside a 7-Hour (11 PM–6 AM) Off-Peak Window ($0.12 TOU vs. $0.42 Spill)",
+      "headers": [
+        "PHEV Model (Usable Pack)",
+        "120V/12A Wall kWh & Time",
+        "Captured in 7h (120V)",
+        "120V All-TOU vs. 7h + $0.42 Spill",
+        "240V L2 Wall kWh & Max AC Time",
+        "Fits 7h Window on L2?"
+      ],
+      "rows": [
+        [
+          "Toyota Prius Prime (10.9 kWh)",
+          "12.82 kWh (~8.91 hrs)",
+          "78.6% (2.74 kWh spill)",
+          "$1.54 vs. $2.36 (+53%)",
+          "12.25 kWh (~3.71 hrs @ 3.3 kW)",
+          "Yes (100% @ $1.47)"
+        ],
+        [
+          "Ford Escape PHEV (11.2 kWh)",
+          "13.18 kWh (~9.15 hrs)",
+          "76.5% (3.10 kWh spill)",
+          "$1.58 vs. $2.51 (+59%)",
+          "12.58 kWh (~3.81 hrs @ 3.3 kW)",
+          "Yes (100% @ $1.51)"
+        ],
+        [
+          "Toyota RAV4 Prime (14.5 kWh)",
+          "17.06 kWh (~11.85 hrs)",
+          "59.1% (6.98 kWh spill)",
+          "$2.05 vs. $4.14 (+102%)",
+          "16.29 kWh (~2.47 hrs @ 6.6 kW; 4.24 hrs @ 16A)",
+          "Yes (100% @ $1.96)"
+        ],
+        [
+          "Jeep Wrangler 4xe (14.8 kWh)",
+          "17.41 kWh (~12.09 hrs)",
+          "57.9% (7.33 kWh spill)",
+          "$2.09 vs. $4.29 (+105%)",
+          "16.63 kWh (~2.31 hrs @ 7.2 kW; 4.33 hrs @ 16A)",
+          "Yes (100% @ $2.00)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch the 5 PM Plug-In Mistake & Whole-Home Peak HVAC Penalties",
+      "text": "Before switching your entire household meter to an EV TOU tariff, check weekday **4:00 PM–9:00 PM peak rates** (often **$0.38 to $0.55/kWh**). Because a PHEV draws only **180 to 350 kWh/month**, running central air conditioning or an electric oven during 4 PM–9 PM peak hours can cost more than your overnight car charging saves—unless your utility offers a **separate EV sub-meter** or **vehicle-telematics off-peak credit** that keeps your house on standard tiered rates."
+    },
+    {
+      "type": "h2",
+      "text": "Winter 15°F–25°F TOU Advantage & Climate Break-Even Cushion"
+    },
+    {
+      "type": "p",
+      "text": "Time-of-Use pricing also insulates your PHEV budget against cold winters and blazing summers. Under **95°F+ summer A/C** (`1.13x` consumption multiplier) and **15°F–25°F freezing winters** (`1.28x` multiplier), a RAV4 Prime's $3.45/gal Level 2 break-even drops from **$0.234/kWh** in mild weather to **$0.207/kWh** in summer and **$0.183/kWh** in winter. At **$0.17/kWh** flat residential power, winter electric driving rises to **$0.0843/mi**—leaving almost zero margin over **$0.0908/mi** gasoline. By contrast, locking in a **$0.08 to $0.12/kWh** midnight TOU window holds winter driving at **$0.0397 to $0.0595/mi**, preserving 34% to 56% fuel savings year-round."
+    },
+    {
+      "type": "h2",
+      "text": "Choosing Delay-Timer Hardware & Apartment TOU Strategies"
+    },
+    {
+      "type": "p",
+      "text": "One subtle pitfall ruins more TOU savings than anything else: **competing timers**. Never set a delay schedule inside both your vehicle dashboard and a smart wallbox simultaneously—a 5-minute clock mismatch or Daylight Saving Time shift can cause one device to block the other, leaving you with an empty battery at 7:00 AM. Pick **one master schedule** (preferably the vehicle's built-in start/departure timer) and leave the portable cord in dumb pass-through mode."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Best 240V Window-Fitting Portable Cord:** A **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, SAE J1772, ETL Listed)** delivers **3.84 kW** on a 20A/240V circuit—shrinking a RAV4 Prime fill from 11.85 hours to **4.24 hours** so 100% fits inside a 7-hour midnight TOU window.",
+        "**Best 120V Dedicated Apartment Cord:** A **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** pairs cleanly with vehicle charge timers on a dedicated 15A receptacle (respecting the **NEC 80% continuous load limit of 12A / 1.44 kW**).",
+        "**Best Apartment & Hotel Tesla L2 Adapter:** A **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** lets your PHEV use workplace or apartment Tesla Wall Connectors during off-peak or complimentary windows (AC only; never DC Superchargers)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "How Apartment Renters Capture Off-Peak Discounts Without a Private Meter",
+      "text": "If your apartment garage bills a flat **$0.29/kWh** on shared pedestals (above the $0.234/kWh mild gas break-even at $3.45/gal), skip paid L2 and run hybrid mode unless local gas exceeds $4.26/gal. Instead, ask your utility about **vehicle-telematics off-peak rebate programs** (if you plug into an assigned 120V outlet tied to your apartment meter) or shift 2.5-hour daytime refills to free workplace Level 2."
+    },
+    {
+      "type": "h2",
+      "text": "Five-Step Checklist to Program Your PHEV Midnight TOU Schedule"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit whole-home 4 PM–9 PM HVAC load before switching tariffs",
+          "text": "Compare whole-home TOU peak surcharges against an EV-only sub-meter or telematics credit rider before leaving a flat rate."
+        },
+        {
+          "name": "Set your vehicle start timer 15 minutes after off-peak begins",
+          "text": "If TOU starts at 11:00 PM, program an 11:15 PM start (and a 5:45 AM hard cutoff if on 120V) so clock drift never bills peak rates."
+        },
+        {
+          "name": "Use 240V Level 2 whenever super-off-peak windows are under 9 hours",
+          "text": "Even a 16A/240V (3.84 kW) cord finishes a 14.5 kWh PHEV in ~4.24 hours, avoiding 120V peak spillover."
+        },
+        {
+          "name": "Disable redundant charger app schedules",
+          "text": "Run one master timer in the car infotainment menu so vehicle preconditioning and charge locks never conflict."
+        },
+        {
+          "name": "Verify dashboard clock & winter ceiling twice a year",
+          "text": "Re-sync vehicle timers after March and November Daylight Saving Time shifts and check winter rates against $0.183/kWh."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your local utility's flat rate versus off-peak TOU tariff and gasoline price inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test apartment vs. home charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much money does a midnight TOU utility rate actually save on a PHEV per year?",
+      "a": "Across 9,000 electric miles/year (750 EV miles/month on a 2.9 mi/kWh RAV4 Prime at 89% Level 2 efficiency), switching from flat residential power to off-peak TOU saves $209/yr in Atlanta ($0.14 to $0.08) and Phoenix ($0.15 to $0.09), $279/yr in Chicago ($0.16 to $0.08), $384/yr in New York ($0.27 to $0.16) and Los Angeles ($0.30 to $0.19), and $558/yr in San Francisco ($0.39 to $0.23)."
+    },
+    {
+      "q": "Can a 120V Level 1 outlet fit inside a 7-hour overnight utility TOU window?",
+      "a": "Not for a full 0%–100% PHEV refill. At 12A (1.44 kW wall, 85% efficiency), 7 hours delivers 10.08 wall kWh—capturing 78.6% of a Prius Prime (12.82 wall kWh needed) and 59.1% of a RAV4 Prime (17.06 wall kWh needed). Unless you limit the charge window with a hard 6:00 AM cutoff or step up to 240V (2.5–4.2 hours), the remaining kWh spills into expensive peak rates."
+    },
+    {
+      "q": "Should I switch my whole house to an EV TOU plan if I only drive a PHEV?",
+      "a": "Run the household math first. Because a PHEV driving 9,000 EV miles/year uses only ~290 kWh/month, heavy daytime air conditioning or electric clothes drying during 4 PM–9 PM peak hours ($0.38–$0.55/kWh) can erase $200–$300/yr in EV TOU savings unless your utility offers a dedicated EV sub-meter or off-peak telematics rebate."
+    },
+    {
+      "q": "Why shouldn't I program a schedule in both my PHEV and my smart EV charger?",
+      "a": "Running two separate timers frequently triggers handshake timeouts—for example, if the car wakes up at 11:00 PM while the EVSE waits until 11:05 PM, the vehicle may register a dead pilot and abort overnight charging. Always use one master schedule and verify clocks after Daylight Saving Time."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/toyota-rav4-prime-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/toyota-rav4-prime-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/toyota-prius-prime-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

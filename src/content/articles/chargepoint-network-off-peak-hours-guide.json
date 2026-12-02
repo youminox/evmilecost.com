@@ -1,0 +1,197 @@
+{
+  "slug": "chargepoint-network-off-peak-hours-guide",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/chargepoint-network-off-peak-hours-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chargepoint off peak charging hours",
+  "title": "ChargePoint Off-Peak Hours & Overnight Discount Strategy",
+  "seoTitle": "ChargePoint Off-Peak Hours: Timing Workplace, Retail & Overnight L2",
+  "metaDescription": "Time ChargePoint off-peak windows at apartments, offices, and stores to hold costs at $0.28/kWh ($0.087/mi). Verify savings in our EV Cost Calculator.",
+  "excerpt": "Discover how ChargePoint site hosts configure Time-of-Use (TOU) schedules across apartment garages, workplace lots, and retail plazas so you can avoid 4 PM–9 PM utility demand spikes. Master amperage pacing, overnight idle-fee dodging, and cold-weather timing to keep charging near $0.087/mile.",
+  "quickAnswer": "ChargePoint off-peak hours are site-host controlled rather than fixed nationwide, typically falling overnight (9 PM–6 AM or 10 PM–7 AM) at apartment garages and midday (9 AM–3 PM) at solar-backed workplaces, while peaking from 4 PM–9 PM. Timing sessions inside off-peak windows holds billing near the $0.28/kWh member benchmark ($0.087/mi or $87.39/1,000 miles at 89% L2 efficiency in a 3.6 mi/kWh SUV), saving $35.82/1,000 miles versus $3.45/gal regular gas ($123.21) and dodging afternoon TOU markups of $0.42–$0.55/kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic dusk photograph of an underground US apartment parking garage illuminated by warm overhead LED strips, a dark blue electric SUV plugged into a glowing Level 2 charging station beside concrete columns, quiet evening atmosphere, 28mm wide perspective, sharp detail, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Dark blue electric SUV charging overnight inside a quiet illuminated US apartment parking deck"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why ChargePoint Off-Peak Hours Vary by Property Type"
+    },
+    {
+      "type": "p",
+      "text": "Unlike Tesla or EVgo, where a central corporate pricing team posts regional off-peak clocks, ChargePoint's **off-peak hours are set individually by each property host**—meaning a workplace garage, a grocery store lot, and an apartment complex within two miles of one another often run completely different Time-of-Use (TOU) clocks. Hosts set these windows to mirror the commercial electric utility tariff feeding their meter."
+    },
+    {
+      "type": "p",
+      "text": "Commercial buildings in California, New York, Texas, and the Midwest face steep **4 PM–9 PM peak energy charges and monthly demand spikes** whenever multiple EVs draw 6.6–7.2 kW simultaneously during late afternoon. To steer drivers away from those expensive utility hours, hosts program ChargePoint TOU schedules that reward overnight or midday charging near the **$0.28/kWh member rate** while penalizing late-afternoon plugs with **$0.42–$0.56/kWh** peak tiers or **$0.25/minute idle fines**."
+    },
+    {
+      "type": "table",
+      "caption": "Typical ChargePoint Site-Host TOU Windows & 1,000-Mile Cost Impact (3.6 mi/kWh SUV, 89% L2 Efficiency)",
+      "headers": [
+        "Property Host & Window",
+        "Typical Off-Peak Hours",
+        "Peak Penalty Window",
+        "Est. Rate (Off-Peak vs. Peak)",
+        "1,000-Mi Cost (312.11 kWh)",
+        "Idle Fee Risk"
+      ],
+      "rows": [
+        [
+          "Apartment Shared Garage",
+          "9:00 PM – 6:00 AM",
+          "4:00 PM – 9:00 PM",
+          "$0.28 vs. $0.45/kWh",
+          "$87.39 vs. $140.45",
+          "$0.25/min after 6–7 AM"
+        ],
+        [
+          "Workplace / Office Campus",
+          "9:00 AM – 3:00 PM",
+          "3:00 PM – 8:00 PM",
+          "$0.25 vs. $0.42/kWh",
+          "$78.03 vs. $131.09",
+          "$0.25/min after 4 hrs"
+        ],
+        [
+          "Grocery & Retail Plaza",
+          "7:00 AM – 2:00 PM",
+          "4:00 PM – 9:00 PM",
+          "$0.32 vs. $0.48/kWh",
+          "$99.88 vs. $149.81",
+          "$0.25/min after 2–3 hrs"
+        ],
+        [
+          "Municipal / City Parking Deck",
+          "8:00 PM – 7:00 AM",
+          "7:00 AM – 8:00 PM",
+          "$0.28 vs. $0.38/kWh",
+          "$87.39 vs. $118.60",
+          "$0.25/min + meter hours"
+        ],
+        [
+          "Express DCFC Corridor (94% Eff.)",
+          "11:00 PM – 6:00 AM",
+          "12:00 PM – 9:00 PM",
+          "$0.36 vs. $0.54/kWh",
+          "$106.38 vs. $159.58",
+          "$0.25–$0.40/min after 10 min"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Trap Inside Vehicle Departure Timers on ChargePoint Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "Many EV owners plug into an apartment ChargePoint pedestal at 6:00 PM and use their car's dashboard timer to delay charging until 10:00 PM. **Verify whether the pedestal bills idle time or connection time before doing this.** While most per-kWh ChargePoint pedestals wait until energy flow begins and finishes before counting idle minutes, hosts that charge **hourly connection fees** or **occupancy time limits (e.g., 4-hour max)** start the clock the instant the J1772 latch clicks."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Let an Early Finish Trigger Morning $0.25/Min Idle Fees",
+      "text": "Suppose you plug in at 10:00 PM needing 36 kWh on a 7.2 kW pedestal: charging finishes at **3:00 AM**. If your apartment host's idle-fee blackout ends at 6:00 AM and you walk out at 7:30 AM, **90 minutes at $0.25/minute adds $22.50**—more than doubling the $10.08 electricity bill! Lowering your car's AC current limit from 32A to **16A or 20A** stretches that same 36 kWh charge to finish cleanly at 7:15 AM with zero idle fees."
+    },
+    {
+      "type": "h2",
+      "text": "Climate Adjustments: Summer 95°F+ vs. Freezing 15°F–25°F Timing"
+    },
+    {
+      "type": "p",
+      "text": "Off-peak timing matters even more during extreme weather because climate loads inflate billed kilowatt-hours by **+13% in hot 95°F+ summers** and **+28% in freezing 15°F–25°F winters**. At a **$0.28/kWh** off-peak member rate (89% L2 efficiency), 1,000 miles in a 3.6 mi/kWh SUV rises from **$87.39** in mild weather to **$98.75** in summer and **$111.86** in freezing winter—still beating **$123.21** for 28 MPG gas. Catch a peak **$0.45/kWh** winter afternoon window, however, and that same 399.50 kWh load jumps to **$179.78**."
+    },
+    {
+      "type": "p",
+      "text": "In winter climates, schedule your ChargePoint session so charging completes **15–30 minutes before your morning commute**, then trigger cabin preconditioning while still tethered to the pedestal. Drawing shore power from a $0.28/kWh Level 2 plug to warm the cabin and battery pack preserves winter range without forcing you onto expensive **$0.48–$0.56/kWh** midday DC fast chargers."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Overnight & Midday ChargePoint Off-Peak Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Map every ChargePoint TOU transition inside a 2-mile radius",
+          "text": "Compare your apartment pedestal against nearby municipal parking decks and workplace chargers—many city garages drop rates after **8:00 PM or 9:00 PM** while lifting overnight idle enforcement until **7:00 AM**."
+        },
+        {
+          "name": "Use a physical RFID card or Apple/Google Wallet pass underground",
+          "text": "Concrete basement garages block cellular signals, causing scheduled app starts to fail. Tapping an NFC wallet pass or RFID card authorizes the session instantly offline."
+        },
+        {
+          "name": "Dial down vehicle AC amperage for overnight per-kWh stalls",
+          "text": "On strictly per-kWh overnight stalls, reduce onboard charging amps to **16A–24A** so your battery reaches 80% right before your morning departure instead of idling at 3:00 AM."
+        },
+        {
+          "name": "Leverage ChargePoint Waitlist alerts for evening turnover",
+          "text": "Join the **Waitlist** when neighbors finish early evening top-ups around 8:30–9:30 PM so you claim an open bay right as off-peak pricing activates."
+        },
+        {
+          "name": "Keep a fast-charging adapter ready when off-peak L2 bays are full",
+          "text": "When every apartment ChargePoint cord is occupied past 10:00 PM, carrying a UL 2252 NACS-to-CCS1 or CCS1-to-NACS adapter lets you grab an off-peak **10 PM–8 AM Supercharger** or corridor DCFC stall in 25 minutes instead of paying $0.50+/kWh peak daytime rates."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Adapters for Off-Peak Cross-Network Flexibility"
+    },
+    {
+      "type": "p",
+      "text": "Apartment drivers rarely control whether their nearest off-peak bargain on a given night is a ChargePoint pedestal, a Tesla V3/V4 Supercharger, or a CCS1 fast-charging plaza. Carrying two bidirectional DC fast-charging adapters ensures you never get forced into peak pricing due to connector mismatch:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Tested):** Built with a single-button release latch and dual internal temperature cutoff sensors so CCS1 drivers can tap lower late-night Tesla V3/V4 Supercharger rates whenever ChargePoint bays are full or priced above $0.40/kWh.",
+        "**Lectron CCS1 to Tesla/NACS Adapter (500A Max / 1000V DC, CCS1 to NACS, CE / FCC / IP55):** Lets native NACS drivers use ChargePoint Express CCS1 fast chargers, Electrify America, IONNA, and state-funded off-peak stations up to 250 kW without waiting on crowded NACS-only stalls."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Verify Off-Peak Clock Alignment Before Plugging In",
+      "text": "Some older ChargePoint pedestals apply the rate active at **session start** for the entire plug-in, while newer utility-integrated hosts step rates automatically at each hourly boundary. Check the receipt breakdown from a short 15-minute test session in your ChargePoint Activity tab to confirm how your building's station meters TOU transitions."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your building's off-peak ChargePoint rate against overnight DC fast charging and residential electricity in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are ChargePoint's off-peak charging hours in US apartment garages?",
+      "a": "ChargePoint does not enforce one national off-peak clock; each property manager or city sets its own schedule. Most residential and municipal hosts mirror electric utility off-peak tiers between 9:00 PM and 6:00 AM or 10:00 PM and 7:00 AM, whereas solar-heavy workplace lots often run lowest rates between 9:00 AM and 3:00 PM."
+    },
+    {
+      "q": "Does ChargePoint charge idle fees overnight if my car finishes at 2:00 AM?",
+      "a": "It depends entirely on the host's configuration. Many apartment garages waive idle fees between 10:00 PM and 7:00 AM so residents can sleep without moving their cars, while retail and municipal stations may start charging $0.25/minute ($15/hour) 15–30 minutes after your battery reaches its target state of charge."
+    },
+    {
+      "q": "Can I use my EV's scheduled departure timer to wait for ChargePoint off-peak hours?",
+      "a": "Yes on strictly per-kWh stations that permit delayed starts, provided no occupancy or hourly fee runs while idle. However, some ChargePoint stations time out and cancel the authorization if zero current flows for 10–15 minutes—test your pedestal once before relying on a 3-hour delayed timer."
+    },
+    {
+      "q": "How much does winter weather raise off-peak ChargePoint monthly costs?",
+      "a": "Freezing 15°F–25°F driving raises energy demand by roughly 28%. For a 3.6 mi/kWh SUV driving 1,000 miles at 89% L2 efficiency, billed electricity rises from 312.11 kWh ($87.39 at $0.28/kWh) to 399.50 kWh ($111.86)—still cheaper than $123.21 in a 28 MPG gas vehicle at $3.45/gallon."
+    }
+  ],
+  "amazonProductIds": [
+    "a2z-typhoon-pro-nacs-to-ccs1",
+    "tesla-ccs1-to-nacs-adapter"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/shell-recharge-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/shell-recharge-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/flo-charging-cost-per-kwh-and-fees/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

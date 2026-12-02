@@ -1,0 +1,308 @@
+{
+  "slug": "new-york-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/new-york-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost new york ny",
+  "title": "EV Charging Cost in New York, NY: Con Edison Rates, Apartments & Public DCFC",
+  "seoTitle": "New York, NY EV Charging Cost: Con Edison, Apt L2 & DCFC",
+  "metaDescription": "New York, NY EV charging costs $0.050/mi on $0.16/kWh Con Edison TOU ($49.94/mo) vs $174.35/mo DCFC and $3.55/gal gas. Run our calculator.",
+  "excerpt": "New York City EV and PHEV drivers face a 3.7x cost spread between overnight Con Edison Time-of-Use rates and urban DC fast charging. Learn exact $/mile benchmarks, NYC curbside FLO Level 2 strategies, condo Right-to-Charge rules, and winter efficiency math.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in New York, NY costs **$49.94/mo ($0.050/mi)** on Con Edison **$0.16/kWh off-peak Time-of-Use**, **$84.27/mo ($0.084/mi)** on **$0.27/kWh standard residential**, and **$109.24/mo ($0.109/mi)** in **$0.35/kWh apartment shared Level 2 garages**. Relying exclusively on **$0.59/kWh public DC fast charging** jumps to **$174.35/mo ($0.174/mi)**—costing **$47.56/mo more** than a 28 MPG gasoline car at **$3.55/gal ($126.79/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Street-level twilight photograph in Brooklyn New York showing an electric crossover parked along a brownstone residential block plugged into a sleek municipal curbside Level 2 charging pedestal, warm streetlamps reflecting off wet asphalt, realistic documentary photography, no text, no logos, no watermarks.",
+    "alt": "Electric crossover plugged into a New York City curbside Level 2 charging pole beside brownstone apartments at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Con Edison Rates vs. NYC Apartment and Public Charging Costs"
+    },
+    {
+      "type": "p",
+      "text": "New York City carries some of the highest residential and commercial electricity tariffs on the East Coast, making where and when you plug in the deciding factor in your monthly fueling bill. Under **Con Edison**, flat residential delivery plus supply averages **$0.27/kWh**, while enrolling a dedicated meter in overnight **Time-of-Use (TOU)** drops EV charging to **$0.16/kWh**. By contrast, private apartment garages in Manhattan, Brooklyn, and Queens routinely bill **$0.35/kWh** for managed Level 2 stalls, and urban DC fast-charging plazas average **$0.59/kWh** due to commercial demand charges and real estate overhead."
+    },
+    {
+      "type": "p",
+      "text": "Because wall outlets deliver more kilowatt-hours than reach the battery pack, real-world math must account for **wall-to-wheel conversion losses**: **15% loss (85% efficiency)** on a 120V Level 1 outlet, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on DC fast chargers. Driving 1,000 miles per month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA) requires `277.8` battery kWh, which translates to **`312.1 wall kWh/mo`** on Level 2, **`326.8 wall kWh/mo`** on Level 1, and **`295.5 wall kWh/mo`** on DCFC in mild weather."
+    },
+    {
+      "type": "table",
+      "caption": "New York, NY EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "Con Edison Off-Peak TOU (L2)",
+          "$0.16/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.050/mi",
+          "$49.94/mo",
+          "$599.25/yr"
+        ],
+        [
+          "Con Edison Residential Standard (L2)",
+          "$0.27/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.084/mi",
+          "$84.27/mo",
+          "$1,011.24/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.27/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.088/mi",
+          "$88.24/mo",
+          "$1,058.82/yr"
+        ],
+        [
+          "NYC Apartment Shared Garage (L2)",
+          "$0.35/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.109/mi",
+          "$109.24/mo",
+          "$1,310.86/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.45/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.133/mi",
+          "$132.98/mo",
+          "$1,595.74/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.59/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.174/mi",
+          "$174.35/mo",
+          "$2,092.20/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — Apt L2",
+          "$0.35/kWh",
+          "89% (L2)",
+          "399.5 kWh",
+          "$0.140/mi",
+          "$139.83/mo",
+          "$1,677.90/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — DCFC Peak",
+          "$0.59/kWh",
+          "94% (DCFC)",
+          "378.3 kWh",
+          "$0.223/mi",
+          "$223.17/mo",
+          "$2,678.01/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($3.55/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.127/mi",
+          "$126.79/mo",
+          "$1,521.43/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($3.55/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.074/mi",
+          "$73.96/mo",
+          "$887.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Unsubsidized NYC DC Fast Charging Loses to $3.55/gal Gasoline",
+      "text": "At **$3.55/gal regular gas**, an average 28 MPG sedan costs **$126.79/mo ($0.127/mi)** and a 48 MPG hybrid costs **$73.96/mo ($0.074/mi)**. Paying **$0.59/kWh** at peak Manhattan or outer-borough DC fast chargers (**$174.35/mo**) runs **$47.56/mo above** a 28 MPG gas car—and **$100.39/mo above** a hybrid. By contrast, Con Edison **$0.16/kWh TOU ($49.94/mo)** beats both ICE and hybrid benchmarks, and **$0.35/kWh apartment L2 ($109.24/mo)** still saves **$17.55/mo** versus 28 MPG gas in mild weather."
+    },
+    {
+      "type": "h2",
+      "text": "Curbside FLO Poles, Apartment Garages, and Public Network Math"
+    },
+    {
+      "type": "p",
+      "text": "More than half of New York City households rent apartments without private driveways, making municipal curbside stations and off-peak fast-charging passes critical. NYC DOT's expanding network of **FLO curbside Level 2 poles** across all five boroughs generally bills **$0.25 to $0.28/kWh** overnight (9 PM–7 AM), translating to **$78.03 to $87.39/mo** for 1,000 miles—saving **$87 to $96/mo** compared with $0.59/kWh peak DC fast plazas. Explore broader urban charging tiers in our [city EV charging costs guide](/city-ev-charging-costs/) and [apartment EV charging playbook](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "p",
+      "text": "When street spots are unavailable and you rely on DC fast chargers along the BQE, I-95, or Long Island Expressway, monthly memberships lower per-kWh rates quickly. On a Model Y Long Range (`45 kWh` per 20%–80% session), **Electrify America Pass+** (`$7.00/mo`, cutting ~$0.14/kWh) breaks even at **`50 kWh/mo`**—just **two fast-charging sessions per month**. **EVgo PlusMAX** (`$12.99/mo`, waiving the $0.99 session fee and dropping rates by ~$0.16/kWh) also turns profitable at **two 45 kWh sessions/month**, while **Tesla Supercharger Membership** for non-Tesla drivers (`$12.99/mo`) pays off starting at **three sessions/month** (`93 kWh/mo`). Compare plans inside our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison Across Popular NYC Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "Vehicle efficiency dramatically changes your New York charging budget, especially under high Con Edison rates. Compact sedans like the **Tesla Model 3 RWD** (`4.3 mi/kWh`) stay under $100/mo even in **$0.35/kWh** shared apartment garages, whereas heavy electric trucks like the **Ford F-150 Lightning ER** (`2.2 mi/kWh`) double monthly electricity spend. Meanwhile, plug-in hybrid (PHEV) drivers must watch the **electric-vs-gas break-even ceiling**: at **$3.55/gal** gasoline, a **Toyota RAV4 Prime** (`2.9 mi/kWh` electric, `38 MPG` hybrid) breaks even at **`$0.241/kWh` on Level 2** (`$0.230/kWh` on Level 1). Plugging a RAV4 Prime into a $0.35/kWh NYC apartment charger costs **$0.136/mi**—**45% more** than running it on $3.55/gal gasoline (**$0.093/mi**)."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in New York, NY (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "Con Edison TOU ($0.16)",
+        "Residential ($0.27)",
+        "Apartment L2 ($0.35)",
+        "Public DCFC ($0.59)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$41.81/mo",
+          "$70.55/mo",
+          "$91.46/mo",
+          "$145.97/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$49.94/mo",
+          "$84.27/mo",
+          "$109.24/mo",
+          "$174.35/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$52.88/mo",
+          "$89.23/mo",
+          "$115.66/mo",
+          "$184.61/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$57.99/mo",
+          "$97.86/mo",
+          "$126.86/mo",
+          "$202.47/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$81.72/mo",
+          "$137.90/mo",
+          "$178.75/mo",
+          "$285.30/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$61.99/mo (EV)",
+          "$104.61/mo (EV)",
+          "$135.61/mo (EV)",
+          "$93.42/mo (Gas)",
+          "$0.241/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "New York Right-to-Charge Law, Garages, and Essential Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Under **New York Real Property Law § 339-ll**, condo unit owners hold statutory Right-to-Charge protections—boards cannot unreasonably block a dedicated EV charger installation if the owner covers electrical work, metering, and liability insurance. Apartment renters are not directly covered by § 339-ll, so renters typically negotiate access to an existing garage outlet, rely on **NYC curbside FLO poles**, or pair off-peak fast charging with workplace Level 2. Look into state utility incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NYC Garage Safety, NEC 80% Limits & Adapter Standards",
+      "text": "If you have access to a brownstone driveway, Queens townhouse garage, or private NEMA outlet, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** pairs swappable NEMA 5-15 and 14-50 plugs with `16A–40A` adjustable output and `FCC & IP65` sealing. Always follow the **NEC 80% continuous-load rule**: cap draw at **12A** on a 15A 120V NEMA 5-15 outlet and **40A** on a 50A 240V NEMA 14-50 circuit. For CCS1 drivers unlocking Manhattan and outer-borough V3/V4 Superchargers, carry a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**. NACS vehicle owners plugging into NYC curbside FLO or ChargePoint stations should add a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring to stop passersby from unplugging the cord."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Cold Weather Penalties and How to Lower Your NYC Bill"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Freezing winter impact (15°F–25°F):** New York winters trigger roughly a **22% to 28% efficiency penalty** (`1.28x` multiplier) for cabin heating and cold lithium-ion battery conditioning. In a Model Y Long Range, wall energy climbs from `312.1 kWh` to **`399.5 kWh/mo`** on Level 2—pushing Con Edison TOU from **$49.94 to $63.92/mo**, apartment L2 from **$109.24 to $139.83/mo**, and $0.59/kWh DCFC from **$174.35 to $223.17/mo**.",
+        "**Precondition while plugged in:** Running scheduled cabin and battery preheating while tethered to a Level 2 cord pulls thermal energy from the wall instead of draining winter driving range.",
+        "**Skip paid L2 for PHEVs above $0.24/kWh:** Unless your employer or residential garage charges under **$0.241/kWh**, PHEV commuters save money by burning $3.55/gal regular gas in hybrid mode until Con Edison overnight TOU is available."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Con Edison SmartCharge New York or TOU",
+          "text": "If you control a residential or separately metered condo stall, shift charging to 12 AM–8 AM to lock in ~$0.16/kWh off-peak pricing and earn utility off-peak rewards."
+        },
+        {
+          "name": "Prioritize NYC DOT FLO curbside L2 poles over DCFC",
+          "text": "Overnight street charging at $0.25–$0.28/kWh cuts fueling spend roughly in half compared to $0.59/kWh peak fast-charging hubs."
+        },
+        {
+          "name": "Pair a NACS/J1772 adapter kit with late-night DCFC passes",
+          "text": "If you fast-charge twice or more per month, activate EA Pass+, EVgo PlusMAX, or Tesla Membership and plug in after 10 PM."
+        },
+        {
+          "name": "Verify your personalized NYC break-even",
+          "text": "Model your exact vehicle efficiency, winter months, and blended garage/public ratio in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact Con Edison rate, commute mileage, and NYC apartment charging mix in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare options in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in New York, NY?",
+      "a": "Using a 3.6 mi/kWh Model Y Long Range AWD benchmark with 89% Level 2 efficiency, New York charging costs $0.050/mi ($49.94 per 1,000 miles) on $0.16/kWh Con Edison off-peak TOU, $0.084/mi ($84.27/mo) on $0.27/kWh standard residential, and $0.109/mi ($109.24/mo) in $0.35/kWh apartment garages. Peak $0.59/kWh DC fast charging jumps to $0.174/mi ($174.35/mo) at 94% efficiency."
+    },
+    {
+      "q": "Does New York have a Right-to-Charge law for apartment renters and condo owners?",
+      "a": "New York Real Property Law § 339-ll grants condo owners statutory Right-to-Charge protections, preventing condo boards from unreasonably blocking owner-funded EV chargers that meet electrical and insurance rules. Rental apartment tenants are not directly covered by § 339-ll, making NYC's municipal FLO curbside Level 2 network and workplace charging the primary alternatives to pricey DCFC."
+    },
+    {
+      "q": "When is a public DC fast charging membership worth it in New York City?",
+      "a": "For a 75 kWh EV drawing 45 kWh per 20%–80% session, Electrify America Pass+ ($7.00/mo) and EVgo PlusMAX ($12.99/mo, eliminating the $0.99 session fee) both break even at just 2 sessions per month. Tesla Supercharger Membership ($12.99/mo) for CCS1 vehicles using a UL 2252 compliant NACS-to-CCS1 adapter breaks even at 3 sessions per month (about 93 kWh)."
+    },
+    {
+      "q": "Why do 120V outlets and winter weather raise New York EV charging bills?",
+      "a": "Wall-to-wheel losses are 15% on a 120V NEMA 5-15 Level 1 outlet (85% efficiency, capped at 12A continuous under NEC 80% rules) versus 11% on 240V Level 2 (89% efficiency). Adding New York's 15°F–25°F winter cold penalty (+28% vehicle consumption) raises monthly wall energy from 312.1 kWh to 399.5 kWh on Level 2, pushing $0.35/kWh apartment charging from $109.24/mo to $139.83/mo."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/houston-ev-charging-cost/",
+    "/city-ev-charging-costs/phoenix-ev-charging-cost/",
+    "/city-ev-charging-costs/san-diego-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "slug": "boulder-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/boulder-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost boulder co",
+  "title": "EV Charging Cost in Boulder, CO: Xcel Energy Rates & Public DCFC",
+  "seoTitle": "Boulder, CO EV Charging Cost: Xcel Energy Rates vs. Gas",
+  "metaDescription": "Boulder, CO EV charging runs $0.09/kWh Xcel TOU ($28/mo) to $0.49/kWh DCFC vs. $3.30/gal gas. Compare apartment L2 & run our calculator.",
+  "excerpt": "Xcel Energy's $0.09/kWh off-peak Time-of-Use schedule keeps Boulder home EV charging under $29 per 1,000 miles, while Colorado's SB23-178 and HB1236 protect renters and condo owners seeking garage access. Compare residential, apartment Level 2, freezing winter heating loads, and $0.49/kWh public DC fast charging.",
+  "quickAnswer": "In Boulder, CO, driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $28.09/mo ($0.0281/mi) on Xcel Energy's $0.09/kWh off-peak Time-of-Use tier or $46.82/mo ($0.0468/mi) at the $0.15/kWh flat residential rate—saving $71.04 to $89.77/mo versus $3.30/gal Front Range regular gasoline ($117.86/mo at 28 MPG). Apartment shared Level 2 stalls at $0.26/kWh run $81.15/mo in mild weather ($103.87/mo in 15°F–25°F winters), whereas relying on $0.49/kWh public DC fast chargers jumps to $144.80/mo ($185.34/mo in freezing winter), $26.94 to $67.48/mo pricier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial late-morning photograph of an all-wheel-drive electric crossover charging at a residential stone and cedar carport Level 2 charger in Boulder Colorado, snow-dusted Flatirons foothills visible in crisp high-altitude sunlight, dry asphalt driveway, realistic photography, zero text, zero street numbers, zero logos, zero watermarks.",
+    "alt": "Electric crossover SUV charging at a residential Level 2 station in Boulder, Colorado with the Flatirons in the background"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Xcel Energy Boulder Tariffs vs. $3.30/gal Front Range Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Across Boulder, Gunbarrel, and Superior, **Xcel Energy** supplies residential power at an average **$0.15/kWh**, dropping to **$0.09/kWh** during overnight off-peak Time-of-Use (TOU) windows. Because Front Range regular gasoline hovers near **$3.30/gal**, a typical **28 MPG** gas car spends **$117.86 per 1,000 miles** (**$0.1179/mi**), and a **48 MPG** non-plug-in hybrid spends **$68.75/mo** (**$0.0687/mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Real-world electricity bills must also capture wall-to-battery conversion losses: **85% efficiency (15% loss)** on a 120V Level 1 outlet, **89% efficiency (11% loss)** on 240V Level 2 equipment, and **94% efficiency (6% loss)** on DC fast chargers. For a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `27.8 kWh/100 mi`), 1,000 miles of mild-weather driving draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC—locking in substantial monthly savings whenever you avoid walk-up **$0.49/kWh** fast chargers."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Boulder EV Charging Cost Breakdown (Mild, Summer & Freezing Winter)"
+    },
+    {
+      "type": "p",
+      "text": "Boulder's high-altitude climate introduces distinct seasonal swings. Warm **95°F+ July afternoons** add a **13% air-conditioning load** (`1.13x`), while sustained **15°F–25°F Front Range winter cold snaps** along US-36 and Diagonal Highway add **22%–28%** (`1.28x`) for cabin resistance heating and battery thermal conditioning. The table below models all seven charging tiers across mild, summer, and freezing winter conditions:"
+    },
+    {
+      "type": "table",
+      "caption": "Boulder, CO Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Eff.",
+        "Mild $/mi (Mo)",
+        "Hot Summer 95°F+ (+13%)",
+        "Freezing Winter 15°F–25°F (+28%)",
+        "vs. $3.30/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Xcel Energy Off-Peak TOU ($0.09/kWh)",
+          "89% (L2)",
+          "**$0.0281/mi** ($28.09)",
+          "$31.74/mo",
+          "$35.96/mo",
+          "Saves $89.77/mo (mild)"
+        ],
+        [
+          "Xcel Flat Residential L2 ($0.15/kWh)",
+          "89% (L2)",
+          "**$0.0468/mi** ($46.82)",
+          "$52.90/mo",
+          "$59.93/mo",
+          "Saves $71.04/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.15/kWh)",
+          "85% (L1)",
+          "**$0.0490/mi** ($49.02)",
+          "$55.39/mo",
+          "$62.75/mo",
+          "Saves $68.84/mo (mild)"
+        ],
+        [
+          "Boulder Apartment Shared L2 ($0.26/kWh)",
+          "89% (L2)",
+          "**$0.0811/mi** ($81.15)",
+          "$91.70/mo",
+          "$103.87/mo",
+          "Saves $36.71/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "**$0.1061/mi** ($106.12)",
+          "$119.91/mo",
+          "$135.83/mo",
+          "Saves $11.74/mo (mild)"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh)",
+          "94% (DCFC)",
+          "**$0.1152/mi** ($115.25)",
+          "$130.23/mo",
+          "$147.52/mo",
+          "Saves $2.61/mo (mild)"
+        ],
+        [
+          "Boulder Local Peak DCFC ($0.49/kWh)",
+          "94% (DCFC)",
+          "**$0.1448/mi** ($144.80)",
+          "$163.62/mo",
+          "$185.34/mo",
+          "+$26.94 to +$67.48/mo"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $3.30/gal)",
+          "Pump",
+          "**$0.1179/mi** ($117.86)",
+          "$117.86/mo*",
+          "$117.86/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Boulder Gas-Parity Ceiling: $0.378/kWh on Level 2 / $0.399/kWh on DCFC",
+      "text": "At **$3.30/gal** gasoline, a `3.6 mi/kWh` crossover breaks even with a 28 MPG car at **$0.378/kWh on Level 2** and **$0.399/kWh on DCFC** in mild weather. Every residential and apartment Level 2 tier—from **$28.09/mo Xcel TOU** to **$81.15/mo apartment L2**—beats gasoline year-round, even with a **+28% freezing winter** bump (`$103.87/mo` on apartment L2). Only **$0.49/kWh public DCFC ($144.80/mo mild, $185.34/mo winter)** exceeds pump costs. Compare regional corridors in our [US city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "h2",
+      "text": "Boulder Monthly Fueling Matrix Across Popular EVs and PHEVs"
+    },
+    {
+      "type": "p",
+      "text": "Whether you commute to CU Boulder in a compact sedan or haul ski gear up Boulder Canyon in an electric truck or plug-in hybrid, vehicle efficiency dramatically reshapes your monthly Xcel or apartment charging bill:"
+    },
+    {
+      "type": "table",
+      "caption": "Boulder 1,000-Mile Monthly Fueling Cost by Vehicle & Powertrain (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "Xcel TOU ($0.09/kWh)",
+        "Xcel Res ($0.15/kWh)",
+        "Apt L2 ($0.26/kWh)",
+        "Local DCFC ($0.49/kWh)",
+        "PHEV Gas Mode ($3.30/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo ($0.0235/mi)",
+          "$39.20/mo ($0.0392/mi)",
+          "$67.94/mo ($0.0679/mi)",
+          "$121.23/mo ($0.1212/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Tesla Model Y Long Range AWD (3.6 mi/kWh)",
+          "$28.09/mo ($0.0281/mi)",
+          "$46.82/mo ($0.0468/mi)",
+          "$81.15/mo ($0.0811/mi)",
+          "$144.80/mo ($0.1448/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.0297/mi)",
+          "$49.57/mo ($0.0496/mi)",
+          "$85.92/mo ($0.0859/mi)",
+          "$153.32/mo ($0.1533/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.0326/mi)",
+          "$54.37/mo ($0.0544/mi)",
+          "$94.24/mo ($0.0942/mi)",
+          "$168.15/mo ($0.1682/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.0460/mi)",
+          "$76.61/mo ($0.0766/mi)",
+          "$132.79/mo ($0.1328/mi)",
+          "$236.94/mo ($0.2369/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$34.87/mo ($0.0349/mi)",
+          "$58.12/mo ($0.0581/mi)",
+          "$100.74/mo ($0.1007/mi)",
+          "No DCFC port",
+          "$0.0868/mi ($86.84/mo, $0.224/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$25.28/mo ($0.0253/mi)",
+          "$42.13/mo ($0.0421/mi)",
+          "$73.03/mo ($0.0730/mi)",
+          "No DCFC port",
+          "$0.0635/mi ($63.46/mo, $0.226/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how PHEV economics split cleanly between single-family homes and apartment garages in Boulder. On **$0.15/kWh** Xcel residential power, a Toyota RAV4 Prime charges for **$0.0581/mi** (**$58.12/mo**)—33% cheaper than **$0.0868/mi** hybrid gasoline. Yet inside a **$0.26/kWh** apartment garage (`$0.1007/mi`), both the RAV4 Prime (`$0.224/kWh` parity) and Prius Prime (`$0.226/kWh` parity) cost less per mile in gas hybrid mode unless you plug into free municipal or workplace L2 stations."
+    },
+    {
+      "type": "h2",
+      "text": "Colorado Right-to-Charge Laws, Xcel Rebates & Apartment Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Boulder renters and condo owners enjoy some of the strongest legal protections in the Mountain West when requesting home charging access:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Colorado SB23-178 & HB1236 Protections:** State Right-to-Charge laws block HOAs, condo boards, and residential landlords from unreasonably prohibiting tenant-funded Level 1 or Level 2 charger installations in dedicated parking spaces. See full tenant request templates in our [Colorado Right-to-Charge guide](/apartment-ev-charging-guides/colorado-denver-right-to-charge-law/) and [Colorado condo EV charging incentives guide](/ev-charging-rebates-and-incentives/colorado-ev-charging-incentives-for-condos/).",
+        "**Xcel Energy EV Accelerate at Home & Rebates:** Single-family homeowners and multifamily properties can offset wiring and Level 2 hardware through Xcel's off-peak charging programs and state incentives detailed in our [Xcel Energy EV Accelerate at Home guide](/ev-charging-rebates-and-incentives/xcel-energy-ev-accelerate-at-home-colorado-mn/) and [Colorado EV charging rebates overview](/ev-charging-rebates-and-incentives/colorado-ev-registration-fee-and-charging-rebates/).",
+        "**NEC 80% Continuous-Load Limits:** In older Boulder duplexes or shared garages, continuous EV charging must never exceed 80% of circuit capacity—cap 15A 120V circuits at **12A (1.44 kW)** and 50A NEMA 14-50 receptacles at **40A (9.6 kW)** to avoid nuisance breaker trips.",
+        "**Public DCFC Pass Break-Even:** If you lack home charging and rely on I-25 or US-36 corridor fast chargers at **$0.49/kWh**, an **Electrify America Pass+ ($7.00/mo)** or **Tesla Supercharger Membership ($12.99/mo)** lowering per-kWh pricing by `$0.14–$0.15/kWh` breaks even around **47 to 93 kWh/month**—pushing fast-charging costs down near Boulder's **$0.399/kWh** gasoline parity line."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Hardware Specs for Boulder Winters & Public Corridors",
+      "text": "Under Colorado SB23-178 / HB1236, landlords and HOAs routinely require weatherproof, code-compliant portable gear. A **dual-voltage portable EV charger (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and NEMA 14-50 plugs, SAE J1772, FCC & IP65)** lets renters dial down amperage on shared 15A outlets while handling snowy driveways. CCS1 EV drivers climbing I-70 or US-36 benefit from a **UL 2252 compliant NACS-to-CCS1 DC fast-charging adapter (500A max / 1000V DC)** to access Tesla V3/V4 Superchargers, while NACS drivers using Boulder municipal ChargePoint stations need an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a public charger security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Keep Your Boulder EV Charging Bill Under $50/Month"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Xcel Energy's $0.09/kWh off-peak TOU window",
+          "text": "Shifting 1,000 miles from flat $0.15/kWh residential to $0.09/kWh overnight TOU trims monthly fuel spend from $46.82 to $28.09."
+        },
+        {
+          "name": "Precondition cabin and pack while plugged in on sub-freezing mornings",
+          "text": "Warming the battery off Xcel wall power before leaving for Denver or Nederland cuts the 28% freezing winter range penalty."
+        },
+        {
+          "name": "Invoke SB23-178 or HB1236 with a compliant portable EVSE",
+          "text": "Present a written request specifying FCC & IP65 weatherproofing and NEC 80% amperage limits (12A on 120V or 32A–40A on 240V) to secure landlord approval."
+        },
+        {
+          "name": "Keep PHEVs in hybrid mode above $0.224/kWh",
+          "text": "At $3.30/gal gas, a RAV4 Prime saves money on $0.09–$0.15/kWh home power but costs less in hybrid mode than $0.26/kWh apartment pedestals."
+        },
+        {
+          "name": "Model your exact Boulder mix in our calculators",
+          "text": "Enter your vehicle efficiency, winter driving share, and public DCFC percentage to verify monthly savings before switching utility tariffs."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact Xcel Energy rate and winter driving mix in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh apartment vs. public charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test fast-charging subscription break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Boulder, CO?",
+      "a": "On Xcel Energy's $0.15/kWh residential average, charging a 3.6 mi/kWh Model Y Long Range AWD for 1,000 miles costs $46.82/mo ($0.0468/mi) on Level 2 (89% efficiency) or $49.02/mo on 120V Level 1 (85% efficiency). Enrolling in Xcel's $0.09/kWh off-peak TOU rate drops that to $28.09/mo—saving $89.77/mo versus $3.30/gal gasoline."
+    },
+    {
+      "q": "How much do Boulder winters add to EV charging costs?",
+      "a": "Freezing 15°F–25°F winter weather adds roughly 22%–28% to EV consumption (1.28x) for cabin heat and cold-pack conditioning. For 1,000 winter miles, Xcel TOU rises from $28.09 to $35.96/mo, apartment L2 ($0.26/kWh) climbs from $81.15 to $103.87/mo, and $0.49/kWh DCFC reaches $185.34/mo."
+    },
+    {
+      "q": "Do Boulder apartment renters and condo owners have Right-to-Charge protections?",
+      "a": "Yes. Colorado SB23-178 and HB1236 protect condo unit owners and residential tenants requesting EV charger access at their own expense, preventing HOAs and landlords from issuing blanket bans when NEC 80% electrical limits and safety standards are met."
+    },
+    {
+      "q": "Is it cheaper to charge a PHEV or burn $3.30/gal gas in Boulder?",
+      "a": "For a 38 MPG Toyota RAV4 Prime (2.9 mi/kWh EV), L2 electricity breaks even with $3.30/gal gas at $0.224/kWh. Charging at home on $0.09/kWh TOU ($0.0349/mi) or $0.15/kWh residential ($0.0581/mi) beats gas ($0.0868/mi), while $0.26/kWh apartment L2 ($0.1007/mi) costs more than hybrid gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/bakersfield-ev-charging-cost/",
+    "/city-ev-charging-costs/modesto-ev-charging-cost/",
+    "/city-ev-charging-costs/pasadena-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

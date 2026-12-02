@@ -1,0 +1,265 @@
+{
+  "slug": "atlanta-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/atlanta-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost atlanta ga",
+  "title": "EV Charging Cost in Atlanta, GA: Georgia Power TOU vs. Apartment & Public",
+  "seoTitle": "Atlanta, GA EV Charging Cost: Georgia Power TOU vs. Public DCFC",
+  "metaDescription": "Atlanta, GA EV charging costs $0.025/mi ($24.97/mo) on Georgia Power TOU vs. $0.139/mi DCFC and $3.08/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare real wall-to-wheel EV and PHEV charging costs in Atlanta, GA across Georgia Power Plug-In EV overnight tariffs, apartment Level 2 garages, and public DC fast chargers. Learn how I-285 summer heat and $3.08/gal gas determine your monthly break-even.",
+  "quickAnswer": "In Atlanta, GA, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.025/mi ($24.97/mo) on Georgia Power's $0.08/kWh overnight Plug-In EV Time-of-Use tariff, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential Level 2, and $0.081/mi ($81.15/mo) on $0.26/kWh apartment shared Level 2 after 11% AC losses. Because local gasoline averages $3.08/gal ($110.00/mo at 28 MPG), $0.47/kWh public DC fast charging ($138.89/mo mild, or $156.94/mo in 95°F+ summer traffic) runs $29 to $47/mo higher than gas without home or apartment Level 2.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Eye-level dusk photograph of a dark blue electric crossover SUV parked inside a shaded Atlanta mid-rise apartment concrete parking deck with warm overhead LED fixtures and lush green Georgia pine trees visible beyond the open garage wall, plugged into a Level 2 charging pedestal, realistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark blue electric crossover charging inside an open-air Atlanta apartment parking deck at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Atlanta EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Atlanta's primary utility, **Georgia Power**, offers one of the Southeast's steepest overnight EV incentives. While standard residential electricity averages **$0.14/kWh**, Georgia Power's dedicated Plug-In EV overnight Time-of-Use (**TOU**) window drops charging rates to roughly **$0.07–$0.09/kWh** (benchmarked here at **$0.08/kWh**). Across Midtown, Buckhead, and Perimeter multifamily communities, shared apartment Level 2 stations average **$0.26/kWh**, while public DC fast chargers (**DCFC**) bill **$0.47/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Calculating true fuel spend requires multiplying utility rates by wall-to-wheel energy draw rather than EPA battery ratings alone. **120V Level 1 outlets** operate at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** reaches **94% efficiency** (6% loss). Driving 1,000 mild-weather miles in a **3.6 mi/kWh** SUV (27.78 kWh/100 mi) draws **326.80 kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment, and Public Charging Costs in Atlanta, GA"
+    },
+    {
+      "type": "p",
+      "text": "Because Atlanta regular gasoline sits near **$3.08/gal** (**$110.00/mo** at 28 MPG), the spread between home TOU charging and unsubsidized fast charging is stark. The table below tracks **1,000 miles per month** in mild weather alongside **95°F+ humid Georgia summer traffic** (`1.13x` A/C cooling multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Atlanta, GA EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Atlanta Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "95°F+ Summer (1.13x)",
+        "vs. 28 MPG Gas ($110.00/mo)"
+      ],
+      "rows": [
+        [
+          "Georgia Power Plug-In EV TOU (L2)",
+          "$0.08",
+          "89%",
+          "$0.025/mi",
+          "$24.97",
+          "$28.21",
+          "Saves $85.03/mo mild"
+        ],
+        [
+          "Georgia Power Residential (Level 2)",
+          "$0.14",
+          "89%",
+          "$0.044/mi",
+          "$43.70",
+          "$49.38",
+          "Saves $66.30/mo mild"
+        ],
+        [
+          "Georgia Power 120V Outlet (Level 1)",
+          "$0.14",
+          "85%",
+          "$0.046/mi",
+          "$45.75",
+          "$51.70",
+          "Saves $64.25/mo mild"
+        ],
+        [
+          "Apartment Shared Garage Pedestal (L2)",
+          "$0.26",
+          "89%",
+          "$0.081/mi",
+          "$81.15",
+          "$91.70",
+          "Saves $28.85/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.47",
+          "94%",
+          "$0.139/mi",
+          "$138.89",
+          "$156.94",
+          "Costs $28.89/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($3.08/gal)",
+          "N/A",
+          "ICE",
+          "$0.064/mi",
+          "$64.17",
+          "$64.17",
+          "Saves $45.83/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Atlanta $0.352/kWh Gas Break-Even Ceiling",
+      "text": "Against **$3.08/gal gasoline** in a **28 MPG car ($0.110/mi, $110.00/mo)**, a 3.6 mi/kWh EV breaks even at **$0.352/kWh** on mild Level 2 (`$0.312/kWh` in 95°F+ summer traffic) and **$0.372/kWh** on mild DCFC (`$0.329/kWh` in summer). Shared **$0.26/kWh** apartment L2 stays comfortably below gas ($81.15–$91.70/mo), while **$0.47/kWh** DCFC costs **$28.89 to $46.94/mo more** than fueling a 28 MPG sedan."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Atlanta"
+    },
+    {
+      "type": "p",
+      "text": "Long metro commutes along I-75, I-85, and GA-400 magnify efficiency differences across sedans, three-row SUVs, and plug-in hybrids (**PHEVs**). Below is how four benchmark US powertrains perform per 1,000 mild miles in Atlanta."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Atlanta (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "Georgia Power TOU ($0.08)",
+        "Apartment L2 ($0.26 L2)",
+        "Public DCFC ($0.47 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$20.90/mo ($0.021/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$116.28/mo ($0.116/mi)",
+          "L2 beats $3.08 gas <$0.421/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$24.97/mo ($0.025/mi)",
+          "$81.15/mo ($0.081/mi)",
+          "$138.89/mo ($0.139/mi)",
+          "L2 beats $3.08 gas <$0.352/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$35.96/mo ($0.036/mi)",
+          "$116.85/mo ($0.117/mi)",
+          "$200.00/mo ($0.200/mi)",
+          "Beats 20 MPG gas ($154.00) <$0.343/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$31.00/mo ($0.031/mi)",
+          "$100.74/mo ($0.101/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $81.05/mo; L2 BE = $0.209/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid): at **$3.08/gal gas**, hybrid driving costs **$81.05/month** (`$0.081/mi`). With 11% Level 2 conversion losses, electric charging breaks even at **$0.209/kWh** in mild weather (`$0.185/kWh` in summer heat). On **$0.08/kWh Georgia Power TOU ($31.00/mo)**, electric miles save $50.05/month—yet paying **$0.26/kWh** at a shared apartment charger (**$100.74/mo**) costs **$19.69/mo more** than burning gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Georgia currently lacks a statewide tenant Right-to-Charge statute, meaning Atlanta renters cannot legally compel a landlord or HOA to install a dedicated charger. Fortunately, many Perimeter and Midtown apartments offer **$0.26/kWh** shared garages or existing **120V** deck outlets that owners can unlock with a clean utility-stipend proposal. Review more renter negotiation strategies in our [apartment EV charging guides](/apartment-ev-charging-guides/) and compare Southeast markets in the [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Deck Outlet Trickle Math:** Under National Electrical Code (**NEC Article 625**) 80% continuous-load limits, a 15A 120V **NEMA 5-15** outlet maxes out at **12A (1.44 kW wall, ~1.22 kW net after 15% L1 loss)**—adding **4.4 miles/hour** (44–53 miles overnight) at **$45.75/month** on $0.14/kWh residential power, saving **$93.14/month** vs. DCFC.",
+        "**Swappable Dual-Voltage Portable EVSE:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** covers both 120V apartment receptacles (NEMA 5-15) and 240V townhome outlets (NEMA 14-50) with adjustable amperage to respect older garage circuits.",
+        "**Atlanta Supercharger Access for CCS1 EVs:** Non-Tesla CCS1 vehicles (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) gain access to dense metro V3/V4 Superchargers using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Securing Public J1772 Sessions:** For NACS drivers plugging into Buckhead, Poncey-Highland, or office ChargePoint/Blink stalls, a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** paired with a security lock ring keeps cables locked until you end the session."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Breakers & Landlord Stipend Framing",
+      "text": "When requesting permission to use a **120V NEMA 5-15** outlet or install a **240V NEMA 14-50** receptacle in an Atlanta townhome or condo, specify **UL/FCC-certified EVSE hardware** capped at **80% breaker rating** (12A on 15A, 16A on 20A, 40A on 50A). At **$0.14/kWh**, 1,000 monthly miles on Level 1 consume **$45.75** of landlord electricity—making a **$50/month parking addendum** an easy win-win."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Humidity & How to Cut Your Atlanta Charging Bill"
+    },
+    {
+      "type": "p",
+      "text": "Atlanta's mild winters protect battery range most of the year, while **95°F+ summer afternoon gridlock** imposes a **10% to 14%** (`1.13x` benchmark) cooling load. On Georgia Power TOU, summer adds only **$3.24/month** ($24.97 to $28.21/mo), whereas **$0.47/kWh** public DCFC climbs to **$156.94/month** ($46.94/mo above 28 MPG gasoline). Follow these five steps to capture Georgia Power's lowest rates:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Georgia Power's Plug-In EV tariff",
+          "text": "Schedule overnight charging during the ~**$0.08/kWh** off-peak window (typically 11 PM–7 AM), cutting monthly 1,000-mile costs from **$43.70 to $24.97**."
+        },
+        {
+          "name": "Pre-cool cabins while connected to AC power",
+          "text": "Cooling your interior before unplugging from garage Level 2 spares your battery from heavy afternoon HVAC compressor draw on I-285."
+        },
+        {
+          "name": "Anchor two days per week on workplace Level 2",
+          "text": "Free or low-cost office ChargePoint pedestals around Alpharetta, Midtown, or Cumberland deliver 400–550 miles/month, slashing DCFC reliance by more than half."
+        },
+        {
+          "name": "Use DCFC memberships if home/work L2 is unavailable",
+          "text": "**Electrify America Pass+** ($7.00/mo, cutting $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), while **Tesla Supercharger Membership** ($12.99/mo, cutting $0.52 to $0.38/kWh) breaks even at **92.8 kWh/month** (~2.1 sessions)."
+        },
+        {
+          "name": "Simulate your Atlanta mix in our calculators",
+          "text": "Test blended workplace, apartment, and DCFC habits inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Georgia Power rate, EV or PHEV model, and Atlanta commute in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. DCFC inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV in Atlanta, GA each month?",
+      "a": "Driving 1,000 miles per month in a 3.6 mi/kWh SUV costs $24.97/mo ($0.025/mi) on Georgia Power's $0.08/kWh Plug-In EV overnight rate, $43.70/mo ($0.044/mi) on $0.14/kWh standard residential Level 2, $81.15/mo ($0.081/mi) on $0.26/kWh apartment shared Level 2, and $138.89/mo ($0.139/mi) on $0.47/kWh public DC fast chargers after 11% AC or 6% DC conversion losses."
+    },
+    {
+      "q": "Why is public DC fast charging more expensive than gas in Atlanta?",
+      "a": "Atlanta regular gasoline averages $3.08/gal, so a 28 MPG gas car costs $110.00/mo ($0.110/mi) for 1,000 miles. At $0.47/kWh, public DCFC costs $138.89/mo in mild weather and $156.94/mo in 95°F+ summer traffic—exceeding the $0.372/kWh mild ($0.329/kWh summer) DCFC break-even ceiling. Using home TOU, apartment L2 ($0.26/kWh), or off-peak memberships restores clear savings."
+    },
+    {
+      "q": "Should Atlanta apartment PHEV drivers plug into $0.26/kWh shared Level 2 stations?",
+      "a": "No. A 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime costs $81.05/mo ($0.081/mi) on $3.08/gal gasoline. After 11% Level 2 losses, electricity only beats gas below $0.209/kWh in mild weather and $0.185/kWh in Atlanta summers—making $0.26/kWh apartment L2 ($100.74/mo) costlier than hybrid driving, whereas $0.08/kWh Georgia Power TOU ($31.00/mo) saves $50/mo."
+    },
+    {
+      "q": "What outlets and adapters work best for Atlanta apartment and condo EV drivers?",
+      "a": "Because Georgia lacks a tenant Right-to-Charge law, renters often negotiate a $50/month stipend for a 120V NEMA 5-15 outlet capped at 12A continuous under NEC 80% rules (adding ~44–53 miles overnight) using an adjustable 16A–40A 110V–240V portable J1772 charger. CCS1 drivers without home charging can unlock Tesla V3/V4 Superchargers with a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/raleigh-ev-charging-cost/",
+    "/city-ev-charging-costs/miami-ev-charging-cost/",
+    "/city-ev-charging-costs/minneapolis-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "slug": "tesla-model-x-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/tesla-model-x-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla model x awd tesla supercharger and nacs compatibility",
+  "title": "Tesla Model X AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Tesla Model X AWD Charging Port, NACS & Supercharger Guide",
+  "metaDescription": "Tesla Model X AWD features native NACS (11.5 kW AC, 250 kW DC) at $0.0435/mi home TOU vs $0.1922/mi peak DCFC. Compare J1772 & CCS1 adapters in our tool.",
+  "excerpt": "Explore native NACS charging port specs (11.5 kW AC, 250 kW DC), Supercharger stall clearances, and J1772/CCS1 adapter options for the 95.0 kWh Tesla Model X AWD. Calculate exact NEMA recovery speeds and real $/mile costs in mild and freezing weather.",
+  "quickAnswer": "The Tesla Model X AWD features a native NACS (SAE J3400) charge port supporting 11.5 kW AC (48A) and 250 kW DC fast charging with direct native access to all US V2, V3, and V4 Tesla Superchargers. Rated at 3.1 mi/kWh (32.3 kWh/100 mi) across its 95.0 kWh usable pack, it costs $0.0435/mi ($43.49 per 1,000 mild miles) on $0.12/kWh home TOU power, $0.1051/mi ($105.11/mo) on $0.29/kWh apartment Level 2, and $23.65–$33.96 per 20%–80% DCFC stop (60.64 wall kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic angle of a deep blue three-row electric luxury SUV backed into a covered US apartment garage bay connected to a 240V NACS wall charger cable on its rear-left fender, clean painted stall lines, soft overhead LED and daylight mix, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Tesla Model X AWD luxury electric SUV charging via NACS cable in a covered apartment garage stall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Model X AWD NACS Port & Native Supercharger Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "The **Tesla Model X AWD** pairs a **95.0 kWh usable battery pack** with three-row SUV utility, returning an EPA efficiency of **3.1 mi/kWh** (**32.3 kWh per 100 miles**). Its **native NACS (SAE J3400)** inlet sits inside the driver-side rear fender trim and handles up to **11.5 kW AC** (48A @ 240V) on Level 2 wallboxes and **250 kW DC** peak power on fast chargers."
+    },
+    {
+      "type": "p",
+      "text": "At Tesla locations, the Model X AWD gets **native Supercharger access** across every V2 (150 kW), V3 (250 kW), and V4 (250+ kW) stall in the United States with zero adapters and automatic Plug & Charge billing. Owners pay standard Tesla kWh rates with no monthly subscription fee. Because the SUV's wide body and Falcon Wing rear doors need extra side clearance in tight urban garages, V4 Supercharger stalls—which feature longer cables and slightly wider pedestal spacing—make family loading noticeably easier than tight V2/V3 urban lots."
+    },
+    {
+      "type": "h2",
+      "text": "95.0 kWh NEMA Outlet Math & Apartment 208V Reality"
+    },
+    {
+      "type": "p",
+      "text": "At **3.1 mi/kWh**, a standard 120V apartment outlet delivers noticeably fewer miles per hour on a heavy Model X than on a Model 3 sedan. Plugging a **Lectron Portable Level 1 & Level 2 NACS Charger (NEMA 5-15 + 14-50)** (12A–40A, UL 2231 / FCC) into a 15A 120V NEMA 5-15 receptacle yields **1.44 kW wall draw** (**1.22 kW stored** after 15% Level 1 loss)—adding just **3.8 miles per hour** under NEC Article 625's **80% continuous load cap**. Moving up to a 240V NEMA 14-30 dryer circuit or NEMA 14-50 garage outlet transforms overnight recovery:"
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Model X AWD AC Charging Speeds by NEMA Receptacle (NEC 80% Limit)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (57.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.8 mi/hr",
+          "46.6 hours"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A)",
+          "16A",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.1 mi/hr",
+          "34.9 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "10.6 mi/hr",
+          "16.7 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "15.9 mi/hr",
+          "11.1 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "26.5 mi/hr",
+          "6.7 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "23.0 mi/hr",
+          "7.7 hours"
+        ],
+        [
+          "Hardwired Wall Connector (240V / 60A)",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "31.8 mi/hr",
+          "5.6 hours"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Apartment 208V Voltage Drop & Heavy-SUV Tire PSI Discipline",
+      "text": "Multi-family parking decks normally supply **208V three-phase power**, cutting a 40A NEMA 14-50 outlet from 9.60 kW to **8.32 kW (13.3% slower)**—dropping Model X recovery from 26.5 mi/hr to **23.0 mi/hr**. Equally important for heavy 5,200+ lb SUVs: running staggered tires 4–6 PSI below cold spec increases rolling resistance by **4%–8%**, quietly pushing a 3.1 mi/kWh Model X under 2.9 mi/kWh and accelerating inner shoulder wear."
+    },
+    {
+      "type": "h2",
+      "text": "J1772 & CCS1 Adapters for Public & Apartment Charging"
+    },
+    {
+      "type": "p",
+      "text": "When apartment or workplace garages run ChargePoint, Blink, or FLO pedestals—or when highway Electrify America, EVgo, or IONNA pull-through stalls sit closer to your route—two adapters eliminate network lock-in. A **J1772 to NACS Adapter (80A) with Public Charger Security Lock Ring** (250V AC, UL / IP54) accepts the Model X's full **11.5 kW (48A)** AC ceiling while securing the public handle against accidental unplugging. For high-speed CCS1 dispensers, the **Lectron CCS1 to Tesla/NACS Adapter (250 kW DC Fast Charging)** (500A max / 1000V DC, CE / FCC / IP55) handles full 250 kW curves—just verify CCS support is enabled in *Controls > Software > Additional Vehicle Information* on pre-2021 Model X builds."
+    },
+    {
+      "type": "p",
+      "text": "Because heavy-draw cabin climate and cold-soak parking can strain the Model X auxiliary system, keeping a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter** (UL 2743) and **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI cordless) in the front trunk ensures you can always wake the vehicle's charge-port latch and keep cold tire PSI locked to door-jamb spec."
+    },
+    {
+      "type": "h2",
+      "text": "Model X AWD Cost Per Mile: Home TOU vs. Apartment & DCFC"
+    },
+    {
+      "type": "p",
+      "text": "After wall-to-wheel conversion losses (85% L1, 89% L2, 94% DCFC), 1,000 mild miles in a Model X AWD consume **379.5 wall kWh** on Level 1, **362.5 wall kWh** on Level 2, and **343.2 wall kWh** on DCFC. A 20%–80% highway stop adds **57.0 kWh** to the battery (**60.64 wall kWh** billed). Compare every tier against a 28-mpg gasoline SUV ($3.45/gal regular = **$0.1232/mi**) and a 48-mpg hybrid ($0.0719/mi):"
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Model X AWD Cost Per Mile & 1,000-Mile Monthly Bills by Climate",
+      "headers": [
+        "Charging Tier & Rate",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (60.64 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0435/mi** ($43.49/mo)",
+          "$0.0491/mi ($49.15/mo)",
+          "$0.0557/mi ($55.67/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0616/mi** ($61.62/mo)",
+          "$0.0696/mi ($69.63/mo)",
+          "$0.0789/mi ($78.87/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.1051/mi** ($105.11/mo)",
+          "$0.1188/mi ($118.77/mo)",
+          "$0.1345/mi ($134.54/mo)",
+          "—"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1232/mi** ($123.23/mo)",
+          "$0.1393/mi ($139.25/mo)",
+          "$0.1577/mi ($157.74/mo)",
+          "—"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1338/mi** ($133.84/mo)",
+          "$0.1512/mi ($151.24/mo)",
+          "$0.1713/mi ($171.31/mo)",
+          "$23.65 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.1922/mi** ($192.18/mo)",
+          "$0.2172/mi ($217.16/mo)",
+          "$0.2460/mi ($245.98/mo)",
+          "$33.96 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Apartment & Road-Trip Charging Plan for Model X AWD"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Secure 240V Level 2 access wherever possible",
+          "text": "At 3.8 mi/hr on 120V, the Model X is poorly suited to wall outlets alone; use Right-to-Charge laws or apartment NEMA 14-30/14-50 bays for 15.9–26.5 mi/hr recovery."
+        },
+        {
+          "name": "Avoid relying on $0.56/kWh peak DC fast chargers",
+          "text": "At $0.1922/mi mild and $0.2460/mi in freezing winter, peak DCFC costs $68.97 to $122.77/month more per 1,000 miles than a 28-mpg gas SUV."
+        },
+        {
+          "name": "Verify CCS1 capability for pull-through stations",
+          "text": "Check vehicle software before packing a 500A CCS1-to-NACS adapter—handy when towing a bike rack or cargo box that makes backing into V3 stalls tight."
+        },
+        {
+          "name": "Keep cold PSI and 12V backup gear in the frunk",
+          "text": "Top up tires monthly and pack a UL 2743 lithium jump starter so cold weather never locks you out of charging."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Model X AWD monthly charging costs across home TOU, apartment Level 2, and Supercharger peak rates in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Tesla Model X AWD need an adapter for Tesla Superchargers?",
+      "a": "No. Its native NACS (SAE J3400) charge port connects directly to every V2, V3, and V4 Tesla Supercharger in the US with automatic Plug & Charge billing and owner-tier kWh pricing."
+    },
+    {
+      "q": "How fast does a Tesla Model X AWD charge on a 208V apartment Level 2 charger?",
+      "a": "On a 40A circuit at commercial 208V apartment power (8.32 kW wall, 7.40 kW stored at 89% efficiency), a 3.1 mi/kWh Model X gains 23.0 miles per hour—about 13.3% slower than the 26.5 mi/hr achieved on a 240V single-family NEMA 14-50 outlet."
+    },
+    {
+      "q": "Can a Model X AWD fast charge at Electrify America or EVgo?",
+      "a": "Yes, using a 500A/1000V CCS1-to-NACS DC adapter (up to 250 kW peak). Newer Model X builds support CCS1 natively in software, while pre-2021 Model X units may require a Tesla Service retrofit."
+    },
+    {
+      "q": "Why does peak DC fast charging cost more than gas on a Model X AWD?",
+      "a": "At 3.1 mi/kWh and 94% DCFC efficiency, 1,000 mild miles draw 343.2 wall kWh. At $0.56/kWh peak, that totals $192.18/month ($0.1922/mi)—compared to $123.21/month ($0.1232/mi) for a 28-mpg gas SUV at $3.45/gal, making off-peak ($0.39/kWh = $133.84) or Level 2 charging essential."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-nacs",
+    "j1772-to-nacs-lock-combo",
+    "tesla-ccs1-to-nacs-adapter",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-blazer-ev-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-bolt-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/gmc-hummer-ev-suv-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

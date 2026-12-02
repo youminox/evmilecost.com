@@ -1,0 +1,269 @@
+{
+  "slug": "newark-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/newark-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost newark nj",
+  "title": "EV Charging Cost in Newark, NJ: Home vs. Public",
+  "seoTitle": "Newark, NJ EV Charging Cost: PSE&G Off-Peak vs. Public DCFC",
+  "metaDescription": "Newark EV charging drops to $0.037/mi ($37.45/mo) on PSE&G TOU vs. $0.160/mi DCFC and $3.35/gal gas. Run numbers in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "PSE&G's $0.12/kWh off-peak EV credit and New Jersey BPU apartment Level 2 grants keep Newark electric fueling far cheaper than $3.35/gal gasoline—if you avoid $0.54/kWh walk-up fast chargers. Compare PSE&G tariffs, P.L. 2020 c.108 Right-to-Charge, and winter cold losses.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Newark, NJ costs $37.45/mo ($0.0375/mi) on PSE&G's $0.12/kWh off-peak TOU rate or $59.30/mo ($0.0593/mi) on $0.19/kWh residential power—saving $60.34 to $82.19/mo compared to $3.35/gal gas ($119.64/mo at 28 MPG). Apartment shared Level 2 ($0.31/kWh) costs $96.75/mo mild ($123.85/mo in freezing winter), while $0.54/kWh public DCFC jumps to $159.57/mo mild and $204.26/mo in winter.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Late-afternoon urban photograph of a slate-blue electric hatchback parked outside a brick townhome garage in Newark, New Jersey, plugged into a wall-mounted Level 2 charger along a tree-lined street with warm dusk light, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Slate-blue electric hatchback charging outside a brick townhome garage in Newark, New Jersey"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PSE&G Electricity Tariffs vs. $3.35/gal Newark Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "In Essex County, **PSE&G** delivers standard residential power near **$0.19/kWh**, while off-peak Time-of-Use (**TOU**) and EV charging bill credits bring overnight rates down to **$0.12/kWh**. With regular gasoline in Newark hovering around **$3.35/gal**—putting a **28 MPG** ICE car at **$0.1196/mi ($119.64 per 1,000 miles)** and a **48 MPG** hybrid at **$0.0698/mi ($69.79/mo)**—home EV charging undercuts gas by **$60 to $82/month**."
+    },
+    {
+      "type": "p",
+      "text": "Real utility costs reflect **wall-to-wheel conversion efficiency**: **85%** on 120V Level 1 (15% loss), **89%** on 240V Level 2 (11% loss), and **94%** on public DCFC (6% loss). A benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Newark EV Charging Cost by Tier and Winter Cold Losses"
+    },
+    {
+      "type": "p",
+      "text": "Cold **15°F–25°F** northern New Jersey winters add **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to EV kWh/100 mi consumption for cabin and pack heating, while **95°F+** summer humidity along I-95 and Route 21 adds **13%** (`1.13x`). Notice how winter cold nudges **$0.31/kWh** apartment L2 (`$123.85/mo`) just above mild-weather 28 MPG gasoline (`$119.64/mo`), making PSE&G home TOU (`$47.94/mo` winter) vastly superior."
+    },
+    {
+      "type": "table",
+      "caption": "Newark, NJ 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (PSE&G / Local)",
+        "Rate & Efficiency",
+        "Mild $/mi (Mo)",
+        "95°F+ Summer 1.13x",
+        "15°F–25°F Winter 1.28x",
+        "Mild vs. $3.35/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.19/kWh (85%)",
+          "$0.0621/mi ($62.09)",
+          "$0.0702/mi ($70.16)",
+          "$0.0795/mi ($79.48)",
+          "Saves $57.55/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (PSE&G)",
+          "$0.12/kWh (89%)",
+          "$0.0375/mi ($37.45)",
+          "$0.0423/mi ($42.32)",
+          "$0.0479/mi ($47.94)",
+          "Saves $82.19/mo"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.19/kWh (89%)",
+          "$0.0593/mi ($59.30)",
+          "$0.0670/mi ($67.01)",
+          "$0.0759/mi ($75.91)",
+          "Saves $60.34/mo"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.31/kWh (89%)",
+          "$0.0968/mi ($96.75)",
+          "$0.1093/mi ($109.33)",
+          "$0.1238/mi ($123.85)",
+          "Saves $22.89/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $13.53/mo"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.54/kWh (94%)",
+          "$0.1596/mi ($159.57)",
+          "$0.1803/mi ($180.32)",
+          "$0.2043/mi ($204.26)",
+          "Costs $39.93/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Newark Gas Break-Even: $0.383/kWh on L2 and $0.405/kWh on DCFC",
+      "text": "With **$3.35/gal** gas putting a 28 MPG car at **$119.64/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.383/kWh** on Level 2 and **$0.405/kWh** on DCFC. Walk-up **$0.54/kWh** Newark DCFC (`$159.57/mo` mild, **$204.26/mo** in freezing winter) runs **$39.93 to $84.62/mo higher** than gas—whereas PSE&G `$0.12/kWh` TOU (`$37.45/mo`) beats even a 48 MPG hybrid (`$69.79/mo`) by **$32.34/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Economics Across Newark & I-95 Commutes"
+    },
+    {
+      "type": "p",
+      "text": "Comparing vehicle classes shows why home or workplace AC access dominates Northeast EV budgets. On PSE&G `$0.12/kWh` TOU, a **Tesla Model 3 RWD** (`4.3 mi/kWh`) runs **$31.36/mo** (`$0.031/mi`) and a **Chevy Equinox EV FWD** (`3.4 mi/kWh`) costs **$39.66/mo**, while a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) jumps from **$61.29/mo** on TOU to **$261.12/mo** on `$0.54/kWh` DCFC."
+    },
+    {
+      "type": "p",
+      "text": "For Newark **PHEV drivers**, `$3.35/gal` gas sets Level 2 break-evens at **$0.228/kWh** for a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.0882/mi**) and **$0.229/kWh** for a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0644/mi**). Both save money on PSE&G TOU (`$0.12/kWh`) and standard residential (`$0.19/kWh`), while **$0.31/kWh** apartment Level 2 (`$0.1201/mi` RAV4 Prime, `$0.0871/mi` Prius Prime) costs more per mile than running on gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "1,000-Mile Monthly Fueling Cost by Vehicle in Newark, NJ (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "PSE&G TOU ($0.12)",
+        "PSE&G Res ($0.19)",
+        "Apt L2 ($0.31)",
+        "Public DCFC ($0.54)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$31.36/mo ($0.031/mi)",
+          "$49.65/mo ($0.050/mi)",
+          "$81.00/mo ($0.081/mi)",
+          "$133.60/mo ($0.134/mi)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$32.89/mo ($0.033/mi)",
+          "$52.07/mo ($0.052/mi)",
+          "$84.95/mo ($0.085/mi)",
+          "$140.11/mo ($0.140/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$37.45/mo ($0.037/mi)",
+          "$59.30/mo ($0.059/mi)",
+          "$96.75/mo ($0.097/mi)",
+          "$159.57/mo ($0.160/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$39.66/mo ($0.040/mi)",
+          "$62.79/mo ($0.063/mi)",
+          "$102.45/mo ($0.102/mi)",
+          "$168.96/mo ($0.169/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$43.49/mo ($0.043/mi)",
+          "$68.87/mo ($0.069/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$185.31/mo ($0.185/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$61.29/mo ($0.061/mi)",
+          "$97.04/mo ($0.097/mi)",
+          "$158.32/mo ($0.158/mi)",
+          "$261.12/mo ($0.261/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.0882/mi)",
+          "$0.0465/mi EV",
+          "$0.0736/mi EV",
+          "$0.1201/mi EV (gas cheaper)",
+          "Gas cheaper above $0.228/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0644/mi)",
+          "$0.0337/mi EV",
+          "$0.0534/mi EV",
+          "$0.0871/mi EV (gas cheaper)",
+          "Gas cheaper above $0.229/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "New Jersey P.L. 2020 c.108, NJ BPU Grants & Apartment Hardware Rules"
+    },
+    {
+      "type": "p",
+      "text": "Newark condo owners and HOA residents are protected by **New Jersey P.L. 2020 c.108**, which establishes condo/HOA Right-to-Charge protections, while **NJ BPU** and **PSE&G Make-Ready** incentives directly subsidize apartment Level 2 installations for multifamily landlords. Moving off `$0.54/kWh` fast chargers onto a building Level 2 stall (`$0.31/kWh`) or dedicated `$0.19/kWh` 120V garage outlet saves **$62 to $97/mo** (`$750 to $1,170/year`). Explore program details in our [New Jersey Right-to-Charge guide](/apartment-ev-charging-guides/new-jersey-right-to-charge-law/), [PSE&G Make-Ready guide](/ev-charging-rebates-and-incentives/pseg-new-jersey-ev-charger-make-ready/), and [New Jersey EV rebates and fee guide](/ev-charging-rebates-and-incentives/new-jersey-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Circuit Caps & Northeast Garage EVSE Specs",
+      "text": "Follow **NEC 80% continuous-load limits** in multi-family garages: **12A max** on 15A 120V circuits, **24A max** on 30A 240V circuits, and **40A max** on 50A **NEMA 14-50** receptacles. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** pairs swappable **NEMA 5-15 and 14-50 plugs** with weatherproof sealing for outdoor driveways and parking decks. For Turnpike and I-78 road trips, CCS1 drivers should pack a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)** for Tesla V3/V4 Superchargers, while NACS drivers using ChargePoint, Blink, or FLO stalls need an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "Action Plan to Cut Newark EV Charging Costs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Claim PSE&G's off-peak TOU / EV credit:** Dropping from `$0.19/kWh` residential to `$0.12/kWh` off-peak saves **$21.85/mo** mild and **$27.97/mo** in freezing winters.",
+        "**Pitch NJ BPU & PSE&G Make-Ready to your landlord:** Multifamily make-ready grants cover electrical panel and L2 hardware costs so Newark renters can leave `$0.54/kWh` DCFC behind.",
+        "**Use a 25% DCFC pass when fast-charging regularly:** At `$0.54/kWh`, a **$7/mo** pass saves **$0.135/kWh** (down to **$0.405/kWh**), breaking even at **51.9 wall kWh/mo** (~**1.08 Model Y 20%–80% sessions** of `47.9 wall kWh`) right at the `$0.405/kWh` gas parity line.",
+        "**Precondition on AC power in winter:** Heating the cabin on wall power keeps winter consumption closer to the base rate."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in PSE&G off-peak EV billing",
+          "text": "Cut home Level 2 costs to $37.45/mo ($0.0375/mi) mild or $47.94/mo in freezing winter."
+        },
+        {
+          "name": "Leverage NJ P.L. 2020 c.108 or PSE&G Make-Ready in multifamily parking",
+          "text": "Replacing $0.54/kWh public DCFC with $0.31/kWh apartment L2 saves $62.82/mo mild and $80.41/mo in winter."
+        },
+        {
+          "name": "Use a $7/mo 25% DCFC pass for 52+ wall kWh/month of fast charging",
+          "text": "Just over one Model Y 20%–80% stop per month pays back the subscription fee and pulls rates down to $0.405/kWh."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your PSE&G rate tier and winter share through our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does PSE&G home EV charging cost in Newark, NJ?",
+      "a": "At 89% Level 2 efficiency for 1,000 Model Y miles/month, PSE&G's $0.12/kWh off-peak TOU rate costs $37.45/mo ($0.0375/mi) and $0.19/kWh flat residential costs $59.30/mo ($0.0593/mi)—saving $60.34 to $82.19/mo compared to $3.35/gal gas ($119.64/mo)."
+    },
+    {
+      "q": "Why is Newark public DC fast charging so much pricier than gas?",
+      "a": "At $3.35/gal gasoline, a 28 MPG gas car costs $119.64/mo, putting a Model Y's DCFC break-even at $0.405/kWh (94% efficiency). Walk-up $0.54/kWh DCFC costs $159.57/mo mild and $204.26/mo in freezing winter—$39.93 to $84.62/mo above gasoline."
+    },
+    {
+      "q": "What rights do Newark condo owners and renters have to install EV chargers?",
+      "a": "New Jersey P.L. 2020 c.108 grants condo and HOA owners Right-to-Charge protections, while apartment landlords can tap NJ BPU and PSE&G Make-Ready funding to install shared Level 2 stalls."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at a $0.31/kWh Newark apartment charger?",
+      "a": "Gas is cheaper at $0.31/kWh. With $3.35/gal gasoline, a 38 MPG RAV4 Prime breaks even at $0.228/kWh on Level 2 and a 52 MPG Prius Prime breaks even at $0.229/kWh. Both save money on PSE&G TOU ($0.12/kWh) and residential ($0.19/kWh), but lose to gas at $0.31/kWh."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/plano-ev-charging-cost/",
+    "/city-ev-charging-costs/lincoln-ev-charging-cost/",
+    "/city-ev-charging-costs/toledo-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

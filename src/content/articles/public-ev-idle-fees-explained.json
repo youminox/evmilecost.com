@@ -1,0 +1,272 @@
+{
+  "slug": "public-ev-idle-fees-explained",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/public-ev-idle-fees-explained/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "public ev charger idle fees explained",
+  "title": "Public EV Idle Fees Explained: Tesla, EA & EVgo Grace Periods",
+  "seoTitle": "Public EV Idle Fees Explained: Tesla, EA & EVgo Grace Periods",
+  "metaDescription": "Public EV idle fees charge $0.40-$1.00/min ($24-$60/hr) after 5-10 min grace periods. See Tesla, EA & EVgo rules and run our Cost-Per-Mile Calculator.",
+  "excerpt": "Leaving your EV plugged in 25 minutes after a fast charge finishes can double your electricity bill with $0.40 to $1.00 per minute penalties. Compare grace periods, per-minute rates, and PHEV Level 2 occupancy traps across Tesla, Electrify America, EVgo, IONNA, ChargePoint, Blink, and FLO.",
+  "quickAnswer": "US public charging networks charge $0.25 to $1.00 per minute ($15 to $60 per hour) in idle fees once your vehicle reaches its target state of charge and remains plugged in past a 5-to-10-minute grace period. On a typical 45.0 kWh DC fast-charge session (47.87 billed kWh costing $18.19–$20.11 for energy), lingering just 25 billable minutes adds $25.00 at a full Tesla Supercharger ($1.00/min), $12.50 at EVgo or IONNA ($0.50/min), or $10.00 at Electrify America ($0.40/min)—spiking your effective cost to $0.63–$0.90/kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US shopping center parking lot at midday with a dark blue electric SUV parked at a DC fast charger stall, glowing green status light on the dispenser pedestal indicating charge complete while driver walks back toward the car, crisp daylight photography, 50mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric SUV finished charging at a US retail DC fast charger stall as driver returns"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Public EV Charger Idle Fees Work Across Major US Networks"
+    },
+    {
+      "type": "p",
+      "text": "An **idle fee** (sometimes called an occupancy or loitering fee) is a per-minute surcharge billed **after your EV or PHEV stops drawing power**—either because the pack reached **100% SoC** or hit your **in-car charge limit (such as 80%)**—while the cable remains latched to your vehicle. Unlike electricity rates, **paid monthly memberships do not waive or discount idle fees**: an **Electrify America Pass+ ($7.00/mo)** or **EVgo PlusMAX ($12.99/mo)** subscriber pays the exact same per-minute penalty as a walk-up guest."
+    },
+    {
+      "type": "p",
+      "text": "Networks enforce idle fees to keep limited fast-charging bays moving for queued drivers. Most DC fast-charging networks give a **5-to-10-minute grace period** once power flow terminates so you can walk back from a grocery store or coffee shop. If you unplug within that window, the idle fee is **$0.00**; if you miss it, per-minute billing starts retroactively or immediately depending on the network."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Public Charging Idle Fees, Hourly Equivalents & Typical Grace Windows",
+      "headers": [
+        "Network",
+        "Charger Type",
+        "Idle Fee Rate",
+        "Hourly Penalty",
+        "Typical Grace Period",
+        "Occupancy Trigger"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger",
+          "DCFC (V3/V4)",
+          "$0.50–$1.00/min",
+          "$30.00–$60.00/hr",
+          "5 minutes",
+          "50%+ full ($0.50/m); 100% full ($1.00/m)"
+        ],
+        [
+          "EVgo",
+          "DCFC",
+          "$0.50/min",
+          "$30.00/hr",
+          "10 minutes",
+          "All DCFC sessions after charge stops"
+        ],
+        [
+          "IONNA Rechargery",
+          "DCFC (400 kW)",
+          "$0.50/min",
+          "$30.00/hr",
+          "10 minutes",
+          "Post-completion stall occupancy"
+        ],
+        [
+          "Rivian Adventure Network",
+          "DCFC",
+          "$0.50/min",
+          "$30.00/hr",
+          "10 minutes",
+          "Post-completion stall occupancy"
+        ],
+        [
+          "Electrify America",
+          "DCFC (150–350 kW)",
+          "$0.40/min",
+          "$24.00/hr",
+          "10 minutes",
+          "All DCFC stations after 10-min grace"
+        ],
+        [
+          "Blink Charging",
+          "L2 / DCFC",
+          "$0.35/min",
+          "$21.00/hr",
+          "Host-set (10–30 min)",
+          "Site-host occupancy policy"
+        ],
+        [
+          "ChargePoint Public L2",
+          "Level 2 AC",
+          "$0.25/min (avg)",
+          "$15.00/hr",
+          "15–60 min (Host-set)",
+          "Site-host retail/apartment rules"
+        ],
+        [
+          "FLO Curbside L2",
+          "Level 2 AC",
+          "$0.00/min",
+          "$0.00/hr",
+          "Overnight 9 PM–7 AM",
+          "Municipal street parking meter rules apply"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Real Dollar Shock: What 25 Idle Minutes Do to Your $/kWh Cost"
+    },
+    {
+      "type": "p",
+      "text": "Because per-minute idle fees run at **$24 to $60 per hour**, even a brief restaurant delay can destroy an entire month of membership savings. Consider a midsize **75 kWh electric crossover** pulling a standard **20% to 80% session (45.0 kWh stored)**. Accounting for **94% DCFC wall-to-wheel efficiency (6% conversion loss)**, the dispenser bills **47.87 kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Cost Impact of Lingering 25 Billable Minutes Past Grace Period (45.0 kWh Stored / 47.87 Billed kWh)",
+      "headers": [
+        "Network (Member Rate)",
+        "Base Energy Bill",
+        "25-Min Idle Fee",
+        "Total Session Bill",
+        "Effective $/Billed kWh",
+        "Effective $/Mile (3.6 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger ($0.38/kWh, $1.00/min)",
+          "$18.19",
+          "+$25.00",
+          "$43.19",
+          "$0.90/kWh",
+          "$0.266/mi"
+        ],
+        [
+          "EVgo PlusMAX ($0.39/kWh, $0.50/min)",
+          "$18.67",
+          "+$12.50",
+          "$31.17",
+          "$0.65/kWh",
+          "$0.192/mi"
+        ],
+        [
+          "Electrify America Pass+ ($0.42/kWh, $0.40/min)",
+          "$20.11",
+          "+$10.00",
+          "$30.11",
+          "$0.63/kWh",
+          "$0.186/mi"
+        ],
+        [
+          "IONNA Free Member ($0.42/kWh, $0.50/min)",
+          "$20.11",
+          "+$12.50",
+          "$32.61",
+          "$0.68/kWh",
+          "$0.201/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **$0.266/mile** after a 25-minute Tesla idle penalty, that single errand costs **more than double** driving a 28 MPG gasoline car at **$3.45/gallon ($0.123/mile)**. Worse, just **two 25-minute idle mistakes on Tesla ($50.00)** wipe out nearly four months of Tesla Membership subscription savings for an average driver."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Tesla's 5-Minute Retroactive Grace Window & 100% Occupancy Trap",
+      "text": "On Tesla Superchargers, if you unplug **within 5 minutes** of your charge ending, idle fees are completely waived. If you cross minute 5, **all 5 grace minutes can be billed**, turning a 6-minute delay at a full station into **$6.00** immediately. Moreover, if you started charging when the plaza was half empty and it fills to 100% while you eat, the rate doubles mid-stay from **$0.50/min to $1.00/min**."
+    },
+    {
+      "type": "h2",
+      "text": "The Level 2 Apartment & PHEV Idle Fee Trap"
+    },
+    {
+      "type": "p",
+      "text": "Idle fees are not limited to highway fast chargers. Many apartment garages, office parks, and urban retail centers run **ChargePoint ($0.25/min benchmark)** or **Blink ($0.35/min)** Level 2 stations with strict post-charge occupancy timers. This creates a major trap for **plug-in hybrid (PHEV)** drivers and commuters with small batteries."
+    },
+    {
+      "type": "p",
+      "text": "A typical PHEV—such as a Toyota RAV4 Prime (14.5 kWh usable) or Jeep Wrangler 4xe (14.8 kWh usable)—with a **3.7 kW to 6.6 kW onboard AC charger** finishes a full recharge in **2.2 to 4.0 hours** (accounting for **89% Level 2 efficiency**). If you plug in at 8:30 AM at work or 6:00 PM at an apartment shared garage and forget to move the car until morning, **just 2 hours of Blink $0.35/min idle fees adds $42.00**—more than buying **12 gallons of $3.45/gal regular gasoline**."
+    },
+    {
+      "type": "h2",
+      "text": "Shared-Garage Security & Adapter Etiquette"
+    },
+    {
+      "type": "p",
+      "text": "In public retail lots and shared apartment garages, two hardware problems routinely trigger accidental idle fees or lost sessions: **passersby unplugging your adapter** (which stops energy flow and can leave your session stalled or stranded overnight) and **port incompatibility** forcing you onto slower or pricier stalls."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring:** Locks the J1772 handle securely to the adapter on ChargePoint, Blink, and FLO Level 2 stalls so random pedestrians cannot unplug your NACS vehicle prematurely.",
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Lets CCS1 drivers access faster Tesla V3/V4 stalls with clearer app push alerts and shorter wait times, reducing the temptation to wander far away during slow 50 kW CCS1 sessions.",
+        "**App Push Alerts vs. Car Alerts:** Always enable notifications in **both** your automaker app and the charging network app; cellular dead zones in underground garages can delay one alert by 5–10 minutes."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "How to Legally Buy Yourself 10 Extra Minutes Without Paying Idle Fees",
+      "text": "If your food order is delayed while your EV sits at 78% on a DC fast charger, **do not let the session stop at 80%**. Raising your vehicle's charge target from **80% to 85% or 90%** inside the automaker app keeps minimal power flowing during the taper curve so **idle fees do not start**—just watch out for busy Superchargers that levy **80%+ congestion fees ($1.00/min)**."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Routine to Pay $0.00 in Public Charging Idle Fees Year-Round"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check the station's exact idle rate and grace period before leaving the car",
+          "text": "Open the ChargePoint, Blink, EVgo, EA, or Tesla app screen before walking away—ChargePoint and Blink hosts set custom grace timers ranging from 10 minutes to 2 hours."
+        },
+        {
+          "name": "Set a phone timer 5 minutes before estimated 80% completion",
+          "text": "Most 75 kWh EVs finish 20% to 80% in **22 to 30 minutes**; relying on a manual alarm beats delayed garage cellular push alerts."
+        },
+        {
+          "name": "Use overnight FLO curbside poles for unattended apartment sleeping hours",
+          "text": "Where available, **FLO municipal street chargers ($0.25–$0.28/kWh, $0/min idle fee 9 PM–7 AM)** let renters sleep 8 hours without setting a 2:00 AM alarm."
+        },
+        {
+          "name": "Keep PHEVs off time-penalized public L2 stalls during full work shifts",
+          "text": "A PHEV finishing at 11:00 AM on a **$0.25/min** ChargePoint stall racks up **$15/hour** all afternoon, erasing its electric advantage over **$3.45/gal gas**."
+        },
+        {
+          "name": "Unplug cleanly and close out the app receipt",
+          "text": "Confirm on the pedestal screen or app that the session status flipped to **Completed** so a faulty latch sensor does not keep the stall meter ticking."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate what your charging rate actually costs per mile—and compare public DCFC vs. apartment Level 2—in our **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do charging memberships like EA Pass+ or EVgo PlusMAX waive idle fees?",
+      "a": "No. Monthly subscriptions lower your per-kWh electricity rate and waive EVgo's $0.99 session fee, but every member pays the full posted idle fee ($0.40/min at Electrify America, $0.50/min at EVgo and IONNA, and up to $1.00/min at Tesla Superchargers) once the grace period expires."
+    },
+    {
+      "q": "What is the difference between a public EV idle fee and a congestion fee?",
+      "a": "An idle fee begins after charging has stopped (when your EV reaches its target state of charge or 100%) and you stay plugged in past the 5-to-10-minute grace period. A congestion fee—used at busy Tesla Superchargers—charges $1.00/minute while your EV is still actively charging above 80% SoC."
+    },
+    {
+      "q": "Can someone unplug my car at a public charger to trigger idle fees or steal my spot?",
+      "a": "DC fast chargers lock the connector mechanically while energized, and most cars lock J1772 ports when the doors are locked. However, NACS drivers using an unlatched J1772-to-NACS adapter on public Level 2 stations can have the J1772 handle pulled from the adapter unless they use a J1772-to-NACS security lock ring."
+    },
+    {
+      "q": "When is a PHEV better off skipping public Level 2 charging entirely?",
+      "a": "If a public Level 2 charger bills per hour ($3.00/hr+) or enforces steep idle fees ($0.25–$0.35/min) after your 3.7–6.6 kW PHEV finishes in 2–3 hours, your effective electricity cost easily exceeds $0.80–$1.20/kWh. At $3.45/gal gasoline in a 40 MPG hybrid-mode PHEV ($0.086/mi), public L2 above ~$0.30/kWh or with any idle fee loses money versus gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/credit-card-tap-vs-network-app-pricing/",
+    "/public-charging-networks-and-memberships/plug-and-charge-billing-vs-membership-discounts/",
+    "/public-charging-networks-and-memberships/tesla-magic-dock-pricing-for-non-teslas/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

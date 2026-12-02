@@ -1,0 +1,205 @@
+{
+  "slug": "virginia-beach-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/virginia-beach-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost virginia beach va",
+  "title": "EV Charging Cost in Virginia Beach, VA: Home vs. Public",
+  "seoTitle": "Virginia Beach, VA EV Charging Cost: Dominion Rates vs. Gas",
+  "metaDescription": "Virginia Beach EV charging costs $0.031/mi ($31.21/mo) on Dominion TOU vs. $0.139/mi DCFC and $3.18/gal gas. Run the EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare Virginia Beach EV and PHEV charging costs across Dominion Energy Time-of-Use, standard residential, apartment Level 2, and public DC fast stations against $3.18/gal Hampton Roads gasoline. Learn how Virginia Code § 55.1-1823.1 and off-peak tariffs keep monthly fueling under $45.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Virginia Beach costs $0.031/mi ($31.21/mo) on Dominion Energy's $0.10/kWh off-peak Time-of-Use tariff, $0.044/mi ($43.70/mo) on standard $0.14/kWh residential power, and $0.081/mi ($81.15/mo) on $0.26/kWh apartment shared Level 2—all well below a 28 MPG gas car at $3.18/gal ($0.114/mi or $113.57/mo). Relying solely on $0.47/kWh public DC fast chargers flips the math to $0.139/mi ($138.89/mo), costing $25.32/mo more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon editorial street photograph of a modern electric crossover parked inside an open-air coastal Virginia brick townhome driveway plugged into a compact portable Level 2 charger, live oak trees and coastal humidity haze in soft warm sunlight, wide three-quarter angle, zero text, zero logos, zero watermarks",
+    "alt": "Electric crossover charging at a brick townhome driveway in Virginia Beach"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dominion Energy Rates vs. Hampton Roads Gasoline Prices"
+    },
+    {
+      "type": "p",
+      "text": "In Virginia Beach, electricity pricing from **Dominion Energy** sets a favorable baseline for plug-in drivers, yet cheap coastal gasoline leaves almost zero margin for full-price public fast charging. Standard Dominion residential service averages **$0.14/kWh**, while off-peak Time-of-Use (TOU) schedules drop overnight EV charging to **$0.10/kWh**. Apartment complexes with metered Level 2 pedestals typically bill **$0.26/kWh**, whereas commercial DC fast charging (DCFC) plazas along I-264 and Virginia Beach Boulevard cluster near **$0.47/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Because local regular unleaded averages **$3.18/gal**, a typical 28 MPG gasoline sedan spends **$0.114 per mile** (**$113.57 per 1,000 miles**), and a 48 MPG non-plug-in hybrid spends **$0.066 per mile** (**$66.25/month**). Every charging calculation must also reflect **wall-to-wheel losses**: 120V Level 1 outlets deliver **85% efficiency** (15% AC conversion and standby draw), 240V Level 2 stations deliver **89% efficiency** (11% loss), and DC fast chargers average **94% efficiency** (6% loss)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Virginia Beach 1,000-Mile Monthly Cost Spread",
+      "text": "For our benchmark 3.6 mi/kWh [Tesla Model Y Long Range AWD](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/), **Dominion $0.10/kWh TOU** requires **$31.21/month**—saving **$82.36/month** (**$988.33/year**) compared with $3.18/gal gasoline. Even **$0.26/kWh apartment Level 2 ($81.15/month)** saves **$32.42/month**, whereas **$0.47/kWh public DCFC ($138.89/month)** costs **$25.32/month more than gasoline**."
+    },
+    {
+      "type": "h2",
+      "text": "Virginia Beach EV Charging Cost Across 7 Tiers"
+    },
+    {
+      "type": "p",
+      "text": "To model real-world Virginia Beach utility bills accurately, a 3.6 mi/kWh crossover (27.78 kWh/100 mi stored in the battery) pulls **32.68 kWh/100 mi** from a 120V outlet, **31.21 kWh/100 mi** from a 240V Level 2 unit, and **29.55 kWh/100 mi** at a DC fast stall. The table below maps all seven local and US reference charging tiers for 1,000 miles per month in mild 65°F–75°F weather."
+    },
+    {
+      "type": "table",
+      "caption": "Virginia Beach EV Charging Cost by Tier (3.6 mi/kWh Crossover, 1,000 Miles/Month)",
+      "headers": [
+        "Virginia Beach Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "Monthly Bill",
+        "Annual Bill"
+      ],
+      "rows": [
+        ["Dominion Off-Peak TOU (L2)", "$0.10", "89%", "31.21 kWh", "$0.031/mi", "$31.21", "$374.53"],
+        ["Dominion Standard Residential (L2)", "$0.14", "89%", "31.21 kWh", "$0.044/mi", "$43.70", "$524.34"],
+        ["Home / Garage 120V Outlet (L1)", "$0.14", "85%", "32.68 kWh", "$0.046/mi", "$45.75", "$549.02"],
+        ["Apartment Shared Garage (L2)", "$0.26", "89%", "31.21 kWh", "$0.081/mi", "$81.15", "$973.78"],
+        ["Public Retail L2 (US Benchmark)", "$0.34", "89%", "31.21 kWh", "$0.106/mi", "$106.12", "$1,273.41"],
+        ["Public DCFC Off-Peak (US Benchmark)", "$0.39", "94%", "29.55 kWh", "$0.115/mi", "$115.25", "$1,382.98"],
+        ["Virginia Beach Public DCFC", "$0.47", "94%", "29.55 kWh", "$0.139/mi", "$138.89", "$1,666.67"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Renters who split charging 50/50 between **$0.26/kWh apartment Level 2** and **$0.47/kWh public DCFC** spend **$110.02/month** ($0.110/mi), squeaking $3.55/month under a 28 MPG gasoline sedan. Shifting that 50/50 mix to Dominion TOU and DCFC cuts monthly outlay to **$85.05/month**. Run your exact commute split inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Humidity, Vehicle Efficiency, and PHEV Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Virginia Beach winters rarely stay below freezing long enough to inflict sustained cold-weather penalties, preserving near-EPA range from November through March. From June through September, however, 95°F+ heat and coastal humidity along I-64 and Shore Drive add **10%–14% cabin A/C load** (1.13x benchmark energy multiplier), lowering a 3.60 mi/kWh crossover to **3.19 mi/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Cooling Impact & Vehicle Mix in Virginia Beach (1,000 Miles/Month)",
+      "headers": [
+        "Vehicle / Climate Scenario",
+        "Efficiency",
+        "Dominion TOU ($0.10)",
+        "Dominion Res ($0.14)",
+        "Apartment L2 ($0.26)",
+        "Public DCFC ($0.47)"
+      ],
+      "rows": [
+        ["Model Y LR — Mild (65°F–75°F)", "3.60 mi/kWh", "$31.21/mo", "$43.70/mo", "$81.15/mo", "$138.89/mo"],
+        ["Model Y LR — Peak Summer (95°F+)", "3.19 mi/kWh", "$35.27/mo", "$49.38/mo", "$91.70/mo", "$156.94/mo"],
+        ["AWD Midsize SUV — Mild", "3.00 mi/kWh", "$37.45/mo", "$52.43/mo", "$97.38/mo", "$166.67/mo"],
+        ["Toyota RAV4 Prime PHEV (EV Mode)", "2.90 mi/kWh", "$38.74/mo", "$54.25/mo", "$100.75/mo", "N/A (AC Only)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For plug-in hybrid drivers, the [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/) (2.9 mi/kWh EV, 38 MPG hybrid, 14.5 kWh usable pack) highlights an important local cutoff at **$3.18/gal gas**:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28 MPG Gas Break-Even Ceiling:** A 3.6 mi/kWh EV beats $3.18/gal regular gas anywhere Level 2 power costs less than **$0.364/kWh** (**$0.384/kWh** on 94%-efficient DCFC), making all home and apartment L2 tiers cheaper than gas.",
+        "**48 MPG Hybrid Break-Even Ceiling:** Against a 48 MPG hybrid ($66.25/mo), the EV stays ahead up to **$0.212/kWh** on Level 2—so Dominion TOU ($31.21/mo) and standard residential ($43.70/mo) easily win, while $0.26/kWh apartment L2 costs $14.90/mo more.",
+        "**RAV4 Prime PHEV Cutoff:** Burning $3.18/gal gas at 38 MPG costs **$0.084/mi**. Charging the 14.5 kWh battery draws **16.29 kWh on L2** (**$1.63** on TOU, **$2.28** on res L2, **$4.24** on apartment L2) or **17.06 kWh on L1** (**$2.39** res). Electric driving costs **$0.039/mi** on TOU and **$0.054/mi** on residential L2, breaking even at **$0.216/kWh L2** (**$0.206/kWh L1**)—so hybrid gas beats $0.26/kWh apartment L2 ($0.101/mi)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Virginia Right-to-Charge Rules and Dominion EV Programs"
+    },
+    {
+      "type": "p",
+      "text": "Condominium owners and townhome residents around Oceanfront, Town Center, and Kempsville benefit from **Virginia Code § 55.1-1823.1**, which bars homeowner and condominium associations from prohibiting unit owners from installing an EV charging station in an assigned or deeded parking space, provided the owner covers installation, insurance, and metered electricity costs and meets architectural safety standards."
+    },
+    {
+      "type": "p",
+      "text": "Traditional apartment renters without deeded spaces are not guaranteed unilateral installation rights, but **Dominion Energy EV programs** offer multifamily charger incentives and off-peak rate riders that properties can pair with sub-metered garages. Review statewide utility and state incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Circuit Rule & Coastal Weatherproofing",
+      "text": "Coastal salt air and summer squalls in Virginia Beach punish unsealed cords. Use outdoor-rated EVSE hardware with **FCC and IP65** weather sealing, and strictly follow **NEC Article 625 continuous-load rules (80% breaker ceiling)**: cap a 15A/120V NEMA 5-15 circuit at **12A continuous** and a 50A/240V NEMA 14-50 circuit at **40A continuous** (or 32A on a 40A breaker) to prevent overheated apartment receptacles."
+    },
+    {
+      "type": "h2",
+      "text": "Public DC Fast Networks and Membership Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "If you live in a Virginia Beach apartment without Level 2 access and rely on fast chargers along Virginia Beach Boulevard or I-64, paying unbundled **$0.47–$0.56/kWh** retail rates pushes monthly costs above gasoline. Using a **UL 2252 compliant NACS-to-CCS1 adapter** rated for **500A Max / 1000V DC** unlocks high-uptime Tesla V3/V4 Superchargers for Ford, GM, Hyundai, Kia, and Rivian EVs—avoiding broken four-stall CCS1 sites."
+    },
+    {
+      "type": "p",
+      "text": "Monthly pass math is straightforward: **Electrify America Pass+** ($7.00/month) cuts roughly $0.14/kWh off standard $0.56/kWh rates, breaking even after just **50 kWh per month** (about two partial charges). **EVgo PlusMAX** ($12.99/month) drops $0.55/kWh to $0.39/kWh and waives the $0.99 session fee, breaking even near **69 kWh across two monthly sessions**, while the **Tesla Non-Tesla Supercharger Membership** ($12.99/month, $0.14/kWh drop) breaks even at **92.8 kWh/month**."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Plan to Lower Your Virginia Beach Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Dominion Off-Peak TOU or Smart Charging",
+          "text": "Shifting overnight sessions into Dominion's $0.10/kWh window drops 1,000-mile charging from $43.70 to $31.21/month while keeping summer A/C penalties under $4.10/month."
+        },
+        {
+          "name": "Test 120V Overnight Charging Before Paying for Rewiring",
+          "text": "A 12A/120V NEMA 5-15 cord delivers ~1.22 kW net after 15% loss—restoring ~44–53 miles in 12 hours at just $0.046/mi on residential rates."
+        },
+        {
+          "name": "Pack Dual-Voltage and Lockable Adapter Gear",
+          "text": "Use a 16A–40A adjustable dual-voltage portable EVSE (swappable NEMA 5-15 and 14-50 plugs, SAE J1772, IP65), carry a 500A/1000V UL 2252 NACS-to-CCS1 adapter for Superchargers, or pair an 80A/250V J1772-to-NACS adapter with a public security lock ring for ChargePoint/Blink pedestals."
+        },
+        {
+          "name": "Precondition Your Cabin While Plugged In",
+          "text": "Cooling your interior on wall power during 95°F+ Tidewater afternoons avoids burning battery energy in Route 264 traffic."
+        },
+        {
+          "name": "Keep PHEVs on Gasoline Above $0.216/kWh",
+          "text": "When driving a 38 MPG PHEV like the RAV4 Prime at $3.18/gal gas, skip $0.26/kWh apartment L2 pedestals and charge only at home or free workplace J1772 stations."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Virginia Beach Dominion tariff, monthly commute, and vehicle efficiency into the **EV Cost-Per-Mile Calculator**, compare apartment vs. public fast stations in the **Home vs. Public Charging Calculator**, or test DCFC pass savings inside the **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Virginia Beach vs. public fast chargers?",
+      "a": "In a 3.6 mi/kWh EV driving 1,000 miles per month, Dominion Energy off-peak TOU ($0.10/kWh) costs $31.21/month ($0.031/mi) and standard residential ($0.14/kWh) costs $43.70/month ($0.044/mi) at 89% Level 2 efficiency. By comparison, $0.26/kWh apartment shared Level 2 costs $81.15/month ($0.081/mi), while $0.47/kWh public DC fast charging costs $138.89/month ($0.139/mi)—more than a 28 MPG gas car at $3.18/gal ($113.57/mo)."
+    },
+    {
+      "q": "Do Virginia Right-to-Charge laws cover Virginia Beach condos and apartments?",
+      "a": "Virginia Code § 55.1-1823.1 protects condominium and HOA unit owners from unreasonable restrictions when installing an EV charger in an assigned parking space at their own expense. While Virginia does not mandate tenant-funded installs in leased apartment complexes, Dominion Energy multifamily programs support property-level L2 installations."
+    },
+    {
+      "q": "Why does my Dominion meter show more kWh than my EV battery capacity?",
+      "a": "Wall-to-wheel conversion losses occur during AC-to-DC rectification, thermal cooling, and active vehicle electronics. Standard benchmarks show 15% loss on 120V Level 1 (85% efficiency), 11% loss on 240V Level 2 (89% efficiency), and 6% loss on DC fast charging (94% efficiency), meaning 100 miles in a 3.6 mi/kWh EV draws 31.21 kWh from a Level 2 outlet."
+    },
+    {
+      "q": "What portable charger and adapters work best for Virginia Beach apartment and condo garages?",
+      "a": "A 16A–40A adjustable dual-voltage portable J1772 charger with swappable NEMA 5-15 (120V) and NEMA 14-50 (240V) plugs and IP65 weather sealing handles outdoor coastal outlets safely when kept within NEC 80% breaker limits (12A on 15A, 40A on 50A). Pair it with a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter for Tesla Superchargers, or an 80A/250V J1772-to-NACS adapter with a security lock ring for NACS vehicles at public J1772 pedestals."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/tulsa-ev-charging-cost/",
+    "/city-ev-charging-costs/arlington-tx-ev-charging-cost/",
+    "/city-ev-charging-costs/honolulu-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

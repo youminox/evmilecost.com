@@ -1,0 +1,192 @@
+{
+  "slug": "phev-grocery-store-charging-economics",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-grocery-store-charging-economics/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev grocery store charging worth it",
+  "title": "Is 45 Minutes of Grocery Level 2 Worth Plugging In a PHEV?",
+  "seoTitle": "PHEV Grocery Store Charging: Is 45 Minutes of L2 Worth It?",
+  "metaDescription": "PHEV grocery store charging for 45 mins adds just 2.2–4.4 kWh ($0.58–$1.26 gas value) and loses money above $0.25/kWh. Verify rates in our EV calculator.",
+  "excerpt": "Plugging a plug-in hybrid into a supermarket Level 2 pedestal during a 45-minute shopping trip only recovers 6 to 13 electric miles—worth $0.58 to $1.26 in avoided gas. Learn why paid retail pedestals, session start fees, and checkout-line idle penalties make skipping the plug smarter almost every time.",
+  "quickAnswer": "During a 45-minute grocery run (0.75 hours), a 3.3 kW PHEV gains just 2.20 kWh net (6.5–8.8 EV miles, worth $0.58–$0.63 in gas), while a 6.6 kW PHEV gains 4.40 kWh net (10.6–12.8 EV miles, worth $1.16–$1.26). Only free or sub-$0.23/kWh retail stalls come out ahead; plugging into a standard $0.34/kWh public L2 pedestal loses money, and a $1.50/hr + $0.99 session-fee charger costs $2.12 for less than $1.20 worth of gasoline.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime photograph of a dark blue plug-in hybrid crossover SUV parked in a marked green EV stall outside a modern US grocery store parking lot connected to a commercial Level 2 J1772 pedestal, shopping carts in the background, bright natural afternoon light, no text, no words, no logos, no watermarks.",
+    "alt": "Plug-in hybrid SUV plugged into a grocery store Level 2 charging pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Many kWh and Miles You Actually Gain in 45 Minutes at the Supermarket"
+    },
+    {
+      "type": "p",
+      "text": "Pure battery-electric drivers with 11.5 kW onboard chargers add roughly `7.7 kWh` (`25–30 miles`) during a 45-minute weekly grocery trip. Plug-in hybrids operate at a fraction of that speed. Because most US PHEVs cap AC charging at **3.3 kW** ([Prius Prime](/phev-electric-vs-gas-costs/toyota-prius-prime-electric-vs-gas-cost/), Kia Niro PHEV, Ford Escape PHEV) or **6.6–7.2 kW** ([RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/), Chrysler Pacifica PHEV, Kia Sportage PHEV, Jeep Wrangler 4xe), a 45-minute (`0.75 hour`) plug-in yields tiny energy gains."
+    },
+    {
+      "type": "p",
+      "text": "Factoring in **89% Level 2 charging efficiency**—and noting that commercial US shopping-center pedestals often supply **208V** three-phase power (`~2.91 kW` wall on 3.3 kW cars and `~5.72 kW` wall on 6.6 kW cars) rather than full 240V—a 45-minute grocery stop puts just **1.94 to 2.20 kWh net** into a 3.3 kW PHEV and **3.82 to 4.40 kWh net** into a 6.6 kW PHEV. At `$3.45/gal` regular gas, you are replacing roughly **$0.58 to $1.26** worth of fuel."
+    },
+    {
+      "type": "h2",
+      "text": "45-Minute Grocery L2 Economics Across Five Retail Pricing Models"
+    },
+    {
+      "type": "p",
+      "text": "The table below compares five real-world supermarket Level 2 pricing structures across four popular PHEVs (assuming 240V nominal delivery at **89% efficiency** and `$3.45/gal` regular gas; 208V pedestals reduce delivered miles by ~13%, worsening hourly and session-fee losses even further)."
+    },
+    {
+      "type": "table",
+      "caption": "45-Minute Grocery Store Level 2 Net Savings vs. $3.45/gal Gas (89% L2 Efficiency)",
+      "headers": [
+        "Retail Pricing Structure",
+        "Prius Prime (3.3 kW · 2.48 kWh wall / 8.8 mi)",
+        "Niro PHEV (3.3 kW · 2.48 kWh wall / 7.5 mi)",
+        "RAV4 Prime (6.6 kW · 4.95 kWh wall / 12.8 mi)",
+        "Sportage PHEV (7.2 kW · 5.40 kWh wall / 13.9 mi)"
+      ],
+      "rows": [
+        [
+          "Avoided Gasoline Value ($3.45/gal)",
+          "$0.58 gas value",
+          "$0.54 gas value",
+          "$1.16 gas value",
+          "$1.37 gas value"
+        ],
+        [
+          "Free Retail L2 ($0.00/kWh)",
+          "Saves +$0.58 ($0.00 bill)",
+          "Saves +$0.54 ($0.00 bill)",
+          "Saves +$1.16 ($0.00 bill)",
+          "Saves +$1.37 ($0.00 bill)"
+        ],
+        [
+          "Fair Utility Rate ($0.17/kWh)",
+          "Saves +$0.16 ($0.42 bill)",
+          "Saves +$0.12 ($0.42 bill)",
+          "Saves +$0.32 ($0.84 bill)",
+          "Saves +$0.45 ($0.92 bill)"
+        ],
+        [
+          "Public Retail L2 ($0.34/kWh)",
+          "Loses -$0.26 ($0.84 bill)",
+          "Loses -$0.30 ($0.84 bill)",
+          "Loses -$0.52 ($1.68 bill)",
+          "Loses -$0.47 ($1.84 bill)"
+        ],
+        [
+          "Hourly $2.00/hr (0.75 hr = $1.50)",
+          "Loses -$0.92 ($1.50 bill)",
+          "Loses -$0.96 ($1.50 bill)",
+          "Loses -$0.34 ($1.50 bill)",
+          "Loses -$0.13 ($1.50 bill)"
+        ],
+        [
+          "$1.50/hr + $0.99 Session Fee ($2.12)",
+          "Loses -$1.54 ($2.12 bill)",
+          "Loses -$1.58 ($2.12 bill)",
+          "Loses -$0.96 ($2.12 bill)",
+          "Loses -$0.75 ($2.12 bill)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Even 'Free' Grocery Charging Isn't Always Worth the Hassle",
+      "text": "If a free ad-supported Level 2 stall sits right next to the store entrance and activates with one tap, grabbing **+$0.58 to +$1.37** of free range is a nice bonus (~$30–$70/year on weekly trips). But if you have to download a new network app, load a `$10` minimum wallet balance, or walk an extra five minutes across a rainy lot for **58 cents**, your time is worth vastly more than the kilowatt-hours."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Grocery Trap: Session Start Fees and Checkout-Line Idle Penalties"
+    },
+    {
+      "type": "p",
+      "text": "Two retail billing mechanics destroy grocery-store PHEV math faster than high kilowatt-hour tariffs:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Flat session connection fees (`$0.99 to $2.00`): A `$0.99` start fee spread across just `2.48 kWh` on a 3.3 kW Prius Prime instantly adds **$0.40/kWh** before the meter even begins counting electricity.",
+        "Checkout-line idle fees (`$0.40 to $1.00/minute`): If you arrive at the supermarket with your battery already half-full (`7 kWh` left to top off) on a 7.2 kW Sportage PHEV, your battery hits 100% in ~60 minutes. Getting delayed 15 minutes at the deli counter and checkout lane triggers `$6.00 to $15.00` in idle penalties—erasing **two full months** of EV commuting savings.",
+        "Winter temperature penalty (`1.28x`): On freezing `15°F–25°F` winter errands, battery warming consumes part of that 45-minute trickle while cabin heat drops real gained range from 12.8 miles down to ~9–10 miles."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Retail Hardware Check: When a NACS-to-J1772 Adapter Pays Off"
+    },
+    {
+      "type": "p",
+      "text": "Some suburban Whole Foods, Target, and regional grocery plazas feature bank rows of **free or low-cost Tesla Wall Connectors (NACS)** beside heavily occupied J1772 pedestals. Keeping a **UL 2251 NACS-to-J1772 AC adapter (48A / 250V AC)** in your glovebox lets a J1772 plug-in hybrid tap open AC stalls effortlessly—just confirm the pedestal is an AC Destination Charger rather than a DC Supercharger."
+    },
+    {
+      "type": "p",
+      "text": "For daily savings, however, apartment and townhouse PHEV owners capture **10x more value** overnight at home than at retail parking lots. Plugging into a home/carport outlet using an **ETL-listed 16A dual-voltage (120V/240V) portable charger with a 28-foot cord** or a compact **12A–15A 120V NEMA 5-15 portable cord (16–21 ft, FCC/IP65)** at `$0.12–$0.17/kWh` delivers a full 33–44 miles every morning while retail runs stay hassle-free."
+    },
+    {
+      "type": "h2",
+      "text": "3-Second Decision Rule at the Grocery Store Charger"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Whether It's Free or Below $0.23/kWh",
+          "text": "At `$3.45/gal` regular gas, skip any grocery charger priced at `$0.25/kWh` or higher—or any hourly pedestal over `$0.80/hr` (3.3 kW) or `$1.50/hr` (6.6 kW)."
+        },
+        {
+          "name": "Look for Session Fees & Idle Timers",
+          "text": "Walk away immediately if there is a `$0.99+` connection fee or an aggressive post-charge idle penalty with a short grace window."
+        },
+        {
+          "name": "Save Stalls for Low-SoC Visits Only",
+          "text": "If you arrive with 80% battery remaining, don't bother plugging in for 45 minutes—leave the pedestal open for a BEV or a completely depleted PHEV."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Do the Annual Math Before Buying Any Store Network Subscription",
+      "text": "Even if you shop once a week (52 trips/year) at a free 6.6 kW grocery charger, your maximum annual savings is roughly **$60/year** (`52 × $1.16`). Never pay a `$10–$15/month` charging membership just for retail grocery top-offs—check our [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/) first."
+    },
+    {
+      "type": "cta",
+      "text": "Test whether any retail pedestal beats your local gas pump inside our [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/) or [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many miles does a PHEV gain in 45 minutes on a grocery store Level 2 charger?",
+      "a": "About 6.5 to 8.8 electric miles on a 3.3 kW PHEV (adding ~2.2 kWh net at 89% efficiency) and 10.6 to 13.9 miles on a 6.6–7.2 kW PHEV (adding ~4.4–4.8 kWh net), or roughly 13% less if the store runs on 208V commercial power."
+    },
+    {
+      "q": "Is paying $0.34/kWh at a grocery store Level 2 charger cheaper than gas for a PHEV?",
+      "a": "No. At $3.45/gal regular gasoline, most US PHEVs break even between $0.217/kWh and $0.254/kWh on Level 2. Paying $0.34/kWh for 45 minutes loses roughly $0.26 to $0.52 compared to driving in hybrid gas mode."
+    },
+    {
+      "q": "Can I use a NACS-to-J1772 adapter at a grocery store Tesla charger?",
+      "a": "Yes if the unit is an AC Tesla Wall Connector or Destination Charger (using a UL 2251 NACS-to-J1772 AC adapter rated 48A / 250V AC). No if the bank consists of DC Tesla Superchargers, which PHEVs cannot use."
+    },
+    {
+      "q": "Do grocery store chargers charge idle fees to plug-in hybrids?",
+      "a": "Many commercial ChargePoint, Blink, and EVgo-operated retail stalls impose $0.40 to $1.00/minute idle fees once charging stops. Because a small PHEV pack tops off quickly if it wasn't empty, getting stuck in the checkout line can trigger steep idle charges."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/phev-2026-utility-tou-rate-savings/",
+    "/phev-electric-vs-gas-costs/phev-state-registration-fees-vs-fuel-savings/",
+    "/phev-electric-vs-gas-costs/toyota-rav4-prime-apartment-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

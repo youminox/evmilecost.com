@@ -1,0 +1,277 @@
+{
+  "slug": "indianapolis-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/indianapolis-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost indianapolis in",
+  "title": "EV Charging Cost in Indianapolis, IN: AES Indiana & Winter Rates",
+  "seoTitle": "Indianapolis, IN EV Charging Cost: AES Indiana & Winter Rates",
+  "metaDescription": "Indianapolis, IN EV charging costs $0.10/kWh AES TOU ($31/mo) to $0.47/kWh DCFC vs. $3.25/gal gas, plus +28% winter kWh math. Try our calculator.",
+  "excerpt": "AES Indiana's $0.10/kWh off-peak and $0.15/kWh residential tariffs keep home EV charging dramatically cheaper than $3.25/gal gasoline, even during 15°F–25°F winters. Compare apartment Level 2 costs, winter heating penalties, and DCFC membership break-evens.",
+  "quickAnswer": "In Indianapolis, IN, driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in mild weather costs $31.21/mo ($0.031/mi) on AES Indiana's $0.10/kWh off-peak Time-of-Use tier or $46.82/mo ($0.047/mi) at the $0.15/kWh residential average—saving $69.25 to $84.86/mo over $3.25/gal regular gasoline ($116.07/mo at 28 MPG). Apartment shared Level 2 garages at $0.26/kWh run $81.15/mo ($103.87/mo in 15°F–25°F winter cold), while $0.47/kWh DC fast charging rises from $138.89/mo mild to $177.78/mo in winter.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial overcast winter afternoon photograph of an electric sedan parked beside a residential garage Level 2 charger at a craftsman bungalow in Indianapolis Indiana, light frost on bare oak trees and clean residential street, natural winter light, realistic photography, no text, no license plates, no logos, no watermarks.",
+    "alt": "Electric sedan charging at a residential garage in Indianapolis, Indiana during winter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "AES Indiana Utility Rates vs. $3.25/gal Central Indiana Gas"
+    },
+    {
+      "type": "p",
+      "text": "Indianapolis drivers served by **AES Indiana** benefit from flat residential electricity averaging **$0.15/kWh**—below the **$0.17/kWh** national average—and dedicated off-peak EV rates around **$0.10/kWh** when properly metered. Meanwhile, regular unleaded around Marion County averages **$3.25/gal**, costing a 28 MPG gas car **$116.07 per 1,000 miles** ($0.116/mi) and a 48 MPG hybrid **$67.71/mo**."
+    },
+    {
+      "type": "p",
+      "text": "Because Indiana relies on landlord discretion rather than a tenant Right-to-Charge law, renters along Mass Ave, Fountain Square, and the I-465 ring often choose between **$0.26/kWh** shared apartment Level 2 garages and **$0.47/kWh** public DC fast chargers—making seasonal math and pass discounts essential."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Indianapolis EV Charging Cost Breakdown (Mild vs. 15°F–25°F Winter)"
+    },
+    {
+      "type": "p",
+      "text": "Wall-to-wheel conversion efficiency sets your metered kWh bill: **85% efficiency** on 120V Level 1 (`326.8` wall kWh per 1,000 mi for a `3.6 mi/kWh` Model Y Long Range AWD), **89% efficiency** on 240V Level 2 (`312.1` wall kWh), and **94% efficiency** on DCFC (`295.5` wall kWh). During **15°F–25°F Indianapolis winters**, cabin heating and cold battery conditioning add **22% to 28%** more energy consumption (`1.28x` multiplier, pushing L2 draw to `399.5` wall kWh and DCFC to `378.3` kWh)."
+    },
+    {
+      "type": "table",
+      "caption": "Indianapolis, IN Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild Weather $/mi",
+        "Mild 1,000 mi / mo",
+        "Freezing Winter (+28%)",
+        "vs. $3.25/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "AES Indiana Off-Peak EV TOU ($0.10/kWh)",
+          "89% (L2)",
+          "$0.0312/mi",
+          "$31.21/mo",
+          "$39.95/mo",
+          "Saves $84.86/mo (mild)"
+        ],
+        [
+          "AES Residential Average L2 ($0.15/kWh)",
+          "89% (L2)",
+          "$0.0468/mi",
+          "$46.82/mo",
+          "$59.93/mo",
+          "Saves $69.25/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.15/kWh)",
+          "85% (L1)",
+          "$0.0490/mi",
+          "$49.02/mo",
+          "$62.74/mo",
+          "Saves $67.05/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.26/kWh)",
+          "89% (L2)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$103.87/mo",
+          "Saves $34.92/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$135.84/mo",
+          "Saves $9.95/mo (mild)"
+        ],
+        [
+          "Public DC Fast Charging ($0.47/kWh)",
+          "94% (DCFC)",
+          "$0.1389/mi",
+          "$138.89/mo",
+          "$177.78/mo",
+          "+$22.82/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $3.25/gal)",
+          "Pump",
+          "$0.1161/mi",
+          "$116.07/mo",
+          "$116.07/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Gas Parity & Why Winter DCFC Passes Pay Off Fast in Indy",
+      "text": "At **$3.25/gal** Indianapolis gas, a `3.6 mi/kWh` EV breaks even at **$0.372/kWh on Level 2** and **$0.393/kWh on DC fast chargers** in mild weather. Unsubsidized **$0.47/kWh DCFC** hits **$138.89/mo mild** and **$177.78/mo in winter**—$61.71/mo above baseline gas. Subscribing to **EA Pass+ ($7.00/mo, ~$0.14/kWh savings)** breaks even at just **50 kWh/mo**, while **Tesla Supercharger Membership ($12.99/mo)** breaks even at **93 kWh/mo**, pulling winter fast charging back near gas parity."
+    },
+    {
+      "type": "h2",
+      "text": "Indianapolis EV & PHEV Cost Matrix on AES Indiana Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Efficiency differences across sedans, crossovers, trucks, and plug-in hybrids become stark once winter cold and apartment markups enter the equation:"
+    },
+    {
+      "type": "table",
+      "caption": "Indianapolis 1,000-Mile Monthly Cost Across Popular EVs and PHEVs (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "TOU L2 ($0.10/kWh)",
+        "Res L2 ($0.15/kWh)",
+        "Apt L2 ($0.26/kWh)",
+        "DCFC ($0.47/kWh)",
+        "PHEV Gas Mode ($3.25/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$26.13/mo ($0.026/mi)",
+          "$39.20/mo ($0.039/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$116.28/mo ($0.116/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo ($0.033/mi)",
+          "$49.57/mo ($0.050/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$147.06/mo ($0.147/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$36.25/mo ($0.036/mi)",
+          "$54.37/mo ($0.054/mi)",
+          "$94.24/mo ($0.094/mi)",
+          "$161.29/mo ($0.161/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo ($0.051/mi)",
+          "$76.61/mo ($0.077/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$227.27/mo ($0.227/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0387/mi EV",
+          "$0.0581/mi EV",
+          "$0.1007/mi EV",
+          "No DCFC port",
+          "$0.0855/mi gas ($0.221/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$0.0281/mi EV",
+          "$0.0421/mi EV",
+          "$0.0730/mi EV",
+          "No DCFC port",
+          "$0.0625/mi gas ($0.223/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **$0.15/kWh** residential electricity, a Toyota RAV4 Prime completes a full `14.5 kWh` Level 2 charge for **$2.44** (`$0.0581/mi`), saving 32% compared to `$0.0855/mi` on $3.25/gal gasoline. At a **$0.26/kWh** apartment station (`$4.24` per full charge, or `$0.1007/mi`), however, gasoline is 15% cheaper—meaning apartment PHEV owners should rely on hybrid gas mode unless workplace or **$0.10–$0.15/kWh** residential power is available."
+    },
+    {
+      "type": "h2",
+      "text": "Indiana Landlord Rules, AES Off-Peak Metering & Winter L1 Limits"
+    },
+    {
+      "type": "p",
+      "text": "Because Indiana leaves EV charger approvals to property owners and HOAs, Indianapolis renters should understand three practical infrastructure realities:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**AES Indiana Off-Peak EV Metering:** Homeowners and duplex/townhome tenants with dedicated meters can qualify for AES Indiana's **$0.10/kWh** off-peak EV rates when scheduling overnight sessions, trimming annual charging bills by roughly $187 to $240 versus standard residential billing.",
+        "**120V Level 1 Bottlenecks Below 25°F:** A standard 15A 120V outlet delivers at most **12A continuous (`1.44 kW`)** under the NEC 80% continuous-load limit. In freezing Indiana nights, initial energy warms the battery pack before meaningful range is added, making 240V Level 2 (`7.7–9.6 kW`) dramatically more reliable for winter preconditioning.",
+        "**Public Network Flexibility:** Renters without home plugs should map downtown, Carmel, and Fishers ChargePoint Level 2 decks alongside off-peak DCFC hubs—explore practical tactics in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [EV charging rebates guide](/ev-charging-rebates-and-incentives/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Winter-Ready Hardware Specs for Indianapolis Garages & Highway Trips",
+      "text": "If your leased garage or carport has a 120V or 240V outlet, pack a **dual-voltage portable EVSE (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65)** so you stay compliant with NEC 80% breaker limits (12A on 15A circuits, 32A–40A on 40A–50A receptacles) while resisting freezing sleet. CCS1 drivers cruising I-65, I-70, or I-69 should carry a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** for V3/V4 Tesla Superchargers, while NACS drivers using municipal ChargePoint and Blink J1772 stations should add an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lower Your Indianapolis EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in AES Indiana off-peak EV rates if metered",
+          "text": "Moving charging to overnight off-peak ($0.10/kWh vs. $0.15/kWh) cuts 1,000-mile mild costs from $46.82 to $31.21/mo."
+        },
+        {
+          "name": "Precondition on wall power every freezing morning",
+          "text": "Warm your cabin and battery 15 minutes before departing onto I-465 while plugged in so winter range stays intact."
+        },
+        {
+          "name": "Choose 240V Level 2 over 120V Level 1 when possible",
+          "text": "Higher L2 efficiency (89% vs. 85%) and 7.7–9.6 kW delivery avoid cold-soak trickle-charging delays in January."
+        },
+        {
+          "name": "Activate a DCFC membership for winter apartment reliance",
+          "text": "With winter kWh demand up 28%, EA Pass+ ($7/mo) or Tesla Supercharger Membership ($12.99/mo) pays for itself quickly."
+        },
+        {
+          "name": "Simulate your exact winter/summer split",
+          "text": "Enter your AES Indiana kWh rate and cold-weather penalty inside our interactive EV calculators before finalizing your charging routine."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your AES Indiana rates and winter consumption inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public fast charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Indianapolis, IN?",
+      "a": "At AES Indiana's $0.15/kWh residential average, charging a 3.6 mi/kWh Model Y Long Range AWD for 1,000 miles costs $46.82/mo ($0.047/mi) on Level 2 (89% efficiency) in mild weather or $59.93/mo in 15°F–25°F winters. Separate $0.10/kWh off-peak EV metering drops that to $31.21/mo mild and $39.95/mo winter."
+    },
+    {
+      "q": "How much does freezing Indiana winter weather increase EV charging costs?",
+      "a": "Sustained 15°F–25°F temperatures increase kWh/100 mi usage by roughly 22% to 28% (our 1.28x winter benchmark) due to cabin heating and cold battery conditioning. That adds $13.11/mo on $0.15/kWh home Level 2 and $38.89/mo on $0.47/kWh public DC fast charging."
+    },
+    {
+      "q": "Do Indianapolis apartment tenants have a Right-to-Charge law?",
+      "a": "No. Indiana does not have a statewide tenant Right-to-Charge statute, meaning charger installations require landlord or HOA approval. Renters typically look for apartments with existing shared Level 2 pedestals ($0.26/kWh average), use workplace L2 stations, or pair DCFC memberships with off-peak sessions."
+    },
+    {
+      "q": "When does a fast-charging membership pay off for Indianapolis apartment drivers?",
+      "a": "At typical $0.14/kWh member discounts, EA Pass+ ($7.00/mo) breaks even at 50 kWh/month (about one 20%–80% fast-charge session) and Tesla Supercharger Membership ($12.99/mo) breaks even at 93 kWh/month—helping keep DCFC closer to Indy's $0.393/kWh gas-parity ceiling."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/denver-ev-charging-cost/",
+    "/city-ev-charging-costs/washington-ev-charging-cost/",
+    "/city-ev-charging-costs/detroit-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

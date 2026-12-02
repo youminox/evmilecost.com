@@ -1,0 +1,288 @@
+{
+  "slug": "volvo-ex30-twin-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/volvo-ex30-twin-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "volvo ex30 twin motor tesla supercharger and nacs compatibility",
+  "title": "Volvo EX30 Twin Motor Charging Port, Supercharger & NACS Adapter Guide",
+  "seoTitle": "Volvo EX30 Twin Motor Charging Port, Supercharger & NACS Adapter",
+  "metaDescription": "Volvo EX30 Twin Motor unlocks V3/V4 Tesla Superchargers with a UL 2252 NACS-to-CCS1 adapter (153 kW DC). Costs $0.040–$0.175/mi. Run our calculator.",
+  "excerpt": "See exact CCS1 port specs (11.0 kW AC, 153 kW DC) and V3/V4 Tesla Supercharger adapter rules for the 64.0 kWh Volvo EX30 Twin Motor. Compare UL 2252 DC vs. UL 2251 AC adapters, apartment 208V Level 2 times, and real cost per mile.",
+  "quickAnswer": "The Volvo EX30 Twin Motor uses a CCS1 port (11.0 kW AC max, 153 kW DC max) with adapter-based Tesla Supercharger access—allowing fast charging at V3 and V4 Superchargers using a UL 2252-compliant 500A/1000V NACS-to-CCS1 DC adapter, plus Tesla AC Destination Chargers via a separate UL 2251 Tesla-to-J1772 adapter. A 20%–80% charge (38.4 kWh stored, 43.15 kWh L2 wall-metered) takes 4.5 hours on a 240V 40A NEMA 14-50 outlet and costs $0.040/mi at $0.12/kWh home off-peak, $0.096/mi at $0.29/kWh apartment L2, or $0.175/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear side view of a bright cloud-blue subcompact electric SUV parked at an urban US DC fast charging stall in overcast daylight, thick charging cable plugged through a compact NACS-to-CCS1 adapter into the driver-side rear quarter port, clean wet pavement, crisp detail, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Volvo EX30 Twin Motor subcompact electric SUV fast charging using a NACS-to-CCS1 adapter at a Supercharger stall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Volvo EX30 Twin Motor Port Specs & Dual-Adapter Advantage"
+    },
+    {
+      "type": "p",
+      "text": "The **Volvo EX30 Twin Motor** equips a **CCS1** charging port on the driver-side rear quarter panel paired with a **64.0 kWh** usable lithium-ion pack. Its onboard AC charger supports up to **11.0 kW** (~46A at 240V), while DC fast charging peaks at **153 kW**—moving the battery from 20% to 80% (**38.4 kWh** stored) in roughly 25–28 minutes on a preconditioned pack."
+    },
+    {
+      "type": "p",
+      "text": "Unlike legacy models restricted to Magic Dock sites, the EX30 Twin Motor carries **adapter-based Tesla Supercharger access** across open **V3 and V4 Superchargers**, alongside native compatibility at **Electrify America**, **EVgo**, **IONNA Rechargery**, and **Rivian Adventure Network** CCS1 stalls. At **3.4 mi/kWh** (`29.4 kWh/100 mi`), a 20%–80% cycle restores **130.6 miles** in mild 65°F–75°F weather or **102.0 miles** in freezing 15°F–25°F winter driving."
+    },
+    {
+      "type": "h2",
+      "text": "UL 2252 DC vs. UL 2251 AC Adapters & V2/V3/V4 Supercharger Rules"
+    },
+    {
+      "type": "p",
+      "text": "Because NACS unifies AC and DC onto the same two power pins while CCS1 splits AC (top J1772 pins) from DC (bottom two pins), EX30 Twin Motor drivers need **two separate adapters** to cover every Tesla charger in the US:"
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Mix Up DC NACS-to-CCS1 and AC Tesla-to-J1772 Adapters",
+      "text": "1) **For V3/V4 Tesla Superchargers (DC):** Use a **UL 2252-compliant NACS-to-CCS1 adapter rated 500A / 1,000V DC** (such as the Lectron Vortex Plug). Older **150 kW V2 Superchargers** (identifiable by a silver collar at the cable base and thinner cords) use legacy CAN-bus signaling and do not work with any CCS1 adapter—check our [V2 vs. V3 vs. V4 Supercharger compatibility guide](/ev-connector-standards-and-compatibility/v2-vs-v3-vs-v4-tesla-supercharger-compatibility/). 2) **For Apartment & Hotel Tesla Wall Connectors (AC):** Carry a dedicated **UL 2251 / IP65 Tesla-to-J1772 adapter (48A / 250V AC)** because [DC NACS-to-CCS1 adapters cannot pass AC power](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/)."
+    },
+    {
+      "type": "p",
+      "text": "One practical parking tip at older V3 Superchargers: because the EX30's charge port sits on the **driver-side rear** (just like a Tesla), backing into a V3 stall lines the short NACS cord up cleanly without straddling two spaces. On newer V4 dispensers with longer centrally mounted cords, either front-in or back-in parking reaches effortlessly."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Charging Math (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Applying the **NEC Article 625 80% continuous load rule**, wall-to-wheel conversion losses (`85%` Level 1, `89%` Level 2), and the **13.3% voltage drop** in **208V** multi-family garages shows why the EX30's nimble `64.0 kWh` pack and `3.4 mi/kWh` efficiency make it far friendlier to apartment outlets than oversized luxury SUVs:"
+    },
+    {
+      "type": "table",
+      "caption": "Volvo EX30 Twin Motor Charging Speeds by NEMA Outlet & Hardwired Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (38.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "4.2 mi/hr",
+          "31.4 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "5.5 mi/hr",
+          "23.5 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "11.6 mi/hr",
+          "11.2 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "17.4 mi/hr",
+          "7.5 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "25.2 mi/hr",
+          "5.2 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "29.0 mi/hr",
+          "4.5 hours"
+        ],
+        [
+          "Hardwired EVSE (Max 11.0 kW)",
+          "60A breaker / 48A max (capped 45.8A)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "33.3 mi/hr",
+          "3.9 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even a modest **120V NEMA 5-15** outlet adds **4.2 mi/hr**—recovering **42 to 50 miles** during a 10–12 hour overnight plug-in, enough for many urban commuters. Stepping up to a 24A **NEMA 14-30** dryer circuit recovers 20%–80% in **7.5 hours**, while a 40A **NEMA 14-50** pedestal finishes in **4.5 hours** at home or **5.2 hours** on [208V commercial apartment power](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Home, Apartment & Supercharger Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Storing **38.4 kWh** from 20% to 80% pulls **43.15 kWh** from a Level 2 meter (`89%` efficiency) or **40.85 kWh** from a DC fast charger (`94%` efficiency). In freezing 15°F–25°F winter driving, the **28% climate penalty** drops effective efficiency from `3.40 mi/kWh` to `2.66 mi/kWh` (`102.0 miles` per 20%–80% cycle)."
+    },
+    {
+      "type": "table",
+      "caption": "Volvo EX30 Twin Motor Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "43.15 kWh",
+          "$5.18",
+          "$0.040/mi",
+          "$0.051/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "43.15 kWh",
+          "$7.33",
+          "$0.056/mi",
+          "$0.072/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "43.15 kWh",
+          "$12.51",
+          "$0.096/mi",
+          "$0.123/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "43.15 kWh",
+          "$14.67",
+          "$0.112/mi",
+          "$0.144/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "40.85 kWh",
+          "$15.93",
+          "$0.122/mi",
+          "$0.156/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "40.85 kWh",
+          "$22.88",
+          "$0.175/mi",
+          "$0.224/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gas Break-Even & Supercharger Membership Math",
+      "text": "Against a 28 MPG gas crossover burning **$3.45/gal regular ($0.123/mi)**, the EX30 Twin Motor stays cheaper up to **$0.373/kWh** on Level 2 and **$0.394/kWh** on DCFC in mild weather—or up to **$0.448/kWh** L2 / **$0.474/kWh** DCFC against **$4.15/gal premium ($0.148/mi)**. With **40.85 kWh** metered per 20%–80% DCFC stop, two monthly sessions break even on Electrify America Pass+ (`50.0 kWh` threshold), while three monthly stops clear Tesla's **$12.99/mo** Supercharger membership (`92.8 kWh` threshold)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Two-Adapter & Apartment Charging Kit"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252-Compliant NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks V3/V4 Tesla Superchargers with dual-latch interlock safety and thermal protection.",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V AC, IP65):** Opens apartment, workplace, and hotel Tesla Destination Chargers up to 11.0 kW.",
+        "**Portable Level 1 & Level 2 EVSE (16A–40A, NEMA 5-15 & 14-50, FCC & IP65):** Handles both 12A 120V overnight charging and 40A 240V garage receptacles.",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66) & 150 PSI Cordless Tire Inflator:** Reaches around blocked shared apartment stalls and maintains factory PSI to stop 4%–8% rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Workflow for Seamless EX30 Twin Motor Charging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Filter Tesla stations for V3/V4 NACS compatibility",
+          "text": "Enable NACS adapter vehicle settings in the Tesla app so route planners automatically hide incompatible 150 kW V2 Superchargers."
+        },
+        {
+          "name": "Back into V3 Supercharger bays cleanly",
+          "text": "Because the EX30 port sits on the driver-side rear quarter panel, backing in puts your port directly beside short V3 stall cables."
+        },
+        {
+          "name": "Carry both UL 2252 DC and UL 2251 AC adapters",
+          "text": "Keep the 500A/1000V DC adapter for highway Superchargers and the 48A/250V AC adapter for hotel or apartment Wall Connectors."
+        },
+        {
+          "name": "Respect NEC 80% limits on apartment outlets",
+          "text": "Set your portable charger to 12A on 15A 120V outlets, 24A on 30A dryer plugs, or 40A on 50A NEMA 14-50 pedestals."
+        },
+        {
+          "name": "Compare network passes before peak fast charging",
+          "text": "Compare Tesla Supercharger non-member vs. member rates ($0.38–$0.39/kWh off-peak vs. $0.56/kWh peak) in our [Volvo EX30 Twin Motor fast charging guide](/ev-cost-per-mile-by-model/volvo-ex30-twin-fast-charging-cost/) and [EX30 cost per mile breakdown](/ev-cost-per-mile-by-model/volvo-ex30-twin-cost-per-mile/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Volvo EX30 Twin Motor home, apartment 208V, and Tesla Supercharger membership costs per mile in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Tool."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Volvo EX30 Twin Motor charge at Tesla Superchargers?",
+      "a": "Yes. With adapter-based Supercharger access, the Volvo EX30 Twin Motor can fast charge at V3 and V4 Tesla Superchargers using a UL 2252-compliant NACS-to-CCS1 DC adapter rated 500A / 1,000V DC. Older 150 kW V2 Superchargers remain incompatible."
+    },
+    {
+      "q": "Can I use my NACS-to-CCS1 Supercharger adapter on a Tesla Destination Charger?",
+      "a": "No. A DC NACS-to-CCS1 adapter bridges only the lower DC pins and leaves the top J1772 AC pins disconnected. To charge at an AC Tesla Wall Connector or Destination Charger, you need a separate UL 2251 Tesla-to-J1772 AC adapter (48A / 250V)."
+    },
+    {
+      "q": "Does the Volvo EX30 Twin Motor block two stalls at V3 Tesla Superchargers?",
+      "a": "No. Because Volvo placed the EX30's CCS1 port on the driver-side rear quarter panel—matching Tesla's port layout—backing straight into a V3 stall lets the short cable reach cleanly without blocking the neighboring stall."
+    },
+    {
+      "q": "Is a 120V apartment outlet enough for daily Volvo EX30 Twin Motor commuting?",
+      "a": "At 12A continuous (1.44 kW wall / 1.22 kW stored at 85% efficiency), a standard NEMA 5-15 outlet adds 4.2 miles per hour, or 42 to 50 miles in a 10–12 hour overnight session. That covers typical daily urban driving, while a 20%–80% refill takes 31.4 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/polestar-3-lr-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/lucid-air-pure-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/mini-countryman-se-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

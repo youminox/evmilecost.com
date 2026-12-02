@@ -1,0 +1,183 @@
+{
+  "slug": "jeep-wrangler-4xe-electric-vs-gas-cost",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/jeep-wrangler-4xe-electric-vs-gas-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "jeep wrangler 4xe phev electric vs gas cost",
+  "title": "Jeep Wrangler 4xe PHEV: Electric vs. Gas Cost Per Mile Break-Even",
+  "seoTitle": "Jeep Wrangler 4xe Electric vs. Gas Cost Per Mile Break-Even",
+  "metaDescription": "Jeep Wrangler 4xe cost per mile: $0.090–$0.133 home EV vs. $0.173 regular gas (20 MPG), breaking even at $0.230/kWh Level 2. Run our calculator.",
+  "excerpt": "Compare wall-metered electric cost per mile against 20 MPG hybrid gasoline operation for the Jeep Wrangler 4xe PHEV. Discover the exact $/kWh ceiling where filling up with gas becomes cheaper than plugging in at an apartment or public Level 2 station.",
+  "quickAnswer": "Rated at 1.5 mi/kWh (66.7 kWh/100 mi) in electric mode and 20 MPG in hybrid mode, the Jeep Wrangler 4xe PHEV costs $0.0899/mi on $0.12/kWh home off-peak TOU and $0.1273/mi on $0.17/kWh residential Level 2 versus $0.1725/mi on $3.45/gal regular gas ($0.2075/mi on $4.15/gal premium). At $3.45/gal regular, gas becomes cheaper than electricity above $0.230/kWh on Level 2 (89% efficiency) or $0.220/kWh on 120V Level 1 (85% efficiency).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front view of a rugged dark green boxy 4x4 plug-in hybrid SUV parked in a residential US gravel-and-concrete driveway plugged into a wall-mounted J1772 Level 2 charging cable on a timber post, clear morning sunlight, pine trees in background, zero text, words, logos, or watermarks",
+    "alt": "Jeep Wrangler 4xe style 4x4 plug-in hybrid SUV plugged into a residential Level 2 J1772 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Wrangler 4xe Dual-Fuel Math: 1.5 mi/kWh vs. 20 MPG"
+    },
+    {
+      "type": "p",
+      "text": "The **Jeep Wrangler 4xe PHEV** pairs a **14.8 kWh usable battery** (21 miles EPA electric range; 22.2 miles at 1.5 mi/kWh) with a turbocharged 2.0-liter four-cylinder engine that delivers **20 MPG combined** once the pack depletes. Because boxy 4x4 aerodynamics and all-terrain tires give the Wrangler 4xe a steep **66.7 kWh/100 mi** electric appetite (**1.5 mi/kWh**), its electricity cost per mile climbs faster with every penny per kWh than a sleek crossover or hatchback."
+    },
+    {
+      "type": "p",
+      "text": "Still, **20 MPG gasoline is expensive too**—burning **$0.1725 per mile** at **$3.45/gal regular** (87 octane minimum) and **$0.2075 per mile** at **$4.15/gal premium** (91 octane recommended by Stellantis for peak 2.0T performance). Factoring in **85% Level 1** (15% loss) and **89% Level 2** (11% loss) wall-to-wheel efficiency, the table below benchmarks every major US charging tier."
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Wrangler 4xe Electric vs. Gas Cost Per Mile & Full-Pack Spend (Mild 65°F–75°F)",
+      "headers": [
+        "Fuel / Charging Tier",
+        "Rate",
+        "Eff. (%)",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "1,000 mi Spend",
+        "Full 14.8 kWh Charge"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU (L2)", "$0.12/kWh", "89%", "74.91 kWh", "$0.0899/mi", "$89.89", "$2.00 (16.63 kWh)"],
+        ["US Residential Avg (L2)", "$0.17/kWh", "89%", "74.91 kWh", "$0.1273/mi", "$127.34", "$2.83 (16.63 kWh)"],
+        ["Home 120V Outlet (L1)", "$0.17/kWh", "85%", "78.43 kWh", "$0.1333/mi", "$133.33", "$2.96 (17.41 kWh)"],
+        ["Regular Gas (20 MPG)", "$3.45/gal", "—", "50.0 gal/1k mi", "$0.1725/mi", "$172.50", "$3.62 (for 21 mi)"],
+        ["Premium Gas (20 MPG)", "$4.15/gal", "—", "50.0 gal/1k mi", "$0.2075/mi", "$207.50", "$4.36 (for 21 mi)"],
+        ["Apartment Shared L2", "$0.29/kWh", "89%", "74.91 kWh", "$0.2172/mi", "$217.23", "$4.82 (16.63 kWh)"],
+        ["Public Retail L2", "$0.34/kWh", "89%", "74.91 kWh", "$0.2547/mi", "$254.68", "$5.65 (16.63 kWh)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Exact $/kWh Break-Even Ceiling for Regular vs. Premium Gas"
+    },
+    {
+      "type": "p",
+      "text": "To find the exact tariff where plugging in your Wrangler 4xe stops saving money, apply the break-even equation: **Break-Even $/kWh = (Local Gas $/gal ÷ 20 MPG) × Real EV mi/kWh × Charging Efficiency**. Because the Wrangler 4xe uses an **SAE J1772 AC-only port** (`maxAcKw: 7.2`, `maxDcKw: 0`), only Level 1 (`0.85`) and Level 2 (`0.89`) efficiencies apply."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Wrangler 4xe Break-Even Ceilings: $0.230/kWh Regular vs. $0.277/kWh Premium",
+      "text": "At **$3.45/gal regular unleaded** (`$0.1725/mi`), your Wrangler 4xe breaks even at **$0.230/kWh on Level 2** and **$0.220/kWh on 120V Level 1**. If you fuel with **$4.15/gal 91-octane premium** (`$0.2075/mi`), the Level 2 ceiling rises to **$0.277/kWh** (`$0.265/kWh` on Level 1). Either way, a **$0.29/kWh apartment garage pedestal (`$0.2172/mi`)** or **$0.34/kWh retail station (`$0.2547/mi`)** loses money compared to filling the gas tank."
+    },
+    {
+      "type": "h2",
+      "text": "How Summer Heat & Freezing Winters Compress Your Break-Even Rate"
+    },
+    {
+      "type": "p",
+      "text": "Off-roaders and cold-climate commuters lose electric margin quickly when temperatures swing. Under **95°F+ summer A/C loads** (`1.13x` consumption), real efficiency drops from `1.50` to **`1.33 mi/kWh`**, lifting `$0.17/kWh` Level 2 cost to **`$0.1439/mi`** and pulling the regular-gas Level 2 break-even threshold down to **`$0.204/kWh`**."
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F freezing winters** (`1.28x` penalty), cabin resistive heating and cold lithium-ion cells pull efficiency down to **`1.17 mi/kWh`**. At `$0.17/kWh`, Level 2 rises to **`$0.1630/mi`** and 120V Level 1 hits **`$0.1707/mi`**—virtually identical to `$3.45/gal` regular gas (`$0.1725/mi`)! Even worse, below roughly 15°F or during **Fuel and Oil Refresh Mode (FORM)**, the Wrangler 4xe automatically starts the 2.0L turbo engine to protect oil viscosity and cabin defrosting, turning short cold commutes into blended gas-and-electric trips."
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Wrangler 4xe Seasonal Cost Per Mile & Break-Even Ceiling ($3.45/gal Regular)",
+      "headers": [
+        "Climate Scenario",
+        "Real EV Eff.",
+        "Home TOU ($0.12 L2)",
+        "Home Avg ($0.17 L2)",
+        "Home L1 ($0.17)",
+        "Break-Even L2 Rate"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F, 1.00x)", "1.50 mi/kWh", "$0.0899/mi", "$0.1273/mi", "$0.1333/mi", "$0.230/kWh"],
+        ["Hot Summer (95°F+, 1.13x)", "1.33 mi/kWh", "$0.1016/mi", "$0.1439/mi", "$0.1507/mi", "$0.204/kWh"],
+        ["Freezing Winter (15°F–25°F, 1.28x)", "1.17 mi/kWh", "$0.1151/mi", "$0.1630/mi", "$0.1707/mi", "$0.180/kWh"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Right-Sizing Charging Gear for a 7.2 kW Wrangler 4xe"
+    },
+    {
+      "type": "p",
+      "text": "Because the Wrangler 4xe accepts up to **7.2 kW AC** (30A continuous at 240V) and carries **14.8 kWh usable**, matching the right cord keeps your hardware cost low while protecting your break-even savings:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Overnight residential 120V outlets:** A **Lectron Level 1 EV Charger (12A–15A, 120V AC, NEMA 5-15, SAE J1772, FCC / IP65)** or a long **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, ETL Listed)** refills the pack in **12.1 hours on 120V/12A** or **4.3 hours on 240V/16A**—respecting the **NEC 80% continuous load limit** (12A max on 15A circuits, 16A max on 20A circuits).",
+        "**Unlocking complimentary hotel or condo Tesla plugs:** A **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65)** lets your Wrangler 4xe draw its full `7.2 kW` from AC Tesla Destination Chargers and Wall Connectors (never DC Superchargers).",
+        "**Reaching past blocked shared pedestals:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges full adjacent bays at free workplace or apartment stations.",
+        "**Winter 12V auxiliary protection:** Keep a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** under the cargo floor so a drained 12V battery never locks out high-voltage contactors on cold trailheads."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Use e-Save Mode on Highways to Maximize Electric Dollar Savings",
+      "text": "Pushing a boxy Wrangler 4xe at 70–75 mph on electric power drains the 14.8 kWh battery well below `1.5 mi/kWh`. Switch to **e-Save (Battery Save)** on fast interstate stretches so the 2.0T hybrid handles steady cruising, then toggle back to **Electric mode** on city streets and slow trails where regenerative braking shines."
+    },
+    {
+      "type": "h2",
+      "text": "Four Rules to Keep Wrangler 4xe Charging Profitable"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enforce a strict $0.23/kWh cutoff at regular gas prices",
+          "text": "Skip paid public and apartment stations charging `$0.25–$0.49/kWh` unless local gas exceeds `$3.80–$4.35/gal`."
+        },
+        {
+          "name": "Enroll in overnight utility Time-of-Use rates",
+          "text": "Charging at `$0.12/kWh` off-peak (`$0.0899/mi`) cuts fuel costs **48% below regular gas** and **57% below premium gas** (`$117.61` saved per 1,000 EV miles)."
+        },
+        {
+          "name": "Use regular 87 octane unless towing or hot-weather wheeling",
+          "text": "Stellantis permits 87 octane minimum (`$3.45/gal`) while recommending 91 octane (`$4.15/gal`) for peak performance; running 87 in daily commuting trims gas costs by `$0.035/mi`."
+        },
+        {
+          "name": "Verify your local $/kWh vs. gas price in our calculator",
+          "text": "Test your exact utility tariff, climate zone, and fuel price inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact Wrangler 4xe electric vs. gas break-even price in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare home vs. apartment rates in our [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "At what electricity price does gas become cheaper than charging a Jeep Wrangler 4xe?",
+      "a": "At $3.45/gal regular gasoline and 20 MPG hybrid efficiency ($0.1725/mi), the Jeep Wrangler 4xe breaks even at $0.230/kWh on 89%-efficient Level 2 charging and $0.220/kWh on 85%-efficient 120V Level 1 charging. On $4.15/gal premium fuel ($0.2075/mi), the Level 2 break-even rises to $0.277/kWh."
+    },
+    {
+      "q": "How much does it cost to fully charge a Jeep Wrangler 4xe at home?",
+      "a": "Refilling the 14.8 kWh usable battery draws 16.63 kWh from the wall on Level 2 (89% efficiency) or 17.41 kWh on 120V Level 1 (85% efficiency). At $0.17/kWh US residential rates, a full charge costs $2.83 on Level 2 or $2.96 on Level 1; at $0.12/kWh overnight TOU, it drops to $2.00."
+    },
+    {
+      "q": "Why does apartment charging at $0.29/kWh lose money on a Wrangler 4xe?",
+      "a": "Because the Wrangler 4xe averages 1.5 mi/kWh in electric mode, $0.29/kWh at 89% Level 2 efficiency translates to $0.2172 per mile ($4.82 per full 16.63 wall-kWh session). That is $0.0447/mi costlier than $3.45/gal regular gas ($0.1725/mi) and even slightly above $4.15/gal premium gas ($0.2075/mi)."
+    },
+    {
+      "q": "How much does winter cold hurt Wrangler 4xe electric vs. gas savings?",
+      "a": "Freezing 15°F–25°F driving adds a 28% energy penalty (1.28x consumption), lowering electric efficiency from 1.50 to 1.17 mi/kWh and cutting the $3.45/gal Level 2 break-even rate from $0.230/kWh down to $0.180/kWh. In addition, Jeep's FORM winter mode may run the gas engine automatically for cabin heat and oil protection."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/jeep-wrangler-4xe-level-1-vs-level-2-charge-time/",
+    "/phev-electric-vs-gas-costs/jeep-wrangler-4xe-monthly-fuel-and-electricity-budget/",
+    "/phev-electric-vs-gas-costs/jeep-grand-cherokee-4xe-apartment-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

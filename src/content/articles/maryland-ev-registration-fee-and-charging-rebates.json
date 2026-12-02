@@ -1,0 +1,175 @@
+{
+  "slug": "maryland-ev-registration-fee-and-charging-rebates",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/maryland-ev-registration-fee-and-charging-rebates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "maryland ev registration fee and charging rebates",
+  "title": "Maryland EV Registration Fee ($125/Yr) & MEA / EVsmart Rebates",
+  "seoTitle": "Maryland EV Registration Fee ($125/Yr), MEA & EVsmart Rebates",
+  "metaDescription": "Maryland's $125/yr EV surcharge ($100 PHEV) adds 1.04¢/mi at 12,000 mi/yr. Offset it via MEA's $700 EVSE rebate & BGE/Pepco $0.12/kWh TOU. Run our tool.",
+  "excerpt": "Maryland levies a $125 annual EV registration surcharge ($100 for PHEVs), yet stacking MEA's 50% up-to-$700 EVSE rebate with BGE and Pepco $0.12/kWh TOU rates and Smart Charge Management bill credits wipes out the surcharge completely. See full condo Right-to-Charge and apartment L2 math.",
+  "quickAnswer": "Maryland's $125/year BEV registration surcharge ($100/year for PHEVs) adds $0.010/mi (1.04¢/mi) at 12,000 miles/year—or $0.021/mi (2.08¢/mi) at 6,000 miles/year, equal to +$0.031/kWh at 30 kWh/100 mi and 89% Level 2 efficiency. Switching from BGE or Pepco's $0.18/kWh residential rate ($853.09/yr all-in, tying a 48 MPG hybrid on $3.42/gal gas) to $0.12/kWh off-peak TOU saves $242.70/year—nearly twice the $125 state fee—and adding MEA's $700 EVSE rebate plus utility Smart Charge credits ($120–$240/yr) turns the surcharge into net positive savings.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp early evening photograph of a Baltimore Maryland brick townhome and rear parking pad equipped with a smart Level 2 EV wallbox wired beside a utility submeter, an electric sedan plugged in under warm porch lighting at twilight, wide three-quarter angle, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric sedan charging at a Baltimore brick townhome Level 2 charger at twilight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Maryland's $125 EV & $100 PHEV Surcharge Converted to Cents per Mile"
+    },
+    {
+      "type": "p",
+      "text": "On top of standard MVA weight-based vehicle registration fees, Maryland collects a dedicated **$125/year registration surcharge on battery electric vehicles (BEVs)** and a **$100/year surcharge on plug-in hybrids (PHEVs)** (while imposing **$0/kWh in statewide public charging excise taxes**). Because the surcharge is a flat annual charge, low-mileage urban condo commuters pay twice as much per mile as suburban I-95 or I-270 commuters."
+    },
+    {
+      "type": "table",
+      "caption": "Maryland $125/Yr BEV & $100/Yr PHEV Surcharge Amortized by Mileage (30 kWh/100 mi, 89% L2)",
+      "headers": [
+        "Annual Miles Driven",
+        "BEV Surcharge ($125/Yr)",
+        "Equivalent $/kWh (BEV)",
+        "PHEV Surcharge ($100/Yr) Impact (Electric Miles)"
+      ],
+      "rows": [
+        ["6,000 mi/yr (Urban Condo Renter)", "2.08¢/mi ($0.021/mi)", "+$0.062/kWh", "1.67¢/mi ($0.017/mi)"],
+        ["9,000 mi/yr (Metro Commuter)", "1.39¢/mi ($0.014/mi)", "+$0.041/kWh", "1.11¢/mi ($0.011/mi)"],
+        ["12,000 mi/yr (US Baseline)", "1.04¢/mi ($0.010/mi)", "+$0.031/kWh", "0.83¢/mi ($0.008/mi)"],
+        ["15,000 mi/yr (DC–Baltimore Corridor)", "0.83¢/mi ($0.008/mi)", "+$0.025/kWh", "0.67¢/mi ($0.007/mi)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "BGE & Pepco Rates vs. $3.42/Gal Gas & 48 MPG Hybrids"
+    },
+    {
+      "type": "p",
+      "text": "Across Baltimore (**BGE**) and Montgomery/Prince George's counties (**Pepco MD**), standard residential electricity averages **$0.18/kWh**, while off-peak EV Time-of-Use (TOU) rates drop to **$0.12/kWh**. Apartment shared Level 2 garages typically bill **$0.30/kWh**, and public DC fast chargers average **$0.52/kWh** in Baltimore ($0.54/kWh in Bethesda)—all competing against **$3.42/gal Maryland regular gasoline**."
+    },
+    {
+      "type": "table",
+      "caption": "Maryland Annual EV Fuel + $125 Fee vs. $3.42/Gal Gas & Hybrid (12,000 mi/yr, 30 kWh/100 mi)",
+      "headers": [
+        "Charging Tier (BGE / Pepco Benchmark)",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Annual Fuel Bill",
+        "Total w/ $125 Fee",
+        "All-In Cost/Mile"
+      ],
+      "rows": [
+        ["BGE / Pepco Off-Peak EV TOU (L2)", "$0.12", "89% (4,045 kWh)", "$485.39", "$610.39", "$0.051/mi"],
+        ["BGE / Pepco Flat Residential (L2)", "$0.18", "89% (4,045 kWh)", "$728.09", "$853.09", "$0.071/mi"],
+        ["Home 120V Outlet (L1, 15% Loss)", "$0.18", "85% (4,235 kWh)", "$762.35", "$887.35", "$0.074/mi"],
+        ["Apartment Shared Garage (L2)", "$0.30", "89% (4,045 kWh)", "$1,213.48", "$1,338.48", "$0.112/mi"],
+        ["Baltimore Public DC Fast Charging (DCFC)", "$0.52", "94% (3,830 kWh)", "$1,991.49", "$2,116.49", "$0.176/mi"],
+        ["28 MPG Gas Car ($3.42/gal)", "Gas", "428.6 gal", "$1,465.71", "$1,465.71", "$0.122/mi"],
+        ["48 MPG Non-Plug-In Hybrid ($3.42/gal)", "Gas", "250.0 gal", "$855.00", "$855.00", "$0.071/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the flat residential row: on **$0.18/kWh standard power** ($728.09/yr fuel + $125 fee = **$853.09/yr**, **$0.071/mi**), an EV basically ties a 48 MPG hybrid burning $3.42/gal gas ($855.00/yr)—and hot Mid-Atlantic **95°F+ summer afternoons (1.13x A/C penalty)** push residential fuel pace to **$822.74/year**. Dropping onto **$0.12/kWh BGE/Pepco TOU** ($610.39/yr all-in) saves **$242.70/year**, covering nearly twice the $125 EV surcharge and undercutting a 48 MPG hybrid by **$244.61/year**. Meanwhile, **$0.30/kWh apartment L2** ($1,338.48/yr all-in) beats a 28 MPG gas car by $127.23/yr, whereas 100% **$0.52/kWh public DCFC** ($2,116.49/yr all-in) loses to gas by **$650.78/year**! Explore Baltimore benchmarks in our [Baltimore EV charging cost guide](/city-ev-charging-costs/baltimore-ev-charging-cost/)."
+    },
+    {
+      "type": "h2",
+      "text": "MEA's $700 Rebate, BGE/Pepco EVsmart Credits & Federal 30C"
+    },
+    {
+      "type": "p",
+      "text": "Maryland offers one of the East Coast's most complete rebate stacks to erase the $125 annual surcharge:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Maryland Energy Administration (MEA) Residential EVSE Rebate:** Reimburses **50% of eligible smart Level 2 equipment and installation costs up to $700**, immediately paying for more than five years of Maryland's $125 EV surcharge.",
+        "**BGE & Pepco EVsmart Programs:** Both utilities operate **EVsmart** off-peak Time-of-Use tariffs ($0.12/kWh benchmark) and **Smart Charge Management (SCM)** bill credits—typically returning **$120–$240/year** for managed overnight charging, directly offsetting the $125 MVA fee—plus generous **multifamily make-ready/equipment incentives** for apartment landlords and HOAs (see our [BGE EVsmart guide](/ev-charging-rebates-and-incentives/bge-evsmart-maryland-charger-rebate/) and [Pepco EVsmart guide](/ev-charging-rebates-and-incentives/pepco-dc-and-maryland-ev-smart-credits/)).",
+        "**Federal Section 30C Tax Credit:** Homeowners and multifamily associations in qualifying non-urban or low-income Maryland census tracts can claim **30% up to $1,000 residential** (or up to 30% / $100,000 per commercial/MUD unit) via IRS Form 8911."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Stacking MEA ($700) + EVsmart Credits ($120–$240/Yr) Wipes Out the $125 Fee",
+      "text": "Even before counting $242.70/yr in TOU rate savings, enrolling an approved smart Level 2 wallbox in **BGE or Pepco Smart Charge Management** (~$120–$240/yr in bill credits) covers 96% to 192% of Maryland's $125/year EV surcharge on its own."
+    },
+    {
+      "type": "h2",
+      "text": "Condo Right-to-Charge (§ 11-111.4) & NEC 80% Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "Under **Maryland Real Property § 11-111.4**, condominium and HOA boards cannot prohibit unit owners from installing EV charging equipment in deeded or assigned parking spaces when the owner handles installation costs, safety compliance, and insurance. Upgrading from 120V Level 1 (85% efficiency, $762.35/yr at $0.18/kWh) to 240V Level 2 (89% efficiency, $728.09/yr) saves **$34.26/year** in heat waste while unlocking MEA and utility smart-charger eligibility. Follow **NEC Article 625 80% continuous-load limits** (40A max on a 50A/240V NEMA 14-50 outlet, 32A on 40A, 12A on 15A/120V). Review HOA procedures in our [Maryland Right-to-Charge law guide](/apartment-ev-charging-guides/maryland-right-to-charge-law/)."
+    },
+    {
+      "type": "p",
+      "text": "Two smart ENERGY STAR models fit Maryland's MEA and EVsmart requirements cleanly: the **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 plug-in, 16A–50A on 240V AC, SAE J1772, UL Listed / ENERGY STAR)** auto-syncs with BGE and Pepco TOU windows, while the **Emporia Smart Level 2 EV Charger (NEMA 14-50, 6A–48A on 240V AC, SAE J1772, UL 2594 / ENERGY STAR)** provides a **NEMA 4 watertight enclosure** for Baltimore rowhome alleys and exports exact kWh logs for HOA/landlord submetering."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook for Maryland EV & PHEV Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Apply for MEA's 50% up-to-$700 Residential EVSE Rebate",
+          "text": "Verify program funding status and purchase an ENERGY STAR smart Level 2 unit before wiring your 240V circuit."
+        },
+        {
+          "name": "Enroll in BGE or Pepco $0.12/kWh EV TOU + Smart Charge Management",
+          "text": "Combine $242.70/yr in TOU rate savings with $120–$240/yr in managed-charging credits to erase the $125 MVA fee."
+        },
+        {
+          "name": "Pitch EVsmart multifamily rebates to your landlord or condo board",
+          "text": "Point apartment managers to BGE and Pepco EVsmart property incentives alongside Maryland Real Property § 11-111.4 condo protections."
+        },
+        {
+          "name": "Avoid 100% public DCFC at $0.52–$0.54/kWh",
+          "text": "Full reliance on DC fast charging ($2,116.49/yr all-in) costs $650.78/year more than a 28 MPG gas car on $3.42/gal fuel."
+        },
+        {
+          "name": "Check Federal 30C census-tract eligibility on IRS Form 8911",
+          "text": "If your Maryland address sits in a qualifying census tract, stack the 30% up-to-$1,000 federal credit with MEA's $700 state rebate."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model Maryland's $125 BEV or $100 PHEV surcharge, BGE/Pepco TOU rates, and MEA rebates in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is Maryland's annual EV and PHEV registration surcharge?",
+      "a": "Maryland charges a $125 annual surcharge for battery electric vehicles (1.04¢/mi at 12,000 miles/year, or 2.08¢/mi at 6,000 miles/year) and $100/year for plug-in hybrids, collected on top of standard MVA weight-based registration fees."
+    },
+    {
+      "q": "How does the Maryland Energy Administration (MEA) EVSE rebate work?",
+      "a": "The MEA Residential EVSE Rebate Program covers 50% of eligible smart Level 2 charger hardware and installation costs up to $700—worth more than five years of Maryland's $125 EV surcharge—when active funding cycles are open."
+    },
+    {
+      "q": "Do BGE and Pepco pay ongoing bill credits for off-peak EV charging?",
+      "a": "Yes. Both BGE and Pepco operate EVsmart Time-of-Use rates ($0.12/kWh benchmark vs. $0.18/kWh standard, saving $242.70/year over 12,000 miles) and Smart Charge Management bill credits ($120–$240/year) for residential EV drivers using approved smart chargers or vehicle telematics."
+    },
+    {
+      "q": "Can Maryland condo owners install an EV charger if the HOA objects?",
+      "a": "Under Maryland Real Property § 11-111.4, condo associations cannot prohibit compliant EV charger installations in unit owners' dedicated parking spaces, provided the owner pays installation, metering, insurance, and electrical code costs."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/minnesota-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/mississippi-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/nebraska-ev-registration-fee-and-charging-rebates/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

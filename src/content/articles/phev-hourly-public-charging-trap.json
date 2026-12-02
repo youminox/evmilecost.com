@@ -1,0 +1,187 @@
+{
+  "slug": "phev-hourly-public-charging-trap",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-hourly-public-charging-trap/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev hourly public charging cost trap",
+  "title": "Why Hourly Level 2 Station Fees Cost PHEV Drivers 2x Gas",
+  "seoTitle": "PHEV Hourly Public Charging Trap: Why $2/hr Beats Gas by 2x",
+  "metaDescription": "PHEV hourly Level 2 fees trap 3.3–3.5 kW chargers at $0.57–$0.61/kWh ($0.17–$0.28/mi), costing 2x $3.45/gal gas. Check rates in our EV calculator.",
+  "excerpt": "Time-billed public Level 2 chargers punish plug-in hybrids with slow 3.3 kW to 7.2 kW onboard chargers while letting 11.5 kW full EVs pay half as much per kWh. Calculate the hidden $/kWh rate on hourly stations, 208V garage derating, and idle-fee traps.",
+  "quickAnswer": "When a public Level 2 station bills $2.00 per hour instead of per kWh, a 3.3 kW PHEV (such as a Prius Prime or Ford Escape PHEV) draws only 3.3 kWh in 60 minutes—resulting in an effective electricity rate of $0.606/kWh ($0.1702/mi on a Prius Prime, or 2.57x the $0.0663/mi cost of $3.45/gal gas). Even a 3.5 kW Mitsubishi Outlander PHEV pays $0.571/kWh ($0.2792/mi, 2.10x gas), and commercial 208V pedestals push effective rates even higher.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide daylight shot of a plug-in hybrid hatchback parked in a US municipal parking garage plugged into a commercial wall-mounted J1772 Level 2 charging pedestal with concrete pillars and overhead garage lighting, natural daylight entering from open garage side, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Plug-in hybrid car connected to a commercial Level 2 pedestal in a US municipal parking garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Time-Based Level 2 Billing Punishes Slow Onboard Chargers"
+    },
+    {
+      "type": "p",
+      "text": "Across US municipal parking decks, university campuses, and retail centers, many older Level 2 stations still charge **by the hour** (`$1.00/hr`, `$1.50/hr`, `$2.00/hr`, or `$3.00/hr`) rather than per kilowatt-hour. That pricing structure hides a massive mathematical disparity: the station sells time, not electricity, so your effective `$/kWh` rate depends entirely on how fast your vehicle's onboard AC charger pulls power."
+    },
+    {
+      "type": "p",
+      "text": "A modern **11.5 kW BEV** plugged into a `$2.00/hr` pedestal absorbs `11.5 kWh` in an hour (`$0.174/kWh`). By contrast, mainstream US PHEVs restrict AC input to **3.3 kW** (`Toyota Prius Prime`, `Ford Escape PHEV`, `Kia Niro PHEV`), **3.5 kW** (`Mitsubishi Outlander PHEV`), **6.6 kW** (`Toyota RAV4 Prime`, `Chrysler Pacifica Hybrid`), or **7.2 kW** (`Kia Sportage PHEV`, `Jeep Wrangler 4xe`). At `$2.00/hr`, a **3.3 kW PHEV** buys electricity at **$0.606/kWh**—more than **2.5 times higher** than its `$0.236/kWh` gasoline break-even ceiling."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Quick Hourly-to-kWh Conversion Formula",
+      "text": "Before tapping your phone at any time-billed pedestal, calculate: **Effective $/kWh = Hourly Fee ÷ Actual Onboard AC kW**. At **$1.50/hr**, a **3.3 kW** PHEV pays **$0.455/kWh**, a **3.5 kW** Outlander pays **$0.429/kWh**, and even a **6.6 kW** RAV4 Prime pays **$0.227/kWh**—rising to **$0.303/kWh** at **$2.00/hr**."
+    },
+    {
+      "type": "h2",
+      "text": "Effective $/kWh & $/Mile Across $1.00/hr to $3.00/hr Stations"
+    },
+    {
+      "type": "p",
+      "text": "Applying **89% Level 2 charging efficiency** against **$3.45/gal regular gasoline**, the table below exposes how fast hourly Level 2 fees surpass gasoline cost per mile across five popular US PHEV onboard charger tiers."
+    },
+    {
+      "type": "table",
+      "caption": "Effective $/kWh & Cost Per Mile on Hourly Public Level 2 Stations (89% Eff. vs. $3.45/gal Gas)",
+      "headers": [
+        "PHEV & Onboard AC Limit",
+        "Gas $/Mi (MPG)",
+        "$1.00/hr Station",
+        "$1.50/hr Station",
+        "$2.00/hr Station",
+        "$3.00/hr Station"
+      ],
+      "rows": [
+        [
+          "Toyota Prius Prime (3.3 kW · 4.0 mi/kWh)",
+          "$0.0663/mi (52 MPG)",
+          "$0.303/kWh · $0.0851/mi (1.28x gas)",
+          "$0.455/kWh · $0.1277/mi (1.92x gas)",
+          "**$0.606/kWh · $0.1702/mi (2.57x gas)**",
+          "$0.909/kWh · $0.2554/mi (3.85x gas)"
+        ],
+        [
+          "Mitsubishi Outlander PHEV (3.5 kW · 2.3 mi/kWh)",
+          "$0.1327/mi (26 MPG)",
+          "$0.286/kWh · $0.1396/mi (1.05x gas)",
+          "$0.429/kWh · $0.2094/mi (1.58x gas)",
+          "**$0.571/kWh · $0.2792/mi (2.10x gas)**",
+          "$0.857/kWh · $0.4187/mi (3.16x gas)"
+        ],
+        [
+          "Chrysler Pacifica Hybrid (6.6 kW · 2.4 mi/kWh)",
+          "$0.1150/mi (30 MPG)",
+          "$0.152/kWh · $0.0709/mi (0.62x gas)",
+          "$0.227/kWh · $0.1064/mi (0.93x gas)",
+          "**$0.303/kWh · $0.1419/mi (1.23x gas)**",
+          "$0.455/kWh · $0.2128/mi (1.85x gas)"
+        ],
+        [
+          "Toyota RAV4 Prime (6.6 kW · 2.9 mi/kWh)",
+          "$0.0908/mi (38 MPG)",
+          "$0.152/kWh · $0.0587/mi (0.65x gas)",
+          "$0.227/kWh · $0.0881/mi (0.97x gas)",
+          "**$0.303/kWh · $0.1174/mi (1.29x gas)**",
+          "$0.455/kWh · $0.1761/mi (1.94x gas)"
+        ],
+        [
+          "Kia Sportage PHEV (7.2 kW · 2.9 mi/kWh)",
+          "$0.0986/mi (35 MPG)",
+          "$0.139/kWh · $0.0538/mi (0.55x gas)",
+          "$0.208/kWh · $0.0807/mi (0.82x gas)",
+          "**$0.278/kWh · $0.1076/mi (1.09x gas)**",
+          "$0.417/kWh · $0.1614/mi (1.64x gas)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Compounders: 208V Garage Power, Taper & Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "Even if a `$1.50/hr` station looks barely acceptable on paper for a **6.6 kW** RAV4 Prime (`$0.227/kWh`), three real-world garage traps routinely push actual costs 15% to 50% higher:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Commercial 208V three-phase derating (`0.867x` speed):** Most commercial garages and office decks run on **208V AC** rather than residential **240V AC**. Since amperage stays fixed, delivered power drops **13.3%**: a 3.3 kW charger pulls `~2.86 kW` (`$0.699/kWh` at `$2.00/hr`), a 3.5 kW Outlander pulls `~3.03 kW` (`$0.659/kWh`), and a 6.6 kW charger falls to `~5.72 kW` (`$0.350/kWh` at `$2.00/hr`, `$0.1355/mi` on a RAV4 Prime).",
+        "**Shared dual-port power splitting:** Many retail ChargePoint pedestals split a single `6.6 kW` or `7.2 kW` circuit between two plugs. When another EV plugs in beside you, your 6.6 kW PHEV suddenly drops to `3.3 kW` while the hourly clock keeps ticking at full price—doubling your `$/kWh` overnight.",
+        "**Top-of-pack taper (`80%–100%`) and idle penalties:** During the final 20% cell-balancing phase, PHEV intake tapers down below 1.5 kW. Leaving a car plugged in past 100% triggers both hourly billing and **$0.25–$0.50/minute idle fees** (`$15–$30/hour`)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Hourly Public Charging Makes Sense—and Better Alternatives"
+    },
+    {
+      "type": "p",
+      "text": "Hourly public charging only wins financially for a PHEV when **all three conditions** hold: (1) the station bills **$1.00/hr or less** on a **6.6–7.2 kW** PHEV (or offers bundled parking where EV charging is included at zero surcharge), (2) you unplug before cell balancing tapers power near 95%–100%, and (3) local regular gasoline sits well above `$3.45/gal`. Otherwise, driving in hybrid gas mode saves money every single time."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Build a Zero-Markup Charging Routine Instead",
+      "text": "Skip hourly public pedestals and capture residential or complimentary AC rates with an **ETL-listed 16A dual-voltage (120V/240V) portable J1772 cord (28 ft)** or a **12A–15A 120V NEMA 5-15 portable cord (FCC / IP65)** on apartment outlets. When traveling, a **UL 2251 48A / 250V AC NACS-to-J1772 adapter** opens free hotel Tesla Destination Chargers overnight."
+    },
+    {
+      "type": "h2",
+      "text": "Three-Step Audit Before Using Any Time-Billed Charger"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Identify your PHEV's exact onboard AC kW limit",
+          "text": "Know whether your car caps at 3.3–3.6 kW (most sedans and compact PHEVs) or 6.6–7.4 kW before comparing hourly rates."
+        },
+        {
+          "name": "Assume 208V commercial derating in parking garages",
+          "text": "Multiply your car's 240V kW rating by 0.867, then divide the hourly station fee by that lower kW number."
+        },
+        {
+          "name": "Compare the result to your gas break-even ceiling",
+          "text": "If effective $/kWh tops $0.22–$0.27/kWh (or $0.17–$0.21/kWh in freezing winter), keep the cord in the trunk and drive on gas."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your vehicle's exact hourly vs. per-kWh station math against local gas prices in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/) or [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do hourly public Level 2 chargers cost PHEVs twice as much as gasoline?",
+      "a": "Most PHEVs accept only 3.3 kW to 6.6 kW of AC power compared to 11.5 kW on full BEVs. At $2.00/hr, a 3.3 kW Prius Prime receives just 3.3 kWh in an hour—an effective rate of $0.606/kWh ($0.1702/mi), or 2.57x the $0.0663/mi cost of 52 MPG gasoline at $3.45/gal."
+    },
+    {
+      "q": "Do commercial parking garages charge PHEVs slower than home 240V outlets?",
+      "a": "Yes. Commercial garages typically supply 208V three-phase power instead of 240V, cutting AC charging speed by 13.3% (e.g., 6.6 kW drops to 5.72 kW and 3.5 kW drops to 3.03 kW). On time-billed stations, that slower flow raises your effective $/kWh."
+    },
+    {
+      "q": "What if a municipal garage bundles free charging inside a standard hourly parking fee?",
+      "a": "If you already must pay the exact same parking rate to visit downtown—and the EV stall adds $0.00/hr—then charging is effectively free. The trap occurs only when EV bays charge an extra hourly EVSE fee or higher garage tier."
+    },
+    {
+      "q": "Can a 7.2 kW PHEV safely use a $1.50/hr public Level 2 station?",
+      "a": "Barely, and only in mild weather on dedicated 240V stalls. At 7.2 kW on 240V, $1.50/hr equals $0.208/kWh—below a Sportage PHEV's $0.254/kWh break-even. However, if the garage runs on 208V (6.24 kW -> $0.240/kWh) or shares power with an adjacent car (3.6 kW -> $0.417/kWh), gas immediately wins."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/phev-25-percent-vs-80-percent-electric-split/",
+    "/phev-electric-vs-gas-costs/phev-never-plugged-in-mpg-cost/",
+    "/phev-electric-vs-gas-costs/phev-texas-off-peak-vs-cheap-gas/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

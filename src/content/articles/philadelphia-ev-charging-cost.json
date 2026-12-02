@@ -1,0 +1,308 @@
+{
+  "slug": "philadelphia-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/philadelphia-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost philadelphia pa",
+  "title": "EV Charging Cost in Philadelphia, PA: PECO Energy, Apartments & DCFC",
+  "seoTitle": "Philadelphia, PA EV Charging Cost: PECO Energy, Apt L2 & DCFC",
+  "metaDescription": "Philadelphia, PA EV charging costs $0.037/mi on $0.12/kWh PECO TOU ($37.45/mo) vs $156.62/mo DCFC and $3.58/gal gas. Run our calculator.",
+  "excerpt": "Philadelphia EV drivers enrolled in PECO Energy off-peak Time-of-Use rates pay $0.037/mi—under a third of $3.58/gal gasoline—while public DCFC users pay $156.62/mo. Compare PECO residential tariffs, Pennsylvania tenant rules, winter efficiency losses, and PHEV break-even rates.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Philadelphia, PA costs **$37.45/mo ($0.037/mi)** on **$0.12/kWh PECO Energy off-peak TOU**, **$59.30/mo ($0.059/mi)** on **$0.19/kWh standard residential**, and **$90.51/mo ($0.091/mi)** on **$0.29/kWh apartment Level 2**. Relying solely on **$0.53/kWh peak DC fast charging ($156.62/mo)** runs **$28.76/mo higher** than a 28 MPG gas car at **$3.58/gal ($127.86/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Overcast autumn afternoon street-level photograph in Philadelphia Pennsylvania showing a blue electric crossover parked along a historic brick rowhouse street plugged into a home Level 2 wall charger beside a townhouse stoop, fallen leaves on cobblestone and asphalt, natural daylight, realistic photography, no text, no logos, no watermarks.",
+    "alt": "Blue electric crossover charging beside a brick rowhouse street in Philadelphia Pennsylvania"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PECO Energy Electricity Rates vs. Philadelphia Public Charging"
+    },
+    {
+      "type": "p",
+      "text": "Greater Philadelphia sits right in the middle of Northeast electricity pricing—significantly cheaper than New York or Boston, yet high enough that switching from public fast chargers to home or apartment Level 2 delivers massive annual savings. Across **PECO Energy** territory, flat residential supply plus delivery averages **$0.19/kWh**, while off-peak **PECO Time-of-Use (TOU)** overnight charging drops to **$0.12/kWh**. Shared multifamily garage Level 2 pedestals average **$0.29/kWh**, and metro DC fast chargers along I-95 and I-76 average **$0.53/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Every cost figure below accounts for **wall-to-wheel charging losses**: **15% loss (85% efficiency)** on 120V Level 1, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on DC fast charging. Driving 1,000 miles per month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA, `277.8` battery kWh) draws **`312.1 wall kWh/mo`** on Level 2, **`326.8 wall kWh/mo`** on Level 1, and **`295.5 wall kWh/mo`** on DCFC in mild conditions."
+    },
+    {
+      "type": "table",
+      "caption": "Philadelphia, PA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "PECO Energy Off-Peak TOU (L2)",
+          "$0.12/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.037/mi",
+          "$37.45/mo",
+          "$449.44/yr"
+        ],
+        [
+          "PECO Residential Standard (L2)",
+          "$0.19/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.059/mi",
+          "$59.30/mo",
+          "$711.61/yr"
+        ],
+        [
+          "Home / Rowhouse 120V Outlet (L1)",
+          "$0.19/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.062/mi",
+          "$62.09/mo",
+          "$745.10/yr"
+        ],
+        [
+          "Philadelphia Apartment Shared L2",
+          "$0.29/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.091/mi",
+          "$90.51/mo",
+          "$1,086.14/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.115/mi",
+          "$115.25/mo",
+          "$1,382.98/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.53/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.157/mi",
+          "$156.62/mo",
+          "$1,879.43/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — Home TOU",
+          "$0.12/kWh",
+          "89% (L2)",
+          "399.5 kWh",
+          "$0.048/mi",
+          "$47.94/mo",
+          "$575.28/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — DCFC Peak",
+          "$0.53/kWh",
+          "94% (DCFC)",
+          "378.3 kWh",
+          "$0.200/mi",
+          "$200.47/mo",
+          "$2,405.67/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($3.58/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.128/mi",
+          "$127.86/mo",
+          "$1,534.29/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($3.58/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.075/mi",
+          "$74.58/mo",
+          "$895.00/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "PECO TOU Saves $90.41/mo Over $3.58/gal Gas—Even 120V L1 Cuts Bills in Half",
+      "text": "At **$3.58/gal regular gas**, a 28 MPG car burns **$127.86/mo** and a 48 MPG hybrid burns **$74.58/mo**. Plugging into **$0.12/kWh PECO TOU ($37.45/mo)** saves **$90.41/mo ($1,084.85/yr)** versus 28 MPG gas—and even a simple 120V garage outlet at **$0.19/kWh ($62.09/mo)** undercuts a 48 MPG hybrid. Shared **$0.29/kWh apartment L2 ($90.51/mo)** still saves **$37.35/mo**, whereas **$0.53/kWh peak DCFC ($156.62/mo, or $200.47/mo in freezing winter)** costs far more than pumping gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "PECO Time-of-Use vs. Center City & Main Line Public Charging"
+    },
+    {
+      "type": "p",
+      "text": "Because Pennsylvania allows electric generation supplier choice alongside PECO delivery, drivers with dedicated meters can enroll in PECO's Time-of-Use pricing or off-peak EV billing credits to hold overnight charging near **$0.12/kWh** (midnight to 6 AM). For Center City, University City, and Fishtown renters without off-street parking, locating municipal or workplace **ChargePoint** and **FLO** Level 2 stations (`$0.25–$0.29/kWh`) cuts monthly fueling spend by **$41 to $66/month** compared with $0.53/kWh DC fast plazas. See how Philly stacks up nationwide in our [city EV charging costs guide](/city-ev-charging-costs/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "When road trips or tight schedules push you onto I-95, I-76, or Pennsylvania Turnpike DC fast chargers, off-peak pricing (`~$0.39/kWh`, **$115.25/mo**) plus a network membership keeps costs under $3.58/gal gasoline. Using a `45 kWh` 20%–80% session baseline, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh savings) breaks even at **`50 kWh/mo`** (**2 sessions/month**), **EVgo PlusMAX** (`$12.99/mo`, removing the $0.99 session fee) breaks even at **2 sessions/month**, and **Tesla Supercharger Membership** (`$12.99/mo`) pays off at **3 sessions/month** (`93 kWh/mo`). Compare pass break-evens in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Philadelphia (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "At **$3.58/gal** Pennsylvania gasoline—boosted in part by PA's fuel tax—most mainstream BEVs enjoy strong savings on PECO residential and apartment Level 2 rates. Even a **Ford F-150 Lightning ER** (`2.2 mi/kWh`) costs **$61.29/mo** on PECO TOU and **$97.04/mo** on standard **$0.19/kWh** residential power, beating a 28 MPG sedan by $30+/month. For PHEV commuters, a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG`) costs **$94.21/mo** on gasoline, giving a Level 2 break-even ceiling of **`$0.243/kWh`** (`$0.232/kWh` on Level 1): **$0.12–$0.19/kWh** home charging wins comfortably, while **$0.29/kWh apartment L2 ($112.36/mo)** costs **$18.15/mo more** than hybrid gas mode."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Philadelphia, PA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "PECO TOU ($0.12)",
+        "Residential ($0.19)",
+        "Apartment L2 ($0.29)",
+        "Public DCFC ($0.53)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$31.36/mo",
+          "$49.65/mo",
+          "$75.78/mo",
+          "$131.12/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$37.45/mo",
+          "$59.30/mo",
+          "$90.51/mo",
+          "$156.62/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$39.66/mo",
+          "$62.79/mo",
+          "$95.84/mo",
+          "$165.83/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$43.49/mo",
+          "$68.87/mo",
+          "$105.11/mo",
+          "$181.88/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$61.29/mo",
+          "$97.04/mo",
+          "$148.11/mo",
+          "$256.29/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$46.49/mo (EV)",
+          "$73.62/mo (EV)",
+          "$112.36/mo (EV)",
+          "$94.21/mo (Gas)",
+          "$0.243/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pennsylvania Right-to-Charge Status and Rowhouse / Garage Gear"
+    },
+    {
+      "type": "p",
+      "text": "Pennsylvania currently has **no statewide tenant Right-to-Charge statute**, meaning PECO off-peak EV credits apply mainly to homeowners, condo owners with board approval, or apartment renters with separately metered garage stalls. Rowhouse residents in South Philly or Manayunk with rear driveways and garage outlets can still charge cleanly without hardwiring a wallbox, while renters without private parking should look for workplace L2 and PA Alternative Fuels incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Rowhouse & Garage Safety: NEC 80% Limits, IP65 Seals & UL 2252",
+      "text": "For Philadelphia rowhouse garages or Main Line rentals with an existing receptacle, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** provides swappable NEMA 5-15 and 14-50 plugs, `16A–40A` adjustable output, and `FCC & IP65` weather sealing—and avoid running cords across public sidewalks where local rules prohibit tripping hazards. Always obey the **NEC 80% continuous-load limit**: cap draw at **12A** on a 15A 120V NEMA 5-15 circuit or **40A** on a 50A 240V NEMA 14-50 outlet. CCS1 drivers tapping regional V3/V4 Superchargers need a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**, while NACS drivers using downtown ChargePoint garages should carry a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Mid-Atlantic Winter Efficiency Loss and How to Lower Your PECO Bill"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Freezing winter impact (15°F–25°F):** January and February cold snaps across southeastern PA add roughly **22% to 28%** (`1.28x` multiplier) for cabin heating and cold pack conditioning. In a Model Y Long Range, Level 2 wall energy increases from `312.1 kWh` to **`399.5 kWh/mo`**—moving PECO TOU from **$37.45 to $47.94/mo**, apartment L2 from **$90.51 to $115.86/mo**, and $0.53/kWh DCFC from **$156.62 to $200.47/mo**.",
+        "**Precondition on grid power:** Warming the cabin and battery while plugged into a 240V outlet keeps range intact on I-76 winter commutes.",
+        "**Switch PHEVs to gas above $0.243/kWh:** At $3.58/gal regular fuel, paying $0.29/kWh at a Center City garage for a RAV4 Prime costs more per mile than running its 38 MPG hybrid engine."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in PECO Time-of-Use or off-peak EV metering",
+          "text": "Move overnight charging to 12 AM–6 AM to drop electricity from $0.19/kWh down to ~$0.12/kWh and save $262/year."
+        },
+        {
+          "name": "Use a 120V NEMA 5-15 outlet if 240V isn't available",
+          "text": "At $0.19/kWh PECO residential, even 120V Level 1 charging ($62.09/mo) beats $3.58/gal gasoline by more than $65/month."
+        },
+        {
+          "name": "Pair off-peak DCFC stops with a monthly membership",
+          "text": "If you fast-charge 2+ times monthly, EA Pass+ ($7.00/mo) or EVgo PlusMAX ($12.99/mo) cuts I-95 corridor costs below $0.42/kWh."
+        },
+        {
+          "name": "Model your Philadelphia commute online",
+          "text": "Plug your PECO rate, winter share, and vehicle efficiency into our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your PECO Energy rate and commute miles in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Philadelphia, PA?",
+      "a": "For a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, Philadelphia charging costs $0.037/mi ($37.45 per 1,000 miles) on $0.12/kWh PECO off-peak TOU, $0.059/mi ($59.30/mo) on $0.19/kWh standard residential, and $0.091/mi ($90.51/mo) on $0.29/kWh apartment Level 2. Peak $0.53/kWh DC fast charging rises to $0.157/mi ($156.62/mo) at 94% efficiency."
+    },
+    {
+      "q": "Does Pennsylvania have a Right-to-Charge law for Philadelphia renters?",
+      "a": "No. Pennsylvania currently lacks a statewide tenant Right-to-Charge statute, so apartment EV charger installations require landlord or condo HOA permission. PECO off-peak EV incentives apply primarily to homeowners or renters with individually metered parking stalls."
+    },
+    {
+      "q": "Is Level 1 (120V) charging worth using in a Philadelphia rowhouse or garage?",
+      "a": "Yes, if you have a safe off-street NEMA 5-15 outlet. Even with 15% wall-to-wheel losses (85% efficiency, capped at 12A continuous per NEC 80% rules), 1,000 miles per month at $0.19/kWh PECO residential costs $62.09/mo—less than half of $127.86/mo for a 28 MPG gas car at $3.58/gal."
+    },
+    {
+      "q": "When should a Philadelphia PHEV owner use gas instead of public Level 2?",
+      "a": "At $3.58/gal gas, a Toyota RAV4 Prime (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.243/kWh on Level 2 (89% efficiency). Charging at $0.12–$0.19/kWh home power saves money, whereas paying $0.29/kWh at an apartment or public Level 2 pedestal costs more per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/dallas-ev-charging-cost/",
+    "/city-ev-charging-costs/san-jose-ev-charging-cost/",
+    "/city-ev-charging-costs/fort-worth-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

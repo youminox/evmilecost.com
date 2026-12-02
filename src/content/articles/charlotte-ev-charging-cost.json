@@ -1,0 +1,277 @@
+{
+  "slug": "charlotte-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/charlotte-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost charlotte nc",
+  "title": "EV Charging Cost in Charlotte, NC: Duke Energy Rates & Apt L2 Math",
+  "seoTitle": "Charlotte, NC EV Charging Cost: Duke Energy kWh & Apt L2 Math",
+  "metaDescription": "Charlotte, NC EV charging costs $0.09/kWh Duke TOU ($28/mo) to $0.46/kWh DCFC vs. $3.12/gal gas. Compare apartment L2 & try our cost calculator.",
+  "excerpt": "Duke Energy Carolinas gives Charlotte homeowners sub-3-cent-per-mile off-peak charging and offers multifamily make-ready rebates for landlords. Compare TOU vs. flat residential rates, apartment Level 2 costs, summer A/C load, and $3.12/gal gasoline.",
+  "quickAnswer": "In Charlotte, NC, charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month costs $28.09/mo ($0.028/mi) on Duke Energy Carolinas' $0.09/kWh off-peak Time-of-Use tier or $43.70/mo ($0.044/mi) at the $0.14/kWh residential average—saving $67.73 to $83.34/mo versus $3.12/gal regular gasoline ($111.43/mo at 28 MPG). Apartment shared Level 2 garages at $0.25/kWh cost $78.03/mo, whereas $0.46/kWh public DC fast charging climbs to $135.93/mo ($153.61/mo in 95°F+ summer traffic), $24.50/mo above gasoline.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial late-afternoon photograph of an electric crossover SUV plugged into a residential Level 2 charger beside a craftsman brick porch in Charlotte North Carolina, lush green hardwood trees filtering warm Carolina afternoon sunlight, clean driveway, realistic photography, no text, no street numbers, no logos, no watermarks.",
+    "alt": "Electric SUV charging at a brick home driveway in Charlotte, North Carolina under oak trees"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Duke Energy Carolinas Rates vs. $3.12/gal Mecklenburg Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Charlotte sits inside **Duke Energy Carolinas** territory, where residential electricity averages **$0.14/kWh**—noticeably cheaper than the **$0.17/kWh** US benchmark—and off-peak Time-of-Use schedules dip to **$0.09/kWh**. Against **$3.12/gal regular gas**, where an average 28 MPG car burns **$111.43 per 1,000 miles** ($0.111/mi) and a 48 MPG hybrid burns **$65.00/mo**, Charlotte homeowners save roughly **$800 to $1,000 per year** by plugging in overnight."
+    },
+    {
+      "type": "p",
+      "text": "For apartment residents in South End, Uptown, and NoDa, charging bills hinge on whether their garage offers **$0.25/kWh** shared Level 2 pedestals or forces them onto **$0.46/kWh** highway DC fast chargers along I-77, I-85, and I-485."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Charlotte EV Charging Cost Breakdown (Mild vs. 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "True charging budgets factor in conversion losses from the wall meter: **85% efficiency** on 120V Level 1 (`326.8` wall kWh per 1,000 mi for a `3.6 mi/kWh` Model Y Long Range AWD), **89% efficiency** on 240V Level 2 (`312.1` wall kWh), and **94% efficiency** on DCFC (`295.5` wall kWh). During humid **95°F+ Piedmont summers**, stop-and-go air conditioning adds a **13% load penalty** (`1.13x`, lifting L2 wall draw to `352.7 kWh/mo`), while mild winters preserve EPA efficiency."
+    },
+    {
+      "type": "table",
+      "caption": "Charlotte, NC Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild Weather $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $3.12/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Duke Energy Off-Peak TOU ($0.09/kWh)",
+          "89% (L2)",
+          "$0.0281/mi",
+          "$28.09/mo",
+          "$31.74/mo",
+          "Saves $83.34/mo (mild)"
+        ],
+        [
+          "Duke Residential Average L2 ($0.14/kWh)",
+          "89% (L2)",
+          "$0.0437/mi",
+          "$43.70/mo",
+          "$49.38/mo",
+          "Saves $67.73/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.14/kWh)",
+          "85% (L1)",
+          "$0.0458/mi",
+          "$45.75/mo",
+          "$51.70/mo",
+          "Saves $65.68/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.25/kWh)",
+          "89% (L2)",
+          "$0.0780/mi",
+          "$78.03/mo",
+          "$88.17/mo",
+          "Saves $33.40/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.92/mo",
+          "Saves $5.31/mo (mild)"
+        ],
+        [
+          "Public DC Fast Charging ($0.46/kWh)",
+          "94% (DCFC)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$24.50/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $3.12/gal)",
+          "Pump",
+          "$0.1114/mi",
+          "$111.43/mo",
+          "$111.43/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Charlotte Gas-Parity Limit: $0.357/kWh on Level 2 / $0.377/kWh on DCFC",
+      "text": "At **$3.12/gal** gas, a `3.6 mi/kWh` crossover hits exact cost parity with a 28 MPG gasoline sedan at **$0.357/kWh on Level 2** and **$0.377/kWh on DC fast chargers**. Every Level 2 tier in Charlotte—including **$0.25/kWh apartment garages ($78.03/mo)**—beats gasoline, whereas full-price **$0.46/kWh DCFC ($135.93/mo)** costs **$24.50/mo more** than gas unless discounted by a network membership."
+    },
+    {
+      "type": "h2",
+      "text": "Charlotte Cost Matrix Across Popular EVs and PHEVs"
+    },
+    {
+      "type": "p",
+      "text": "Comparing five benchmark models against Duke Energy Carolinas' four rate tiers shows where EVs dominate—and where apartment PHEV drivers should watch their kWh price:"
+    },
+    {
+      "type": "table",
+      "caption": "Charlotte 1,000-Mile Monthly Cost Across Popular EVs and PHEVs (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "TOU L2 ($0.09/kWh)",
+        "Res L2 ($0.14/kWh)",
+        "Apt L2 ($0.25/kWh)",
+        "DCFC ($0.46/kWh)",
+        "PHEV Gas Mode ($3.12/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo ($0.024/mi)",
+          "$36.58/mo ($0.037/mi)",
+          "$65.33/mo ($0.065/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.030/mi)",
+          "$46.27/mo ($0.046/mi)",
+          "$82.62/mo ($0.083/mi)",
+          "$143.93/mo ($0.144/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.033/mi)",
+          "$50.74/mo ($0.051/mi)",
+          "$90.61/mo ($0.091/mi)",
+          "$157.86/mo ($0.158/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.046/mi)",
+          "$71.50/mo ($0.072/mi)",
+          "$127.68/mo ($0.128/mi)",
+          "$222.44/mo ($0.222/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0349/mi EV",
+          "$0.0542/mi EV",
+          "$0.0969/mi EV",
+          "No DCFC port",
+          "$0.0821/mi gas ($0.212/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$0.0253/mi EV",
+          "$0.0393/mi EV",
+          "$0.0702/mi EV",
+          "No DCFC port",
+          "$0.0600/mi gas ($0.214/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **$0.14/kWh** residential rates, a Toyota RAV4 Prime pays **$2.28** for a full `14.5 kWh` Level 2 charge (`$0.0542/mi`), outperforming its `$0.0821/mi` gas hybrid mode by 34%. Yet in a **$0.25/kWh** South End apartment garage (`$4.07` per full charge, or `$0.0969/mi`), $3.12/gal gas is 15% cheaper, so PHEV renters should plug in selectively at free workplace or **$0.09–$0.14/kWh** residential outlets."
+    },
+    {
+      "type": "h2",
+      "text": "NC Condo/HOA Rules & Duke Energy Multifamily Make-Ready Rebates"
+    },
+    {
+      "type": "p",
+      "text": "North Carolina does **not** enforce a statewide Right-to-Charge mandate—HOA boards and apartment landlords retain approval authority—but **Duke Energy Carolinas** actively changes the math for multifamily owners:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Duke Energy Multifamily EVSE Make-Ready Rebates:** Property managers and condo HOAs can tap Duke Energy Carolinas make-ready rebates covering electrical panel and conduit upgrades, making it far easier for South End and Ballantyne complexes to add **$0.25/kWh** Level 2 stalls. Browse current utility incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/).",
+        "**120V Garage Outlet Fallback:** Where properties allow standard 120V NEMA 5-15 outlets, cap your EVSE at **12A continuous (`1.44 kW`)** under the NEC 80% rule—adding ~45 miles overnight at **$45.75/mo** (`$0.14/kWh`).",
+        "**Off-Peak DCFC Pass Math:** Drivers without home or workplace L2 can subscribe to **EA Pass+ ($7.00/mo)**—breaking even at **50 kWh/month**—or **Tesla Supercharger Membership ($12.99/mo)** at **93 kWh/month** to pull highway fast charging close to Charlotte's `$0.377/kWh` gas parity ceiling."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Gear for Charlotte Condos, Townhomes & Public Garages",
+      "text": "Townhome renters or HOA homeowners seeking board approval for an existing outlet should choose a **dual-voltage portable charger (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65)** to match 15A, 20A, or 50A garage circuits safely. CCS1 drivers heading along I-77 or I-85 unlock Tesla V3/V4 Superchargers via a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers using Uptown ChargePoint and Blink L2 decks benefit from an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a public security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lower Your Charlotte EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check Duke Energy Carolinas EV TOU options",
+          "text": "Moving 1,000 miles from flat $0.14/kWh residential to $0.09/kWh off-peak TOU drops monthly fueling from $43.70 to $28.09."
+        },
+        {
+          "name": "Pitch Duke's multifamily make-ready rebate to your landlord or HOA",
+          "text": "Share Duke Energy's charger-ready incentive details when requesting Level 2 pedestals in your complex's garage."
+        },
+        {
+          "name": "Pre-cool on wall power during 95°F+ summer afternoons",
+          "text": "Running cabin A/C while plugged in saves battery energy and trims the 13% summer cooling drag along I-485."
+        },
+        {
+          "name": "Pair workplace J1772 L2 with an off-peak DCFC pass if needed",
+          "text": "Keep public DCFC under 25% of monthly kWh—or subscribe to EA Pass+ above 50 kWh/mo—to stay cheaper than $3.12/gal gasoline."
+        },
+        {
+          "name": "Verify your exact Charlotte mix in our calculators",
+          "text": "Run blended home, apartment, and DCFC usage inside the EV Cost-Per-Mile Calculator before locking in your charging routine."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Duke Energy rate and commute miles into our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh apartment vs. public charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check fast-charging pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Charlotte, NC?",
+      "a": "At Duke Energy Carolinas' $0.14/kWh residential average, charging a 3.6 mi/kWh Model Y Long Range AWD for 1,000 miles costs $43.70/mo ($0.044/mi) on Level 2 (89% efficiency) or $45.75/mo on 120V Level 1 (85% efficiency). Enrolling in $0.09/kWh off-peak TOU drops that to $28.09/mo."
+    },
+    {
+      "q": "Does North Carolina have a Right-to-Charge law for Charlotte apartments or condos?",
+      "a": "No statewide Right-to-Charge mandate currently overrides HOA or landlord approval in North Carolina. However, Duke Energy Carolinas offers multifamily EVSE make-ready rebates that help landlords and condo boards offset electrical upgrade costs."
+    },
+    {
+      "q": "Is apartment Level 2 charging cheaper than gas in Charlotte?",
+      "a": "Yes for full battery-electric vehicles: $0.25/kWh apartment L2 costs $78.03/mo per 1,000 miles in a Model Y Long Range ($88.17/mo in 95°F+ summer heat), comfortably beating a 28 MPG gas car at $111.43/mo ($3.12/gal). Only $0.46/kWh unsubsidized DC fast charging ($135.93/mo) exceeds gas."
+    },
+    {
+      "q": "How do Charlotte PHEV costs compare to $3.12/gal gasoline?",
+      "a": "A 38 MPG Toyota RAV4 Prime (2.9 mi/kWh EV) breaks even at $0.212/kWh on Level 2. It saves money on $0.09/kWh TOU ($0.035/mi) and $0.14/kWh residential power ($0.054/mi) versus $0.082/mi on gas, while $0.25/kWh apartment L2 ($0.097/mi) slightly trails gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/seattle-ev-charging-cost/",
+    "/city-ev-charging-costs/denver-ev-charging-cost/",
+    "/city-ev-charging-costs/nashville-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "slug": "rochester-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/rochester-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost rochester ny",
+  "title": "EV Charging Cost in Rochester, NY: Home vs. Public",
+  "seoTitle": "Rochester, NY EV Charging Cost: RG&E TOU Rates vs. Public DCFC",
+  "metaDescription": "Rochester EV charging runs $0.037/mi ($37.45/mo) on RG&E TOU vs. $0.103/mi apartment L2, $0.157/mi DCFC, and $3.55/gal gas. Run our EV cost calculator.",
+  "excerpt": "Rochester Gas and Electric (RG&E) offers $0.12/kWh off-peak TOU and $0.20/kWh residential rates that keep Finger Lakes EV costs far below $3.55/gal gasoline. Explore Park Avenue apartment Level 2 math, Lake Ontario winter consumption spikes, and New York § 339-ll condo rights.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Rochester, NY costs $37.45/mo ($0.0375/mi) on RG&E's $0.12/kWh off-peak TOU rate or $62.42/mo ($0.0624/mi) on $0.20/kWh standard residential Level 2 after 11% AC losses—saving $64.36 to $89.33/mo versus $3.55/gal gas ($126.79/mo at 28 MPG). Apartment shared Level 2 ($0.33/kWh) averages $103.00/mo mild ($131.84/mo in winter), while $0.53/kWh public DCFC reaches $156.62/mo mild ($200.47/mo winter), running up to $73.69/mo pricier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Late-afternoon winter photograph of a bright red electric crossover sedan parked in a residential driveway beside a historic brick-and-shingle multi-family home in the Park Avenue neighborhood of Rochester, New York, plugged into a wall-mounted Level 2 unit with light snow dusting the lawn, natural twilight lighting, realistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Red electric crossover charging in a snowy residential driveway in Park Avenue, Rochester, New York"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "RG&E Electricity Tariffs vs. $3.55/gal Rochester Gas"
+    },
+    {
+      "type": "p",
+      "text": "Across Monroe County—from Park Avenue and South Wedge to Brighton, Pittsford, Henrietta, and Greece—**RG&E** (Rochester Gas and Electric) bills standard residential power around **$0.20/kWh**, while off-peak Time-of-Use (**TOU**) pricing lowers overnight EV charging to **$0.12/kWh**. Multifamily apartment Level 2 pedestals average **$0.33/kWh**, while walk-up public DC fast chargers (**DCFC**) along I-390, I-490, and I-590 average **$0.53/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Real utility bills always reflect **wall-to-wheel conversion efficiency**: **120V Level 1 outlets** deliver **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** hits **94% efficiency** (6% loss). Driving 1,000 miles in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh`) pulls **326.80 wall kWh** on Level 1, **312.11 wall kWh** on Level 2, and **295.51 wall kWh** on DCFC. With Western New York regular gas near **$3.55/gal**, a **28 MPG gas car** costs **$0.1268/mi ($126.79/mo)** and a **48 MPG hybrid** costs **$0.0740/mi ($73.96/mo)**."
+    },
+    {
+      "type": "h2",
+      "text": "Rochester EV Charging Cost Matrix by Tier & Lake Ontario Winter Load"
+    },
+    {
+      "type": "p",
+      "text": "Lake Ontario winds and **15°F–25°F** winter temperatures add roughly **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to EV kWh/100 mi consumption for cabin heat and cold-pack conditioning. Compare **1,000 miles/month** across every Rochester charging tier:"
+    },
+    {
+      "type": "table",
+      "caption": "Rochester, NY 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (RG&E / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "Winter 15°F–25°F 1.28x ($/mi | $/mo)",
+        "Savings vs. $3.55/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.20/kWh (85%)",
+          "326.80 kWh",
+          "$0.0654/mi | $65.36/mo",
+          "$0.0837/mi | $83.66/mo",
+          "Saves $61.43 mild | $43.13 winter"
+        ],
+        [
+          "Home L2 Off-Peak TOU (RG&E)",
+          "$0.12/kWh (89%)",
+          "312.11 kWh",
+          "$0.0375/mi | $37.45/mo",
+          "$0.0479/mi | $47.94/mo",
+          "Saves $89.33 mild | $78.85 winter"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.20/kWh (89%)",
+          "312.11 kWh",
+          "$0.0624/mi | $62.42/mo",
+          "$0.0799/mi | $79.90/mo",
+          "Saves $64.36 mild | $46.89 winter"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.33/kWh (89%)",
+          "312.11 kWh",
+          "$0.1030/mi | $103.00/mo",
+          "$0.1318/mi | $131.84/mo",
+          "Saves $23.79 mild | +$5.05 winter"
+        ],
+        [
+          "Public DC Fast Charging (DCFC)",
+          "$0.53/kWh (94%)",
+          "295.51 kWh",
+          "$0.1566/mi | $156.62/mo",
+          "$0.2005/mi | $200.47/mo",
+          "+$29.83 mild | +$73.69 winter"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark",
+          "$3.55/gal (ICE)",
+          "20.83 gal",
+          "$0.0740/mi | $73.96/mo",
+          "$0.0740/mi | $73.96/mo",
+          "Saves $52.83/mo vs. 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Threshold: $0.406/kWh Mild vs. $0.317/kWh in Rochester Winters",
+      "text": "Because **$3.55/gal** gas puts a 28 MPG sedan at **$126.79/mo**, a 3.6 mi/kWh Model Y hits gas parity at **$0.406/kWh** on Level 2 (`$0.429/kWh` on DCFC) in mild weather—and **$0.317/kWh** on Level 2 (`$0.335/kWh` on DCFC) during **15°F–25°F** winters. RG&E's **$0.12/kWh** TOU (`$37.45–$47.94/mo`) and **$0.20/kWh** residential rate (`$62.42–$79.90/mo`) stay comfortably below gas year-round, while **$0.53/kWh** DCFC runs **$29.83 to $73.69/mo higher** than gas."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Fuel Costs Under RG&E Rates"
+    },
+    {
+      "type": "p",
+      "text": "Across Monroe County's I-490 and I-390 corridors, RG&E's `$0.12/kWh` TOU window makes every EV segment affordable—from **$32.89/mo** in a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) to **$61.29/mo** in a **Ford F-150 Lightning ER** (`2.2 mi/kWh`). For plug-in hybrids (**PHEVs**), `$3.55/gal` gasoline separates home charging winners from pricier apartment stalls:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Rochester (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "RG&E TOU ($0.12)",
+        "Residential ($0.20)",
+        "Apartment L2 ($0.33)",
+        "Public DCFC ($0.53)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$32.89/mo ($0.0329/mi)",
+          "$54.81/mo ($0.0548/mi)",
+          "$90.44/mo ($0.0904/mi)",
+          "$137.52/mo ($0.1375/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$37.45/mo ($0.0375/mi)",
+          "$62.42/mo ($0.0624/mi)",
+          "$103.00/mo ($0.1030/mi)",
+          "$156.62/mo ($0.1566/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$39.66/mo ($0.0397/mi)",
+          "$66.09/mo ($0.0661/mi)",
+          "$109.05/mo ($0.1091/mi)",
+          "$165.83/mo ($0.1658/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$43.49/mo ($0.0435/mi)",
+          "$72.49/mo ($0.0725/mi)",
+          "$119.61/mo ($0.1196/mi)",
+          "$181.88/mo ($0.1819/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$61.29/mo ($0.0613/mi)",
+          "$102.15/mo ($0.1021/mi)",
+          "$168.54/mo ($0.1685/mi)",
+          "$256.29/mo ($0.2563/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$46.49/mo ($0.0465/mi)",
+          "$77.49/mo ($0.0775/mi)",
+          "$127.86/mo ($0.1279/mi)",
+          "AC Only (Gas = $0.0934/mi)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$33.71/mo ($0.0337/mi)",
+          "$56.18/mo ($0.0562/mi)",
+          "$92.70/mo ($0.0927/mi)",
+          "AC Only (Gas = $0.0683/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **$3.55/gal** gas, a 38 MPG **Toyota RAV4 Prime** spends **$0.0934/mi ($93.42/mo)** and a 52 MPG **Toyota Prius Prime** spends **$0.0683/mi ($68.27/mo)** in hybrid mode. Accounting for 11% Level 2 losses, electricity beats gasoline below **$0.241/kWh** (`$0.188/kWh` in winter, `$0.230/kWh` on Level 1) for the RAV4 Prime and **$0.243/kWh** for the Prius Prime. Charging on **RG&E TOU ($0.12/kWh)** or **flat residential ($0.20/kWh)** wins easily in mild weather, while **$0.33/kWh apartment L2** costs **$24 to $34/mo more** than gas. Compare hybrid scenarios in our [PHEV electric vs. gas cost guides](/phev-electric-vs-gas-costs/)."
+    },
+    {
+      "type": "h2",
+      "text": "NY Condo § 339-ll Right-to-Charge, RG&E Make-Ready & Garage Safety"
+    },
+    {
+      "type": "p",
+      "text": "New York imposes **$0/year** in extra EV road-use registration surcharges, and **New York Real Property Law § 339-ll** shields Rochester condo owners from unreasonable HOA charger bans. While apartment tenants in Park Avenue, South Wedge, or Henrietta lack a statewide renter mandate, **RG&E's EV Make-Ready incentives** reimburse multifamily complexes for installing shared Level 2 stalls—keeping drivers off `$0.53/kWh` highway DC fast plazas. Even negotiating a **120V** garage outlet at `$0.20/kWh` (`$65.36/mo`) saves **$91.26/mo** over DCFC. See tenant negotiation templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and utility incentives in our [EV charging rebates and incentives hub](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Breakers & Certified Hardware for Rochester Garages",
+      "text": "Older Rochester carriage houses and duplexes require strict **NEC 80% continuous load limits**: **12A max** on 15A 120V outlets, **24A max** on 30A dryer receptacles, and **40A max** on 50A circuits. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** pairs swappable **NEMA 5-15 and 14-50 plugs** with weatherproof sealing for Lake Ontario snow. For I-90/I-390 travel, CCS1 EVs unlock **Tesla V3/V4 Superchargers** with a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS drivers using downtown ChargePoint, Blink, or FLO stalls should pack an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "4 Moves to Lower Rochester EV Charging Costs"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in RG&E's $0.12/kWh off-peak TOU schedule:** Shifting off $0.20/kWh flat residential power saves **$24.97/mo** mild and **$31.96/mo** in freezing winter weather.",
+        "**Precondition battery and cabin on wall AC:** Warming the interior before unplugging cuts the `1.28x` winter drag on I-490 and I-590 commutes.",
+        "**Use a 25% DCFC pass for road trips:** On **$0.53/kWh** DCFC, a **$7/mo** pass trims rates near **$0.398/kWh** (saving **$0.133/kWh**), breaking even at **52.8 wall kWh/mo** (~**1.10 Model Y 20%–80% sessions** of 47.9 wall kWh) and dipping back under the `$0.429/kWh` mild gas break-even.",
+        "**Compare regional cities:** Explore Manchester, Portland, and Sioux Falls in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Activate RG&E off-peak TOU or managed-charging rewards",
+          "text": "Lock in $0.12/kWh overnight charging ($37.45/mo mild, $47.94/mo winter for a Model Y)."
+        },
+        {
+          "name": "Pitch RG&E Make-Ready grants or a 120V garage addendum",
+          "text": "Replacing $0.53/kWh DCFC with $0.20/kWh Level 1 ($65.36/mo) or Make-Ready L2 saves $53 to $91/mo."
+        },
+        {
+          "name": "Switch PHEVs to gasoline above $0.241/kWh",
+          "text": "Charge RAV4 Prime and Prius Prime PHEVs on $0.12–$0.20/kWh home power and run on gas at $0.33/kWh apartment L2."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calculate Your Exact Rochester EV Spend"
+    },
+    {
+      "type": "cta",
+      "text": "Plug your RG&E tariff, winter mileage share, and vehicle efficiency into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. fast plazas in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does home EV charging cost with RG&E in Rochester, NY?",
+      "a": "Charging a 3.6 mi/kWh Model Y Long Range for 1,000 miles/month in Rochester costs $37.45/mo ($0.0375/mi) on RG&E's $0.12/kWh off-peak TOU rate and $62.42/mo ($0.0624/mi) on $0.20/kWh standard residential Level 2 after 11% AC losses—saving $64.36 to $89.33/mo compared to $3.55/gal gas ($126.79/mo at 28 MPG)."
+    },
+    {
+      "q": "How much do Rochester winters raise EV charging bills?",
+      "a": "Freezing 15°F–25°F Lake Ontario winters add roughly 22% to 28% (1.28x benchmark) to EV consumption. That lifts RG&E TOU from $37.45/mo to $47.94/mo (still saving $78.85/mo over gas), while $0.33/kWh apartment L2 rises from $103.00/mo to $131.84/mo."
+    },
+    {
+      "q": "Do Rochester condo owners and renters have Right-to-Charge protections?",
+      "a": "New York Real Property Law § 339-ll protects condo owners requesting owner-funded EV charger installations. Apartment renters lack a statewide mandate, though RG&E Make-Ready incentives help landlords subsidize shared Level 2 stations."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at a Rochester apartment Level 2 charger?",
+      "a": "On gas. With $3.55/gal regular gasoline, a 38 MPG RAV4 Prime ($0.0934/mi) and 52 MPG Prius Prime ($0.0683/mi) break even at $0.241–$0.243/kWh on Level 2. Home RG&E power ($0.12–$0.20/kWh) beats gas easily, whereas $0.33/kWh apartment L2 costs more per mile than hybrid driving."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/manchester-ev-charging-cost/",
+    "/city-ev-charging-costs/portland-me-ev-charging-cost/",
+    "/city-ev-charging-costs/sioux-falls-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

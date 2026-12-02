@@ -1,0 +1,205 @@
+{
+  "slug": "oakland-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/oakland-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost oakland ca",
+  "title": "EV Charging Cost in Oakland, CA: Home vs. Public",
+  "seoTitle": "Oakland, CA EV Charging Cost: PG&E / Ava TOU Rates vs. Gas",
+  "metaDescription": "Oakland EV charging costs $0.072/mi ($71.79/mo) on PG&E TOU vs. $0.125/mi apartment L2 and $4.75/gal gas. Compare tiers in our EV Cost Calculator.",
+  "excerpt": "Break down real Oakland EV and PHEV charging costs across PG&E / Ava Community Energy Time-of-Use, standard residential, apartment Level 2, and public DC fast chargers versus $4.75/gal East Bay gasoline. Discover how California Civil Code § 1947.6 and § 4745 help renters unlock off-peak savings.",
+  "quickAnswer": "Driving 1,000 miles per month in Oakland in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $0.072/mi ($71.79/mo) on PG&E / Ava Community Energy $0.23/kWh off-peak TOU power, $0.119/mi ($118.60/mo) on $0.38/kWh flat residential rates, and $0.125/mi ($124.84/mo) on $0.40/kWh apartment shared Level 2—all undercutting a 28 MPG gas car at $4.75/gal ($0.170/mi or $169.64/mo). However, $0.59/kWh public DC fast charging climbs to $0.174/mi ($174.35/mo), costing $4.71/mo more than gasoline, and only off-peak TOU beats a 48 MPG hybrid ($98.96/mo).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic morning editorial photograph of a compact electric SUV parked in an Oakland California Craftsman multifamily apartment courtyard plugged into a wall-mounted Level 2 charger beside drought-tolerant coastal landscaping, soft Bay Area marine layer sunlight, eye-level wide angle, zero text, zero logos, zero watermarks",
+    "alt": "Electric SUV plugged into a residential Level 2 charger outside an Oakland apartment"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PG&E and Ava Community Energy Rates vs. $4.75/Gal Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Oakland sits inside one of the steepest electricity-versus-gasoline battlegrounds in the United States. **PG&E** transmission and **Ava Community Energy** generation put standard residential electricity near **$0.38/kWh**, while dedicated EV Time-of-Use (TOU) off-peak windows fall to **$0.23/kWh**. Apartment shared Level 2 garages typically bill **$0.40/kWh**, and East Bay commercial DC fast charging (DCFC) plazas average **$0.59/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "At the same time, **$4.75/gal regular gasoline** in Alameda County pushes a 28 MPG internal-combustion car to **$0.170 per mile** (**$169.64/month** or **$2,035.71/year**), while a 48 MPG non-plug-in hybrid runs **$0.099 per mile** (**$98.96/month**). Factoring in real **wall-to-wheel charging losses**—**85% efficiency** (15% loss) on 120V Level 1, **89%** (11% loss) on 240V Level 2, and **94%** (6% loss) on DCFC—rate selection determines whether an EV crushes hybrid fuel costs or trails them."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why TOU Determines Oakland Savings",
+      "text": "On **$0.23/kWh PG&E / Ava off-peak TOU**, a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/) spends **$71.79/month**, beating 28 MPG gas by **$97.85/month** (**$1,174.29/year**) AND beating a 48 MPG hybrid by **$27.17/month**. On flat $0.38/kWh residential ($118.60/mo) or $0.40/kWh apartment L2 ($124.84/mo), you still beat 28 MPG gas—but spend **$19.64–$25.88/month more than a 48 MPG hybrid**."
+    },
+    {
+      "type": "h2",
+      "text": "Oakland EV Charging Cost Across 7 Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Storing 27.78 kWh per 100 miles in a 3.6 mi/kWh crossover requires pulling **32.68 kWh/100 mi** from a 120V outlet, **31.21 kWh/100 mi** from a 240V Level 2 pedestal, or **29.55 kWh/100 mi** from a DC fast charger. Below is the complete 1,000-mile monthly breakdown across Oakland and US benchmark tiers in mild Bay Area weather."
+    },
+    {
+      "type": "table",
+      "caption": "Oakland EV Charging Cost by Tier (3.6 mi/kWh Crossover, 1,000 Miles/Month)",
+      "headers": [
+        "Oakland Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "Monthly Bill",
+        "Annual Bill"
+      ],
+      "rows": [
+        ["PG&E / Ava Off-Peak TOU (L2)", "$0.23", "89%", "31.21 kWh", "$0.072/mi", "$71.79", "$861.42"],
+        ["Public Retail L2 (US Benchmark)", "$0.34", "89%", "31.21 kWh", "$0.106/mi", "$106.12", "$1,273.41"],
+        ["PG&E Standard Residential (L2)", "$0.38", "89%", "31.21 kWh", "$0.119/mi", "$118.60", "$1,423.22"],
+        ["Home / Garage 120V Outlet (L1)", "$0.38", "85%", "32.68 kWh", "$0.124/mi", "$124.18", "$1,490.20"],
+        ["Public DCFC Off-Peak (US Benchmark)", "$0.39", "94%", "29.55 kWh", "$0.115/mi", "$115.25", "$1,382.98"],
+        ["Apartment Shared Garage (L2)", "$0.40", "89%", "31.21 kWh", "$0.125/mi", "$124.84", "$1,498.13"],
+        ["Oakland Public DCFC", "$0.59", "94%", "29.55 kWh", "$0.174/mi", "$174.35", "$2,092.20"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how steep flat residential electricity makes 120V Level 1 losses: at $0.38/kWh, the extra 4% conversion penalty between 85% L1 and 89% L2 adds **$5.58/month** ($66.98/year). Meanwhile, an apartment driver splitting 500 miles on $0.40/kWh shared Level 2 and 500 miles on $0.59/kWh DCFC faces **$149.60/month**—or **$123.07/month** if half of that charging shifts to $0.23/kWh TOU. Model your split in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "East Bay Microclimates, SUVs, and PHEV Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Oakland's bayfront temperatures near Jack London Square and Rockridge stay inside the **65°F–75°F mild band** most of the year, preserving EPA efficiency. Yet commuters heading east through the Caldecott Tunnel or south along I-880 during **95°F+ summer heat waves** trigger a **10%–14% A/C penalty** (1.13x multiplier), trimming a 3.60 mi/kWh crossover to **3.19 mi/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Microclimate Heat & Vehicle Efficiency in Oakland (1,000 Miles/Month)",
+      "headers": [
+        "Vehicle / Climate Scenario",
+        "Efficiency",
+        "PG&E TOU ($0.23)",
+        "PG&E Res ($0.38)",
+        "Apartment L2 ($0.40)",
+        "Public DCFC ($0.59)"
+      ],
+      "rows": [
+        ["Model Y LR — Mild Bayfront (65°F–75°F)", "3.60 mi/kWh", "$71.79/mo", "$118.60/mo", "$124.84/mo", "$174.35/mo"],
+        ["Model Y LR — Hot Inland (95°F+)", "3.19 mi/kWh", "$81.12/mo", "$134.02/mo", "$141.07/mo", "$197.02/mo"],
+        ["AWD Midsize SUV — Mild", "3.00 mi/kWh", "$86.14/mo", "$142.32/mo", "$149.81/mo", "$209.22/mo"],
+        ["Toyota RAV4 Prime PHEV (EV Mode)", "2.90 mi/kWh", "$89.11/mo", "$147.23/mo", "$154.98/mo", "N/A (AC Only)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Oakland's high per-kWh pricing creates sharp break-even ceilings for both full BEVs and plug-in hybrids like the [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28 MPG Gas Break-Even Ceiling:** At $4.75/gal ($0.170/mi), a 3.6 mi/kWh EV beats gasoline up to **$0.544/kWh on Level 2** and **$0.574/kWh on DCFC**—meaning $0.59/kWh DCFC loses by $4.71/month mild and $27.38/month during 95°F+ heat.",
+        "**48 MPG Hybrid Break-Even Ceiling:** A 48 MPG hybrid costs $0.099/mi ($98.96/mo). The EV beats it only below **$0.317/kWh on Level 2**—making PG&E / Ava **$0.23/kWh TOU** the critical threshold.",
+        "**RAV4 Prime PHEV Reality ($4.75/gal, 38 MPG = $0.125/mi):** Filling the 14.5 kWh usable pack costs **$3.75** on TOU (16.29 kWh L2), **$6.19** on flat residential L2 (**$6.48** on 120V L1), and **$6.52** on apartment L2. Electric driving costs **$0.089/mi** on TOU (well below $0.125/mi gas), whereas flat residential (**$0.147/mi**) and apartment L2 (**$0.155/mi**) exceed its **$0.323/kWh L2 break-even** (**$0.308/kWh L1**)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Protections for Oakland Renters and Condo Owners"
+    },
+    {
+      "type": "p",
+      "text": "Oakland renters enjoy two of the strongest statutory charging protections in the nation. **California Civil Code § 1947.6** grants residential apartment tenants the right to install an EV charging station in an assigned parking space at the tenant's expense—provided the installation meets safety codes, liability coverage, and reasonable landlord aesthetic standards. For condo and townhome owners, **Civil Code § 4745** bars HOAs from prohibiting or unreasonably restricting private charger installations."
+    },
+    {
+      "type": "p",
+      "text": "When negotiating a metered NEMA 14-50 outlet or sub-metered Level 2 pedestal in a Temescal, Lake Merritt, or Uptown building, pairing tenant rights with PG&E / Ava EV TOU billing drops per-kWh costs from $0.40/kWh to $0.23/kWh—saving **$53.05/month** ($636.71/year) at 1,000 miles/month. Check regional incentives in our [EV charging rebates and incentives hub](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Right-to-Charge Hardware Specs & NEC 80% Limits",
+      "text": "Oakland landlords and HOA boards scrutinize electrical safety before approving assigned-stall installations. Specify a portable charger with **FCC & IP65** weatherproofing and adjustable **16A–40A** output across **110V–240V**, and follow **NEC 80% continuous-load limits**: cap 15A/120V circuits at **12A**, 40A/240V circuits at **32A**, and 50A/240V NEMA 14-50 circuits at **40A**."
+    },
+    {
+      "type": "h2",
+      "text": "Cutting East Bay Public Fast-Charging Costs With Memberships"
+    },
+    {
+      "type": "p",
+      "text": "For Oakland drivers still dependent on Emeryville, Downtown, or I-880 fast chargers, unbundled **$0.59/kWh** pricing erases fuel savings over $4.75/gal gasoline. Carrying a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)** opens Tesla V3/V4 Superchargers—many offering lower late-night off-peak pricing after 10 PM—to CCS1 crossovers and trucks."
+    },
+    {
+      "type": "p",
+      "text": "Network passes recover their monthly fee fast in high-rate California markets: **Electrify America Pass+** ($7.00/month, ~$0.14/kWh discount) breaks even at **50 kWh/month**; **EVgo PlusMAX** ($12.99/month, drops $0.55 to $0.39/kWh and waives the $0.99 session fee) breaks even around **69 kWh across two sessions**; and the **Tesla Non-Tesla Supercharger Membership** ($12.99/month, $0.14/kWh savings) breaks even at **92.8 kWh/month**."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook for Lower Oakland Charging Bills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch Metered Accounts to PG&E / Ava EV TOU",
+          "text": "Moving off flat $0.38/kWh rates to $0.23/kWh off-peak TOU saves $46.81/month ($561.80/year) and beats 48 MPG hybrids cleanly."
+        },
+        {
+          "name": "Invoke California Civil Code § 1947.6 or § 4745",
+          "text": "If your apartment or condo garage lacks outlets, submit a formal written request to install a sub-metered 240V receptacle backed by licensed electrician specs."
+        },
+        {
+          "name": "Use Workplace or Retail Level 2 Under $0.317/kWh",
+          "text": "Any East Bay office or municipal ChargePoint stall priced below $0.317/kWh beats both $4.75/gal gasoline and a 48 MPG hybrid—carry an 80A/250V J1772-to-NACS adapter with a security lock ring if you drive a NACS car."
+        },
+        {
+          "name": "Shift DC Fast Charging After 10 PM With a Membership",
+          "text": "Avoid $0.59/kWh daytime DCFC peaks; use EA Pass+, EVgo PlusMAX, or a UL 2252 NACS-to-CCS1 adapter at off-peak Superchargers."
+        },
+        {
+          "name": "Run PHEVs on Gas Above $0.323/kWh",
+          "text": "Without $0.23/kWh TOU or free workplace power, a 38 MPG PHEV costs less per mile on $4.75/gal gasoline ($0.125/mi) than $0.40/kWh apartment L2 ($0.155/mi)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare PG&E / Ava TOU against East Bay apartment and DCFC rates in our **EV Cost-Per-Mile Calculator**, model mixed routines in the **Home vs. Public Charging Calculator**, or check pass break-even in the **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it still cheaper to charge an EV than buy $4.75/gal gas in Oakland?",
+      "a": "Yes for home and apartment Level 2 charging, provided you avoid peak DC fast chargers. At 1,000 miles/month in a 3.6 mi/kWh EV, PG&E / Ava off-peak TOU ($0.23/kWh) costs $71.79/month and apartment Level 2 ($0.40/kWh) costs $124.84/month—both well under $169.64/month for 28 MPG gasoline at $4.75/gal. However, $0.59/kWh public DCFC costs $174.35/month ($4.71/mo more than gas)."
+    },
+    {
+      "q": "Can Oakland apartment renters legally install an EV charger in a rented parking space?",
+      "a": "Yes. California Civil Code § 1947.6 grants qualifying residential tenants the Right to Charge by installing an EV charger in an assigned parking spot at the tenant's expense, subject to safety compliance and reasonable landlord conditions. Condo owners receive parallel protection under California Civil Code § 4745."
+    },
+    {
+      "q": "How do wall-to-wheel losses affect Oakland PG&E bills on 120V vs. 240V?",
+      "a": "A 120V Level 1 outlet operates around 85% efficiency (15% loss), pulling 32.68 kWh/100 mi for a 3.6 mi/kWh EV, while 240V Level 2 runs at 89% efficiency (11% loss), pulling 31.21 kWh/100 mi. At PG&E's $0.38/kWh residential rate, upgrading from 120V to 240V saves $5.58/month ($66.98/year) from efficiency alone—before counting TOU scheduling savings."
+    },
+    {
+      "q": "When does a public DC fast charging membership pay off in Oakland?",
+      "a": "Because Bay Area unbundled DCFC rates routinely hit $0.52–$0.59/kWh, Electrify America Pass+ ($7.00/mo for ~$0.14/kWh off) breaks even at 50 kWh/month (roughly two sessions). EVgo PlusMAX ($12.99/mo) breaks even around 69 kWh across two sessions, and Tesla's Non-Tesla Membership ($12.99/mo with a UL 2252 500A/1000V NACS-to-CCS1 adapter) breaks even at 92.8 kWh/month."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/arlington-tx-ev-charging-cost/",
+    "/city-ev-charging-costs/new-orleans-ev-charging-cost/",
+    "/city-ev-charging-costs/anaheim-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

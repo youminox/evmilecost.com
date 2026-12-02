@@ -1,0 +1,265 @@
+{
+  "slug": "kansas-city-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/kansas-city-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost kansas city mo",
+  "title": "EV Charging Cost in Kansas City, MO: Evergy TOU vs. Apartment & Public",
+  "seoTitle": "Kansas City, MO EV Charging Cost: Evergy TOU vs. Public DCFC",
+  "metaDescription": "Kansas City, MO EV charging runs $0.025/mi ($24.97/mo) on Evergy TOU vs. $0.136/mi on DCFC and $3.02/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Break down exact wall-to-wheel EV and PHEV charging costs in Kansas City, MO across Evergy Time-of-Use tariffs, apartment Level 2 garages, and public DC fast chargers. See how freezing Midwest winters and $3.02/gal gasoline shift your true cost per mile.",
+  "quickAnswer": "In Kansas City, MO, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.025/mi ($24.97/mo) on Evergy $0.08/kWh overnight off-peak Time-of-Use rates, $0.041/mi ($40.57/mo) on $0.13/kWh residential Level 2, and $0.078/mi ($78.03/mo) on $0.25/kWh apartment shared Level 2 after 11% AC losses. Because local gasoline averages $3.02/gal ($107.86/mo at 28 MPG), $0.46/kWh public DC fast charging ($135.93/mo mild, or $174.00/mo in 15°F–25°F winters) costs $28 to $66/mo more than gas unless paired with home or apartment Level 2.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Street-level crisp winter morning photograph of an electric crossover SUV parked outside a classic Midwest red-brick apartment garage in Kansas City Missouri, plugged into a wall-mounted Level 2 charger beside bare deciduous trees and light frost on asphalt, soft overcast daylight, realistic photography, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Electric crossover charging outside a brick apartment garage in Kansas City, Missouri on a crisp winter morning"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Kansas City EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Across the Kansas City metro, **Evergy** offers exceptionally affordable residential electricity—**$0.13/kWh** on standard tariffs and **$0.08/kWh** during overnight off-peak Time-of-Use (**TOU**) EV windows. Apartment shared Level 2 stations average around **$0.25/kWh**, while public DC fast chargers (**DCFC**) typically bill **$0.46/kWh**. However, Kansas City also enjoys **$3.02/gal** Midwest gasoline, creating a much tighter break-even ceiling than coastal cities."
+    },
+    {
+      "type": "p",
+      "text": "Every charging tier loses energy between the meter and the battery pack. Standard **120V Level 1 outlets** run at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** runs at **94% efficiency** (6% loss). For a **3.6 mi/kWh** SUV (27.78 kWh/100 mi), 1,000 mild miles pull **326.80 kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment, and Public Charging Costs in Kansas City, MO"
+    },
+    {
+      "type": "p",
+      "text": "Midwest winters dramatically alter EV budgets when drivers rely on public fast charging. Below is the **1,000-mile-per-month** breakdown comparing mild spring/fall weather against freezing **15°F–25°F Kansas City winter commutes** (`1.28x` cabin heating and battery preconditioning multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Kansas City, MO EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Kansas City Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "15°F–25°F Winter (1.28x)",
+        "vs. 28 MPG Gas ($107.86/mo)"
+      ],
+      "rows": [
+        [
+          "Evergy Off-Peak TOU (Level 2)",
+          "$0.08",
+          "89%",
+          "$0.025/mi",
+          "$24.97",
+          "$31.96",
+          "Saves $82.89/mo mild"
+        ],
+        [
+          "Evergy Residential Standard (Level 2)",
+          "$0.13",
+          "89%",
+          "$0.041/mi",
+          "$40.57",
+          "$51.94",
+          "Saves $67.29/mo mild"
+        ],
+        [
+          "Evergy Residential 120V Outlet (Level 1)",
+          "$0.13",
+          "85%",
+          "$0.042/mi",
+          "$42.48",
+          "$54.38",
+          "Saves $65.38/mo mild"
+        ],
+        [
+          "Apartment Shared Garage Pedestal (L2)",
+          "$0.25",
+          "89%",
+          "$0.078/mi",
+          "$78.03",
+          "$99.88",
+          "Saves $29.83/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.46",
+          "94%",
+          "$0.136/mi",
+          "$135.93",
+          "$174.00",
+          "Costs $28.07/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($3.02/gal)",
+          "N/A",
+          "ICE",
+          "$0.063/mi",
+          "$62.92",
+          "$62.92",
+          "Saves $44.94/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Kansas City $0.346/kWh Gas Break-Even Ceiling",
+      "text": "With **$3.02/gal gasoline** costing **$107.86/month** (`$0.108/mi`) in a 28 MPG vehicle, a 3.6 mi/kWh EV breaks even at **$0.346/kWh** on mild Level 2—and drops to **$0.270/kWh** during freezing **15°F–25°F winters** (`$0.365/kWh` mild and `$0.285/kWh` winter on DCFC). That makes **$0.25/kWh** apartment L2 profitable year-round ($99.88/mo in winter), whereas **$0.46/kWh** DCFC costs **$66.14/mo more** than gas in January."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Kansas City"
+    },
+    {
+      "type": "p",
+      "text": "Because regional fuel is inexpensive, vehicle efficiency and powertrain choice matter enormously in Kansas City. Larger electric SUVs and plug-in hybrids (**PHEVs**) have very different break-even points against $3.02/gal unleaded."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Kansas City (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "Evergy TOU ($0.08 L2)",
+        "Apartment L2 ($0.25 L2)",
+        "Public DCFC ($0.46 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$20.90/mo ($0.021/mi)",
+          "$65.33/mo ($0.065/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "L2 beats $3.02 gas <$0.413/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$24.97/mo ($0.025/mi)",
+          "$78.03/mo ($0.078/mi)",
+          "$135.93/mo ($0.136/mi)",
+          "L2 beats $3.02 gas <$0.346/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$35.96/mo ($0.036/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$195.74/mo ($0.196/mi)",
+          "Beats 20 MPG gas ($151.00) <$0.336/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$31.00/mo ($0.031/mi)",
+          "$96.86/mo ($0.097/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $79.47/mo; L2 BE = $0.205/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid), **$3.02/gal gasoline** runs just **$79.47/month** (`$0.079/mi`). Accounting for 11% Level 2 conversion overhead, electric driving only beats gasoline below **$0.205/kWh** in mild weather and **$0.160/kWh** in freezing winter months. Evergy residential ($0.13/kWh) and off-peak TOU ($0.08/kWh = $31.00/mo) comfortably beat gas, while **$0.25/kWh** shared apartment Level 2 (**$96.86/mo**) loses to hybrid fuel mode."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Missouri does not enforce a statewide apartment Right-to-Charge statute, so Kansas City renters rely on complexes already wired with **$0.25/kWh** shared pedestals or on landlord agreements to access garage **120V/240V** outlets under Evergy's low residential and off-peak tariffs. Explore practical tenant scripts in our [apartment EV charging guides](/apartment-ev-charging-guides/) and compare Midwest metros in the [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V NEMA 5-15 Garage Outlet Savings:** Capped at **12A continuous** under National Electrical Code (**NEC Article 625**) 80% rules (**1.44 kW wall, ~1.22 kW net** after 15% L1 loss), a basic garage outlet adds **4.4 miles/hour** (44–53 miles overnight) at **$42.48/month** on $0.13/kWh residential rates—saving **$93.45/month** vs. DCFC.",
+        "**Adjustable Cold-Weather Portable EVSE:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** switches between NEMA 5-15 and NEMA 14-50 receptacles and resists winter sleet and garage condensation.",
+        "**NACS-to-CCS1 Access Along I-70 & I-35:** Drivers of CCS1 vehicles (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) can access V3/V4 Superchargers across the metro using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Public J1772 Lock Protection for NACS Cars:** When plugging a NACS vehicle into Crossroads, Plaza, or apartment J1772 stations, a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring prevents unauthorized disconnection."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Freezing Winter 120V Recovery Warning",
+      "text": "In **15°F–25°F Kansas City cold snaps**, battery warming draws roughly 300W–500W of overhead from a **1.44 kW** 120V Level 1 outlet, cutting net charging recovery to ~2–3 miles/hour. Whenever possible, upgrade to a **240V 16A NEMA 6-20 (3.84 kW)** or **40A NEMA 14-50 (9.6 kW)** circuit under NEC 80% limits so overnight preheating never stalls charging."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Cold Penalties & How to Cut Your Kansas City Charging Bill"
+    },
+    {
+      "type": "p",
+      "text": "Freezing **15°F–25°F** Missouri winters add **22% to 28%** (`1.28x` multiplier) to EV energy consumption for cabin heat and dense cold air drag. On Evergy **$0.08/kWh** off-peak TOU, winter raises a 1,000-mile budget by just **$6.99/month** ($24.97 to $31.96/mo). On **$0.46/kWh** public DCFC, however, winter adds **$38.07/month**—pushing monthly spend to **$174.00**. Use these five steps to protect your budget:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Evergy's overnight Time-of-Use EV plan",
+          "text": "Shifting charging after midnight drops rates from **$0.13/kWh to $0.08/kWh**, saving **$15.60/month** ($187/year) in mild weather and **$19.98/month** in winter."
+        },
+        {
+          "name": "Precondition cabin and pack while plugged in",
+          "text": "Warming your interior and battery on Level 2 AC before morning departures preserves EPA range and cuts winter kWh/100 mi spikes."
+        },
+        {
+          "name": "Negotiate a $45/month garage outlet agreement if renting",
+          "text": "Because Missouri lacks tenant Right-to-Charge statutes, present landlords with FCC/IP65 or UL-listed portable charger specs and offer a **$45–$50/month** flat electricity stipend."
+        },
+        {
+          "name": "Use DCFC memberships if you fast-charge twice monthly",
+          "text": "**Electrify America Pass+** ($7.00/mo, saving $0.14/kWh from $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), while a **Tesla Non-Tesla Membership** ($12.99/mo, cutting $0.52 to $0.38/kWh) breaks even at **92.8 kWh/month**."
+        },
+        {
+          "name": "Test seasonal mixes in our calculators",
+          "text": "Model mild vs. winter Kansas City commuting inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Evergy rate, winter climate band, and EV or PHEV efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per month in Kansas City, MO?",
+      "a": "For 1,000 mild miles in a 3.6 mi/kWh SUV, charging costs $24.97/mo ($0.025/mi) on Evergy's $0.08/kWh overnight TOU plan, $40.57/mo ($0.041/mi) on $0.13/kWh residential Level 2, $78.03/mo ($0.078/mi) on $0.25/kWh apartment shared Level 2, and $135.93/mo ($0.136/mi) on $0.46/kWh public DCFC after 11% AC or 6% DC conversion losses."
+    },
+    {
+      "q": "How much do freezing Kansas City winters increase EV charging costs?",
+      "a": "Sustained 15°F–25°F temperatures add roughly 22% to 28% (1.28x) to kWh/100 mi consumption for cabin and pack heating. Over 1,000 monthly miles, Evergy TOU rises modestly from $24.97 to $31.96/mo and apartment L2 rises from $78.03 to $99.88/mo (still under $107.86/mo 28 MPG gas at $3.02/gal), while $0.46/kWh DCFC jumps to $174.00/mo."
+    },
+    {
+      "q": "When does a PHEV save money on electricity vs. $3.02/gal gas in Kansas City?",
+      "a": "A 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime burns $0.079/mi ($79.47/mo) on $3.02/gal gasoline. After 11% Level 2 efficiency losses, electricity beats gas only below $0.205/kWh in mild weather and $0.160/kWh in freezing winters—making Evergy home power ($0.08–$0.13/kWh) cheaper than gas, while $0.25/kWh shared apartment pedestals ($96.86/mo) cost more than hybrid driving."
+    },
+    {
+      "q": "Do Kansas City apartment renters have Right-to-Charge laws or fast-charging shortcuts?",
+      "a": "Missouri does not have a statewide tenant Right-to-Charge statute, so renters typically choose complexes with $0.25/kWh shared pedestals or offer a $45–$50/month stipend for a NEC-compliant 12A 120V garage outlet. Renters relying on public DCFC can cut costs with Electrify America Pass+ ($7/mo, breaking even at 50 kWh/mo) or Tesla Supercharger Membership ($12.99/mo, breaking even at 92.8 kWh/mo) via a UL 2252 NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/colorado-springs-ev-charging-cost/",
+    "/city-ev-charging-costs/raleigh-ev-charging-cost/",
+    "/city-ev-charging-costs/oakland-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

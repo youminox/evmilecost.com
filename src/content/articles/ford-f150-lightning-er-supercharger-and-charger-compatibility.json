@@ -1,0 +1,296 @@
+{
+  "slug": "ford-f150-lightning-er-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/ford-f150-lightning-er-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ford f-150 lightning extended range tesla supercharger and nacs compatibility",
+  "title": "Ford F-150 Lightning Extended Range Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Ford F-150 Lightning ER Supercharger, NACS & 19.2 kW Guide",
+  "metaDescription": "Ford F-150 Lightning ER (CCS1, 131 kWh) Supercharger adapter, 19.2 kW AC & 180 kW DC charging guide: $0.061/mi TOU vs. $0.271/mi DCFC. Run our calculator.",
+  "excerpt": "Explore exact CCS1 port specs, Tesla V3 and V4 Supercharger adapter guidelines, and 19.2 kW AC versus 180 kW DC speeds for the 131.0 kWh Ford F-150 Lightning Extended Range. Compare NEMA 14-50 vs. 208V apartment stalls and real $/mile costs.",
+  "quickAnswer": "The Ford F-150 Lightning Extended Range uses a native CCS1 port, supports up to 19.2 kW AC (80A at 240V) and 180 kW DC fast charging, and unlocks Tesla V3/V4 Superchargers via a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC). Rated at 2.2 mi/kWh (45.5 kWh/100 mi), mild-weather charging costs $0.061/mile on $0.12/kWh home TOU, $0.148/mile on $0.29/kWh apartment Level 2, and $0.271/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front view of an antimatter blue Ford F-150 Lightning Extended Range electric pickup truck parked at a highway DC fast charging station, driver-side front fender CCS1 port open with a heavy-duty NACS-to-CCS1 adapter plugged into the fast charger handle, late afternoon golden sunlight, clean concrete bay, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Ford F-150 Lightning Extended Range electric pickup charging with a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, Dual-Charger 19.2 kW AC & 180 kW DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "The **Ford F-150 Lightning Extended Range** carries a **CCS1** port mounted ahead of the driver-side front door. Its upper **SAE J1772** socket connects to dual onboard chargers rated up to **19.2 kW AC (80 amps continuous on a dedicated 100-amp 240V circuit)**, delivering **17.09 kW net** into the **131.0 kWh usable pack** after 11% Level 2 loss—adding **37.6 miles per hour** and covering 20% to 80% (**78.6 kWh**) in just 4.6 hours."
+    },
+    {
+      "type": "p",
+      "text": "On DC fast chargers, the Lightning Extended Range peaks at **180 kW** on a **400V-class battery pack**. Adding **78.6 kWh from 20% to 80%** pulls **83.62 kWh from the dispenser** under our 94% DCFC efficiency benchmark, restoring **172.9 mild-weather miles** in roughly 38 to 44 minutes. Because the pack operates at 400V, it works seamlessly on standard 400V dispensers without voltage conversion losses."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access, Pickup Stall Geometry & Plug & Charge"
+    },
+    {
+      "type": "p",
+      "text": "Ford F-150 Lightning Extended Range trucks have full access to open **Tesla V3 and V4 Superchargers** when fitted with a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 stalls (150 kW, silver sleeves near the cable base) are incompatible with CCS1 communication protocols and do not support non-Tesla trucks."
+    },
+    {
+      "type": "p",
+      "text": "Because the Lightning is a full-size pickup with the port on the **driver-side front fender**, **V3 Supercharger** cords can feel tight if the pedestal sits slightly behind the parking curb on the left. Targeting **right-hand end stalls**, pull-through bays, or **V4 Superchargers** (which use longer dispenser-centered cords) prevents cable strain and avoids straddling neighboring bays. Also watch **Ford BlueOval Plug & Charge (ISO 15118)**: if left enabled, it bills non-member rack rates ($0.52–$0.56/kWh) automatically unless you initiate the session inside the Tesla or Electrify America app first."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & Never Cross AC/DC Adapters",
+      "text": "Pulling 150–180 kW at 400V pushes **400 to 500 amps** continuously through your adapter. Use only a **UL 2252-compliant NACS-to-CCS1 DC adapter** (500A / 1,000V DC) with temperature sensors and dual mechanical latches. Do not plug a DC NACS-to-CCS1 adapter into an AC Tesla Wall Connector—carry a dedicated **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65) for Level 2 Destination Chargers."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (80% NEC Limits)"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging cannot exceed **80% of breaker ampacity**. While homeowners can install a 100A hardwired 80A station for 19.2 kW charging, most condo and rental garages top out at a **50A NEMA 14-50 (40A continuous)** or a **208V three-phase commercial pedestal**, which lowers wattage by **13.3%** (`208V ÷ 240V = 0.867`)."
+    },
+    {
+      "type": "table",
+      "caption": "Ford F-150 Lightning ER Charging Speeds Across US Outlets & DC Networks (2.2 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (78.6 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "2.7 mi/hr",
+          "64.2 hrs (~26.9 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "3.6 mi/hr",
+          "48.2 hrs (~35.9 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "7.5 mi/hr",
+          "23.0 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "11.3 mi/hr",
+          "15.3 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "16.3 mi/hr",
+          "10.6 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "18.8 mi/hr",
+          "9.2 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 80A (100A breaker)",
+          "19.20 kW",
+          "17.09 kW",
+          "37.6 mi/hr",
+          "4.6 hrs"
+        ],
+        [
+          "180 kW CCS1 / Tesla V3–V4 Supercharger (94% eff.)",
+          "400V DC / up to 180 kW",
+          "Up to 180 kW",
+          "Up to 169 kW",
+          "~240–290 mi/hr avg",
+          "~38–44 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "120V Level 1 Limits on a 131 kWh Pickup Truck",
+      "text": "On a 120V / 15A NEMA 5-15 outlet (12A continuous, 1.22 kW net), the Lightning ER adds **2.7 miles per hour** (**26.9 miles in 10 hours overnight** in mild weather, and ~21 miles in freezing winter). Even a **40A NEMA 14-50 portable charger (9.60 kW)** adds **18.8 miles per hour**—more than enough for 150+ miles overnight without needing a 100A panel upgrade."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Math Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **45.5 kWh/100 mi**, wall draw equals **53.5 wall kWh per 100 miles on Level 1 (85%)**, **51.1 wall kWh on Level 2 (89%)**, and **48.4 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC fill (78.6 kWh stored, 83.62 kWh billed at the dispenser)** restores **172.9 mild miles** for **$31.77** on Tesla Membership ($0.38/kWh), **$32.61** off-peak ($0.39/kWh), **$35.12** on EA Pass+ ($0.42/kWh), **$43.48** at non-member Superchargers ($0.52/kWh), or **$46.83** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Ford F-150 Lightning ER Cost Per Mile & 1,000-Mile Monthly Spend by Climate",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.061/mi",
+          "$0.069/mi",
+          "$0.079/mi",
+          "$61.35"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.087/mi",
+          "$0.098/mi",
+          "$0.111/mi",
+          "$86.91"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.148/mi",
+          "$0.168/mi",
+          "$0.190/mi",
+          "$148.26"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.174/mi",
+          "$0.196/mi",
+          "$0.222/mi",
+          "$173.82"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.189/mi",
+          "$0.214/mi",
+          "$0.242/mi",
+          "$188.78"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.271/mi",
+          "$0.306/mi",
+          "$0.347/mi",
+          "$271.06"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Benchmarked against a **20 MPG gas full-size pickup burning $3.45/gal regular fuel ($0.173/mi)**, home TOU ($0.061/mi), residential average ($0.087/mi), and **$0.29/kWh apartment Level 2 ($0.148/mi)** all beat a gas F-150 cleanly—though **$0.56/kWh peak DCFC ($0.271/mi)** costs far more than gas. Because one 20%–80% fill pulls **83.62 wall kWh**, **Electrify America Pass+ ($7.00/mo)** saves $11.71 on your first stop and **Tesla Membership ($12.99/mo)** saves $11.71 per fill, paying off almost immediately."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Kit & 4-Step Truck Charging Routine"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Handles 180 kW 400V DC Supercharger currents safely without connector overheating.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Opens Tesla Wall Connectors and hotel Destination Chargers up to 11.5 kW AC.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Swappable NEMA 5-15 and 14-50 cords deliver 18.8 mi/hr at 40A/240V.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Helps a long crew-cab pickup reach shared garage Level 2 cords without blocking lanes.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Keeps high-load truck tires at exact PSI to avoid 4%–8% efficiency losses."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Select End Bays or V4 Stalls at Tesla Sites",
+          "text": "Pick far-right end bays, trailer-friendly pull-throughs, or V4 pedestals so the Lightning's front-left fender port connects cleanly."
+        },
+        {
+          "name": "Start Discounted Sessions in the Network App",
+          "text": "Launch charging inside the Tesla or EA app rather than letting Ford Plug & Charge bill $0.52–$0.56/kWh rack pricing."
+        },
+        {
+          "name": "Observe 80% NEC Breaker Caps on Portable EVSEs",
+          "text": "Dial portable chargers down to 24A on 30A NEMA 14-30 outlets or 40A on 50A NEMA 14-50 outlets."
+        },
+        {
+          "name": "Unplug by 80% State of Charge",
+          "text": "Moving at 80% avoids sharp taper slowdowns and $0.40–$1.00/minute idle fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your F-150 Lightning Extended Range electric pickup against gas F-150 fuel spend and public pass break-even thresholds in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Ford F-150 Lightning Extended Range charge at Tesla Superchargers?",
+      "a": "Yes. The Lightning ER uses a native CCS1 port and charges at compatible Tesla V3 and V4 Superchargers when connected with a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC). Older V2 Superchargers are not compatible."
+    },
+    {
+      "q": "Do I need a 100-amp circuit at home to charge the F-150 Lightning Extended Range?",
+      "a": "No. While the truck's 19.2 kW max AC speed (80A at 240V) requires a hardwired 100A breaker, a standard 50A NEMA 14-50 outlet running at 40A continuous (9.60 kW wall, 8.54 kW net) adds 18.8 miles per hour—delivering 150 to 188 miles in an 8- to 10-hour overnight plug-in."
+    },
+    {
+      "q": "How do I avoid paying full price with Ford Plug & Charge at Electrify America or Tesla?",
+      "a": "If you hold an Electrify America Pass+ ($7.00/mo) or Tesla Supercharger Membership ($12.99/mo), initiate the charging session inside the EA or Tesla app before plugging in—or disable Plug & Charge in FordPass—so default rack rates ($0.52–$0.56/kWh) do not override your discount."
+    },
+    {
+      "q": "Can I use my NACS-to-CCS1 adapter on an apartment Tesla Wall Connector?",
+      "a": "No. A DC NACS-to-CCS1 adapter leaves the top J1772 AC pins disconnected. You need a separate AC Tesla-to-J1772 adapter (48A / 250V AC) for Tesla Wall Connectors and Destination Chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-kona-electric-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-ev6-wind-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/genesis-gv60-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

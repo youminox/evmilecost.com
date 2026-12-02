@@ -1,0 +1,251 @@
+{
+  "slug": "nacs-vs-ccs1-vs-j1772-explained",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/nacs-vs-ccs1-vs-j1772-explained/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "nacs vs ccs1 vs j1772 explained",
+  "title": "NACS (SAE J3400) vs. CCS1 vs. J1772: US EV Connector & Adapter Guide",
+  "seoTitle": "NACS vs. CCS1 vs. J1772 Explained: US EV Connector & Adapter Math",
+  "metaDescription": "NACS vs CCS1 vs J1772 explained for US EV & PHEV drivers: pin layouts, AC vs DC adapter rules, $0.10–$0.18/mi costs & Supercharger access. Run our calculator.",
+  "excerpt": "Understand the electrical pin differences between NACS (SAE J3400), CCS1, and SAE J1772 so you never buy an incompatible AC or DC adapter. Compare apartment Level 2, Supercharger, and public DC fast-charging costs per mile across North American plugs.",
+  "quickAnswer": "North American EVs rely on three main plugs: SAE J1772 for AC Level 1 and Level 2 charging (1.44 to 19.2 kW, used by all US PHEVs and older non-Tesla EVs), CCS1 for J1772 AC plus two large bottom DC fast-charging pins up to 500A/1,000V, and NACS (SAE J3400), which carries both AC and DC over two shared main pins. Because AC and DC pins are routed separately on CCS1 ports, a UL 2252-compliant NACS-to-CCS1 DC adapter unlocks $0.39/kWh off-peak V3/V4 Superchargers ($0.124/mi at 94% efficiency), while an AC Tesla-to-J1772 adapter unlocks $0.29/kWh apartment Destination Chargers ($0.098/mi at 89% efficiency).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Side-by-side close-up studio photograph on a clean gray workbench showing a slim NACS charging handle, a bulky CCS1 fast-charging coupler with bottom DC pins, and a five-pin SAE J1772 Level 2 plug under soft diffused overhead lighting, shallow depth of field, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "NACS, CCS1, and SAE J1772 EV charging connectors arranged side by side on a workbench"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How NACS (SAE J3400), CCS1, and J1772 Differ Electrically"
+    },
+    {
+      "type": "p",
+      "text": "Even as automakers transition new US model years to **NACS (standardized as SAE J3400)**, tens of millions of apartment wallboxes, workplace pedestals, and pre-2026 vehicles still use **SAE J1772** and **CCS1 (Combined Charging System Type 1)**. Understanding how each connector carries alternating current (AC) versus direct current (DC) prevents buying an adapter that physically refuses to charge your vehicle."
+    },
+    {
+      "type": "p",
+      "text": "On a standard **SAE J1772** inlet, five pins handle everything: Line 1, Line 2 (or Neutral at 120V), Equipment Ground, Proximity Pilot (PP, which detects latch press and cord capacity), and Control Pilot (CP, a 1 kHz PWM signal telling the car's onboard charger how many amps the wall circuit allows). **CCS1** takes that exact five-pin J1772 round housing and bolts two massive DC+ and DC- pins underneath, communicating via Power Line Communication (ISO 15118 / DIN 70121) over the Control Pilot wire to bypass the car's onboard AC charger and feed up to 1,000V DC straight into the battery pack."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, **NACS (SAE J3400)** uses five pins total inside a compact, single-handed plug. Instead of duplicating power conductors, NACS shares its two large main pins for both single-phase AC (up to 80A / 19.2 kW) and high-voltage DC (500A+ / up to 1,000V). Internal contactors inside a NACS vehicle or a certified adapter dynamically switch whether those two pins route to the onboard AC rectifier or straight to the high-voltage DC battery bus."
+    },
+    {
+      "type": "table",
+      "caption": "Pinout, Voltage & Power Comparison: NACS (SAE J3400) vs. CCS1 vs. SAE J1772 vs. CHAdeMO",
+      "headers": [
+        "Connector Standard",
+        "Active Pin Count",
+        "Current Supported",
+        "Voltage & Amperage Ceiling",
+        "Real-World US Fleet & Station Role"
+      ],
+      "rows": [
+        [
+          "SAE J1772 (Type 1)",
+          "5 pins (L1, L2/N, G, CP, PP)",
+          "AC Level 1 & Level 2 only",
+          "120V–240V AC / up to 80A (19.2 kW)",
+          "All US PHEVs, pre-2025 non-Tesla EVs (AC), ChargePoint/FLO/apartment L2"
+        ],
+        [
+          "CCS1 (Combo 1)",
+          "7 pins (J1772 top 5 + 2 bottom DC)",
+          "AC (top) + DC Fast (bottom)",
+          "Up to 1,000V DC / 500A (350+ kW)",
+          "Ford, GM, Rivian, Hyundai, Kia, VW BEVs; Electrify America, EVgo, IONNA"
+        ],
+        [
+          "NACS (SAE J3400)",
+          "5 pins (2 shared AC/DC, G, CP, PP)",
+          "Unified AC & DC over main pins",
+          "120V–240V AC (80A); up to 1,000V DC (500A+)",
+          "All Teslas + 2025–2026 NACS models; V3/V4 Superchargers, Tesla Wall Connectors"
+        ],
+        [
+          "CHAdeMO (Legacy)",
+          "10-pin round CAN-bus plug",
+          "DC Fast only (separate AC port)",
+          "500V DC / 125A–200A (50–100 kW)",
+          "Older Nissan Leaf (pre-Ariya), legacy Mitsubishi Outlander PHEV GT"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why AC and DC Charging Adapters Are Never Interchangeable"
+    },
+    {
+      "type": "p",
+      "text": "The single most common mistake among new EV drivers is assuming one NACS-to-CCS1 adapter works at every Tesla-branded plug. In reality, **AC and DC adapters bridge completely different pins** inside a CCS1 vehicle port, and passive adapters contain zero electronics to convert AC to DC or vice versa."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**NACS-to-CCS1 DC Adapter (Superchargers only):** Bridges the NACS main pins exclusively to the two thick bottom DC pins of your CCS1 port while leaving the top AC pins open. Using a 500A / 1,000V DC adapter like the UL 2252-compliant **Lectron Vortex Plug** works on opened Tesla V3 and V4 Superchargers, but does nothing if plugged into an AC Tesla Wall Connector at an apartment or hotel.",
+        "**Tesla-to-J1772 AC Adapter (Destination & Wall Connectors only):** Bridges the NACS main pins to the top AC L1 and L2 pins of a J1772 or CCS1 inlet. A 48A / 250V AC UL 2251-rated adapter like the **Lectron Tesla to J1772 Charging Adapter** delivers up to 11.52 kW AC at apartment garages or hotels, yet physically cannot latch onto a high-voltage DC Supercharger.",
+        "**J1772-to-NACS & CCS1-to-NACS (Reverse direction):** Tesla and newer NACS-port drivers use a compact J1772-to-NACS AC barrel (usually included with the car) for public ChargePoint/FLO Level 2 stations, and a CCS1-to-NACS DC adapter to tap lower off-peak pricing at Electrify America or EVgo stalls."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Tesla V2 vs. V3/V4 Supercharger Compatibility Trap",
+      "text": "Even with a UL 2252 NACS-to-CCS1 adapter in your glovebox, non-Tesla CCS1 vehicles cannot charge at older **V2 Tesla Superchargers** (150 kW max, identifiable by a thicker cable and silver ring at the handle base). V2 cabinets speak Tesla's proprietary CAN-bus protocol rather than the ISO 15118 / PLC standard required by SAE J3400 and CCS1. Always filter your navigation app for V3 or V4 stalls (250 kW+) that are open to NACS partners."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile Math Across Connector Tiers & Electricity Rates"
+    },
+    {
+      "type": "p",
+      "text": "Carrying the right pair of adapters is not just about road-trip convenience—it directly lowers your cents-per-mile operating cost when you rent an apartment without a dedicated charger. Using our standard baseline EV consuming **30 kWh per 100 miles** (3.33 mi/kWh) and real wall-to-battery charging efficiencies (**85%** for 120V Level 1, **89%** for 240V/208V Level 2, and **94%** for DC fast charging), unlocking lower-rate AC Destination or off-peak V3/V4 Superchargers dramatically beats peak retail DC fast charging."
+    },
+    {
+      "type": "table",
+      "caption": "Cost Per Mile by Connector & Adapter Scenario (30 kWh/100 mi EV, Mild 65°F–75°F Weather)",
+      "headers": [
+        "Charging Scenario & Connector",
+        "Efficiency Loss",
+        "Utility / Network Rate",
+        "Effective $/Mile",
+        "Cost per 1,000 Miles",
+        "vs. 28 MPG Gas ($3.45/gal = $0.123/mi)"
+      ],
+      "rows": [
+        [
+          "120V NEMA 5-15 Level 1 (J1772 / NACS)",
+          "15% (85% eff.)",
+          "$0.17/kWh (US Res. Avg)",
+          "$0.060/mi",
+          "$60.00",
+          "Saves $63.20 / 1,000 mi"
+        ],
+        [
+          "240V Level 2 Home / Off-Peak TOU",
+          "11% (89% eff.)",
+          "$0.12/kWh (Off-Peak TOU)",
+          "$0.040/mi",
+          "$40.45",
+          "Saves $82.75 / 1,000 mi"
+        ],
+        [
+          "Apartment Shared Tesla Wall Connector (via J1772 AC Adapter)",
+          "11% (89% eff.)",
+          "$0.29/kWh (Apartment L2)",
+          "$0.098/mi",
+          "$97.75",
+          "Saves $25.45 / 1,000 mi"
+        ],
+        [
+          "Public Retail J1772 / NACS Level 2",
+          "11% (89% eff.)",
+          "$0.34/kWh (Public L2)",
+          "$0.115/mi",
+          "$114.61",
+          "Saves $8.59 / 1,000 mi"
+        ],
+        [
+          "Off-Peak V3/V4 Supercharger or EA Pass+ (via UL 2252 DC Adapter)",
+          "6% (94% eff.)",
+          "$0.39/kWh (DCFC Off-Peak)",
+          "$0.124/mi",
+          "$124.47",
+          "Nearly breaks even (+$1.27)"
+        ],
+        [
+          "Peak Public CCS1 / NACS Fast Charging (No Adapter / Rack Rate)",
+          "6% (94% eff.)",
+          "$0.56/kWh (DCFC Peak)",
+          "$0.179/mi",
+          "$178.72",
+          "Costs $55.52 MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the financial swing for an apartment renter driving 1,000 miles per month. If you rely exclusively on **$0.56/kWh** peak DC fast charging, you spend **$178.72 per month**—over $55 more than a 28 MPG gasoline car at $3.45/gal (**$123.20/month**). Unlocking an apartment or workplace Tesla Destination Charger at **$0.29/kWh** with a 48A AC adapter cuts your bill to **$97.75/month**, while timing fast-charge top-ups during **$0.39/kWh** off-peak Supercharger hours via a 500A DC adapter drops fast-charging costs by **$54.25 per 1,000 miles** compared to peak DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "PHEVs, 208V Apartment Garages, and Onboard Charger Bottlenecks"
+    },
+    {
+      "type": "p",
+      "text": "Plug-in hybrid electric vehicle (PHEV) drivers—such as Toyota RAV4 Prime, Prius Prime, Chrysler Pacifica Hybrid, or Jeep 4xe owners—almost always have an **SAE J1772** port without bottom CCS1 DC pins. That means a PHEV **cannot** use any DC fast charger or NACS-to-CCS1 Supercharger adapter, even if a station sits across the street from your apartment. PHEVs rely strictly on AC power, capped by their onboard rectifier (typically 3.3 kW to 7.2 kW)."
+    },
+    {
+      "type": "p",
+      "text": "Additionally, apartment renters using AC Level 2 stations—whether native J1772 or NACS via an AC adapter—frequently notice speeds 13.3% slower than single-family homes. Most multi-family parking structures distribute **208V commercial three-phase** power instead of **240V split-phase**, reducing a 40A session from 9.60 kW (8.54 kW stored) down to **8.32 kW wall power (7.40 kW stored)**, and trimming a 48A station from 11.52 kW to 9.98 kW. For a 30 kWh/100 mi EV, that shifts hourly range recovery from ~28.5 mi/hr down to ~24.7 mi/hr."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Seasonal Efficiency Check: Summer Heat vs. Freezing Winter",
+      "text": "Connector standards do not change seasonal battery physics, which shifts your monthly electricity budget far more than 89% vs. 94% charger efficiency. At 95°F+ summer A/C load (+13% consumption, 33.9 kWh/100 mi), peak $0.56/kWh DCFC jumps from $0.179/mi to $0.202/mi. In 15°F–25°F freezing winter weather (+28% cabin heating penalty, 38.4 kWh/100 mi), $0.29/kWh apartment L2 climbs from $0.098/mi to $0.125/mi—making overnight Level 1/2 preconditioning vital."
+    },
+    {
+      "type": "h2",
+      "text": "How to Build a Future-Proof EV Charging Adapter Kit"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm your vehicle's port and software access",
+          "text": "Check whether your EV uses a 7-pin CCS1 port (eligible for automaker-approved V3/V4 Supercharger access), a 5-pin J1772 AC-only port (all PHEVs and older compliance EVs), or native NACS (SAE J3400)."
+        },
+        {
+          "name": "Pair separate AC and DC adapters for CCS1 vehicles",
+          "text": "Keep a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V) for highway and off-peak Superchargers alongside a UL 2251-rated 48A Tesla-to-J1772 AC adapter for apartment and hotel Destination Chargers."
+        },
+        {
+          "name": "Match portable cords to safe NEC 80% outlet limits",
+          "text": "If you charge at a rental garage, never exceed 80% of the breaker rating—12A on a 120V NEMA 5-15 outlet, 16A on a 5-20 or 6-20 circuit, or 24A on a 30A dryer outlet—and avoid legacy ungrounded NEMA 10-30 plugs when possible."
+        },
+        {
+          "name": "Compare network rates before starting Plug and Charge",
+          "text": "Verify in your network app whether off-peak pricing or a monthly pass beats automated Plug and Charge rack rates before latching the adapter."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact cost per mile across NACS Superchargers, CCS1 DC fast stations, and home or apartment NEMA outlets using the EV Cost-Per-Mile Calculator and Membership Break-Even Tool."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a NACS-to-CCS1 adapter at a Tesla Destination Charger in an apartment garage?",
+      "a": "No. A NACS-to-CCS1 DC adapter only connects the two large bottom DC pins of a CCS1 port and leaves the top AC J1772 pins disconnected. Tesla Destination Chargers and Wall Connectors supply 208V or 240V AC power, so you must use a dedicated AC Tesla-to-J1772 adapter rated for 48A / 250V AC."
+    },
+    {
+      "q": "Can a plug-in hybrid (PHEV) use a NACS-to-CCS1 adapter at a Tesla Supercharger?",
+      "a": "No. Almost all US PHEVs (including the Toyota RAV4 Prime, Prius Prime, Kia Sportage PHEV, and Jeep Wrangler 4xe) have a 5-pin J1772 AC inlet without bottom DC fast-charging pins. You can use a Tesla-to-J1772 AC adapter at Tesla Wall Connectors and Destination Chargers, but you cannot plug into DC Superchargers."
+    },
+    {
+      "q": "How much cheaper is off-peak Supercharging with a NACS-to-CCS1 adapter than peak CCS1 charging?",
+      "a": "For a 30 kWh/100 mi EV at 94% DCFC efficiency, $0.39/kWh off-peak Supercharging costs $0.124/mi ($124.47 per 1,000 miles) compared to $0.179/mi ($178.72 per 1,000 miles) at $0.56/kWh peak public DCFC—saving $54.25 every 1,000 miles and matching a 28 MPG gas car at $3.45/gal."
+    },
+    {
+      "q": "Do 2025 and 2026 NACS-equipped EVs still need J1772 or CCS1 adapters?",
+      "a": "Yes. Even with a native NACS (SAE J3400) port on the car, tens of thousands of municipal, workplace, and apartment garages run J1772 Level 2 stations, and many competitive fast-charging hubs still use CCS1 handles. Carrying a compact J1772-to-NACS AC barrel and a CCS1-to-NACS DC adapter preserves access to every US station."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/nema-5-15-outlet-ev-charging-amps-and-speed/",
+    "/ev-connector-standards-and-compatibility/nema-5-20-outlet-ev-charging-speed/",
+    "/ev-connector-standards-and-compatibility/nema-10-30-legacy-dryer-outlet-ev-guide/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

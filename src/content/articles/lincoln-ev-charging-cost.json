@@ -1,0 +1,299 @@
+{
+  "slug": "lincoln-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/lincoln-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost lincoln ne",
+  "title": "EV Charging Cost in Lincoln, NE: Home vs. Public",
+  "seoTitle": "Lincoln, NE EV Charging Cost: LES TOU, Winter & DCFC",
+  "metaDescription": "Lincoln, NE EV charging drops to $0.025/mi ($24.97/mo) on LES $0.08/kWh TOU vs. $130.02/mo DCFC and $3.12/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Lincoln Electric System's public-power rates deliver some of the lowest residential EV charging costs in the Midwest at $0.11/kWh standard and $0.08/kWh overnight TOU. See how apartment Level 2, 15°F–25°F Nebraska winter penalties, and $0.44/kWh DC fast chargers stack up against $3.12/gal gasoline.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Lincoln, NE costs just $0.025/mi ($24.97/mo) on Lincoln Electric System's $0.08/kWh off-peak TOU rate or $0.034/mi ($34.33/mo) at the $0.11/kWh residential tier—saving $77.10 to $86.46/mo over $3.12/gal regular gas ($111.43/mo at 28 MPG). Apartment shared Level 2 ($0.24/kWh) runs $74.91/mo ($0.075/mi) in mild weather and $95.88/mo in freezing winter, while $0.44/kWh public DC fast charging hits $130.02/mo mild ($166.43/mo winter).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter afternoon photograph of a dark blue electric SUV charging in a brick residential driveway in Lincoln, Nebraska, frost along dormant prairie lawn and oak trees, low plains golden sunlight glinting off snow patches, three-quarter front camera angle, realistic editorial photography, no text, no logos, no watermarks.",
+    "alt": "Dark blue electric SUV charging in a frosty brick driveway in Lincoln, Nebraska"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Lincoln Electric System Rates vs. $3.12/Gal Nebraska Gas"
+    },
+    {
+      "type": "p",
+      "text": "Because Nebraska is served exclusively by customer-owned public power districts, **Lincoln Electric System (LES)** shields drivers in Lancaster County from the volatile investor-owned utility surcharges seen on both coasts. Standard residential electricity in Lincoln averages **$0.11/kWh**, while off-peak overnight Time-of-Use (TOU) charging drops to **$0.08/kWh**. Apartment shared Level 2 garages typically bill **$0.24/kWh**, and commercial DC fast chargers (DCFC) along I-80 and Highway 2 average **$0.44/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, local regular gasoline averaging **$3.12/gal** sets a relatively tight competitive bar: **$0.111/mi** (**$111.43/month** or **$1,337.14/year**) for a 28 MPG gas car, and **$0.065/mi** (**$65.00/month**) for a 48 MPG non-plug-in hybrid. To compare fuel fairly, you have to measure **wall-to-wheel energy**, not just dashboard miles. Applying **85% efficiency** (15% loss) on 120V Level 1, **89% efficiency** (11% loss) on 240V Level 2, and **94% efficiency** (6% loss) on DC fast charging, a 1,000-mile month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8` battery kWh) pulls **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Lincoln EV Charging Cost Breakdown: Mild Weather vs. Freezing Winter"
+    },
+    {
+      "type": "p",
+      "text": "Prairie winters bring sustained **15°F–25°F** temperatures and brisk wind chills across Lincoln, adding **22% to 28%** (`1.28x` freezing-winter multiplier) to real-world kWh/100 mi demand for cabin heating, battery thermal conditioning, and denser winter air. Even with that 28% winter consumption penalty, LES residential and TOU charging remain far cheaper than gasoline, whereas un-discounted public DC fast charging pulls decisively ahead of the pump—in the wrong direction."
+    },
+    {
+      "type": "table",
+      "caption": "Lincoln, NE Monthly & Per-Mile EV Cost by Tier (3.6 mi/kWh Model Y LR AWD, 1,000 Miles/Month)",
+      "headers": [
+        "Charging Tier (LES / Local)",
+        "Rate & Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Weather ($/mi | $/mo)",
+        "Freezing Winter 1.28x ($/mi | $/mo)",
+        "Mild vs. $3.12/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "LES Off-Peak TOU (L2)",
+          "$0.08/kWh (89%)",
+          "312.1 kWh",
+          "$0.025/mi | $24.97/mo",
+          "$0.032/mi | $31.96/mo",
+          "Saves $86.46/mo"
+        ],
+        [
+          "LES Standard Residential (L2)",
+          "$0.11/kWh (89%)",
+          "312.1 kWh",
+          "$0.034/mi | $34.33/mo",
+          "$0.044/mi | $43.95/mo",
+          "Saves $77.10/mo"
+        ],
+        [
+          "Home 120V Outlet (L1 Res)",
+          "$0.11/kWh (85%)",
+          "326.8 kWh",
+          "$0.036/mi | $35.95/mo",
+          "$0.046/mi | $46.01/mo",
+          "Saves $75.48/mo"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.24/kWh (89%)",
+          "312.1 kWh",
+          "$0.075/mi | $74.91/mo",
+          "$0.096/mi | $95.88/mo",
+          "Saves $36.52/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.136/mi | $135.83/mo",
+          "Saves $5.31/mo"
+        ],
+        [
+          "Public DCFC Off-Peak (Benchmark)",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.115/mi | $115.25/mo",
+          "$0.148/mi | $147.52/mo",
+          "Costs $3.82/mo more"
+        ],
+        [
+          "Lincoln Public DC Fast (Peak)",
+          "$0.44/kWh (94%)",
+          "295.5 kWh",
+          "$0.130/mi | $130.02/mo",
+          "$0.166/mi | $166.43/mo",
+          "Costs $18.60/mo more"
+        ],
+        [
+          "Gas Baseline (28 MPG @ $3.12/gal)",
+          "Pump (ICE)",
+          "35.7 gal/mo",
+          "$0.111/mi | $111.43/mo",
+          "$111.43/mo*",
+          "Fuel parity ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling in Lincoln: $0.357/kWh Mild vs. $0.279/kWh in Winter",
+      "text": "At **$3.12/gal gasoline** (`$111.43/mo` at 28 MPG), a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/) stays cheaper than gas up to **$0.357/kWh on Level 2** (**$0.377/kWh on DCFC**) in mild weather. During freezing `15°F–25°F` Nebraska winters (`1.28x`), that break-even drops to **$0.279/kWh on Level 2** (**$0.295/kWh on DCFC**). That means `$0.24/kWh` apartment Level 2 (`$95.88/mo`) still beats gas by `$15.55/mo` in January, while `$0.44/kWh` DCFC (`$166.43/mo`) runs **$55.00/mo higher** than gasoline. To beat a 48 MPG hybrid (`$65.00/mo`), keep mild Level 2 rates under **$0.208/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "Lincoln Multi-Vehicle BEV & PHEV Economics"
+    },
+    {
+      "type": "p",
+      "text": "LES's `$0.08–$0.11/kWh` pricing makes even heavy electric pickups cheap to run from a home garage, while plug-in hybrid (PHEV) apartment renters face a sharper cutoff against `$3.12/gal` gasoline:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Charging Cost Across Popular EVs & PHEVs in Lincoln, NE (Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "LES TOU ($0.08)",
+        "LES Res ($0.11)",
+        "Apartment L2 ($0.24)",
+        "Public DCFC ($0.44)",
+        "Gas / Break-Even Note"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$20.90/mo",
+          "$28.74/mo",
+          "$62.71/mo",
+          "$108.86/mo",
+          "BEV (beats gas on all tiers)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$21.92/mo",
+          "$30.15/mo",
+          "$65.77/mo",
+          "$114.17/mo",
+          "BEV (DCFC +$2.74/mo vs. gas)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo",
+          "$36.35/mo",
+          "$79.31/mo",
+          "$137.67/mo",
+          "BEV"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo",
+          "$39.87/mo",
+          "$86.99/mo",
+          "$151.00/mo",
+          "BEV"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo",
+          "$56.18/mo",
+          "$122.57/mo",
+          "$212.77/mo",
+          "BEV (Apt L2 +$11.14 vs. 28 MPG)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$31.00/mo ($0.031/mi)",
+          "$42.62/mo ($0.043/mi)",
+          "$92.99/mo ($0.093/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.082/mi ($82.11/mo); BE $0.212/kWh L2"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$22.47/mo ($0.022/mi)",
+          "$30.90/mo ($0.031/mi)",
+          "$67.42/mo ($0.067/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.060/mi ($60.00/mo); BE $0.214/kWh L2"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On LES residential rates, a full `14.5 kWh` fill (`16.29` Level 2 wall kWh) for a [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/) costs **$1.30** on `$0.08/kWh` TOU and **$1.79** on `$0.11/kWh` standard residential—less than half the `$0.082/mi` cost of running on `$3.12/gal` hybrid gas. At a `$0.24/kWh` apartment garage (`$3.91` per full charge, `$0.093/mi`), however, gasoline is cheaper per mile than electric power for both the RAV4 Prime (`$0.212/kWh` L2 / `$0.202/kWh` L1 break-even) and the Prius Prime (`$0.214/kWh` L2 / `$0.204/kWh` L1 break-even; `$0.98` TOU, `$1.35` Res, `$2.94` Apt per full `12.25` wall kWh fill)."
+    },
+    {
+      "type": "h2",
+      "text": "Nebraska Public Power, Apartment Rules, and Winter 120V Limits"
+    },
+    {
+      "type": "p",
+      "text": "Although Nebraska's public power districts lock in stable `~$0.11–$0.12/kWh` residential pricing across Lincoln, the state does not currently have a California-style statutory tenant Right-to-Charge mandate. Renters near the Haymarket, University of Nebraska-Lincoln campus, or South Pointe should prioritize townhomes with private garage circuits, apartments offering `$0.24/kWh` shared Level 2 pedestals, or workplace L2 hubs. Check utility incentives and multifamily rules in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Cold-Soak Alert: Why 120V Outlets Lag in January Lincoln Garages",
+      "text": "At `15°F–25°F` in an unheated carport or detached alley garage, a `12A/120V` Level 1 cord delivers only `~1.22 kW` net after `15%` AC conversion loss. Your battery thermal management system can absorb much of that `1.22 kW` just warming the pack before meaningful range recovery starts. Stepping up to a 240V circuit—such as a `30A` dryer outlet capped at `24A` or a `50A` NEMA 14-50 capped at `40A`—delivers `5.1 to 8.5 kW` net so you finish overnight charging and precondition the cabin on wall power."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rules & Recommended Hardware Specs",
+      "text": "On any Lincoln rental or residential outlet, follow **NEC 80% continuous-load limits**: **12A max** on a 15A 120V NEMA 5-15 circuit, **24A max** on a 30A 240V circuit, and **40A max** on a 50A NEMA 14-50 outlet. A **16A–40A Adjustable** dual-voltage portable EVSE (`110V–240V Dual`, `SAE J1772`, swappable `NEMA 5-15 and 14-50` plugs, `FCC & IP65` rated) handles both slow 120V duplex outlets and 240V winter recovery while resisting snowmelt spray. For I-80 corridor road trips, CCS1 owners can access V3/V4 Superchargers using a **UL 2252 Compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS owners using downtown municipal ChargePoint or Blink stalls should pack an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Public DCFC Costs & Optimize Lincoln Charging"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in LES Off-Peak TOU:** Shifting overnight charging to `$0.08/kWh` trims a 1,000-mile Model Y bill from `$34.33/mo` to **$24.97/mo** (`$31.96/mo` in winter)—nearly `$80/mo` below gasoline.",
+        "**Use a 25% DCFC Pass for I-80 Fast Charging:** At `$0.44/kWh` local DCFC, a `$7/mo` pass delivering 25% off (`~$0.110/kWh` savings) breaks even at **63.6 wall kWh/mo** (~**1.33 Model Y 20%–80% sessions** of `47.9 wall kWh`), dropping effective DCFC costs down near `$0.33/kWh` and back under the `$0.377/kWh` gas parity line. A `$12.99/mo` Supercharger membership (`$0.14/kWh` savings) breaks even at **92.8 wall kWh/mo** (~1.94 sessions).",
+        "**Fast Charge Warm After Driving:** Stopping at a DCFC stall on your commute home rather than cold-soaked at 7 AM prevents slow winter charge curves and extra battery heating draw. Compare network plans in our [public charging networks guide](/public-charging-networks-and-memberships/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lock in LES $0.08/kWh TOU or $0.11/kWh home charging",
+          "text": "Schedule overnight Level 2 charging after evening peak hours to hold annual 12,000-mile mild fuel spend near $299.63/yr."
+        },
+        {
+          "name": "Match portable charger amperage to 80% of your breaker",
+          "text": "Set your dual-voltage EVSE to 12A on 15A 120V outlets or 24A–40A on dedicated 240V receptacles to protect older Lincoln rental wiring."
+        },
+        {
+          "name": "Precondition cabin and pack while plugged in",
+          "text": "Start climate preheating 20 minutes before morning departure so wall power absorbs the winter thermal hit."
+        },
+        {
+          "name": "Add a membership pass before monthly DCFC exceeds 64 kWh",
+          "text": "If apartment life pushes fast charging past two sessions a month, activate a 25%-discount pass to beat local gasoline parity."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Lincoln EV or PHEV Cost Math"
+    },
+    {
+      "type": "cta",
+      "text": "Test your LES rate tier, winter heating factor, and vehicle efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 against DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check fast-charge pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the cheapest EV charging rate in Lincoln, NE?",
+      "a": "Lincoln Electric System's off-peak Time-of-Use rate of $0.08/kWh is the lowest option in Lancaster County, delivering 1,000 miles per month in a 3.6 mi/kWh Model Y Long Range AWD for $24.97/mo ($0.025/mi) at 89% Level 2 efficiency—and $31.96/mo even in freezing 15°F–25°F winter weather."
+    },
+    {
+      "q": "How much do Nebraska winters raise Lincoln EV charging bills?",
+      "a": "Freezing 15°F–25°F winters add roughly 22% to 28% (1.28x multiplier) to EV consumption for cabin and pack heating. For a 3.6 mi/kWh EV, LES TOU rises modestly from $24.97/mo to $31.96/mo and apartment Level 2 ($0.24/kWh) goes from $74.91/mo to $95.88/mo, while $0.44/kWh public DCFC jumps from $130.02/mo to $166.43/mo."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or $3.12/gal gas in Lincoln apartments?",
+      "a": "At $3.12/gal gasoline, a 38 MPG Toyota RAV4 Prime ($0.082/mi on gas) breaks even at $0.212/kWh on Level 2 ($0.202/kWh on 120V Level 1), and a 52 MPG Prius Prime breaks even at $0.214/kWh on Level 2. Home LES power ($0.08–$0.11/kWh) clearly wins, whereas $0.24/kWh apartment shared Level 2 costs slightly more per mile than gasoline."
+    },
+    {
+      "q": "When does a public DCFC membership pay off in Lincoln, NE?",
+      "a": "Against Lincoln's $0.44/kWh average public DC fast charging rate, a $7/mo pass offering a 25% discount ($0.110/kWh savings) breaks even at 63.6 wall kWh per month—roughly 1.33 Model Y 20%–80% sessions of 47.9 wall kWh. A $12.99/mo Supercharger pass ($0.14/kWh savings) breaks even at 92.8 wall kWh/month."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/toledo-ev-charging-cost/",
+    "/city-ev-charging-costs/jersey-city-ev-charging-cost/",
+    "/city-ev-charging-costs/fort-wayne-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

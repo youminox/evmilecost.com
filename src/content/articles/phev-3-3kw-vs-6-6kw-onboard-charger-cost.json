@@ -1,0 +1,251 @@
+{
+  "slug": "phev-3-3kw-vs-6-6kw-onboard-charger-cost",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-3-3kw-vs-6-6kw-onboard-charger-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev 3.3 kw vs 6.6 kw charger cost",
+  "title": "3.3 kW vs. 6.6 kW Onboard PHEV Chargers: Per-Hour vs. Per-kWh Cost",
+  "seoTitle": "PHEV 3.3 kW vs. 6.6 kW Charger Cost: Per-Hour Station Math",
+  "metaDescription": "PHEV 3.3 kW vs. 6.6 kW charger cost analyzed: pay $0.455–$0.606/kWh at hourly stations vs. $0.17/kWh at home. Compare $/mile in our EV calculator.",
+  "excerpt": "Plug-in hybrids with 3.3 kW and 6.6 kW onboard chargers cost the exact same per mile on utility per-kWh tariffs, but per-hour public stations penalize slow chargers twice as hard. Learn when commercial 208V derating and idle fees turn public Level 2 into a money loser versus $3.45/gal gas.",
+  "quickAnswer": "On metered per-kWh electricity ($0.17/kWh residential average, 89% Level 2 efficiency), a 3.3 kW and 6.6 kW PHEV pay the exact same $0.048–$0.080/mile—only recharge time changes. However, on per-hour public Level 2 stations ($1.50–$2.00/hr), a 3.3 kW PHEV pays an effective $0.455–$0.606/kWh ($0.114–$0.176/mi) compared to $0.227–$0.303/kWh for a 6.6 kW PHEV, making $3.45/gal hybrid gasoline ($0.066–$0.091/mi) cheaper in almost every hourly scenario.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter daylight view of a modern plug-in hybrid crossover SUV connected to a municipal Level 2 J1772 charging pedestal in a concrete US city parking garage, clean overhead LED lighting, yellow painted parking stall lines, crisp lens focus, no text, no words, no logos, no watermarks.",
+    "alt": "Plug-in hybrid crossover connected to a public Level 2 J1772 garage pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Onboard Charger Speed Changes Time—Not Energy Price—on Per-kWh Tariffs"
+    },
+    {
+      "type": "p",
+      "text": "When you plug a plug-in hybrid into an AC charging pedestal, the box on the wall or garage post does not convert alternating current into battery-ready direct current. That job belongs to your vehicle's internal **onboard charger (OBC)**. Across mainstream US plug-in hybrids, OBC capacity splits into two distinct tiers: **3.3 kW to 3.6 kW** units (found on the [Toyota Prius Prime](/phev-electric-vs-gas-costs/toyota-prius-prime-electric-vs-gas-cost/), Kia Niro PHEV, Ford Escape PHEV, and Volvo XC60 Recharge) and **6.6 kW to 7.2 kW** units (found on the [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/), Chrysler Pacifica PHEV, Kia Sportage PHEV, and Jeep Wrangler 4xe)."
+    },
+    {
+      "type": "p",
+      "text": "On any utility tariff or public station that bills strictly **per kilowatt-hour ($/kWh)**, a 3.3 kW OBC and a 6.6 kW OBC incur virtually the same electricity bill. Both operate on 240V AC Level 2 power at roughly **89% wall-to-wheel charging efficiency** (an 11% conversion and thermal loss). Filling a 14.5 kWh battery draws `16.29 kWh` from the meter whether it pulls that energy at 3.3 kW over five hours or at 6.6 kW over two and a half hours. At the `$0.17/kWh` US residential average, that fill costs **$2.77** either way."
+    },
+    {
+      "type": "p",
+      "text": "The cost divergence explodes the moment a municipal garage, university lot, or retail ChargePoint pedestal switches from per-kWh billing to **per-hour or per-minute time billing**. Because a 3.3 kW OBC sips half as many kilowatt-hours per billed minute as a 6.6 kW OBC—and less than a third as much as an 11.5 kW pure BEV—hourly pricing doubles your effective cost per kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Per-Hour Station Math: 3.3 kW vs. 6.6 kW vs. 208V Commercial Garages"
+    },
+    {
+      "type": "p",
+      "text": "Even worse, many US commercial garages and retail parking decks operate on **208V three-phase power** rather than residential 240V split-phase power. Because an onboard charger's amperage limit stays fixed (`~14A–16A` on a 3.3 kW unit and `~27.5A–30A` on a 6.6 kW unit), dropping line voltage from 240V to 208V cuts real wall draw by **13.3%**: a nominal 3.3 kW PHEV drops to `~2.91 kW` wall (`2.59 kW` net into the battery), and a 6.6 kW PHEV drops to `~5.72 kW` wall (`5.09 kW` net). That hidden voltage sag inflates per-hour costs even further."
+    },
+    {
+      "type": "table",
+      "caption": "Effective $/kWh & Cost Per Mile on Hourly Public Level 2 Stations (89% Efficiency, $3.45/gal Gas Baseline)",
+      "headers": [
+        "Station Hourly Rate",
+        "3.3 kW OBC (240V) Eff. $/kWh",
+        "3.3 kW OBC (208V) Eff. $/kWh",
+        "6.6 kW OBC (240V) Eff. $/kWh",
+        "6.6 kW OBC (208V) Eff. $/kWh",
+        "RAV4 Prime (2.9 mi/kWh) $/mi vs. $0.091 Gas"
+      ],
+      "rows": [
+        [
+          "$1.00 / hour",
+          "$0.303 / kWh",
+          "$0.344 / kWh",
+          "$0.152 / kWh",
+          "$0.175 / kWh",
+          "3.3 kW: $0.117/mi · 6.6 kW: $0.059/mi"
+        ],
+        [
+          "$1.50 / hour",
+          "$0.455 / kWh",
+          "$0.515 / kWh",
+          "$0.227 / kWh",
+          "$0.262 / kWh",
+          "3.3 kW: $0.176/mi · 6.6 kW: $0.088/mi"
+        ],
+        [
+          "$2.00 / hour",
+          "$0.606 / kWh",
+          "$0.687 / kWh",
+          "$0.303 / kWh",
+          "$0.350 / kWh",
+          "3.3 kW: $0.235/mi · 6.6 kW: $0.117/mi"
+        ],
+        [
+          "$2.50 / hour",
+          "$0.758 / kWh",
+          "$0.859 / kWh",
+          "$0.379 / kWh",
+          "$0.437 / kWh",
+          "3.3 kW: $0.294/mi · 6.6 kW: $0.147/mi"
+        ],
+        [
+          "$3.00 / hour",
+          "$0.909 / kWh",
+          "$1.031 / kWh",
+          "$0.455 / kWh",
+          "$0.524 / kWh",
+          "3.3 kW: $0.352/mi · 6.6 kW: $0.176/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 3.3 kW PHEVs Lose Money at Almost Every Hourly Public Charger",
+      "text": "At **$3.45/gal regular gasoline**, most US plug-in hybrids break even on Level 2 electricity between **$0.217/kWh and $0.254/kWh**. A **3.3 kW** PHEV crosses that entire break-even ceiling as soon as an hourly station charges just **$0.80/hour** ($0.242/kWh). At **$2.00/hour** on a 208V garage pedestal, that same 3.3 kW car pays **$0.687/kWh**—nearly triple the price of burning unleaded gasoline. By contrast, a **6.6 kW** RAV4 Prime stays marginally profitable up to **$1.50/hour** on 240V (`$0.227/kWh`) before losing to gas at `$2.00/hour`."
+    },
+    {
+      "type": "h2",
+      "text": "Full-Pack Charge Time & Cost Comparison Across Popular US PHEVs"
+    },
+    {
+      "type": "p",
+      "text": "When charging at home or at a metered per-kWh apartment pedestal, onboard charger power governs convenience and overnight window planning rather than per-mile energy cost. Notice how every 9.6 to 14.9 kWh PHEV still recovers 100% of its range overnight on a simple **120V Level 1 outlet** (`1.44 kW` wall, `1.22 kW` net at 85% efficiency)—regardless of whether its OBC supports 3.3 kW or 6.6 kW on 240V."
+    },
+    {
+      "type": "table",
+      "caption": "3.3 kW vs. 6.6–7.2 kW PHEV Full Charge Time & Per-kWh Fill Cost (Mild 65°F–75°F Weather)",
+      "headers": [
+        "PHEV Model (OBC Speed)",
+        "Usable kWh / EV Range",
+        "120V L1 Time (85%)",
+        "240V L2 Time (89%)",
+        "Home TOU ($0.12/kWh L2)",
+        "Apt L2 ($0.29/kWh)",
+        "Gas Cost / Fill Equiv. ($3.45/gal)"
+      ],
+      "rows": [
+        [
+          "Toyota Prius Prime (3.3 kW)",
+          "10.9 kWh / 44 mi",
+          "~8.9 hrs",
+          "~3.7 hrs",
+          "$1.47 ($0.034/mi)",
+          "$3.55 ($0.081/mi)",
+          "$2.92 (52 MPG · $0.066/mi)"
+        ],
+        [
+          "Kia Niro PHEV (3.3 kW)",
+          "9.6 kWh / 33 mi",
+          "~7.9 hrs",
+          "~3.3 hrs",
+          "$1.29 ($0.040/mi)",
+          "$3.13 ($0.096/mi)",
+          "$2.37 (48 MPG · $0.072/mi)"
+        ],
+        [
+          "Ford Escape PHEV (3.3 kW)",
+          "11.2 kWh / 37 mi",
+          "~9.2 hrs",
+          "~3.8 hrs",
+          "$1.51 ($0.041/mi)",
+          "$3.65 ($0.099/mi)",
+          "$3.19 (40 MPG · $0.086/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime (6.6 kW)",
+          "14.5 kWh / 42 mi",
+          "~11.9 hrs",
+          "~2.5 hrs",
+          "$1.95 ($0.046/mi)",
+          "$4.72 ($0.112/mi)",
+          "$3.81 (38 MPG · $0.091/mi)"
+        ],
+        [
+          "Chrysler Pacifica PHEV (6.6 kW)",
+          "13.8 kWh / 32 mi",
+          "~11.3 hrs",
+          "~2.4 hrs",
+          "$1.86 ($0.056/mi)",
+          "$4.50 ($0.136/mi)",
+          "$3.68 (30 MPG · $0.115/mi)"
+        ],
+        [
+          "Kia Sportage PHEV (7.2 kW)",
+          "11.6 kWh / 34 mi",
+          "~9.5 hrs",
+          "~1.8 hrs",
+          "$1.56 ($0.046/mi)",
+          "$3.78 ($0.112/mi)",
+          "$3.35 (35 MPG · $0.099/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Three Hidden Per-Hour Traps: Taper, Minimum Billing, and Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "Even if a 6.6 kW PHEV driver spots a `$1.25/hr` municipal station that looks slightly cheaper than gas on paper, three real-world billing quirks erase that thin margin quickly:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Final-15% battery taper: During cell balancing above 85%–90% state of charge, a 6.6 kW onboard charger throttles down to 1.5–2.5 kW for the last 20 to 30 minutes. If the station bills by the minute or hour while your car crawls at 2.0 kW, your marginal cost during that final half-hour jumps past **$0.75/kWh**.",
+        "Minimum 1-hour increments and session start fees: Many public Level 2 networks add a **$0.99 to $1.50 session fee** or round partial hours up. On a 45-minute stop with a 3.3 kW car drawing just `2.48 kWh` wall energy, a `$0.99` connection fee alone adds **$0.40/kWh** before the energy rate even begins.",
+        "Post-charge idle penalties on 6.6 kW cars: A 6.6 kW PHEV finishes an 11–14 kWh pack in **1.8 to 2.5 hours**. If you plug in before a three-hour dinner or workday block and the station enforces `$0.40/minute` (`$24/hr`) or `$5/hour` idle fees after a 15-minute grace period, a single 30-minute delay wipes out an entire month of electric savings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment & Travel Hardware: Does a 3.3 kW or 6.6 kW PHEV Need Upgraded Cords?"
+    },
+    {
+      "type": "p",
+      "text": "Apartment renters often overspend on bulky 40A–48A portable EVSEs assuming faster hardware will boost a PHEV's speed. Because your vehicle's onboard charger caps AC current, neither a 3.3 kW (`16A` max) nor a 6.6 kW (`~28A–30A` max) PHEV can draw 48A—and on a standard **120V NEMA 5-15 apartment outlet**, both vehicles pull an identical **12A continuous (`1.44 kW`)** per the National Electrical Code 80% continuous-load limit."
+    },
+    {
+      "type": "p",
+      "text": "Instead of chasing excess amperage, focus on cable length and connector compatibility. An **ETL-listed 16A dual-voltage (120V/240V) portable SAE J1772 charger with a 28-foot cord** reaches across tight apartment carport pillars safely without an extension cord, while a compact **12A–15A 120V NEMA 5-15 portable J1772 cord (16–21 ft, FCC/IP65)** covers daily overnight recovery on dedicated outlets. If your building garage or hotel uses Tesla Wall Connectors or Destination Chargers, keeping a **UL 2251 NACS-to-J1772 AC adapter rated for 48A continuous / 250V AC** in the trunk unlocks free or flat-rate AC stalls cleanly—just never attempt to use an AC adapter on DC Superchargers, because J1772 PHEVs lack DC fast-charge pins."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Rule of Thumb Before Plugging a PHEV Into Any Public Station",
+      "text": "Divide the station's hourly rate by your vehicle's real wall draw (**3.0–3.3 kW** for 3.3 kW models; **5.7–6.6 kW** for 6.6 kW models). If the resulting `$/kWh` exceeds **$0.23/kWh** at `$3.45/gal` regular gas (or **$0.30/kWh** on `$4.15/gal` premium gas), skip the plug and keep driving in Hybrid mode."
+    },
+    {
+      "type": "cta",
+      "text": "Compare your exact onboard charger rate, local utility tariff, and regional gasoline price inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test public station markups in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does a 6.6 kW onboard charger cost more electricity to fill a PHEV than a 3.3 kW charger?",
+      "a": "No—on per-kWh utility or apartment billing, both chargers draw almost the exact same total kilowatt-hours at roughly 89% Level 2 efficiency. Filling a 14.5 kWh pack draws about 16.3 kWh from the wall ($2.77 at $0.17/kWh) regardless of speed; only time-billed public stations charge more for slower 3.3 kW units."
+    },
+    {
+      "q": "Why does my 6.6 kW PHEV only pull 5.7 kW at a public Level 2 charger?",
+      "a": "Most US commercial garages, grocery lots, and municipal decks run on 208V three-phase power rather than 240V residential split-phase power. Because your car's onboard charger caps current near 27.5A–30A, 208V service reduces total power by roughly 13% (down to ~5.7 kW), which quietly increases effective $/kWh costs on hourly-billed stations."
+    },
+    {
+      "q": "Can a 6.6 kW PHEV charge faster on a standard 120V apartment wall outlet?",
+      "a": "No. On a standard 120V NEMA 5-15 household circuit, the NEC 80% continuous-load limit caps draw at 12A (1.44 kW wall, ~1.22 kW net into the battery at 85% efficiency). Both 3.3 kW and 6.6 kW PHEVs charge at the exact same 1.44 kW speed on 120V."
+    },
+    {
+      "q": "Can I use a NACS-to-J1772 adapter to fast-charge a 6.6 kW PHEV at a Tesla Supercharger?",
+      "a": "No. A UL 2251 NACS-to-J1772 adapter works strictly on AC Level 2 equipment such as Tesla Wall Connectors, Destination Chargers, and Mobile Connectors. J1772 plug-in hybrids lack DC fast-charging hardware, so DC Superchargers will not initiate a charge."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/phev-highway-road-trip-fuel-cost/",
+    "/phev-electric-vs-gas-costs/phev-extension-cord-safety-at-apartments/",
+    "/phev-electric-vs-gas-costs/phev-grocery-store-charging-economics/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "slug": "durham-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/durham-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost durham nc",
+  "title": "EV Charging Cost in Durham, NC: Home vs. Public",
+  "seoTitle": "Durham, NC EV Charging Cost: Duke Energy TOU vs. DCFC",
+  "metaDescription": "Durham, NC EV charging costs $0.028/mi ($28.09/mo) on Duke Energy $0.09/kWh TOU vs. $135.93/mo DCFC and $3.12/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Duke Energy's $0.09/kWh off-peak TOU rate and landlord make-ready rebates give Durham EV drivers sub-$30 monthly fueling, even as humid Piedmont summers add A/C load. Compare Duke Energy residential tiers, $0.25/kWh apartment Level 2, and $0.46/kWh DCFC against $3.12/gal gasoline.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Durham, NC costs $0.028/mi ($28.09/mo) on Duke Energy's $0.09/kWh off-peak TOU rate or $0.044/mi ($43.70/mo) on $0.14/kWh standard residential—saving $67.73 to $83.34/mo over $3.12/gal regular gasoline ($111.43/mo at 28 MPG). Apartment shared Level 2 ($0.25/kWh) runs $78.03/mo mild ($88.17/mo in 95°F+ summers), while $0.46/kWh public DC fast charging climbs to $135.93/mo mild ($153.61/mo summer).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Dappled warm afternoon sunlight photograph of a metallic green electric crossover charging at a brick-and-timber apartment courtyard Level 2 station in Durham, North Carolina, tall loblolly pines and green lawn framing the parking bay, three-quarter camera angle, realistic editorial photography, no text, no logos, no watermarks.",
+    "alt": "Metallic green electric crossover charging at a brick apartment courtyard in Durham, North Carolina"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Duke Energy Rates in Durham vs. $3.12/Gal Piedmont Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Across the Bull City and Research Triangle Park (RTP), **Duke Energy** keeps residential electricity well below the national average at **$0.14/kWh**, while off-peak Time-of-Use (TOU) schedules drop overnight EV charging to **$0.09/kWh**. Apartment communities deploying shared Level 2 pedestals around Downtown Durham, Ninth Street, and Southpoint typically bill **$0.25/kWh**, whereas commercial DC fast chargers (DCFC) along I-40, I-85, and US-15/501 average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "With local regular gasoline averaging **$3.12/gal**, a 28 MPG gas car spends **$0.111/mi** (**$111.43/month** or **$1,337.14/year**) and a 48 MPG hybrid spends **$0.065/mi** (**$65.00/month**). Every figure below accounts for real **wall-to-wheel charging efficiency**: **85%** (15% loss) on 120V Level 1, **89%** (11% loss) on 240V Level 2, and **94%** (6% loss) on DC fast charging. A 1,000-mile month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8` battery kWh) pulls **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Durham EV Charging Cost Breakdown & Summer Cooling Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Piedmont North Carolina's mild winters keep cold-weather range loss minimal, allowing EVs to track near EPA efficiency from October through April. From June through September, however, **95°F+ humid summer afternoons** along I-40 and the Durham Freeway add **10% to 14%** (`1.13x` Hot Summer A/C multiplier) for cabin cooling—pushing Model Y Level 2 wall demand from `312.1 kWh` to **352.7 kWh/month**."
+    },
+    {
+      "type": "table",
+      "caption": "Durham, NC Monthly & Per-Mile EV Cost by Tier (3.6 mi/kWh Model Y LR AWD, 1,000 Miles/Month)",
+      "headers": [
+        "Charging Tier (Duke Energy / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Weather ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild vs. $3.12/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Duke Energy Off-Peak TOU (L2)",
+          "$0.09/kWh (89%)",
+          "312.1 kWh",
+          "$0.028/mi | $28.09/mo",
+          "$0.032/mi | $31.74/mo",
+          "Saves $83.34/mo"
+        ],
+        [
+          "Duke Energy Standard Res (L2)",
+          "$0.14/kWh (89%)",
+          "312.1 kWh",
+          "$0.044/mi | $43.70/mo",
+          "$0.049/mi | $49.38/mo",
+          "Saves $67.73/mo"
+        ],
+        [
+          "Home 120V Outlet (L1 Res)",
+          "$0.14/kWh (85%)",
+          "326.8 kWh",
+          "$0.046/mi | $45.75/mo",
+          "$0.052/mi | $51.70/mo",
+          "Saves $65.68/mo"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.25/kWh (89%)",
+          "312.1 kWh",
+          "$0.078/mi | $78.03/mo",
+          "$0.088/mi | $88.17/mo",
+          "Saves $33.40/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.120/mi | $119.91/mo",
+          "Saves $5.31/mo"
+        ],
+        [
+          "Public DCFC Off-Peak (Benchmark)",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.115/mi | $115.25/mo",
+          "$0.130/mi | $130.23/mo",
+          "Costs $3.82/mo more"
+        ],
+        [
+          "Durham Public DC Fast (Peak)",
+          "$0.46/kWh (94%)",
+          "295.5 kWh",
+          "$0.136/mi | $135.93/mo",
+          "$0.154/mi | $153.61/mo",
+          "Costs $24.51/mo more"
+        ],
+        [
+          "Gas Baseline (28 MPG @ $3.12/gal)",
+          "Pump (ICE)",
+          "35.7 gal/mo",
+          "$0.111/mi | $111.43/mo",
+          "$111.43/mo*",
+          "Fuel parity ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Durham Gas Parity: $0.357/kWh L2 Mild vs. $0.316/kWh in Summer Heat",
+      "text": "With **$3.12/gal gasoline** (`$111.43/mo` at 28 MPG), a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/) beats gas up to **$0.357/kWh on Level 2** (**$0.377/kWh on DCFC**) in mild weather, and **$0.316/kWh on Level 2** (**$0.334/kWh on DCFC**) during `95°F+` summer afternoons (`1.13x`). Home and apartment Level 2 (`$0.09–$0.25/kWh`) stay comfortably below gas year-round, whereas **$0.46/kWh public DCFC** runs **$24.51/mo higher** mild and **$42.18/mo higher** in August traffic. Against a 48 MPG hybrid (`$65.00/mo`), mild L2 parity sits at **$0.208/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Economics in Durham"
+    },
+    {
+      "type": "p",
+      "text": "Whether commuting to Duke University, downtown tech offices, or RTP labs, Duke Energy's `$0.09–$0.14/kWh` residential tiers deliver sweeping savings across sedans, crossovers, and pickups—while `$0.25/kWh` apartment garages require sharper scrutiny for PHEV owners:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular EVs & PHEVs in Durham, NC (Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "Duke TOU ($0.09)",
+        "Duke Res ($0.14)",
+        "Apartment L2 ($0.25)",
+        "Public DCFC ($0.46)",
+        "Gas / Break-Even Note"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo",
+          "$36.58/mo",
+          "$65.33/mo",
+          "$113.81/mo",
+          "BEV (DCFC +$2.38/mo vs. gas)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$24.66/mo",
+          "$38.37/mo",
+          "$68.51/mo",
+          "$119.36/mo",
+          "BEV"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo",
+          "$46.27/mo",
+          "$82.62/mo",
+          "$143.93/mo",
+          "BEV"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo",
+          "$50.74/mo",
+          "$90.61/mo",
+          "$157.86/mo",
+          "BEV"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo",
+          "$71.50/mo",
+          "$127.68/mo",
+          "$222.44/mo",
+          "BEV (Apt L2 +$16.25/mo vs. 28 MPG)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$34.87/mo ($0.035/mi)",
+          "$54.24/mo ($0.054/mi)",
+          "$96.86/mo ($0.097/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.082/mi ($82.11/mo); BE $0.212/kWh L2"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$25.28/mo ($0.025/mi)",
+          "$39.33/mo ($0.039/mi)",
+          "$70.22/mo ($0.070/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.060/mi ($60.00/mo); BE $0.214/kWh L2"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On Duke Energy residential rates, a [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/) (`16.29` L2 wall kWh per full `14.5 kWh` fill) costs **$1.47** on `$0.09/kWh` TOU and **$2.28** on `$0.14/kWh` standard power (`$0.035–$0.054/mi`), handily beating `$3.12/gal` hybrid gas (`$0.082/mi`). At **$0.25/kWh apartment shared Level 2** (`$4.07` per fill, `$0.097/mi`), however, gasoline is cheaper per mile than electric mode (`$0.212/kWh` L2 / `$0.202/kWh` L1 break-even)—and the same holds for a Prius Prime (`$0.214/kWh` L2 / `$0.204/kWh` L1 break-even; `$1.10` TOU, `$1.71` Res, `$3.06` Apt)."
+    },
+    {
+      "type": "h2",
+      "text": "North Carolina Condo Rules, Duke Rebates & Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "North Carolina does not have a statewide Right-to-Charge mandate, leaving condo and HOA charger approvals discretionary—yet **Duke Energy offers multifamily EVSE make-ready rebates** for landlords, encouraging Triangle apartment complexes to install dedicated `$0.25/kWh` shared Level 2 ports. Renters in Hope Valley, Trinity Park, or RTP should also look for duplexes with existing 120V/240V garage outlets or employer-hosted Level 2 stations. See landlord outreach guides and Duke rebates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Garage Circuit Limits, Storm Sealing & UL 2252 Adapters",
+      "text": "Whenever plugging into a rented carport or garage outlet, enforce **NEC 80% continuous-load limits**: **12A max** on a 15A 120V NEMA 5-15 circuit, **24A max** on a 30A 240V circuit, and **40A max** on a 50A NEMA 14-50 receptacle. A **16A–40A Adjustable** dual-voltage portable EVSE (`110V–240V Dual`, `SAE J1772`, swappable `NEMA 5-15 and 14-50` plugs, `FCC & IP65`) stands up to Carolina summer downpours while throttling safely on older circuits. For I-40 and I-85 corridor trips, CCS1 owners should carry a **UL 2252 Compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)** for V3/V4 Superchargers, while NACS drivers using workplace or campus ChargePoint stalls need an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How Durham Drivers Keep Monthly Charging Near $30"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Switch to Duke Energy off-peak TOU:** Dropping from `$0.14/kWh` to `$0.09/kWh` saves **$15.61/mo** (`$28.09` vs. `$43.70/mo`) on 1,000 miles of Model Y driving.",
+        "**Use a 25% DCFC membership past 61 kWh/mo:** On Durham's `$0.46/kWh` average public DCFC rate, a `$7/mo` pass saving 25% (`$0.115/kWh`) breaks even at **60.9 wall kWh/mo** (~**1.27 Model Y 20%–80% sessions** of `47.9 wall kWh`), reducing effective fast-charging rates to `~$0.345/kWh`—back under `$3.12/gal` gas parity. A `$12.99/mo` Supercharger pass (`$0.14/kWh` off) breaks even at **92.8 wall kWh/mo**.",
+        "**Pre-cool before afternoon I-40 commutes:** Running cabin A/C on wall power before unplugging trims the `10%–14%` summer range hit. Compare networks in our [public charging networks guide](/public-charging-networks-and-memberships/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Duke Energy TOU if individually metered",
+          "text": "Overnight $0.09/kWh power delivers 1,000 miles/month in a Model Y for $28.09 mild and $31.74 in 95°F+ summers."
+        },
+        {
+          "name": "Ask apartment management about Duke make-ready rebates",
+          "text": "With NC condo rules discretionary, landlord-focused utility make-ready incentives are the fastest path to $0.25/kWh complex L2."
+        },
+        {
+          "name": "Set portable charger current within NEC 80% limits",
+          "text": "Dial down to 12A on 15A 120V circuits or 24A–40A on 240V receptacles using an IP65-rated dual-voltage unit."
+        },
+        {
+          "name": "Pair workplace L2 with a 25% DCFC pass for highway trips",
+          "text": "Above 60.9 wall kWh/month of fast charging, a $7/mo pass pulls your effective kWh price back under gasoline parity."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Durham Duke Energy Math"
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Duke Energy rate and vehicle mi/kWh into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV in Durham, NC?",
+      "a": "Charging a 3.6 mi/kWh Model Y Long Range AWD for 1,000 miles per month in Durham costs $28.09/mo ($0.028/mi) on Duke Energy's $0.09/kWh off-peak TOU rate, $43.70/mo ($0.044/mi) on $0.14/kWh standard residential, and $78.03/mo ($0.078/mi) on $0.25/kWh apartment shared Level 2—all well below $111.43/mo for $3.12/gal gas."
+    },
+    {
+      "q": "How much does North Carolina summer heat affect Durham EV charging costs?",
+      "a": "Warm 95°F+ Piedmont summer afternoons add roughly 10% to 14% (1.13x multiplier) cooling load in traffic. That lifts Duke Energy TOU from $28.09/mo to $31.74/mo, apartment Level 2 from $78.03/mo to $88.17/mo, and $0.46/kWh public DCFC from $135.93/mo to $153.61/mo."
+    },
+    {
+      "q": "Does North Carolina have a Right-to-Charge law for Durham renters or condos?",
+      "a": "No. North Carolina condo, HOA, and apartment charging permissions remain discretionary. However, Duke Energy offers multifamily EVSE make-ready rebates that help Durham landlords and property managers offset Level 2 installation costs."
+    },
+    {
+      "q": "When does electricity beat $3.12/gal gas for a PHEV in Durham?",
+      "a": "At $3.12/gal gasoline, a 38 MPG RAV4 Prime breaks even at $0.212/kWh on Level 2 ($0.202/kWh L1) and a 52 MPG Prius Prime breaks even at $0.214/kWh on Level 2. Duke Energy home rates ($0.09–$0.14/kWh) beat gas easily, while $0.25/kWh apartment L2 costs slightly more per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/laredo-ev-charging-cost/",
+    "/city-ev-charging-costs/madison-ev-charging-cost/",
+    "/city-ev-charging-costs/scottsdale-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

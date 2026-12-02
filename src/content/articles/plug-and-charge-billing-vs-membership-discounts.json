@@ -1,0 +1,198 @@
+{
+  "slug": "plug-and-charge-billing-vs-membership-discounts",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/plug-and-charge-billing-vs-membership-discounts/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "plug and charge billing vs membership discount",
+  "title": "Plug & Charge Convenience vs. App-Activated Membership Discounts",
+  "seoTitle": "Plug & Charge vs. Network App: Avoid Full-Rate OEM Billing Traps",
+  "metaDescription": "ISO 15118 Plug & Charge can bypass your $7-$13/mo EA Pass+ or EVgo PlusMAX discount, wasting $27-$54/mo. Check savings in our Membership Calculator.",
+  "excerpt": "Plugging in first with automaker ISO 15118 Plug & Charge enabled often bills your car's wallet at full $0.56/kWh retail rates—completely ignoring your active $7/month Electrify America Pass+ or $12.99/month Tesla membership. Learn how handshake priority works and how to stop double-paying.",
+  "quickAnswer": "Automaker ISO 15118 Plug & Charge lets you plug in without touching your phone, but many OEM roaming wallets (such as Ford BlueOval, Mercedes me Charge, and standard manufacturer accounts) default to full unbundled retail rates ($0.52–$0.56/kWh) and ignore separate network memberships. If you pay $7.00/month for EA Pass+ ($0.42/kWh) yet plug in blind and let OEM Plug & Charge bill $0.56/kWh across four 45.0 kWh sessions (191.49 billed kWh), you waste $26.81/month ($321.72/year)—or $53.62/month ($643.44/year) at eight sessions.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US fast charging bay at morning light showing a sleek dark gray electric SUV with the driver holding a smartphone next to the open charge port before inserting a DC fast charger connector, clean modern station canopy, 35mm photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "EV driver checking smartphone app before plugging a DC fast charger cable into an electric SUV"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How ISO 15118 Plug & Charge Handshakes Override Your Network App"
+    },
+    {
+      "type": "p",
+      "text": "**ISO 15118 Plug & Charge** is a cryptographic public-key infrastructure (PKI) protocol shared between your EV's charge controller and modern DC fast chargers (such as Electrify America, IONNA, and partner NACS Superchargers for Ford, GM, Rivian, Hyundai, Kia, VW, Porsche, BMW, and Mercedes). The moment you insert the cable, the station and vehicle exchange digital certificates within **3 to 8 seconds** and immediately start billing the credit card stored in your **automaker's connected-services wallet**."
+    },
+    {
+      "type": "p",
+      "text": "That 5-second speed creates a costly billing collision for apartment EV renters. Unless your automaker explicitly links your separate **Electrify America Pass+ ($7.00/mo)** or **Tesla Non-Tesla Membership ($12.99/mo)** inside the OEM portal, **plugging in first locks the session to your automaker roaming contract at standard pay-as-you-go pricing ($0.52–$0.56/kWh)**. Even if you open the EA or Tesla app ten seconds later, the dispenser is already committed to the OEM wallet."
+    },
+    {
+      "type": "table",
+      "caption": "Cost of OEM Plug & Charge Double-Billing vs. App-First Member Activation (94% DCFC Efficiency, 45.0 kWh Stored/Sess)",
+      "headers": [
+        "Monthly Usage & Network",
+        "App-First Member Total",
+        "OEM Plug & Charge + Unused Pass",
+        "Monthly Overpayment",
+        "Annual Overpayment",
+        "Effective Cost / Billed kWh"
+      ],
+      "rows": [
+        [
+          "4 Sessions (191.49 kWh) — EA Pass+ ($7)",
+          "$87.43/mo ($0.42 + $7)",
+          "$114.23/mo ($0.56 + $7)",
+          "+$26.80/mo",
+          "+$321.60/yr",
+          "$0.457 vs. $0.597/kWh"
+        ],
+        [
+          "8 Sessions (382.98 kWh) — EA Pass+ ($7)",
+          "$167.85/mo ($0.42 + $7)",
+          "$221.47/mo ($0.56 + $7)",
+          "+$53.62/mo",
+          "+$643.44/yr",
+          "$0.438 vs. $0.578/kWh"
+        ],
+        [
+          "4 Sessions (191.49 kWh) — Tesla Mem ($12.99)",
+          "$85.76/mo ($0.38 + $12.99)",
+          "$112.56/mo ($0.52 + $12.99)",
+          "+$26.80/mo",
+          "+$321.60/yr",
+          "$0.448 vs. $0.588/kWh"
+        ],
+        [
+          "8 Sessions (382.98 kWh) — Tesla Mem ($12.99)",
+          "$158.52/mo ($0.38 + $12.99)",
+          "$212.14/mo ($0.52 + $12.99)",
+          "+$53.62/mo",
+          "+$643.44/yr",
+          "$0.414 vs. $0.554/kWh"
+        ],
+        [
+          "4 Sessions (191.49 kWh) — EVgo Autocharge+ (PlusMAX)",
+          "$87.67/mo ($0.39 + $12.99)",
+          "$87.67/mo (Applies PlusMAX!)",
+          "$0.00/mo",
+          "$0.00/yr",
+          "$0.458/kWh both ways"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why EVgo Autocharge+ and Tesla App Billing Behave Differently"
+    },
+    {
+      "type": "p",
+      "text": "Not every automatic plug-in system bypasses discounts. **EVgo Autocharge+** does not use third-party OEM roaming certificates—it reads your EV's static **CCS1 EVCC hardware MAC address** directly into **your personal EVgo account**, automatically applying **EVgo PlusMAX ($0.39/kWh, $0 session fee)** or **EVgo Plus ($0.47/kWh)** every time you plug in. Similarly, native Tesla vehicles billing through the owner's Tesla account automatically receive Tesla-tier pricing."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, **non-Tesla CCS1 vehicles** visiting Tesla Superchargers with a NACS-to-CCS1 adapter (Ford, Rivian, GM, Hyundai, Kia, Mercedes, Volvo) face a split ecosystem: if you have **Ford BlueOval Charge Network** or **Rivian/GM Plug & Charge** active and you plug in before opening the Tesla app, the vehicle bills your automaker wallet at the **$0.52/kWh non-member Supercharger rate** rather than your **$0.38/kWh Tesla Non-Tesla Membership**!"
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Free OEM Kilowatt-Hour Promos Are the One Exception",
+      "text": "If your new EV came with **250 to 1,000 kWh of free OEM Plug & Charge credits** or a 2-year complimentary Electrify America plan, **do let OEM Plug & Charge run first** until those promotional kWh hit zero—and pause any overlapping $7.00 or $12.99 monthly membership until the free credits are exhausted."
+    },
+    {
+      "type": "h2",
+      "text": "Understanding App-First Activation & Adapter Handshake Timing"
+    },
+    {
+      "type": "p",
+      "text": "When using an active paid membership via a cross-standard DC adapter—such as the **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)**—timing matters. Open the **Tesla app**, select the exact Supercharger post number (`1A`, `2B`, etc.), and tap **Start Charging** *before* locking the NACS cable onto the adapter and inserting it into your car. That forces the charger to hold an app-authorized token rather than soliciting an ISO 15118 OEM roaming certificate."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Toggle Off OEM Plug & Charge When Using Paid Network Passes:** Inside FordPass, Mercedes me, MyHyundai, or VW/BMW charging menus, turning off **Plug & Charge** prevents accidental $0.52–$0.56/kWh handshakes when you meant to use Pass+ or Tesla Membership.",
+        "**Keep EVgo Autocharge+ Enabled Only If Using EVgo:** Autocharge+ pairs seamlessly with PlusMAX ($0.39/kWh); however, remember to cancel PlusMAX during travel-free months if you switch primarily to home or curbside Level 2.",
+        "**Protect Level 2 Sessions With a Locking Adapter:** For NACS drivers supplementing DCFC with **$0.25/kWh FLO** or **$0.28/kWh ChargePoint** Level 2 stops, a **J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring** prevents strangers from interrupting app-authenticated sessions."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Unplug Live Under Load During a Billing Mix-Up",
+      "text": "If you accidentally trigger full-rate OEM Plug & Charge instead of your Pass+ or Tesla app discount, **press Stop on the dispenser screen or inside your car's infotainment/app first**—never yank a NACS-to-CCS1 adapter or CCS1 latch under high-voltage DC load. Wait for the mechanical lock to release cleanly, then restart the stall from inside your discounted network app."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing OEM Roaming Wallets, RFID Cards & App-First Billing"
+    },
+    {
+      "type": "p",
+      "text": "For apartment renters who split charging across **Electrify America ($0.42/kWh Pass+)**, **Tesla V3/V4 ($0.38/kWh member)**, **IONNA ($0.42/kWh free app)**, and **ChargePoint ($0.28/kWh L2)**, relying on a single automaker Plug & Charge wallet gives up **$0.04 to $0.18/kWh** in network-specific savings. Keep your **OEM Plug & Charge** toggle off during routine months, reserve **NFC/RFID network cards** for underground garages with weak LTE signal, and turn Plug & Charge back on only if you receive promotional OEM kilowatt-hours."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step App-First Workflow to Guarantee Your Member Discount"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your automaker app for active Plug & Charge enrollments",
+          "text": "Check whether BlueOval, Mercedes me, or OEM roaming is enabled—if your free kWh promo has expired and you hold a paid EA or Tesla pass, switch OEM Plug & Charge **Off**."
+        },
+        {
+          "name": "Park, verify stall ID, and open the discounted network app first",
+          "text": "Match the exact physical pedestal label (`04`, `2B`, etc.) inside the Electrify America, Tesla, or EVgo app before touching the charging handle."
+        },
+        {
+          "name": "Tap Start/Swipe to Charge before inserting the connector",
+          "text": "Initiating the session on the server tells the cabinet to wait for your member-rate cable connection instead of querying ISO 15118 OEM certificates."
+        },
+        {
+          "name": "Attach your UL 2252 NACS-to-CCS1 adapter and plug in firmly",
+          "text": "Wait 5–10 seconds for the green indicator and verify that the station screen or app displays your active session timer."
+        },
+        {
+          "name": "Inspect the receipt rate within 30 seconds of ramp-up",
+          "text": "Confirm your **Pass+ ($0.42)**, **Tesla Member ($0.38)**, or **PlusMAX ($0.39)** per-kWh tariff on the live session card so you never discover a $27–$54 billing error at month-end."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Check how much avoiding full-rate OEM billing saves across your monthly sessions in our **EV Charging Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did Electrify America charge me $0.56/kWh even though I pay $7.00/month for Pass+?",
+      "a": "If you plugged the cable into your EV before activating the stall in the Electrify America app, the charger likely completed an ISO 15118 Plug & Charge handshake with your automaker's roaming wallet (such as Ford BlueOval or Mercedes me) at the standard $0.56/kWh rate instead of reading your EA Pass+ membership."
+    },
+    {
+      "q": "Does EVgo Autocharge+ bill full price or apply my EVgo PlusMAX discount?",
+      "a": "EVgo Autocharge+ links your vehicle's unique hardware MAC address directly to your personal EVgo account. Because it authenticates inside EVgo's own system rather than via third-party OEM roaming, it automatically applies your EVgo Plus or PlusMAX member rate and waives the $0.99 session fee."
+    },
+    {
+      "q": "Can I use Plug & Charge on a Tesla Supercharger with a non-Tesla EV and still get the $12.99/month discount?",
+      "a": "No—unless your automaker has an integrated Tesla subscription billing bridge, plugging in first with OEM Plug & Charge bills the standard $0.52/kWh non-member rate through your automaker app. To get the $0.38/kWh Tesla Membership rate, start the stall inside the Tesla app before plugging in."
+    },
+    {
+      "q": "Is there any wall-to-wheel efficiency difference between Plug & Charge and app-activated charging?",
+      "a": "No. Both methods deliver identical DC fast-charging power at roughly 94% efficiency (6% conversion and thermal loss). The only difference is which billing contract—full-price OEM roaming versus discounted network membership—gets attached to the metered kilowatt-hours."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/tesla-magic-dock-pricing-for-non-teslas/",
+    "/public-charging-networks-and-memberships/walmart-ev-charging-network-cost-guide/",
+    "/public-charging-networks-and-memberships/mall-parking-garage-ev-charging-plus-parking-fee/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

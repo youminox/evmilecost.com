@@ -1,0 +1,261 @@
+{
+  "slug": "tesla-cybertruck-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/tesla-cybertruck-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla cybertruck awd tesla supercharger and nacs compatibility",
+  "title": "Tesla Cybertruck AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Tesla Cybertruck AWD Charging Port, NACS & Supercharger Guide",
+  "metaDescription": "Tesla Cybertruck AWD uses native NACS (11.5 kW AC, 325 kW DC on 800V V4) at $0.0562/mi home TOU and $30.62–$43.97 DC stops. Run numbers in our calculator.",
+  "excerpt": "Decode the 800V-class charging architecture, 11.5 kW AC limit, and 325 kW native NACS Supercharger access on the 123.0 kWh Tesla Cybertruck AWD. Calculate exact NEMA circuit speeds, 20%–80% DCFC stop costs, and CCS1/J1772 adapter limits.",
+  "quickAnswer": "The Tesla Cybertruck AWD integrates a native NACS (SAE J3400) charge port inside the left rear wheel-arch trim supporting 11.5 kW AC (48A) and up to 325 kW DC fast charging on 800V V4 Supercharger cabinets, with native access to all V2, V3, and V4 stalls. Rated at 2.4 mi/kWh (41.7 kWh/100 mi) across its 123.0 kWh usable pack, it costs $0.0562/mi ($56.18 per 1,000 mild miles) on $0.12/kWh home TOU electricity and $30.62–$43.97 per 20%–80% DCFC stop (78.51 wall kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear-left view of a brushed stainless-steel angular electric pickup truck backed into a US highway V4 DC fast charging plaza stall at dusk, thick NACS liquid-cooled cable connected to the rear fender arch port, crisp concrete lot, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Tesla Cybertruck AWD stainless-steel electric truck charging at a V4 Supercharger stall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Cybertruck AWD NACS Port, 800V Architecture & V3 vs. V4 Speeds"
+    },
+    {
+      "type": "p",
+      "text": "Unlike Tesla's 400V passenger cars, the **Tesla Cybertruck AWD** pairs a massive **123.0 kWh usable battery pack** with an **800V-class architecture** and a **native NACS (SAE J3400)** inlet mounted in the driver-side rear fender flare. On AC Level 2, the onboard charger accepts **11.5 kW (48A @ 240V)**. On DC fast charging, peak output jumps to **325 kW** when plugged into true 800V V4 Supercharger cabinets, while older 400V V3 Superchargers split the pack internally into parallel 400V banks and peak near **250 kW**."
+    },
+    {
+      "type": "p",
+      "text": "The Cybertruck AWD enjoys **native Supercharger access** across all US V2, V3, and V4 stations with automatic Plug & Charge billing and owner-tier pricing—no $12.99/month subscription needed. Because its charge port sits at the rear-left wheel arch, it lines up well with standard V3 pedestals, though the truck's 223.7-inch length and wide body mean drivers should favor V4 long-cable stalls or end spaces whenever towing or parking in tight city lots."
+    },
+    {
+      "type": "h2",
+      "text": "123.0 kWh Pack Math: Why 120V Outlets Cannot Keep Up"
+    },
+    {
+      "type": "p",
+      "text": "At **2.4 mi/kWh** (**41.7 kWh/100 mi**), a **123.0 kWh** Cybertruck pack demands serious amperage to recharge overnight. Plugging a **Lectron Portable Level 1 & Level 2 NACS Charger (NEMA 5-15 + 14-50)** (12A–40A, UL 2231 / FCC) into a 120V NEMA 5-15 outlet capped at the **NEC 80% continuous limit (12A)** supplies **1.44 kW** wall power (**1.22 kW stored** after 15% Level 1 loss)—yielding just **2.9 miles per hour** (~29 miles per 10-hour park). To replenish daily truck commutes overnight, renters and homeowners need a 240V circuit:"
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Cybertruck AWD AC Charging Speeds by NEMA Receptacle (NEC 80% Limit)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (73.8 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.9 mi/hr",
+          "60.3 hours"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A)",
+          "16A",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "3.9 mi/hr",
+          "45.2 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "8.2 mi/hr",
+          "21.6 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "12.3 mi/hr",
+          "14.4 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "20.5 mi/hr",
+          "8.6 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "17.8 mi/hr",
+          "10.0 hours"
+        ],
+        [
+          "Hardwired Wall Connector (240V / 60A)",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "24.6 mi/hr",
+          "7.2 hours"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Apartment 208V Derate & CCS1 Adapter 250 kW Ceiling",
+      "text": "On commercial **208V apartment power**, a 40A NEMA 14-50 circuit drops to **8.32 kW (13.3% slower)**, trimming Cybertruck recovery from 20.5 mi/hr to **17.8 mi/hr** and stretching a 20%–80% charge (73.8 kWh) to **10.0 hours**. Meanwhile, when using the **Lectron CCS1 to Tesla/NACS Adapter (250 kW DC Fast Charging)** (500A max / 1000V DC) at 800V Electrify America, EVgo, or IONNA pull-through stalls, keep in mind that the adapter is spec'd for **250 kW** sustained DC power—below the Cybertruck's 325 kW native V4 NACS peak."
+    },
+    {
+      "type": "h2",
+      "text": "J1772, CCS1 & Truck Gear for Public & Off-Grid Scenarios"
+    },
+    {
+      "type": "p",
+      "text": "Even with native Supercharger access, two adapters and two trunk essentials solve real truck pain points. At hotels, job sites, and apartment garages with J1772 pedestals, the **J1772 to NACS Adapter (80A) with Public Charger Security Lock Ring** (250V AC, UL / IP54) supports the full **11.5 kW (48A)** AC rate and prevents strangers from pulling the J1772 trigger. On interstate routes when towing a trailer, carrying the **Lectron CCS1 to Tesla/NACS Adapter** lets you pull straight into drive-through Electrify America, IONNA, or Pilot Flying J / EVgo lanes without unhitching."
+    },
+    {
+      "type": "p",
+      "text": "Round out your under-bed vault with a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter** (UL 2743) for auxiliary lockout insurance and a **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI cordless) to keep heavy truck tires at exact PSI—preventing 4%–8% rolling-resistance range losses that quickly add up on a 2.4 mi/kWh pickup."
+    },
+    {
+      "type": "h2",
+      "text": "Cybertruck AWD Cost Per Mile & 20%–80% Fast-Charging Spend"
+    },
+    {
+      "type": "p",
+      "text": "With **2.4 mi/kWh** efficiency (**41.7 kWh/100 mi**), 1,000 mild miles draw **490.2 wall kWh** on Level 1, **468.2 wall kWh** on Level 2, and **443.3 wall kWh** on DCFC. A single **20%–80% DC stop (73.8 kWh stored)** bills **78.51 wall kWh**. Compared with a 28-mpg benchmark gas car ($3.45/gal = **$0.1232/mi**) or an 18-mpg full-size V8 gas pickup ($0.1917/mi, or $191.67 per 1,000 miles), Cybertruck operating economics depend heavily on avoiding $0.56/kWh peak fast charging:"
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Cybertruck AWD Cost Per Mile & 1,000-Mile Monthly Bills by Tier",
+      "headers": [
+        "Charging Tier & Rate",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (78.51 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0562/mi** ($56.18/mo)",
+          "$0.0635/mi ($63.48/mo)",
+          "$0.0719/mi ($71.91/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0796/mi** ($79.59/mo)",
+          "$0.0899/mi ($89.94/mo)",
+          "$0.1019/mi ($101.88/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.1358/mi** ($135.77/mo)",
+          "$0.1534/mi ($153.42/mo)",
+          "$0.1738/mi ($173.78/mo)",
+          "—"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1592/mi** ($159.18/mo)",
+          "$0.1799/mi ($179.88/mo)",
+          "$0.2038/mi ($203.75/mo)",
+          "—"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1729/mi** ($172.87/mo)",
+          "$0.1953/mi ($195.35/mo)",
+          "$0.2213/mi ($221.28/mo)",
+          "$30.62 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.2482/mi** ($248.23/mo)",
+          "$0.2805/mi ($280.50/mo)",
+          "$0.3177/mi ($317.73/mo)",
+          "$43.97 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Charging Playbook for Cybertruck AWD Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Secure 40A–48A 240V overnight charging",
+          "text": "A 60A hardwired Wall Connector (48A = 24.6 mi/hr) or 50A NEMA 14-50 (40A = 20.5 mi/hr) is essential to refill 73.8+ kWh overnight."
+        },
+        {
+          "name": "Target V4 Superchargers for full 325 kW speed",
+          "text": "Filter for V4 sites in Tesla Navigation on highway trips to take advantage of 800V power delivery and longer cables."
+        },
+        {
+          "name": "Pack a CCS1-to-NACS adapter for trailer pull-through stalls",
+          "text": "Avoid unhitching at tight back-in Superchargers by using drive-through 800V CCS1 travel-plaza dispensers up to 250 kW."
+        },
+        {
+          "name": "Time fast charges for off-peak windows",
+          "text": "Charging 78.51 wall kWh at $0.39/kWh off-peak ($30.62) instead of $0.56/kWh peak ($43.97) saves $13.35 per 20%–80% stop."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Cybertruck AWD electricity bills across residential TOU rates, apartment 208V Level 2, and Supercharger peak tariffs in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How fast does the Tesla Cybertruck AWD charge at V3 vs. V4 Superchargers?",
+      "a": "The Cybertruck AWD peaks up to 325 kW on 800V V4 Supercharger cabinets, whereas older 400V V3 Superchargers split the 800V pack into parallel 400V banks and max out around 250 kW. Both connect natively via NACS with no adapter."
+    },
+    {
+      "q": "Can I charge a Tesla Cybertruck AWD on a standard 120V apartment outlet?",
+      "a": "Technically yes, but it is far too slow for regular use: at 12A continuous (1.22 kW stored after 15% Level 1 loss), a 2.4 mi/kWh Cybertruck gains only 2.9 miles per hour—requiring over 60 hours for a 20%–80% charge."
+    },
+    {
+      "q": "Why carry a CCS1-to-NACS adapter in a Tesla Cybertruck?",
+      "a": "Many highway travel plazas (like IONNA, EVgo/Pilot Flying J, and Electrify America) feature pull-through stalls built for trailers, plus off-peak tariffs that can undercut peak Supercharger rates. A 500A/1000V CCS1-to-NACS adapter supports up to 250 kW at those sites."
+    },
+    {
+      "q": "How much does a 20%–80% fast-charge stop cost on a Cybertruck AWD?",
+      "a": "Adding 73.8 kWh to the 123.0 kWh pack bills 78.51 wall kWh at 94% DCFC efficiency—costing $30.62 at $0.39/kWh off-peak or $43.97 at $0.56/kWh peak."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-nacs",
+    "j1772-to-nacs-lock-combo",
+    "tesla-ccs1-to-nacs-adapter",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-bolt-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-silverado-ev-rst-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/cadillac-lyriq-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

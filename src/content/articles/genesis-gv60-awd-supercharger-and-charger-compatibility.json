@@ -1,0 +1,285 @@
+{
+  "slug": "genesis-gv60-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/genesis-gv60-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "genesis gv60 advanced awd tesla supercharger and nacs compatibility",
+  "title": "Genesis GV60 Advanced AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Genesis GV60 AWD Supercharger, 800V Port & NACS Compatibility",
+  "metaDescription": "Genesis GV60 Advanced AWD Supercharger & charger compatibility: 235 kW 800V vs. V3 boost limits, 11 kW AC NEMA math & $0.1348/mi calculator.",
+  "excerpt": "Explore how the 77.4 kWh 800V Genesis GV60 Advanced AWD pairs with Tesla V3/V4 Superchargers, 350 kW CCS1 dispensers, and apartment Level 2 outlets. See exact voltage-boost speed trade-offs, rear-right port alignment, NEC 80% NEMA amperage, and real $/mile costs.",
+  "quickAnswer": "The Genesis GV60 Advanced AWD uses a native rear passenger-side CCS1 port (with SAE J1772 AC pins) rated for 11.0 kW AC and 235 kW 800V DC fast charging, and unlocks Tesla V3/V4 Superchargers with a UL 2252 NACS-to-CCS1 adapter. On 800V 350 kW CCS1 or V4 stalls it hits 235 kW (~18 min 20%–80%), whereas 400V Tesla V3 Superchargers boost-limit speed to ~95–105 kW (~30–35 min) at $18.76 wall-adjusted ($0.1348/mi) on Tesla's $0.38/kWh member plan.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Rear passenger-side three-quarter photograph of a metallic silver luxury electric crossover backed into a US fast-charging bay with a sleek NACS-to-CCS1 adapter locked into the open right-rear fender charge port, crisp dusk blue-hour lighting, modern plaza background, photorealistic editorial style, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Genesis GV60 Advanced AWD backed into a charging stall with a NACS-to-CCS1 adapter plugged into its rear passenger fender"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Genesis GV60 Advanced AWD Charge Port & NACS Access Status"
+    },
+    {
+      "type": "p",
+      "text": "The **Genesis GV60 Advanced AWD** comes equipped with a **CCS1 (Combined Charging System)** charge port behind a motorized door on the **rear passenger-side (right-rear) fender**. The top half is a standard **SAE J1772** inlet accepting up to **11.0 kW AC** for home and apartment Level 2 charging, while the lower dual DC pins handle up to **235 kW DC** on ultra-high-power highway dispensers. Evaluating **genesis gv60 advanced awd tesla supercharger and nacs compatibility** starts with one clear rule: native CCS1 vehicles require a **UL 2252 compliant NACS-to-CCS1 adapter** for Tesla Superchargers and a **48A NACS-to-J1772 adapter** for AC Tesla Wall Connectors."
+    },
+    {
+      "type": "p",
+      "text": "Once Genesis network authorization is enabled in your vehicle and charging app, you gain access to **Tesla V3 and V4 Superchargers** nationwide. Older **V2 Superchargers** (150 kW cabinets identified by a silver metal collar at the handle base) remain permanently incompatible with non-Tesla CCS1 EVs because they lack PLC communication hardware."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "800V E-GMP Architecture vs. 400V Tesla V3 Supercharger Speed Limit",
+      "text": "On **800V 350 kW CCS1 dispensers** (Electrify America, IONNA Rechargery, EVgo 350 kW) or V4 Superchargers, the GV60 Advanced AWD pulls up to **235 kW** and sprints from **20% to 80% (46.4 kWh)** in roughly **18 minutes**. On **400V Tesla V3 Superchargers**, the GV60 routes incoming 400V current through its rear motor inverter to step voltage up to its ~700V–800V pack, capping real charging speed near **95–105 kW** (roughly **30–35 minutes** for 20%–80%)."
+    },
+    {
+      "type": "h2",
+      "text": "Rear-Right Port Alignment at Short-Cable V3 Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "Unlike front-fender CCS1 SUVs that struggle to reach short Tesla V3 cords without blocking adjacent bays, the GV60's **right-rear fender port** mirrors Tesla's rear-left placement in reverse. When you back into a V3 bay positioned **immediately to the right of the Supercharger post**, the right-rear corner sits directly beside the cable holster—meaning a standard V3 cord plus your **NACS-to-CCS1 adapter** seats cleanly with zero cable tension. Whenever possible, pick rightmost end stalls so you do not occupy an extra bay's designated pedestal."
+    },
+    {
+      "type": "p",
+      "text": "On **Electrify America**, **EVgo**, and **IONNA** canopies—as well as longer-cord **Tesla V4** pedestals—cables easily reach either rear quarter panel from any centered bay. In **15°F–25°F winter cold**, always navigate to the fast-charging station inside Genesis's native infotainment map so automatic battery preconditioning warms the **77.4 kWh** pack before arrival; otherwise cold cells can drop initial V3 or CCS1 acceptance below 70 kW."
+    },
+    {
+      "type": "h2",
+      "text": "AC Onboard Charger Limits, NEC 80% Rules & 208V Apartment Power"
+    },
+    {
+      "type": "p",
+      "text": "Away from highway corridors, the GV60's **11.0 kW AC onboard charger** (~45.8A at 240V) turns overnight charging into a rapid turnaround. Following **NEC Article 625 80% continuous load limits**, you can safely pull **12A (1.44 kW)** on a 15A 120V outlet, **24A (5.76 kW)** on a 30A NEMA 14-30 dryer outlet, **40A (9.60 kW)** on a residential 50A NEMA 14-50 receptacle, or **48A** (capped by the GV60 at **11.0 kW**) on a hardwired 60A circuit or Tesla Wall Connector via adapter."
+    },
+    {
+      "type": "p",
+      "text": "At **3.0 mi/kWh (33.3 kWh/100 mi)**, a 20%–80% AC refill adds **46.4 kWh** into the battery (**139.2 mild miles**), drawing **52.13 kWh** from a Level 2 meter at **89% L2 efficiency** or **54.59 kWh** from a 120V outlet at **85% L1 efficiency**. Notice the **208V commercial apartment drop**: three-phase garage wiring at 208V cuts a 40A circuit from **9.60 kW down to 8.32 kW** (-13.3%), stretching 20%–80% from **5.4 hours** to **6.3 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Genesis GV60 Advanced AWD AC Outlet Speeds, NEC 80% Limits & 20%–80% Costs (46.4 kWh Pack / 139.2 Mi)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "80% NEC Amps",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A",
+          "1.44 kW",
+          "37.9 hrs",
+          "~3.7 mi/hr",
+          "$9.28 ($0.0667/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A",
+          "3.84 kW",
+          "13.6 hrs",
+          "~10.3 mi/hr",
+          "$8.86 ($0.0637/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A",
+          "5.76 kW",
+          "9.1 hrs",
+          "~15.4 mi/hr",
+          "$8.86 ($0.0637/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (40A Pedestal, 89% eff.)",
+          "40A",
+          "8.32 kW",
+          "6.3 hrs",
+          "~22.2 mi/hr",
+          "$15.12 ($0.1086/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "40A",
+          "9.60 kW",
+          "5.4 hrs",
+          "~25.6 mi/hr",
+          "$6.26 ($0.0449/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "48A (11.0 kW car cap)",
+          "11.00 kW",
+          "4.7 hrs",
+          "~29.4 mi/hr",
+          "$17.73 ($0.1273/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DC Fast-Charging Networks, Break-Even Plans & Winter $/Mile"
+    },
+    {
+      "type": "p",
+      "text": "Public DC fast charging shifts the GV60's **46.4 kWh** 20%–80% refill to **49.36 kWh billed** after **6% conversion and thermal overhead (94% DCFC efficiency)**. In **95°F+ summer heat (1.13x multiplier, 2.65 mi/kWh)**, range recovered drops to **123.2 miles**; in **15°F–25°F winter cold (1.28x multiplier, 2.34 mi/kWh)**, that session adds **108.8 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "Genesis GV60 AWD Public DCFC & Supercharger Compatibility (46.4 kWh Pack / 49.36 kWh Wall-Adjusted)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Typical GV60 Peak",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (3.0)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "~100 kW (V3) / 235 kW (V4)",
+          "$17.63 / $18.76",
+          "$0.1348/mi",
+          "$0.1725/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1 (350 kW)",
+          "235 kW",
+          "$18.10 / $19.25",
+          "$0.1383/mi",
+          "$0.1770/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1 (350 kW)",
+          "235 kW",
+          "$19.49 / $20.73",
+          "$0.1489/mi",
+          "$0.1906/mi"
+        ],
+        [
+          "IONNA Rechargery Standard ($0.44)",
+          "Native CCS1 (400 kW)",
+          "235 kW",
+          "$20.42 / $21.72",
+          "$0.1560/mi",
+          "$0.1997/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "~100 kW (V3) / 235 kW (V4)",
+          "$24.13 / $25.67",
+          "$0.1844/mi",
+          "$0.2360/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1 (350 kW)",
+          "235 kW",
+          "$25.98 / $27.64",
+          "$0.1986/mi",
+          "$0.2542/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare those highway figures to a 28 MPG luxury crossover burning **$4.15/gallon** premium gas (**$0.1482/mile**): **EA Pass+ ($0.1489/mi)** essentially matches premium gas while keeping stops down to ~18 minutes, and **Tesla Member ($0.1348/mi)** beats premium gas by 9%. Both plans—plus EVgo PlusMAX—pay back their monthly subscription fees at **2 sessions per month** (`50.0 kWh` for EA Pass+ and `92.8 kWh` for Tesla Non-Tesla). Stay near your car during 18-minute 800V stops: Tesla bills up to **$1.00/minute** and EA bills **$0.40/minute** idle fees."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & Condo Right-to-Charge Rules",
+      "text": "Sustained DC charging pushes high continuous current through adapter pins, so only connect a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** featuring dual mechanical latches and thermal sensors. For condo and luxury-apartment residents, state Right-to-Charge statutes in CA, CO, FL, NY, VA, and WA generally protect your right to add an approved Level 2 EVSE at your assigned space."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging & Adapter Kit for Genesis GV60"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Supercharger DC access:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) unlocks Tesla V3/V4 Superchargers safely with thermal monitoring and dual interlocks.",
+        "**Luxury hotel & apartment Tesla Wall Connectors:** Pair a **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) to unlock full **11.0 kW AC** speeds at NACS Level 2 stations.",
+        "**Dual-voltage portable charger:** The **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) plugs into 120V NEMA 5-15 outlets or 240V NEMA 14-50 receptacles with adjustable amperage.",
+        "**Tight-bay garage reach:** A **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) spans blocked shared Level 2 pedestals when nose-in or back-in spots are tight.",
+        "**Winter PSI preservation:** Maintain factory cold pressure with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**) to prevent 4%–8% rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Playbook for Genesis GV60 Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Choose 350 kW CCS1 or V4 stalls for fast trips",
+          "text": "Prioritize 800V 350 kW CCS1 dispensers (EA Pass+, IONNA) when speed matters (~18 min), and use V3 Superchargers ($0.38/kWh member) when price or stall reliability wins."
+        },
+        {
+          "name": "Back into V3 stalls to the right of the post",
+          "text": "Aligning your rear passenger-side CCS1 door directly beside the V3 post eliminates cord strain on your NACS-to-CCS1 adapter."
+        },
+        {
+          "name": "Always precondition in Genesis navigation",
+          "text": "Select your DCFC destination in the onboard navigation 20–30 minutes out in winter so the 77.4 kWh pack hits full intake wattage immediately."
+        },
+        {
+          "name": "Toggle EA Pass+ or Tesla Membership at 2+ monthly stops",
+          "text": "At 46.4 kWh per session, either subscription pays for itself on your second 20%–80% fill of the month."
+        },
+        {
+          "name": "Keep daily commuting on 240V/208V Level 2",
+          "text": "Overnight AC charging ($0.0449–$0.1086/mi) cuts fuel cost by 50%–75% compared to peak fast chargers ($0.1986/mi)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 350 kW CCS1 vs. V3 Supercharger costs, apartment Level 2 rates, and $4.15/gal gas in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does the Genesis GV60 charge slower on Tesla V3 Superchargers than Electrify America?",
+      "a": "The Genesis GV60 uses an 800V E-GMP battery architecture that peaks at 235 kW on 800V-capable 350 kW CCS1 dispensers (finishing 20%–80% in ~18 minutes). Because Tesla V3 Superchargers output 400V, the GV60 uses its rear motor inverter as a voltage step-up booster, limiting charging speed to roughly 95–105 kW."
+    },
+    {
+      "q": "Where is the Genesis GV60 charge port located for Supercharger parking?",
+      "a": "The GV60's CCS1 charge port sits behind a motorized door on the rear passenger-side (right-rear) fender. Backing into the bay immediately to the right of a short-cable Tesla V3 post places the port right beside the pedestal."
+    },
+    {
+      "q": "Can I use a NACS-to-CCS1 adapter on an apartment Tesla Wall Connector with my GV60?",
+      "a": "No. A NACS-to-CCS1 DC adapter routes only the bottom DC pins and has no AC connection. To charge a GV60 at an apartment or hotel Tesla Wall Connector (up to 11.0 kW AC), you need an AC-specific Tesla-to-J1772 adapter rated for 48A continuous / 250V AC."
+    },
+    {
+      "q": "How long does a 20%–80% Level 2 charge take on a Genesis GV60 at an apartment?",
+      "a": "Adding 46.4 kWh (52.13 kWh metered at 89% Level 2 efficiency) takes 5.4 hours on a 240V / 40A NEMA 14-50 residential outlet (9.60 kW), 6.3 hours on a 208V commercial apartment pedestal (8.32 kW), or 4.7 hours on a hardwired 48A / 11.0 kW AC charger."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/rivian-r1t-dual-large-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/honda-prologue-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/volkswagen-id-buzz-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "25-kwh-per-100-miles-cost-guide",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/25-kwh-per-100-miles-cost-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "25 kwh per 100 miles cost",
+  "title": "25 kWh/100 Mi (4.0 mi/kWh) Real Cost Per Mile Chart",
+  "seoTitle": "25 kWh/100 Mi (4.0 mi/kWh) Cost Per Mile & PHEV Break-Even Chart",
+  "metaDescription": "25 kWh/100 mi (4.0 mi/kWh) EV charging costs $0.034–$0.149/mi ($34–$149/mo at 1,000 mi) after wall losses. Test PHEV & BEV math in our calculator.",
+  "excerpt": "Explore the full cost-per-mile conversion chart for the landmark 25 kWh/100 mi (4.0 mi/kWh) EV and PHEV efficiency benchmark across $0.10 to $0.60/kWh rates. Includes 85%–94% wall-to-wheel losses, winter multipliers, and Toyota Prius Prime PHEV vs. gas break-even math.",
+  "quickAnswer": "At 25 kWh/100 mi (4.00 mi/kWh, 250 Wh/mi), driving costs $0.034/mi ($33.71/month per 1,000 miles) on $0.12/kWh home off-peak Level 2, $0.048/mi ($47.75/month) at the $0.17/kWh US residential average ($50.00/month on 120V Level 1), $0.081/mi ($81.46/month) on $0.29/kWh apartment Level 2, and $0.149/mi ($148.94/month) at $0.56/kWh peak DC fast charging after 85%–94% charging efficiency. For a 52 mpg Toyota Prius Prime PHEV averaging 25 kWh/100 mi in EV mode, electricity only beats $3.45/gal regular gas ($0.066/mi) when Level 2 rates stay below $0.236/kWh.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter front photograph of a sleek red plug-in hybrid hatchback parked outside a brick US garden apartment complex plugged into a tidy 120V residential garage receptacle on a sunny afternoon, clean asphalt parking space, natural shadow lines, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Red plug-in hybrid hatchback plugged into a 120V outlet outside a US brick apartment building"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 25 kWh/100 Mi (4.00 mi/kWh) Is the Cleanest EV Math Benchmark"
+    },
+    {
+      "type": "p",
+      "text": "Averaging **25 kWh per 100 miles (4.00 mi/kWh, or 250 Wh/mi)** means your vehicle pulls exactly **0.25 kWh per mile** from the battery pack—making mental math effortless across any US utility tariff. In real showrooms, this exact rating matches both the **Lucid Air Touring AWD** (92.0 kWh pack, 25.0 kWh/100 mi EPA) and the **Toyota Prius Prime PHEV** (10.9 kWh usable pack, 44 miles electric range, 25.0 kWh/100 mi EPA)."
+    },
+    {
+      "type": "p",
+      "text": "Because onboard chargers, cables, and cooling loops consume power during every session, 250 battery kWh over 1,000 mild-weather miles bills **294.1 kWh on 120V Level 1 (85% efficiency)**, **280.9 kWh on 240V Level 2 (89% efficiency)**, or **266.0 kWh on DC fast charging (94% efficiency)**."
+    },
+    {
+      "type": "table",
+      "caption": "25 kWh/100 Mi (4.00 mi/kWh) Cost Per Mile & Monthly Spend Across $0.10–$0.60/kWh (Mild Weather, 1,000 Mi/Mo)",
+      "headers": [
+        "Posted Rate ($/kWh)",
+        "Level 1 AC (85% Eff., 294.1 kWh)",
+        "Level 2 AC (89% Eff., 280.9 kWh)",
+        "DC Fast Charging (94% Eff., 266.0 kWh)"
+      ],
+      "rows": [
+        [
+          "$0.10/kWh (Low Off-Peak)",
+          "$0.029/mi ($29.41/mo)",
+          "$0.028/mi ($28.09/mo)",
+          "$0.027/mi ($26.60/mo)"
+        ],
+        [
+          "$0.12/kWh (Home Off-Peak TOU)",
+          "$0.035/mi ($35.29/mo)",
+          "$0.034/mi ($33.71/mo)",
+          "$0.032/mi ($31.91/mo)"
+        ],
+        [
+          "$0.17/kWh (US Residential Avg)",
+          "$0.050/mi ($50.00/mo)",
+          "$0.048/mi ($47.75/mo)",
+          "$0.045/mi ($45.21/mo)"
+        ],
+        [
+          "$0.29/kWh (Apartment Shared L2)",
+          "$0.085/mi ($85.29/mo)",
+          "$0.081/mi ($81.46/mo)",
+          "$0.077/mi ($77.13/mo)"
+        ],
+        [
+          "$0.34/kWh (Public Curbside L2)",
+          "$0.100/mi ($100.00/mo)",
+          "$0.096/mi ($95.51/mo)",
+          "$0.090/mi ($90.43/mo)"
+        ],
+        [
+          "$0.39/kWh (Public DCFC Off-Peak)",
+          "$0.115/mi ($114.71/mo)",
+          "$0.110/mi ($109.55/mo)",
+          "$0.104/mi ($103.72/mo)"
+        ],
+        [
+          "$0.56/kWh (Public DCFC Peak)",
+          "$0.165/mi ($164.71/mo)",
+          "$0.157/mi ($157.30/mo)",
+          "$0.149/mi ($148.94/mo)"
+        ],
+        [
+          "$0.60/kWh (High-Peak Urban DCFC)",
+          "$0.176/mi ($176.47/mo)",
+          "$0.169/mi ($168.54/mo)",
+          "$0.160/mi ($159.57/mo)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "PHEV Break-Even Math: Why Apartment Renters Must Check $/kWh"
+    },
+    {
+      "type": "p",
+      "text": "If you drive a **Toyota Prius Prime PHEV** (25 kWh/100 mi in EV mode, **52 mpg** in hybrid gas mode), you have an instant cost comparison every time you park. At $3.45/gallon regular gasoline, running the Prius Prime in hybrid mode costs **$0.0663/mile ($66.35 per 1,000 miles)**."
+    },
+    {
+      "type": "p",
+      "text": "Dividing `$0.0663/mi ÷ 0.25 kWh/mi × 0.89 (Level 2 efficiency)` yields an exact **electricity break-even ceiling of $0.236/kWh** (or **$0.226/kWh on 120V Level 1**). That means plugging a Prius Prime into a **$0.17/kWh** home or apartment outlet ($0.048–$0.050/mi) saves ~$16 to $18 per 1,000 miles over gas, whereas paying **$0.29/kWh at a shared apartment Level 2 charger ($0.081/mi)** or **$0.34/kWh at public retail L2 ($0.096/mi)** costs **23% to 44% more per mile than burning regular gasoline**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Quick Rule of Thumb for 25 kWh/100 Mi (4.0 mi/kWh)",
+      "text": "At 4.0 mi/kWh on 240V Level 2 (89% efficiency), multiply your posted electricity rate by **0.281** to get true cost per mile. For example: `$0.17 × 0.281 = $0.048/mi`; `$0.29 × 0.281 = $0.081/mi`; `$0.34 × 0.281 = $0.096/mi`."
+    },
+    {
+      "type": "h2",
+      "text": "95°F+ Summer and 15°F–25°F Winter Cost Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Climate shifts change the monthly bill steeply once public rates enter the picture. A **13% summer A/C penalty (1.13x)** raises 25 kWh/100 mi to **28.3 kWh/100 mi**, while a **28% freezing-winter penalty (1.28x)** pushes consumption to **32.0 kWh/100 mi**—lifting peak DC fast charging to **$190.64/month** for 1,000 miles."
+    },
+    {
+      "type": "table",
+      "caption": "25 kWh/100 Mi Base EV Monthly Spend Across US Climate Zones (1,000 Mi/Mo)",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F, 1.00x)",
+        "Hot Summer A/C (95°F+, 1.13x)",
+        "Freezing Winter (15°F–25°F, 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh L2)",
+          "$0.034/mi ($33.71)",
+          "$0.038/mi ($38.09)",
+          "$0.043/mi ($43.15)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L1 120V)",
+          "$0.050/mi ($50.00)",
+          "$0.056/mi ($56.50)",
+          "$0.064/mi ($64.00)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2 240V)",
+          "$0.048/mi ($47.75)",
+          "$0.054/mi ($53.96)",
+          "$0.061/mi ($61.12)"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "$0.081/mi ($81.46)",
+          "$0.092/mi ($92.05)",
+          "$0.104/mi ($104.27)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "$0.096/mi ($95.51)",
+          "$0.108/mi ($107.92)",
+          "$0.122/mi ($122.25)"
+        ],
+        [
+          "Public DC Fast Off-Peak ($0.39/kWh)",
+          "$0.104/mi ($103.72)",
+          "$0.117/mi ($117.21)",
+          "$0.133/mi ($132.77)"
+        ],
+        [
+          "Public DC Fast Peak ($0.56/kWh)",
+          "$0.149/mi ($148.94)",
+          "$0.168/mi ($168.30)",
+          "$0.191/mi ($190.64)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "BEV Parity Against 28 MPG Regular, Premium, and 48 MPG Hybrids"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. 28 MPG Regular Gas ($0.123/mi, $123.21/1,000 mi):** Break-even hits **$0.439/kWh on Level 2** and **$0.463/kWh on DCFC** in mild weather. Off-peak $0.39/kWh DCFC ($103.72/mo) beats gas by $19.49/month, while $0.56/kWh peak DCFC ($148.94/mo) costs **$25.73/month more** than gas.",
+        "**vs. 28 MPG Premium Gas ($0.148/mi, $148.21/1,000 mi):** Peak $0.56/kWh DCFC ($148.94/mo) crosses just above premium gasoline even in mild weather, underscoring why high-mileage BEV renters need off-peak DCFC or apartment L2.",
+        "**vs. 48 MPG Hybrid ($0.072/mi, $71.88/1,000 mi):** Parity sits at **$0.256/kWh on Level 2** and **$0.270/kWh on DCFC**. Only residential rates ($33.71–$50.00/mo) and discounted workplace/free retail L2 undercut a 48 mpg hybrid."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Practical Steps to Maximize 4.0 mi/kWh Efficiency"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip paid public Level 2 for PHEVs above $0.23/kWh",
+          "text": "Unless your apartment charger is free or billed at residential rates under $0.23/kWh, run a high-efficiency PHEV in hybrid gas mode and save public charging stalls for full BEVs."
+        },
+        {
+          "name": "Verify cold tire PSI before winter and summer transitions",
+          "text": "Seasonal swings change PSI by 3–5 PSI; top off monthly using a USB-C 150 PSI digital tire inflator with ±1 PSI auto shutoff to prevent 4%–8% rolling-resistance range losses."
+        },
+        {
+          "name": "Stream live Wh/mi and pack temperature over OBD-II",
+          "text": "Connect a BLE 5.1 OBD-II scanner (overvoltage safe) to ABRP so highway routing accounts for live elevation, wind, and battery cooling loads accurately."
+        },
+        {
+          "name": "Take advantage of 120V apartment outlets for 10.9 kWh PHEV packs",
+          "text": "A 10.9 kWh PHEV battery refills completely in ~10 hours on a 12A 120V receptacle (1.22 kW stored)—zero 240V installation needed."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare PHEV gas-vs-electric break-even or BEV monthly costs directly in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is 25 kWh per 100 miles in miles per kWh?",
+      "a": "Divide 100 by 25 to get exactly 4.00 miles per kWh (250 Wh/mi). On 240V Level 2 at 89% efficiency, driving 1,000 miles bills 280.9 kWh at the meter; on 120V Level 1 (85% efficiency), it bills 294.1 kWh."
+    },
+    {
+      "q": "Should I charge a Prius Prime PHEV at a $0.29/kWh apartment garage?",
+      "a": "No—financially, regular gas is cheaper. A 52 mpg Prius Prime burns $3.45/gal regular at $0.066/mi, whereas paying $0.29/kWh at 89% Level 2 efficiency costs $0.081/mi ($81.46 per 1,000 miles). Save apartment charging for rates under $0.236/kWh."
+    },
+    {
+      "q": "How much does 120V Level 1 charging cost for a 25 kWh/100 mi EV?",
+      "a": "At the $0.17/kWh US residential average and 85% Level 1 efficiency, every 100 miles costs exactly $5.00 ($0.050/mi, or $50.00 per 1,000 miles) in mild weather—rising to $56.50 in 95°F+ summers and $64.00 in 15°F–25°F winters."
+    },
+    {
+      "q": "At what electricity rate does a 25 kWh/100 mi EV tie a 28 mpg regular gas car?",
+      "a": "With regular gas at $3.45/gal ($0.123/mi), mild-weather parity is $0.439/kWh on Level 2 (89% efficiency) and $0.463/kWh on DC fast charging (94% efficiency). Above those thresholds, gasoline costs less per mile."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/28-kwh-per-100-miles-cost-guide/",
+    "/ev-charging-efficiency-and-kwh-math/29-kwh-per-100-miles-cost-guide/",
+    "/ev-charging-efficiency-and-kwh-math/32-kwh-per-100-miles-cost-guide/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

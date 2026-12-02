@@ -1,0 +1,296 @@
+{
+  "slug": "cadillac-optiq-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/cadillac-optiq-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cadillac optiq awd tesla supercharger and nacs compatibility",
+  "title": "Cadillac Optiq AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Cadillac Optiq AWD Supercharger, NACS Adapter & 11.5 kW Guide",
+  "metaDescription": "Cadillac Optiq AWD (CCS1, 85 kWh) Supercharger adapter, 11.5 kW AC & 150 kW DC charging guide: $0.042/mi home TOU vs. $0.186/mi DCFC. Test our calculator.",
+  "excerpt": "Verify native CCS1 connector specs, Tesla Supercharger adapter compatibility, and 11.5 kW AC versus 150 kW DC charging rates for the 85.0 kWh Cadillac Optiq AWD. Compare 120V apartment outlets, 208V shared pedestals, and seasonal $/mile benchmarks.",
+  "quickAnswer": "The Cadillac Optiq AWD uses a native CCS1 port, supports up to 11.5 kW AC (48A at 240V) and 150 kW DC fast charging, and accesses Tesla V3/V4 Superchargers via a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC). At 3.2 mi/kWh (31.2 kWh/100 mi), mild-weather charging costs $0.042/mile on $0.12/kWh home TOU, $0.102/mile on $0.29/kWh apartment Level 2, and $0.186/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a pearl white Cadillac Optiq AWD compact luxury electric SUV parked at an outdoor retail DC fast charging hub, driver-side front CCS1 charge port connected with a NACS-to-CCS1 adapter, crisp daylight shadows, modern US parking plaza background, zero text, zero words, zero logos, zero watermarks",
+    "alt": "White Cadillac Optiq AWD plugged into a public NACS fast charger with a CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 11.5 kW Onboard AC & 150 kW DC Architecture"
+    },
+    {
+      "type": "p",
+      "text": "The **Cadillac Optiq AWD** is equipped with a standard **CCS1** charging port that integrates a top **SAE J1772** socket for AC charging and two bottom high-current DC pins for highway fast charging. Its onboard AC charger handles up to **11.5 kW (48 amps continuous on a 60-amp 240V circuit)**, delivering **10.23 kW net** into its **85.0 kWh usable battery pack** after 11% Level 2 conversion losses—adding **32.8 miles per hour**."
+    },
+    {
+      "type": "p",
+      "text": "On DC fast chargers, the Optiq AWD peaks at **150 kW**. Built on GM's **400V-class Ultium platform**, its 150 kW peak aligns cleanly with both 150 kW CCS1 cabinets and 400V Tesla Superchargers. A typical **20% to 80% refill adds 51.0 kWh** to the cells (**54.26 kWh billed at the dispenser** under 94% DCFC efficiency), restoring **163.2 mild-weather miles** in roughly 33 to 38 minutes."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access, V3 vs. V4 Cable Reach & 400V Parity"
+    },
+    {
+      "type": "p",
+      "text": "With GM's Supercharger network access active, Cadillac Optiq AWD owners can charge at thousands of **Tesla V3 and V4 Superchargers** using a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 Superchargers (150 kW, marked by silver collars at the cable base) do not support ISO/DIN CCS1 communications and will reject sessions regardless of adapter type."
+    },
+    {
+      "type": "p",
+      "text": "Because the Optiq's **150 kW DC ceiling** sits well within a 400V V3 Supercharger's continuous amperage envelope, you suffer **zero 800V-to-400V step-up throttling** at Tesla stalls—a major practical advantage over 800V rivals that drop below half-speed on V3 pedestals. Check stall geometry before backing in: on short-cable V3 pedestals, use a far-right end bay or align cleanly with your front-side port, whereas **V4 Superchargers** feature longer cables that reach effortlessly."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 DC Adapter Compliance & AC vs. DC Separation",
+      "text": "Never use uncertified budget adapters at DC fast chargers. Choose a **UL 2252-compliant NACS-to-CCS1 adapter** rated **500A / 1,000V DC** with thermal monitoring and dual safety latches. Keep in mind that a DC NACS-to-CCS1 adapter **cannot charge at AC Tesla Wall Connectors** or apartment Destination Chargers; carry a separate **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65) for Level 2 Tesla hardware."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (80% NEC Limits)"
+    },
+    {
+      "type": "p",
+      "text": "NEC Article 625 caps continuous EV charging at **80% of breaker capacity**. At **3.2 mi/kWh (31.2 kWh/100 mi)**, the Optiq AWD is noticeably more efficient than the larger Lyriq AWD—making both overnight 120V trickle charging and 208V commercial apartment Level 2 pedestals far more forgiving for renters."
+    },
+    {
+      "type": "table",
+      "caption": "Cadillac Optiq AWD Charging Speeds Across US Outlets & DC Networks (3.2 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (51.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "3.9 mi/hr",
+          "41.7 hrs (~39.2 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "5.2 mi/hr",
+          "31.3 hrs (~52.2 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "10.9 mi/hr",
+          "14.9 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "16.4 mi/hr",
+          "9.9 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "23.7 mi/hr",
+          "6.9 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "27.3 mi/hr",
+          "6.0 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 48A (60A breaker)",
+          "11.50 kW",
+          "10.23 kW",
+          "32.8 mi/hr",
+          "5.0 hrs"
+        ],
+        [
+          "150 kW CCS1 / Tesla V3–V4 Supercharger (94% eff.)",
+          "400V DC / up to 150 kW",
+          "Up to 150 kW",
+          "Up to 141 kW",
+          "~240–300 mi/hr avg",
+          "~33–38 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Commercial 208V Apartment Drop & NEMA 14-30 Dryer Safety",
+      "text": "Shared multi-family garage stations typically run **208V three-phase power**, trimming 40A output from 9.60 kW (27.3 mi/hr) down to **8.32 kW (23.7 mi/hr)**—a 13.3% speed reduction. If your rental garage has a **30A NEMA 14-30 dryer outlet**, cap portable EVSE amperage strictly to **24A (5.76 kW, 16.4 mi/hr)** so you never trip or overheat the 30A circuit."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Math Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **31.2 kWh/100 mi**, wall-to-wheel consumption equals **36.7 wall kWh per 100 miles on Level 1 (85%)**, **35.1 wall kWh on Level 2 (89%)**, and **33.2 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC stop (51.0 kWh stored, 54.26 kWh billed)** adds **163.2 mild miles** for **$20.62** on a Tesla Membership ($0.38/kWh), **$21.16** off-peak ($0.39/kWh), **$22.79** on Electrify America Pass+ ($0.42/kWh), **$28.21** on standard Supercharger billing ($0.52/kWh), or **$30.38** at $0.56/kWh peak stations."
+    },
+    {
+      "type": "table",
+      "caption": "Cadillac Optiq AWD Cost Per Mile & 1,000-Mile Monthly Spend by Season",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.042/mi",
+          "$0.048/mi",
+          "$0.054/mi",
+          "$42.07"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.060/mi",
+          "$0.067/mi",
+          "$0.076/mi",
+          "$59.60"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.102/mi",
+          "$0.115/mi",
+          "$0.130/mi",
+          "$101.66"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.119/mi",
+          "$0.135/mi",
+          "$0.153/mi",
+          "$119.19"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.129/mi",
+          "$0.146/mi",
+          "$0.166/mi",
+          "$129.45"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.186/mi",
+          "$0.210/mi",
+          "$0.238/mi",
+          "$185.87"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compared with our **28 MPG regular-gas benchmark ($3.45/gal = $0.123/mi)**, every Level 2 rate up to **$0.34/kWh retail Level 2 ($0.119/mi)** beats gasoline in mild weather—and against a **28 MPG luxury gas crossover on $4.15/gal premium fuel ($0.148/mi)**, even **$0.39/kWh off-peak DCFC ($0.129/mi)** and **$0.38/kWh Tesla Member rates ($0.126/mi)** stay cheaper. Since 51.0 kWh stored (**54.26 kWh billed**) clears EA Pass+'s 50.0 kWh threshold, **EA Pass+ ($7.00/mo)** pays off on session one ($7.60 saved), while **Tesla Membership ($12.99/mo)** breaks even in two stops."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware & 4-Step Apartment Setup"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Gives your 150 kW Optiq AWD full access to Tesla V3 and V4 Superchargers.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Opens apartment and hotel Tesla Wall Connectors up to 11.5 kW AC.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Dual NEMA 5-15 and NEMA 14-50 plugs adjust cleanly to rental wiring.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Extends reach at tight shared apartment pedestals when neighboring spaces are blocked.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Prevents 4%–8% cold-tire rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inspect Rental Outlet & Set 80% NEC Amperage",
+          "text": "Confirm breaker size before charging—cap portable cords at 12A on 15A 120V, 24A on 30A 240V, or 40A on 50A 240V."
+        },
+        {
+          "name": "Use Network Apps to Lock In Member Rates",
+          "text": "Start sessions inside the Tesla or Electrify America app rather than unconfigured auto-billing so you pay $0.38–$0.42/kWh instead of $0.52–$0.56/kWh."
+        },
+        {
+          "name": "Precondition En Route in Cold Weather",
+          "text": "Route to your DC fast charger via onboard navigation 20 minutes early in 15°F–25°F temperatures so the 85 kWh pack hits 150 kW promptly."
+        },
+        {
+          "name": "Stop at 80% to Dodge Taper & Idle Fees",
+          "text": "Leaving by 80% avoids slow top-end tapering and $0.40–$1.00/minute station idle charges."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Cadillac Optiq AWD charging costs across home TOU, 208V apartment Level 2, and public DC fast chargers in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Cadillac Optiq AWD need an adapter for Tesla Superchargers?",
+      "a": "Yes. The Cadillac Optiq AWD comes with a native CCS1 port, so it requires a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC) to charge at compatible Tesla V3 and V4 Superchargers."
+    },
+    {
+      "q": "How fast does the Cadillac Optiq AWD charge at a V3 Supercharger versus Electrify America?",
+      "a": "Because the Optiq AWD uses a 400V-class Ultium battery rated at 150 kW peak DC, it achieves comparable charging speeds—roughly 33 to 38 minutes for 20%–80% (51.0 kWh)—on both Tesla V3/V4 Superchargers and 150–350 kW CCS1 stations."
+    },
+    {
+      "q": "Can I charge a Cadillac Optiq AWD overnight on a standard 120V apartment outlet?",
+      "a": "Yes, for commutes under 35 miles per day. A 120V / 15A NEMA 5-15 outlet supplies 12A continuous (1.22 kW net after 15% Level 1 loss), adding 3.9 miles per hour—or 39.2 miles in a 10-hour overnight plug-in in mild weather."
+    },
+    {
+      "q": "Can a NACS-to-CCS1 adapter be used on a Tesla Wall Connector?",
+      "a": "No. DC NACS-to-CCS1 adapters only wire the bottom DC pins and cannot pass AC power. You need a separate AC Tesla-to-J1772 adapter (48A / 250V AC) for Tesla Wall Connectors and apartment Destination Chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-ioniq-5-lr-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-ioniq-6-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-ev9-light-lr-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

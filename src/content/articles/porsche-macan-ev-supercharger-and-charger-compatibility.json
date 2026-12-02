@@ -1,0 +1,284 @@
+{
+  "slug": "porsche-macan-ev-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/porsche-macan-ev-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "porsche macan electric 4 tesla supercharger and nacs compatibility",
+  "title": "Porsche Macan Electric 4 Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Porsche Macan Electric 4 Charging Port, Supercharger & Adapter",
+  "metaDescription": "Porsche Macan Electric 4 uses 800V CCS1 (11.0 kW AC, 270 kW DC) with destination-only Tesla access. Costs $0.046–$0.205/mi. Compare in our tool.",
+  "excerpt": "Verify 800V PPE charging port specs (CCS1, 11.0 kW AC, 270 kW DC) and destination-only Tesla Supercharger access for the 95.0 kWh Porsche Macan Electric 4. Calculate real NEMA outlet speeds, 208V apartment losses, and mild vs. winter cost per mile.",
+  "quickAnswer": "The Porsche Macan Electric 4 uses an 800V PPE CCS1 port rated for 11.0 kW AC and up to 270 kW DC, with destination-only Tesla support—so it charges at Tesla AC Destination Chargers via a UL 2251 Tesla-to-J1772 adapter and at Magic Dock Superchargers, not standard V3/V4 Superchargers via third-party NACS-to-CCS1 adapters. A 20%–80% refill (57.0 kWh stored, 64.04 kWh L2 wall-metered) finishes in 6.7 hours on a 240V 40A NEMA 14-50 outlet and costs $0.046/mi at $0.12/kWh home off-peak, $0.112/mi at $0.29/kWh apartment L2, or $0.205/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear view of a dark slate gray luxury electric crossover SUV parked at an outdoor US commercial Level 2 charging station beside landscaped greenery, J1772 charger plug seated cleanly into the rear fender port, crisp late-afternoon sunlight, sharp detail, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Porsche Macan Electric 4 luxury electric SUV connected to a public Level 2 charger in afternoon sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Porsche Macan Electric 4 Port Specs & 800V PPE Architecture"
+    },
+    {
+      "type": "p",
+      "text": "Built on the 800V Premium Platform Electric (PPE) architecture, the **Porsche Macan Electric 4** carries a **95.0 kWh** usable battery pack paired with a **CCS1** fast-charging inlet (plus dual-side AC **J1772** ports for garage flexibility). Its onboard AC charger accepts up to **11.0 kW** (~46A at 240V), while its DC ceiling reaches **270 kW** on true 800V CCS1 dispensers."
+    },
+    {
+      "type": "p",
+      "text": "One clever advantage of the PPE battery is **800V/400V bank charging**: when plugged into a 400V DC fast charger (such as older 150 kW CCS1 stalls or 400V-class Magic Dock V3 cabinets), high-voltage switches dynamically split the 800V pack into two 400V halves charged in parallel up to ~135 kW, rather than relying solely on a lower-power boost converter. Still, unlocking the full **270 kW** curve requires **800V 350 kW CCS1** dispensers on networks like **Electrify America**, **IONNA Rechargery**, or **EVgo**."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger & NACS Compatibility: Destination-Only Status"
+    },
+    {
+      "type": "p",
+      "text": "The Porsche Macan Electric 4 currently holds **destination-only** Tesla access. That means standard V3 and V4 Tesla Superchargers will reject third-party NACS-to-CCS1 DC adapters during software authentication. On Tesla's network, DC fast charging is restricted to **Magic Dock** locations featuring built-in CCS1 couplers unlocked through the Tesla app."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Skip DC NACS-to-CCS1 Adapters—Use UL 2251 AC Adapters at Destination Chargers",
+      "text": "Until Porsche activates direct V3/V4 Supercharger access, Macan Electric 4 owners should not rely on a DC NACS-to-CCS1 adapter. Instead, keep a **Tesla-to-J1772 AC adapter (48A continuous / 250V AC, UL 2251 / IP65)** in the frunk to tap Tesla Wall Connectors at apartments, hotels, and parking garages at up to **11.0 kW**. Remember that [AC and DC Tesla adapters use different pinouts](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/) and are never interchangeable."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Math (NEC 80% Rule)"
+    },
+    {
+      "type": "p",
+      "text": "A **20%–80%** charge on the Macan Electric 4 adds **57.0 kWh** to the battery, providing **165.3 mild miles** (`2.9 mi/kWh` / `34.5 kWh/100 mi`) or **129.1 freezing-winter miles**. Applying the **NEC Article 625 80% continuous load limit**, real conversion efficiencies (`85%` on 120V Level 1, `89%` on 240V/208V Level 2), and the **13.3% 208V commercial garage voltage drop**, the table below maps real-world refill times."
+    },
+    {
+      "type": "table",
+      "caption": "Porsche Macan Electric 4 Charging Speeds by NEMA Outlet & Hardwired Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (57.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "3.5 mi/hr",
+          "46.6 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "4.7 mi/hr",
+          "34.9 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "9.9 mi/hr",
+          "16.7 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "14.9 mi/hr",
+          "11.1 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "21.5 mi/hr",
+          "7.7 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "24.8 mi/hr",
+          "6.7 hours"
+        ],
+        [
+          "Hardwired EVSE (Max 11.0 kW)",
+          "60A breaker / 48A max (capped 45.8A)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "28.4 mi/hr",
+          "5.8 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a 120V **NEMA 5-15** receptacle, the Macan Electric 4 gains **3.5 mi/hr**, requiring **46.6 hours** for a 20%–80% recharge. Renters with access to a 24A **NEMA 14-30** dryer plug jump to **14.9 mi/hr** (**11.1 hours** 20%–80%), while a 40A **NEMA 14-50** circuit finishes overnight in **6.7 hours** at home or **7.7 hours** on a [208V apartment garage circuit](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Home, Apartment & Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Storing **57.0 kWh** inside the Macan Electric 4 draws **64.04 kWh** from a Level 2 meter (`89%` efficiency) or **60.64 kWh** from a DC fast charger (`94%` efficiency). Under freezing 15°F–25°F winter driving, the **28% climate penalty** trims real efficiency from `2.90 mi/kWh` to `2.27 mi/kWh`, cutting 20%–80% range from **165.3 miles** to **129.1 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "Porsche Macan Electric 4 Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "64.04 kWh",
+          "$7.69",
+          "$0.046/mi",
+          "$0.060/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "64.04 kWh",
+          "$10.89",
+          "$0.066/mi",
+          "$0.084/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "64.04 kWh",
+          "$18.57",
+          "$0.112/mi",
+          "$0.144/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "64.04 kWh",
+          "$21.78",
+          "$0.132/mi",
+          "$0.169/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "60.64 kWh",
+          "$23.65",
+          "$0.143/mi",
+          "$0.183/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "60.64 kWh",
+          "$33.96",
+          "$0.205/mi",
+          "$0.263/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Break-Even & Single-Session Membership Payoff",
+      "text": "Versus a 28 MPG luxury SUV burning **$4.15/gal premium gasoline ($0.148/mi)**, the Macan Electric 4 stays ahead up to **$0.383/kWh** on Level 2 and **$0.404/kWh** on DCFC in mild weather. At **$0.56/kWh** peak DCFC, driving costs **$0.205/mi** (**$0.263/mi** winter)—more than premium gas—so toggling a **$7/mo** Electrify America Pass+ subscription (`$0.42/kWh`) saves `$8.49` on a single 60.64 kWh stop, netting positive immediately."
+    },
+    {
+      "type": "h2",
+      "text": "Practical Charging Hardware & Emergency Backup Kit"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Portable Level 1 & Level 2 EVSE (16A–40A, NEMA 5-15 & 14-50, FCC & IP65):** Delivers 12A 120V emergency charging or 40A 240V (9.6 kW) garage charging with adjustable current limits.",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V, IP65):** Enables full 11.0 kW AC charging at apartment and hotel Tesla Wall Connectors.",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66):** Useful when shared apartment pedestals sit too far from an open parking stall, even with the Macan's dual AC charge ports.",
+        "**UL 2743 1000A 12V Lithium Jump Starter & 150 PSI Cordless Digital Tire Inflator:** Prevents cold-morning 12V lockouts and stops 4%–8% efficiency loss from underinflated SUV tires."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Workflow for Macan Electric 4 Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Select 800V 350 kW CCS1 dispensers",
+          "text": "Prioritize 350 kW stalls on Electrify America, IONNA, or EVgo to achieve up to 270 kW rather than settling for 400V bank-charging limits."
+        },
+        {
+          "name": "Use Tesla Magic Dock and AC Destination sites only",
+          "text": "Because the Macan Electric 4 is destination-only, avoid buying unapproved DC NACS adapters and pack a UL 2251 Tesla-to-J1772 adapter for AC Wall Connectors."
+        },
+        {
+          "name": "Verify apartment outlet breaker limits under NEC 80%",
+          "text": "Match portable EVSE current strictly to 80% of the breaker (`12A` for 15A, `24A` for 30A, `40A` for 50A) and budget extra time on 208V garages."
+        },
+        {
+          "name": "Turn on memberships before highway trips",
+          "text": "A single 60.64 kWh 20%–80% session exceeds EA Pass+'s 50.0 kWh break-even point—review [Porsche Macan EV fast charging cost math](/ev-cost-per-mile-by-model/porsche-macan-ev-fast-charging-cost/) and [Macan EV cost per mile](/ev-cost-per-mile-by-model/porsche-macan-ev-cost-per-mile/)."
+        },
+        {
+          "name": "Maintain tire PSI and winter 12V readiness",
+          "text": "Check cold tire pressures monthly with a 150 PSI digital inflator and keep a UL 2743 1000A jump pack accessible."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Porsche Macan Electric 4 cost per mile, apartment 208V Level 2 refill times, and DCFC membership savings in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Porsche Macan Electric 4 work at Tesla Superchargers?",
+      "a": "Because the Macan Electric 4 holds destination-only Tesla access, it can DC fast charge only at Tesla Superchargers with built-in Magic Dock CCS1 adapters. Standard V3 and V4 Superchargers do not authenticate it with third-party NACS-to-CCS1 adapters."
+    },
+    {
+      "q": "How fast does the Macan Electric 4 charge at a 400V Magic Dock V3 stall?",
+      "a": "On 400V-class DC fast chargers, the Macan Electric 4's 800V PPE battery uses bank charging—splitting the pack into two 400V halves charged in parallel around ~135 kW, roughly half of its 270 kW peak on 800V 350 kW CCS1 dispensers."
+    },
+    {
+      "q": "Can I use a Tesla Wall Connector at my apartment or hotel with the Macan Electric 4?",
+      "a": "Yes. Attach an AC-only Tesla-to-J1772 adapter rated for 48A / 250V AC (UL 2251 / IP65) to charge at up to the Macan's full 11.0 kW onboard AC limit (or 8.32 kW on 208V 40A apartment pedestals)."
+    },
+    {
+      "q": "How much does a 20%–80% fast charge cost on the Porsche Macan Electric 4?",
+      "a": "Storing 57.0 kWh draws 60.64 kWh from the dispenser at 94% DCFC efficiency. That costs $23.65 at $0.39/kWh off-peak ($0.143/mi mild, $0.183/mi winter) or $33.96 at $0.56/kWh peak ($0.205/mi mild, $0.263/mi winter)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/polestar-2-lr-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/polestar-3-lr-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/mini-cooper-se-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

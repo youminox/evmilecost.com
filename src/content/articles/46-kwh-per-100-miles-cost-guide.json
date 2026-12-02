@@ -1,0 +1,267 @@
+{
+  "slug": "46-kwh-per-100-miles-cost-guide",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/46-kwh-per-100-miles-cost-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "46 kwh per 100 miles cost",
+  "title": "46 kWh/100 Mi (2.17 mi/kWh) Real Cost Per Mile Chart",
+  "seoTitle": "46 kWh/100 Mi (2.17 mi/kWh) Real EV Cost Per Mile & Winter Math",
+  "metaDescription": "46 kWh/100 mi (2.17 mi/kWh) EV charging cost guide: $0.062–$0.274/mi across home TOU, apartment L2, and DCFC with wall losses. Use calculator.",
+  "excerpt": "Calculate true wall-to-wheel charging costs for an EV running at 46 kWh/100 mi (2.17 mi/kWh), typical of winter midsize AWD luxury SUVs and loaded electric pickups. Compare home rates, apartment garage Level 2 pricing, curbside networks, and gas parity.",
+  "quickAnswer": "At 46 kWh/100 mi (2.17 mi/kWh) in mild 65°F–75°F weather after charging losses, electricity costs $0.062/mi ($62.02 per 1,000 miles) at $0.12/kWh overnight home Level 2 rates, $0.088/mi at the $0.17/kWh US residential average, $0.150/mi on a $0.29/kWh apartment shared Level 2 charger, and $0.274/mi ($274.04 per 1,000 miles) at $0.56/kWh peak DC fast charging. Level 2 electricity stays cheaper than a 28 mpg regular-gas car ($0.123/mi at $3.45/gal) only below $0.238/kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter front photograph of a dark metallic midsize luxury electric SUV parked alongside an urban municipal curbside Level 2 charging bollard on damp winter pavement under overcast morning daylight, bare winter trees on a city sidewalk, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Luxury electric SUV charging at a municipal curbside Level 2 bollard on a cool winter morning"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Pushes an EV to 46 kWh/100 Mi (2.17 mi/kWh)?"
+    },
+    {
+      "type": "p",
+      "text": "Drivers hit **46 kWh/100 mi (2.17 mi/kWh)** in three everyday American scenarios. First, midsize luxury SUVs and performance crossovers rated around **35.7 kWh/100 mi** on the EPA cycle—including the **BMW iX xDrive50**, **Acura ZDX AWD**, **Jeep Wagoneer S**, **Mercedes-Benz EQB 300**, and **Kia EV9 Light Long Range**—climb directly to **45.7 kWh/100 mi** once **15°F–25°F winter cold** adds a 28% cabin-heat and air-density penalty."
+    },
+    {
+      "type": "p",
+      "text": "Second, **40.0 kWh/100 mi** three-row EVs (**Rivian R1S**, **Kia EV9 GT-Line**, **Audi Q8 e-tron**) running 75 mph interstate speeds with oversized 21-inch or 22-inch wheels routinely log **45 to 47 kWh/100 mi**. Third, a **Ford F-150 Lightning Extended Range** (45.5 kWh/100 mi EPA) carrying light cargo or running all-terrain tires settles right on **46 kWh/100 mi**. At this pace, 1,000 miles draws **460 battery kWh**—meaning **541.2 wall kWh** on 120V Level 1 (85%), **516.9 wall kWh** on 240V Level 2 (89%), or **489.4 wall kWh** at DC fast chargers (94%)."
+    },
+    {
+      "type": "h2",
+      "text": "46 kWh/100 Mi Cost Per Mile Rate Grid ($0.10–$0.60/kWh)"
+    },
+    {
+      "type": "p",
+      "text": "Multiply **0.46 kWh/mi** by (Posted Rate ÷ Charging Efficiency) to get the exact billed cost per mile. The grid below displays mild-weather wall-to-wheel numbers across every common US rate tier."
+    },
+    {
+      "type": "table",
+      "caption": "46 kWh/100 Mi (2.17 mi/kWh) Real Cost Per Mile Across US Rates & Charger Types",
+      "headers": [
+        "Posted Rate ($/kWh)",
+        "Level 1 AC (85% Eff.)",
+        "Level 2 AC (89% Eff.)",
+        "DC Fast Charge (94% Eff.)",
+        "1,000-Mile Spend (L2 / DCFC)"
+      ],
+      "rows": [
+        [
+          "$0.10/kWh",
+          "$0.054/mi",
+          "$0.052/mi",
+          "$0.049/mi",
+          "$51.69 / $48.94"
+        ],
+        [
+          "$0.12/kWh (Home TOU)",
+          "$0.065/mi",
+          "$0.062/mi",
+          "$0.059/mi",
+          "$62.02 / $58.72"
+        ],
+        [
+          "$0.17/kWh (US Res. Avg)",
+          "$0.092/mi",
+          "$0.088/mi",
+          "$0.083/mi",
+          "$87.87 / $83.19"
+        ],
+        [
+          "$0.25/kWh",
+          "$0.135/mi",
+          "$0.129/mi",
+          "$0.122/mi",
+          "$129.21 / $122.34"
+        ],
+        [
+          "$0.29/kWh (Apt Shared L2)",
+          "$0.157/mi",
+          "$0.150/mi",
+          "$0.142/mi",
+          "$149.89 / $141.91"
+        ],
+        [
+          "$0.34/kWh (Public L2)",
+          "$0.184/mi",
+          "$0.176/mi",
+          "$0.166/mi",
+          "$175.73 / $166.38"
+        ],
+        [
+          "$0.39/kWh (DCFC Off-Peak)",
+          "$0.211/mi",
+          "$0.202/mi",
+          "$0.191/mi",
+          "$201.57 / $190.85"
+        ],
+        [
+          "$0.48/kWh",
+          "$0.260/mi",
+          "$0.248/mi",
+          "$0.235/mi",
+          "$248.09 / $234.89"
+        ],
+        [
+          "$0.56/kWh (DCFC Peak)",
+          "$0.303/mi",
+          "$0.289/mi",
+          "$0.274/mi",
+          "$289.44 / $274.04"
+        ],
+        [
+          "$0.60/kWh",
+          "$0.325/mi",
+          "$0.310/mi",
+          "$0.294/mi",
+          "$310.11 / $293.62"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Penalty Matrix: 95°F+ Summer & 15°F–25°F Winter"
+    },
+    {
+      "type": "p",
+      "text": "If **46 kWh/100 mi** is your mild-weather baseline, adding **95°F+ summer A/C** (1.13x) lifts consumption to **52.0 kWh/100 mi**, and **15°F–25°F freezing cold** (1.28x) pushes it to **58.9 kWh/100 mi** (1.70 mi/kWh). Notice how apartment and public Level 2 chargers sit near **$0.15–$0.22/mi**, while winter peak DC fast charging breaks **$0.35/mi**."
+    },
+    {
+      "type": "table",
+      "caption": "46 kWh/100 Mi Base EV Monthly & Per-Mile Costs Across US Charging Tiers & Climates",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F, 1.00x)",
+        "Hot Summer (95°F+, 1.13x)",
+        "Freezing Winter (15°F–25°F, 1.28x)",
+        "Monthly Spend (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh L2)",
+          "$0.062/mi",
+          "$0.070/mi",
+          "$0.079/mi",
+          "$62.02 – $79.39"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2)",
+          "$0.088/mi",
+          "$0.099/mi",
+          "$0.112/mi",
+          "$87.87 – $112.47"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L1)",
+          "$0.092/mi",
+          "$0.104/mi",
+          "$0.118/mi",
+          "$92.00 – $117.76"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh L2)",
+          "$0.150/mi",
+          "$0.169/mi",
+          "$0.192/mi",
+          "$149.89 – $191.86"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh L2)",
+          "$0.176/mi",
+          "$0.199/mi",
+          "$0.225/mi",
+          "$175.73 – $224.93"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "$0.191/mi",
+          "$0.216/mi",
+          "$0.244/mi",
+          "$190.85 – $244.29"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "$0.274/mi",
+          "$0.310/mi",
+          "$0.351/mi",
+          "$274.04 – $350.77"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Garage vs. Municipal Curbside L2 vs. Gas Parity"
+    },
+    {
+      "type": "p",
+      "text": "For street-parked renters in major US metros, comparing **$0.29/kWh apartment garage L2** ($0.150/mi) against municipal curbside L2 poles like FLO ($0.25–$0.28/kWh overnight) or retail ChargePoint pedestals ($0.28–$0.34/kWh) reveals huge monthly swings. Dropping from a $0.34/kWh retail station ($175.73/1,000 mi) to a $0.25/kWh overnight curbside meter ($129.21/1,000 mi) saves **$46.52 every 1,000 miles**—more than $550/year."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Gas Parity & NEC Apartment Outlet Check at 46 kWh/100 Mi",
+      "text": "At $3.45/gal regular gas, a **28 mpg car** costs **$0.123/mi**—meaning a 46 kWh/100 mi EV stays cheaper only below **$0.238/kWh on Level 2** or **$0.252/kWh on DCFC**. Against a **20 mpg gas truck/SUV ($0.173/mi)**, Level 2 remains ahead up to **$0.334/kWh**. If an apartment lets you plug into a shared 120V/15A or 240V/50A receptacle, always honor the **NEC 80% continuous load cap** (12A max on 15A/120V; 40A max on 50A/240V) and note that 120V Level 1 needs **377 hours/month** to deliver 460 battery kWh."
+    },
+    {
+      "type": "h2",
+      "text": "4 Actionable Ways to Recover 3–5 mi/kWh-Worth of Lost Range"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Correct cold-weather tire pressure drops immediately",
+          "text": "Every 10°F temperature drop lowers tire pressure by roughly 1 PSI. Running 5 PSI low on heavy AWD SUVs adds 4%–8% rolling resistance, quietly pushing 42–43 kWh/100 mi up to 46 kWh/100 mi. Keeping a **Fanttik X8 Apex** cordless inflator (150 PSI max, ±1 PSI auto shutoff) in the frunk lets you top up cold tires before morning commutes. See our [tire PSI efficiency breakdown](/ev-charging-efficiency-and-kwh-math/tire-pressure-psi-impact-on-ev-mi-per-kwh/)."
+        },
+        {
+          "name": "Pair an OBD-II scanner with ABRP for smarter DCFC routing",
+          "text": "An **OBDLink CX** Bluetooth 5.1 OBD-II adapter streams live Wh/mi and pack temperature to A Better Routeplanner, helping CCS1 and NACS drivers bypass $0.56/kWh peak stalls in favor of $0.38–$0.42/kWh member or off-peak sites."
+        },
+        {
+          "name": "Swap 21–22 inch performance wheels for 18–19 inch aero sets",
+          "text": "Upsized wide tires and open-spoke rims often cost 8% to 14% efficiency on highway stretches; switching to smaller aero wheels on winter or all-season tires can drop 46 kWh/100 mi down toward 40–41 kWh/100 mi. Compare exact wheel impacts in our [aero vs. performance wheel guide](/ev-charging-efficiency-and-kwh-math/18-inch-aero-wheels-vs-21-inch-performance-wheels/)."
+        },
+        {
+          "name": "Preheat the cabin on wall power, not battery power",
+          "text": "Scheduled departure preconditioning while plugged into Level 2 warms the cabin and pack from the grid, preventing a 2–4 kWh battery hit on the first leg and cutting total winter consumption. Review our [cold-weather efficiency guide](/ev-charging-efficiency-and-kwh-math/cold-weather-ev-efficiency-loss-by-temperature/) for temperature curves."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run 46 kWh/100 mi (2.17 mi/kWh) through the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) with your zip code's utility rate—or compare apartment L2 fees against public DCFC in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is 46 kWh/100 mi converted to mi/kWh and cents per mile?",
+      "a": "46 kWh/100 mi equals 2.17 mi/kWh (100 divided by 46). In mild weather after wall losses, it costs $0.062/mi on $0.12/kWh home off-peak Level 2 power, $0.088/mi at the $0.17/kWh US residential average, $0.150/mi on a $0.29/kWh apartment garage charger, and $0.274/mi at $0.56/kWh peak DC fast charging."
+    },
+    {
+      "q": "Why does 46 kWh/100 mi hit 59 kWh/100 mi in winter?",
+      "a": "In 15°F–25°F winter weather, cabin heating, battery pack thermal management, denser cold air aerodynamic drag, and stiffer cold tires combine for roughly a 28% energy penalty (1.28x multiplier). Multiplying 46 by 1.28 yields 58.9 kWh/100 mi, raising peak DCFC cost from $0.274/mi to $0.351/mi."
+    },
+    {
+      "q": "Is a $7 or $12.99/month DCFC membership worth it at 46 kWh/100 mi?",
+      "a": "Yes if you drive at least 110 to 200 miles per month on DC fast chargers. At 46 kWh/100 mi (489 wall kWh per 1,000 miles at 94% efficiency), saving $0.14/kWh through Electrify America Pass+ ($7/month) breaks even at 50 wall kWh (~102 miles) and saves $61.51 net per 1,000 miles."
+    },
+    {
+      "q": "When does a 46 kWh/100 mi EV cost more per mile than a 48 mpg hybrid?",
+      "a": "A 48 mpg hybrid burning $3.45/gal regular gasoline costs $0.072/mi. At 46 kWh/100 mi in mild weather, a Level 2 charger exceeds $0.072/mi as soon as electricity rises above $0.139/kWh—meaning only home off-peak TOU plans ($0.10–$0.13/kWh) beat an efficient hybrid."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/49-kwh-per-100-miles-cost-guide/",
+    "/ev-charging-efficiency-and-kwh-math/50-kwh-per-100-miles-cost-guide/",
+    "/ev-charging-efficiency-and-kwh-math/53-kwh-per-100-miles-cost-guide/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

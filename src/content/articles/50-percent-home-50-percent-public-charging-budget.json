@@ -1,0 +1,224 @@
+{
+  "slug": "50-percent-home-50-percent-public-charging-budget",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/50-percent-home-50-percent-public-charging-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "50 home 50 public charging monthly budget",
+  "title": "50% Home / 50% Public EV Charging Budget: Monthly & Annual Cost Model",
+  "seoTitle": "50% Home / 50% Public EV Charging Budget: Monthly & Annual Math",
+  "metaDescription": "50% home and 50% public EV charging runs $71.79–$109.27/mo ($0.072–$0.109/mi) at 1,000 mi/mo vs. $123 gas. Test your mix in our Home vs. Public Comparator.",
+  "excerpt": "Build an accurate monthly and annual budget when half your EV miles come from home or apartment Level 2 charging and half come from road-trip or urban public chargers. Compare 600, 1,000, and 1,500 miles per month across DCFC memberships, seasonal weather penalties, and 28 MPG gas baselines.",
+  "quickAnswer": "At 1,000 miles/month in a 3.6 mi/kWh EV (500 miles at home, 500 miles on public networks), a 50/50 split costs $71.79/month ($0.072/mi, $861.48/yr) pairing $0.12/kWh Home TOU with $0.34/kWh Public L2, $76.35/month ($0.076/mi) pairing Home TOU with $0.39/kWh Off-Peak DCFC, and $109.27/month ($0.109/mi, $1,311.24/yr) pairing $0.17/kWh Home Avg with $0.56/kWh Peak DCFC—still beating a 28 MPG gas car ($123.21/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic split-daylight editorial photograph of a metallic blue electric SUV driving along a scenic American interstate highway corridor toward distant commercial fast-charging canopies after leaving a suburban home garage, dynamic road perspective, natural afternoon light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Metallic blue electric SUV traveling on a US highway representing a 50 percent home and 50 percent public charging mix"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a 50/50 Split Is the Most Realistic Hybrid-Routine Budget"
+    },
+    {
+      "type": "p",
+      "text": "Most online calculators assume you charge **100% at home** or **100% at highway fast chargers**, yet millions of US drivers land squarely in the middle. Common **50 home 50 public charging monthly budget** profiles include commuters who take two weekend highway road trips each month, rideshare/sales drivers who top up overnight at home and midday on DCFC, and apartment renters who split charging between a weekend family/workplace L2 plug and weekday fast chargers."
+    },
+    {
+      "type": "p",
+      "text": "Because Level 2 AC (**89% efficiency**) and public DCFC (**94% efficiency**) lose different amounts of power between meter and battery, you cannot simply average the two $/kWh rates. At **1,000 miles/month** in a **3.6 mi/kWh** SUV (**277.8 stored kWh total**), each 500-mile half stores **138.9 kWh**: the Level 2 half bills **156.1 kWh**, while the DC fast-charging half bills **147.8 kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "50% Home / 50% Public Charging Monthly & Annual Budget (3.6 mi/kWh SUV, Mild Weather)",
+      "headers": [
+        "50/50 Charging Mix (500 Mi + 500 Mi)",
+        "Home Half ($/Mo)",
+        "Public Half ($/Mo)",
+        "Total / Mo (1,000 Mi)",
+        "Effective $/Mi",
+        "Annual Cost (12,000 Mi)",
+        "vs. 28 MPG Gas ($1,478.57/yr)"
+      ],
+      "rows": [
+        [
+          "Home TOU ($0.12 L2) + Public L2 ($0.34 L2)",
+          "$18.73",
+          "$53.06",
+          "$71.79/mo",
+          "$0.072/mi",
+          "$861.48/yr",
+          "Saves $617.09/yr"
+        ],
+        [
+          "Home TOU ($0.12 L2) + Off-Peak DCFC ($0.39)",
+          "$18.73",
+          "$57.62",
+          "$76.35/mo",
+          "$0.076/mi",
+          "$916.20/yr",
+          "Saves $562.37/yr"
+        ],
+        [
+          "Home Avg ($0.17 L2) + Off-Peak DCFC ($0.39)",
+          "$26.53",
+          "$57.62",
+          "$84.15/mo",
+          "$0.084/mi",
+          "$1,009.80/yr",
+          "Saves $468.77/yr"
+        ],
+        [
+          "Home Avg ($0.17 L2) + Peak DCFC ($0.56)",
+          "$26.53",
+          "$82.74",
+          "$109.27/mo",
+          "$0.109/mi",
+          "$1,311.24/yr",
+          "Saves $167.33/yr"
+        ],
+        [
+          "Apt Shared L2 ($0.29) + Peak DCFC ($0.56)",
+          "$45.26",
+          "$82.74",
+          "$128.00/mo",
+          "$0.128/mi",
+          "$1,536.00/yr",
+          "Costs $57.43/yr more"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Mileage Scales Your 50/50 Annual Spend (600 vs. 1,500 Mi/Mo)"
+    },
+    {
+      "type": "p",
+      "text": "Notice how even when half your miles come from expensive **$0.56/kWh Peak DCFC**, pairing it with **$0.17/kWh Home L2** keeps blended cost at **$0.109/mi ($109.27/mo)**—comfortably below a 28 MPG gas car (**$0.123/mi**). However, if your home half is a **$0.29/kWh** apartment garage L2 pedestal, blended peak charging creeps to **$128.00/month ($0.128/mi)** unless you shift the public half to off-peak or a membership tier."
+    },
+    {
+      "type": "table",
+      "caption": "Mileage & Seasonal Scaling for 50% Home Avg ($0.17 L2) + 50% Peak DCFC ($0.56)",
+      "headers": [
+        "Monthly Mileage (50/50 Split)",
+        "Mild (65°F–75°F / 1.00x)",
+        "Hot Summer A/C (95°F+ / 1.13x)",
+        "Freezing Winter (15°F–25°F / 1.28x)",
+        "Annual Mild Spend"
+      ],
+      "rows": [
+        [
+          "600 Miles/Mo (300 Home / 300 Public)",
+          "$65.56/mo",
+          "$74.08/mo",
+          "$83.92/mo",
+          "$786.72/yr"
+        ],
+        [
+          "1,000 Miles/Mo (500 Home / 500 Public)",
+          "$109.27/mo",
+          "$123.48/mo",
+          "$139.87/mo",
+          "$1,311.24/yr"
+        ],
+        [
+          "1,500 Miles/Mo (750 Home / 750 Public)",
+          "$163.91/mo",
+          "$185.22/mo",
+          "$209.80/mo",
+          "$1,966.92/yr"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Does a DCFC Membership Pay Off on a 50/50 Budget?"
+    },
+    {
+      "type": "p",
+      "text": "Drivers who only fast-charge half the month often skip paid network memberships, assuming low usage will not clear the monthly fee. Check the math at **1,000 miles/month** (where your 500-mile public half draws **147.8 billed DCFC kWh**):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Electrify America Pass+ ($7.00/mo, $0.56 -> $0.42/kWh):** Break-even is just **50.0 billed kWh/month** (~170 highway miles). Across 147.8 public kWh, Pass+ cuts your DCFC bill from **$82.74** to **$69.06** ($62.06 energy + $7.00 fee)—saving **$13.68/month net ($164/year)**.",
+        "**Tesla Supercharger Membership for Non-Teslas ($12.99/mo, $0.52 -> $0.38/kWh):** Break-even is **92.8 billed kWh/month** (~314 highway miles). Across 147.8 public kWh, total public spend drops from **$76.83** to **$69.14** ($56.15 energy + $12.99 fee)—a **$7.69/month net savings**.",
+        "**600 Miles/Month Caveat:** At 600 total miles/month, your 300-mile public half draws only **88.7 billed kWh**. At that lower volume, EA Pass+ still saves **$5.42/month**, whereas the $12.99 Tesla non-Tesla membership falls just shy of break-even (losing $0.57/month)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Start Every Road Trip at 100% Home Power to Shrink the Public Half",
+      "text": "When driving a 300-mile weekend trip in a 75 kWh SUV, leaving home at 100% State of Charge instead of 80% transfers **15 kWh** onto your **$0.12–$0.17/kWh** home meter rather than a **$0.56/kWh** highway charger—saving roughly **$6.00 per trip** while trimming 10 minutes off your first DCFC stop."
+    },
+    {
+      "type": "h2",
+      "text": "Why Off-Peak Timing and Idle-Fee Discipline Protect the Public Half"
+    },
+    {
+      "type": "p",
+      "text": "Because your public 50% accounts for **76% of your total monthly charging bill** in the $0.17 Home / $0.56 Peak DCFC scenario (**$82.74 out of $109.27/mo**), optimizing those few public stops matters far more than shaving 1¢ off home power. Shifting just those 500 public miles from **$0.56/kWh** daytime stalls to **$0.39/kWh** late-night or early-morning off-peak DCFC saves **$25.12/month ($301/year)** immediately—while dodging **$0.40–$1.00/minute** idle penalties keeps your real-world blended rate below **$0.085/mile**."
+    },
+    {
+      "type": "h2",
+      "text": "Home Hardware & Road-Trip Tools for a 50/50 Routine"
+    },
+    {
+      "type": "p",
+      "text": "Managing a 50/50 split cleanly requires locking down low-cost home kWh while staying flexible on the road:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Schedule Overnight Off-Peak Home Charging Automatically",
+          "text": "Install a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** so your home 50% always lands inside your utility's **$0.08–$0.12/kWh** off-peak window—dropping a 1,000-mile blended budget from **$109.27** to **$76.35–$101.47/mo**."
+        },
+        {
+          "name": "Carry a Dual-Voltage Cordset for Destination Outlets",
+          "text": "Pack a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** on weekend trips so cabin 120V outlets or campground NEMA 14-50 pedestals replace **$0.56/kWh** corridor DCFC."
+        },
+        {
+          "name": "Track Blended Cost-Per-Mile Quarterly Across Seasons",
+          "text": "Add a **+13% summer reserve** and **+28% winter reserve** so July A/C and January highway cold snaps never catch your household transportation budget off guard."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Dial in your exact home-to-public charging percentage split, local utility rate, and road-trip DCFC network inside our **Home vs. Public Charging Comparator** and **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is 50% home and 50% public EV charging still cheaper than a 28 MPG gas car?",
+      "a": "Yes. At 1,000 miles/month in a 3.6 mi/kWh SUV, 50% $0.17/kWh Home L2 plus 50% $0.56/kWh Peak DCFC costs $109.27/month ($0.109/mi)—saving $13.94/month vs. a 28 MPG gas car at $3.45/gal ($123.21/mo). Using $0.12/kWh Home TOU and $0.39/kWh Off-Peak DCFC cuts the total further to $76.35/month ($0.076/mi)."
+    },
+    {
+      "q": "Should I pay for EA Pass+ or Tesla Non-Tesla membership if I only fast-charge 50% of the time?",
+      "a": "At 1,000 total miles/month (500 public miles = 147.8 billed DCFC kWh), both memberships beat pay-as-you-go: EA Pass+ ($7/mo) saves $13.68/month net vs. $0.56/kWh standard, and Tesla Non-Tesla ($12.99/mo) saves $7.69/month net vs. $0.52/kWh. Below 50 kWh/month on EA or 93 kWh/month on Tesla, cancel the membership."
+    },
+    {
+      "q": "How do you calculate blended $/mile with different home and public charging losses?",
+      "a": "Calculate each half separately before adding them: divide home miles by vehicle mi/kWh and by 0.89 (for Level 2) or 0.85 (for Level 1), then multiply by your home $/kWh; divide public DCFC miles by vehicle mi/kWh and by 0.94, then multiply by your DCFC $/kWh. Sum both dollar totals and divide by total miles."
+    },
+    {
+      "q": "What happens to a 50/50 EV charging budget in freezing winter weather?",
+      "a": "In 15°F–25°F winter driving (+28% energy draw), a $109.27/month mild-weather budget ($0.17 Home L2 + $0.56 Peak DCFC) rises to $139.87/month ($0.140/mi). Shifting more winter miles onto home Level 2 and preheating while plugged in keeps winter spend closer to $98–$115/month."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/100-percent-public-level-2-cost-vs-gas/",
+    "/home-vs-public-charging-comparisons/cost-per-mile-sedan-ev-vs-3-row-ev-suv/",
+    "/home-vs-public-charging-comparisons/used-tesla-model-3-apartment-charging-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

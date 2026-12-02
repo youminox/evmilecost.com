@@ -1,0 +1,261 @@
+{
+  "slug": "chargepoint-vs-electrify-america-cost",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/chargepoint-vs-electrify-america-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chargepoint vs electrify america cost",
+  "title": "ChargePoint L2 vs. Electrify America DCFC: Cost Per Mile Gap",
+  "seoTitle": "ChargePoint L2 vs. Electrify America DCFC: Cost Per Mile",
+  "metaDescription": "ChargePoint vs. Electrify America cost: $0.28 L2 ($87.39/mo at 89% eff) vs. $0.42 EA Pass+ ($131.11/mo at 94% eff). Compare in our calculator.",
+  "excerpt": "Compare ChargePoint Level 2 ($0.28/kWh member, 89% efficiency) against Electrify America Pass+ DC fast charging ($7.00/mo + $0.42/kWh, 94% efficiency). Discover the exact $0.42/kWh ChargePoint host markup where EA Pass+ actually becomes cheaper per mile and 15x faster.",
+  "quickAnswer": "At national benchmark rates for 1,000 miles/month in a 3.6 mi/kWh SUV, ChargePoint member Level 2 ($0.28/kWh at 89% efficiency = $87.39/month, $0.087/mi) beats Electrify America Pass+ ($7.00/mo + $0.42/kWh at 94% DCFC efficiency = $131.11/month, $0.131/mi) by $43.72/month ($524.64/year) and EA Standard ($165.48/mo) by $78.09/month. However, because L2 loses 11% versus DCFC's 6%, any ChargePoint host charging $0.43/kWh or more makes EA Pass+ cheaper per mile.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic split-context US urban charging photograph showing an electric crossover parked at a clean outdoor municipal ChargePoint-style Level 2 pedestal along a tree-lined street beside a grocery plaza, soft daylight, 35mm architectural photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric crossover plugged into an outdoor Level 2 charging pedestal at a US retail street curb"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ChargePoint Level 2 vs. Electrify America DCFC: Speed vs. Efficiency Math"
+    },
+    {
+      "type": "p",
+      "text": "Comparing **ChargePoint** against **Electrify America** means weighing **slow, low-cost Level 2 AC** (6.6–11.5 kW at apartments, workplaces, and retail garages) against **high-speed DC fast charging** (150–350 kW highway and plaza stations). Because ChargePoint uses AC power through your vehicle's onboard charger, it operates at **89% wall-to-wheel efficiency (11% conversion loss)**. Electrify America handles AC-to-DC conversion inside its cabinet, reaching **94% wall-to-wheel efficiency (6% loss)**."
+    },
+    {
+      "type": "p",
+      "text": "Despite losing 5% more electricity in conversion, ChargePoint's lower **$0.28/kWh member rate ($0.32/kWh guest, $0/month fee)** normally crushes Electrify America's **$0.56/kWh standard rate** and **$0.42/kWh Pass+ rate ($7.00/month)**. For 1,000 miles/month in a **3.6 mi/kWh** SUV (277.78 kWh battery demand), ChargePoint pulls **312.11 billed kWh** for **$87.39/month**, while EA Pass+ pulls **295.51 billed kWh** for **$131.11/month**—a **$43.72/month ($524.64/year)** win for ChargePoint."
+    },
+    {
+      "type": "table",
+      "caption": "ChargePoint L2 vs. Electrify America DCFC: 1,000-Mile Monthly Cost (3.6 mi/kWh SUV, Mild 65°F–75°F)",
+      "headers": [
+        "Network & Tier",
+        "Power & Efficiency",
+        "Billed kWh (1,000 mi)",
+        "Monthly Fee + Rate",
+        "Total Monthly Spend",
+        "Cost / Mile",
+        "Typical 45 kWh Add Time"
+      ],
+      "rows": [
+        [
+          "ChargePoint Member L2",
+          "L2 AC (89% eff)",
+          "312.11 kWh",
+          "$0 + $0.28/kWh",
+          "$87.39/mo",
+          "$0.087/mi",
+          "~4.5–7.5 hours"
+        ],
+        [
+          "ChargePoint Guest L2",
+          "L2 AC (89% eff)",
+          "312.11 kWh",
+          "$0 + $0.32/kWh",
+          "$99.88/mo",
+          "$0.100/mi",
+          "~4.5–7.5 hours"
+        ],
+        [
+          "ChargePoint Host-Markup L2 ($0.42)",
+          "L2 AC (89% eff)",
+          "312.11 kWh",
+          "$0 + $0.42/kWh",
+          "$131.09/mo",
+          "$0.131/mi",
+          "~4.5–7.5 hours"
+        ],
+        [
+          "Electrify America Pass+ DCFC",
+          "DCFC (94% eff)",
+          "295.51 kWh",
+          "$7.00 + $0.42/kWh",
+          "$131.11/mo",
+          "$0.131/mi",
+          "~18–32 minutes"
+        ],
+        [
+          "Electrify America Standard DCFC",
+          "DCFC (94% eff)",
+          "295.51 kWh",
+          "$0 + $0.56/kWh",
+          "$165.48/mo",
+          "$0.165/mi",
+          "~18–32 minutes"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The $0.42/kWh ChargePoint Host Markup Parity Trap"
+    },
+    {
+      "type": "p",
+      "text": "Notice row three in the table above: ChargePoint allows every apartment complex, hotel, and parking garage host to set its own price. At **1,000 miles/month**, ChargePoint Level 2 hits exact monthly cost parity with Electrify America Pass+ at **$0.42/kWh** (`312.11 kWh × $0.42 = $131.09` vs. `$7.00 + 295.51 kWh × $0.42 = $131.11`). That means any ChargePoint property marking L2 up to **$0.43–$0.50/kWh** actually charges you **more per mile** than an Electrify America 350 kW fast charger—while taking 15 times longer to refill."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 5% Wall-to-Wheel Efficiency Rule",
+      "text": "Because **Level 2 AC runs at 89% efficiency** and **DCFC runs at 94% efficiency**, every **$0.40/kWh on Level 2** delivers the exact same energy-per-dollar to your battery as **$0.422/kWh on DC fast charging** (`$0.40 ÷ 0.89 = $0.449/delivered kWh` vs. `$0.422 ÷ 0.94 = $0.449/delivered kWh`). Never assume L2 is automatically cheaper if a host marks it above $0.40/kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Climate Multipliers, Gas Parity & ChargePoint DCFC Stations"
+    },
+    {
+      "type": "p",
+      "text": "Weather shifts both budgets proportionally. Under **95°F+ hot summer A/C (+13%)**, ChargePoint Member L2 ($0.28/kWh) rises from $87.39 to **$98.75/month**, while EA Pass+ climbs to **$147.25/month**. Under **15°F–25°F freezing winter heat (+28%)**, ChargePoint Member L2 stays at **$111.86/month**—still **$11.35/month cheaper** than **28 MPG regular gasoline ($123.21/mo at $3.45/gal)**—whereas EA Pass+ climbs to **$165.87/month**."
+    },
+    {
+      "type": "table",
+      "caption": "Climate & Vehicle Type Comparison (1,000 Miles/Month)",
+      "headers": [
+        "Scenario (1,000 Mi/Mo)",
+        "ChargePoint L2 ($0.28)",
+        "EA Pass+ ($7 + $0.42)",
+        "EA Standard ($0.56)",
+        "28 MPG Gas ($3.45/gal)",
+        "Annual Savings (CP vs. EA Pass+)"
+      ],
+      "rows": [
+        [
+          "Compact Sedan (4.3 mi/kWh, Mild)",
+          "$73.16/mo",
+          "$110.91/mo",
+          "$138.54/mo",
+          "$123.21/mo",
+          "$453.00/yr"
+        ],
+        [
+          "Midsize SUV (3.6 mi/kWh, Mild)",
+          "$87.39/mo",
+          "$131.11/mo",
+          "$165.48/mo",
+          "$123.21/mo",
+          "$524.64/yr"
+        ],
+        [
+          "Midsize SUV (Hot Summer +13%)",
+          "$98.75/mo",
+          "$147.25/mo",
+          "$187.00/mo",
+          "$123.21/mo",
+          "$582.00/yr"
+        ],
+        [
+          "Midsize SUV (Freezing Winter +28%)",
+          "$111.86/mo",
+          "$165.87/mo",
+          "$211.82/mo",
+          "$123.21/mo",
+          "$648.12/yr"
+        ],
+        [
+          "3-Row EV SUV (2.5 mi/kWh, Mild)",
+          "$125.84/mo",
+          "$185.72/mo",
+          "$238.30/mo",
+          "$123.21/mo",
+          "$718.56/yr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "What about **ChargePoint Express DC fast chargers** installed at car dealerships and municipal plazas? Because ChargePoint does not set unified national DCFC rates, host pricing swings widely from **$0.35/kWh** at utility-subsidized corridors up to **$0.65/kWh** at private dealerships—and often runs at 62.5 kW rather than Electrify America's 150–350 kW. Always inspect the ChargePoint app price card before plugging into a ChargePoint DC dispenser."
+    },
+    {
+      "type": "h2",
+      "text": "Idle Fees, Garage Parking Fees & Blending Both Networks"
+    },
+    {
+      "type": "p",
+      "text": "Urban apartment drivers often combine both networks: ChargePoint L2 overnight or at work (`$0.28/kWh`) for 75% of miles, plus Electrify America Pass+ (`$0.42/kWh`) on weekend highway trips. If you run **750 miles/month on ChargePoint L2 ($65.54)** and **250 miles/month (73.9 billed kWh) on EA Pass+ ($38.03)**, your blended fuel bill is **$103.57/month ($0.104/mi)**—still saving **$19.64/month** versus 28 MPG gasoline without sacrificing fast road-trip capability."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Watch Parking Gate Fees on Retail ChargePoint Garages",
+      "text": "A **$0.28/kWh** ChargePoint unit inside a downtown parking deck stops being cheap if the garage charges **$8.00 entry** plus **$0.25/minute ($15/hr)** idle fines after charging completes. Adding $8.00 parking to a 25 kWh top-up raises your effective energy cost to **$0.60/kWh**—more expensive than Electrify America Standard."
+    },
+    {
+      "type": "h2",
+      "text": "NACS & CCS1 Hardware Needed for Hybrid Public Charging"
+    },
+    {
+      "type": "p",
+      "text": "Most ChargePoint Level 2 stations carry **SAE J1772** handles, while Electrify America deploys **CCS1 and NACS** fast-charging plugs. If your CCS1 EV uses Electrify America Pass+ today and you want Tesla V3/V4 Superchargers (`$0.38/kWh` with membership) as a faster or cheaper backup when EA stalls are full, carry a **UL 2252** certified NACS-to-CCS1 adapter:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Unlocks Tesla V3/V4 DC fast chargers for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs.",
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Combines a single-button release latch with dual temperature cutoff sensors for sustained high-power public DCFC."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Strategy to Minimize Blended Monthly Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit ChargePoint L2 rates against the $0.42/kWh ceiling",
+          "text": "Plug daily miles into ChargePoint whenever host tariffs sit between **$0.15 and $0.35/kWh** with free parking; skip hosts charging **$0.43/kWh+**."
+        },
+        {
+          "name": "Add EA Pass+ only during months with 50+ kWh of DCFC demand",
+          "text": "EA Pass+ breaks even at **50.0 kWh/month**; turn it on before road-trip months and cancel when ChargePoint L2 or [FLO curbside](/public-charging-networks-and-memberships/flo-curbside-vs-chargepoint-cost/) covers your commute."
+        },
+        {
+          "name": "Compare EVgo PlusMAX if you pass 200 kWh/month of DCFC",
+          "text": "Review our [EA Pass+ vs. EVgo PlusMAX comparison](/public-charging-networks-and-memberships/electrify-america-vs-evgo-cost/) before committing to an annual fast-charging habit."
+        },
+        {
+          "name": "Verify PHEV economics before plugging into either network",
+          "text": "Most PHEVs cannot use EA DCFC at all and lose money vs. $3.45/gal gas on ChargePoint L2 above **$0.22–$0.25/kWh**."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Blend your local ChargePoint L2 tariff with Electrify America Pass+ road-trip sessions in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is ChargePoint always cheaper than Electrify America?",
+      "a": "At national averages ($0.28/kWh ChargePoint member L2 vs. $0.42/kWh EA Pass+ DCFC), ChargePoint saves $43.72/month per 1,000 miles. However, because ChargePoint hosts set their own pricing and L2 loses 11% vs. DCFC's 6%, any ChargePoint station priced at $0.43/kWh or higher costs more per mile than EA Pass+."
+    },
+    {
+      "q": "Why does Level 2 ChargePoint have lower charging efficiency than Electrify America DCFC?",
+      "a": "Level 2 AC stations feed alternating current into your vehicle's onboard charger, where heat and conversion draw average 11% loss (89% efficiency). DC fast chargers like Electrify America perform AC-to-DC conversion inside the ground cabinet before the meter, averaging roughly 6% loss (94% efficiency)."
+    },
+    {
+      "q": "Can I use Electrify America if my apartment only has ChargePoint?",
+      "a": "Yes—many apartment renters keep ChargePoint ($0/mo fee) for convenient overnight L2 top-ups and activate EA Pass+ ($7/mo) only during months with highway trips or when apartment ChargePoint stalls are occupied."
+    },
+    {
+      "q": "Do ChargePoint stations charge idle fees overnight?",
+      "a": "It depends on the site host. Standard ChargePoint commercial tariffs frequently assess $0.25/minute ($15.00/hour) after charging ends, though many residential apartments configure overnight exemptions from 10 PM to 7 AM. Always check the station's fee schedule in the ChargePoint app."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "a2z-typhoon-pro-nacs-to-ccs1"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/flo-curbside-vs-chargepoint-cost/",
+    "/public-charging-networks-and-memberships/evgo-pay-as-you-go-vs-evgo-plus-vs-plusmax/",
+    "/public-charging-networks-and-memberships/charging-membership-math-300-miles-75kwh-crossover-ev/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

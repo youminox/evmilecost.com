@@ -1,0 +1,191 @@
+{
+  "slug": "flat-rate-utility-vs-ev-tou-rider-comparison",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/flat-rate-utility-vs-ev-tou-rider-comparison/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "flat utility rate vs ev tou rider savings",
+  "title": "Flat Residential Rate vs. Dedicated EV Time-of-Use Utility Rider",
+  "seoTitle": "Flat Utility Rate vs. EV TOU Rider: Break-Even & Peak Trap",
+  "metaDescription": "Flat $0.17/kWh vs. $0.12/kWh EV TOU saves $15.61/mo per 1,000 mi—unless 4–9 PM peak rates hit home A/C. Check your savings in our Home vs. Public Comparator.",
+  "excerpt": "Quantify when switching from a flat $0.17/kWh residential electric tariff to a $0.12/kWh EV Time-of-Use rider actually lowers your total utility bill. Spot the 4 PM–9 PM whole-home peak rate trap, dedicated submeter fee break-evens, and Level 1 overnight limits.",
+  "quickAnswer": "Switching from a $0.17/kWh flat residential rate to a $0.12/kWh EV Time-of-Use (TOU) tariff saves $9.36/month at 600 miles, $15.61/month ($187/year) at 1,000 miles, and $23.41/month at 1,500 miles in a 3.6 mi/kWh EV on Level 2 (89% eff.). However, whole-home TOU plans that double 4 PM–9 PM household A/C and cooking rates to $0.34/kWh can erase those EV savings below 1,500 miles/month unless you use an EV-only submeter or telematics rider.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic morning photograph inside a clean US residential garage showing a smart Wi-Fi Level 2 EV charger mounted beside a residential electrical breaker panel and utility smart meter, plugged into an electric crossover SUV, crisp natural daylight from an open garage door, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Smart Level 2 EV charger beside a residential breaker panel in a US home garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Flat $0.17/kWh vs. $0.12/kWh EV TOU: Pure Charging Savings by Mileage"
+    },
+    {
+      "type": "p",
+      "text": "Many US utilities advertise **overnight EV Time-of-Use (TOU) discounts** dropping electricity from the **$0.17/kWh US residential average** down to **$0.12/kWh** (or lower in hydroelectric and wind-heavy regions) between roughly **11 PM and 7 AM**. Before clicking enroll, separate **EV charging savings** from **whole-household bill changes**."
+    },
+    {
+      "type": "p",
+      "text": "In our **3.6 mi/kWh** electric crossover benchmark charging on **Level 2 (89% wall-to-wheel efficiency)**, every **1,000 miles** requires **277.78 kWh stored** and **312.11 billed kWh** at the meter. At a **$0.05/kWh rate spread ($0.17 vs. $0.12/kWh)**, your exact EV-only savings scale linearly with monthly mileage:"
+    },
+    {
+      "type": "table",
+      "caption": "Flat $0.17/kWh vs. $0.12/kWh EV TOU Savings (3.6 mi/kWh EV, 89% L2 Efficiency, Mild Weather)",
+      "headers": [
+        "Monthly Mileage",
+        "Billed L2 kWh",
+        "Flat Rate ($0.17/kWh)",
+        "EV TOU ($0.12/kWh)",
+        "Monthly EV Savings",
+        "Annual EV Savings"
+      ],
+      "rows": [
+        [
+          "300 mi/mo (Low-Mileage)",
+          "93.6 kWh",
+          "$15.92/mo",
+          "$11.24/mo",
+          "$4.68/mo",
+          "$56.18/yr"
+        ],
+        [
+          "600 mi/mo (Light Commute)",
+          "187.3 kWh",
+          "$31.84/mo",
+          "$22.47/mo",
+          "$9.36/mo",
+          "$112.36/yr"
+        ],
+        [
+          "1,000 mi/mo (US Average)",
+          "312.1 kWh",
+          "$53.06/mo",
+          "$37.45/mo",
+          "$15.61/mo",
+          "$187.27/yr"
+        ],
+        [
+          "1,500 mi/mo (Long Commute)",
+          "468.2 kWh",
+          "$79.59/mo",
+          "$56.18/mo",
+          "$23.41/mo",
+          "$280.90/yr"
+        ],
+        [
+          "2,000 mi/mo (High-Mileage / 2 EVs)",
+          "624.2 kWh",
+          "$106.12/mo",
+          "$74.91/mo",
+          "$31.21/mo",
+          "$374.53/yr"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Whole-Home TOU Peak Trap vs. Dedicated EV Submeter Riders"
+    },
+    {
+      "type": "p",
+      "text": "US utilities structure EV rates in two very different ways, and confusing them is the single biggest billing mistake homeowners make:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**1. Whole-House TOU Tariff:** Replaces your flat **$0.17/kWh** meter for the *entire house* with cheap overnight rates (**$0.12–$0.14/kWh**) paired with steep **4 PM–9 PM weekday peak rates ($0.28–$0.42/kWh)** on central A/C, electric ranges, clothes dryers, and water heaters.",
+        "**2. Dedicated EV Submeter or Telematics Rider:** Keeps your main home on a standard flat tariff while applying **$0.12/kWh** (or an off-peak credit of **$0.05/kWh**) *strictly* to kWh measured by a second utility meter or an approved **UL / ENERGY STAR Wi-Fi charger**."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Run the math on an **850 kWh/month** non-EV household load (baseline **$144.50/month** on flat `$0.17/kWh`). Suppose **30% of household consumption (255 kWh)** occurs during **4 PM–9 PM** when everyone comes home, cooks dinner, and runs A/C. Under a whole-house TOU plan charging **$0.34/kWh peak** and **$0.14/kWh off-peak**, those non-EV appliances cost `(255 × $0.34) + (595 × $0.14)` = **$170.00/month—a $25.50/month non-EV surcharge**! Unless you drive more than **1,634 miles/month** (or aggressively pre-cool your house and delay laundry past 9 PM), switching the *entire house* to TOU **loses money**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Dedicated EV Meter Customer Charge Break-Even Formula",
+      "text": "If your utility requires a **second EV meter** carrying an extra **$10.00/month** customer service fee to unlock a **$0.05/kWh** spread ($0.17 flat vs. $0.12 EV TOU), divide `$10.00 / $0.05` = **200 billed kWh/month**. In a 3.6 mi/kWh EV at 89% efficiency, that equals **641 miles/month break-even**—below 641 miles/month, stay on your flat residential rate or use a zero-fee Wi-Fi telematics credit."
+    },
+    {
+      "type": "h2",
+      "text": "Why 120V Level 1 Outlets Struggle Inside Short TOU Windows"
+    },
+    {
+      "type": "p",
+      "text": "Notice another hidden interaction: a standard **120V Level 1** cord delivers **1.44 kW** (**~1.22 kW stored** at 85% efficiency). Inside an **8-hour off-peak window (11 PM–7 AM)**, Level 1 tops out at **9.8 stored kWh/night** (~35 miles). If you commute **45–55 miles/day**, Level 1 either leaves you short of range by Friday or spills into **$0.28–$0.42/kWh** daytime tiers—whereas a **9.6 kW (40A)** or **11.5 kW (48A)** Level 2 wallbox finishes the same session in **1.5 hours** completely inside the $0.12/kWh window."
+    },
+    {
+      "type": "p",
+      "text": "Review our [grocery DC fast vs. overnight AC comparison](/home-vs-public-charging-comparisons/grocery-dc-fast-vs-overnight-ac-cost/) if you occasionally top up midday instead of waiting for overnight off-peak hours, or inspect [weekend 500-mile trip math](/home-vs-public-charging-comparisons/weekend-road-trip-500-miles-ev-vs-gas-cost/) to see how starting trips from a `$0.12/kWh` home charge protects road-trip budgets."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Multiplier Effect on Rate Spreads"
+    },
+    {
+      "type": "p",
+      "text": "During **15°F–25°F winter (+28% energy)**, a 1,000-mile/month driver bills **399.5 L2 kWh** instead of **312.1 kWh**—widening the flat vs. EV TOU savings gap from **$15.61/month** to **$19.98/month**. At **95°F+ summer (+13%)**, billed energy rises to **352.7 kWh**, saving **$17.63/month** on the EV—though whole-home afternoon A/C exposure peaks in July and August."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Utility Rate Audit Before Enrolling in EV TOU"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Download 12 months of hourly utility interval data",
+          "text": "Check what percentage of your non-EV electricity lands between **4 PM and 9 PM** on summer weekdays before choosing a whole-home TOU plan over a flat tariff."
+        },
+        {
+          "name": "Ask whether your utility accepts smart-charger telematics credits",
+          "text": "Many US utilities let you stay on flat residential billing for the house while rebating **$0.04–$0.08/kWh** on verified overnight sessions from an approved **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)**."
+        },
+        {
+          "name": "Verify break-even miles if a second meter fee applies",
+          "text": "Divide any fixed monthly EV meter fee by your per-kWh discount (e.g., `$10 / $0.05 = 200 kWh`) to confirm your driving exceeds ~640 miles/month year-round."
+        },
+        {
+          "name": "Keep portable L1/L2 hardware if you rent or move between meters",
+          "text": "A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets renters schedule overnight sessions via the vehicle's built-in departure timer on either 120V or 240V garage receptacles. Also check [rideshare EV profit math](/home-vs-public-charging-comparisons/rideshare-uber-lyft-ev-charging-profit-math/) if you drive over 2,000 miles/month."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your exact flat rate, off-peak TOU tariff, second-meter fee, and monthly mileage side by side inside our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does an EV Time-of-Use utility rate save per 1,000 miles?",
+      "a": "Dropping from the $0.17/kWh US residential average to a $0.12/kWh overnight EV TOU rate saves $15.61/month ($187.27/year) per 1,000 miles in a 3.6 mi/kWh EV on Level 2 (312.1 billed kWh at 89% efficiency)."
+    },
+    {
+      "q": "When can switching to a Time-of-Use electric plan actually raise my bill?",
+      "a": "On whole-home TOU tariffs where 4 PM–9 PM electricity doubles to $0.34/kWh, households running heavy afternoon A/C, electric dryers, or ovens can incur $20–$30/month in non-EV peak charges—wiping out EV savings below ~1,500 miles/month unless you shift appliances or enroll in an EV-only submeter/telematics rider."
+    },
+    {
+      "q": "Is a dedicated EV meter with a $10/month fee worth it?",
+      "a": "At a $0.05/kWh savings ($0.17 vs. $0.12/kWh), a $10/month fixed meter fee requires 200 billed kWh/month (~641 miles/month in a 3.6 mi/kWh EV) just to break even."
+    },
+    {
+      "q": "Why do utilities require UL Listed and ENERGY STAR chargers for TOU programs?",
+      "a": "ENERGY STAR Wi-Fi chargers such as the ChargePoint Home Flex report revenue-grade session timestamps and kWh data over Wi-Fi, allowing utilities to credit overnight charging without trenching a second utility meter."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/rideshare-uber-lyft-ev-charging-profit-math/",
+    "/home-vs-public-charging-comparisons/weekend-road-trip-500-miles-ev-vs-gas-cost/",
+    "/home-vs-public-charging-comparisons/grocery-dc-fast-vs-overnight-ac-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

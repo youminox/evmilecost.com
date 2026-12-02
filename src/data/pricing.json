@@ -1,0 +1,27 @@
+{
+  "currency": "USD",
+  "chargingEfficiency": {
+    "level1_ac": { "label": "Level 1 AC (120V Outlet)", "efficiency": 0.85, "lossPct": 15 },
+    "level2_ac": { "label": "Level 2 AC (240V / Public L2)", "efficiency": 0.89, "lossPct": 11 },
+    "dcfc": { "label": "DC Fast Charging (Public DCFC)", "efficiency": 0.94, "lossPct": 6 }
+  },
+  "climateFactors": {
+    "mild": { "label": "Mild (65°F–75°F)", "multiplier": 1.0, "penaltyPct": 0 },
+    "hot_summer": { "label": "Hot Summer A/C (95°F+)", "multiplier": 1.13, "penaltyPct": 13 },
+    "freezing_winter": { "label": "Freezing Winter Heat (15°F–25°F)", "multiplier": 1.28, "penaltyPct": 28 }
+  },
+  "chargingTiers": {
+    "home_offpeak": { "label": "Home Off-Peak TOU (Overnight)", "rateKwh": 0.12, "efficiencyKey": "level2_ac" },
+    "home_avg": { "label": "US Residential Average", "rateKwh": 0.17, "efficiencyKey": "level2_ac" },
+    "apartment_l2": { "label": "Apartment Shared Garage Level 2", "rateKwh": 0.29, "efficiencyKey": "level2_ac" },
+    "public_l2": { "label": "Public Curbside / Retail Level 2", "rateKwh": 0.34, "efficiencyKey": "level2_ac" },
+    "dcfc_offpeak": { "label": "Public DC Fast Off-Peak", "rateKwh": 0.39, "efficiencyKey": "dcfc" },
+    "dcfc_peak": { "label": "Public DC Fast Peak", "rateKwh": 0.56, "efficiencyKey": "dcfc" }
+  },
+  "gasBenchmarks": {
+    "regularGasPerGal": 3.45,
+    "premiumGasPerGal": 4.15,
+    "avgIceMpg": 28,
+    "avgHybridMpg": 48
+  }
+}

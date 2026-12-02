@@ -1,0 +1,187 @@
+{
+  "slug": "comed-hourly-pricing-and-l2-rebate-illinois",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/comed-hourly-pricing-and-l2-rebate-illinois/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "comed ev charger rebate illinois",
+  "title": "ComEd Illinois Up-to-$3,750 Charger Rebate & Hourly Pricing Math",
+  "seoTitle": "ComEd Illinois Up-to-$3,750 EV Rebate & Hourly Pricing Math",
+  "metaDescription": "ComEd Illinois offers $750–$3,750 L2 rebates tied to a 3-year Rate BESH Hourly Pricing commitment. See $0.08/kWh overnight vs. $0.51/kWh DCFC math.",
+  "excerpt": "Understand ComEd's Northern Illinois Level 2 charger rebate tiers ($750–$1,000 standard vs. up to $3,750 low-income/EIEC) and the mandatory 3-year Hourly Pricing (Rate BESH) rule. Model winter Chicago kWh costs, supply vs. delivery math, and Illinois $100/yr EV fee impacts.",
+  "quickAnswer": "ComEd's Residential EV Charger and Installation Rebate in Northern Illinois offers standard tiers ($750–$1,000) and up to $3,750 (up to 100% of charger and installation costs) for income-qualified households (<=80% state median) or Equity Investment Eligible Communities (EIEC). Claiming the rebate requires using an ENERGY STAR smart charger installed by an ICC-certified/ComEd EVSP electrician and enrolling in ComEd Hourly Pricing (Rate BESH) for at least 3 years. Charging overnight at ~$0.08/kWh all-in costs $26.97/mo mild ($0.027/mi) or $34.52/mo in freezing Chicago winters—saving $135.80/mo against $0.51/kWh public DCFC ($162.77/mo mild).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp late-afternoon winter photograph of a Chicago brick two-flat residential alley garage with light snow along the apron, an electric SUV plugged into a smart Level 2 charger wired cleanly in galvanized conduit beside an outdoor utility meter, warm garage light, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric SUV charging inside a Chicago brick garage with snow outside using a smart Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ComEd Rebate Tiers ($750–$3,750) & Strict Eligibility Rules"
+    },
+    {
+      "type": "p",
+      "text": "Across Chicago and Northern Illinois, **ComEd's Residential EV Charger and Installation Rebate** ranks among the Midwest's strongest utility incentives—especially for households and small residential properties in designated equity corridors. However, ComEd pairs those upfront dollars with strict equipment, contractor, and rate-plan mandates:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Standard vs. Income / EIEC Rebate Caps:** Standard single-family rebates typically land around **$750 to $1,000**, whereas **Select / Income-Qualifying** applicants (household income at or below **80% of Illinois statewide median income**) or properties located inside a state-designated **Equity Investment Eligible Community (EIEC)** can capture up to **$3,750**—covering up to 100% of eligible hardware and circuit installation.",
+        "**Mandatory 3-Year Hourly Pricing (Rate BESH) Lock-In:** Rebate recipients must enroll their ComEd electric account in **ComEd Hourly Pricing (Rate BESH)** or another approved time-variant rate and remain enrolled for **at least 36 months**. Leaving early risks rebate clawback terms.",
+        "**Certified Equipment & ICC Installers:** You must install an **ENERGY STAR-certified, NRTL-listed smart Level 2 charger** with Wi-Fi or cellular connectivity (such as ChargePoint Home Flex or Emporia Smart 48A) using an **Illinois Commerce Commission (ICC)-certified electrician** registered in ComEd's EV Service Provider (EVSP) network, within open annual funding windows."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Hourly Pricing Trap: Wholesale Supply vs. Fixed Delivery Charges",
+      "text": "Rate BESH exposes only the electricity supply portion of your ComEd bill to real-time PJM hourly market prices. Even when overnight PJM wholesale power dips to $0.00–$0.02/kWh (or briefly negative), ComEd delivery, distribution, taxes, and riders still add roughly $0.06–$0.08/kWh—meaning your true all-in overnight cost settles near $0.08–$0.10/kWh, while unscheduled 4 PM–7 PM summer charging can spike past $0.25–$0.40/kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Chicago Cost-Per-Mile Math: Rate BESH vs. Standard, Apt L2 & DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Chicago winters test EV budgets hard: at **15°F–25°F**, cabin and battery thermal management push consumption up **28% (1.28x)**, lifting a **30 kWh/100 mi** EV from 337.1 wall kWh/month (89% Level 2 efficiency) to **431.5 wall kWh/month** for 1,000 monthly miles. Comparing ComEd Hourly Pricing against standard residential ($0.16/kWh), shared apartment L2 ($0.28/kWh), Chicago public DCFC ($0.51/kWh at 94% efficiency), and $3.65/gal Illinois gas ($130.36/mo at 28 mpg) reveals massive savings:"
+    },
+    {
+      "type": "table",
+      "caption": "ComEd Illinois Charging Cost & Illinois EV Fee Math (30 kWh/100 mi, 1,000 mi/mo, $3.65/gal Gas)",
+      "headers": [
+        "ComEd / Chicago Charging Tier",
+        "All-In Rate & Efficiency",
+        "Mild $/Mi & $/Mo",
+        "Freezing Winter 20°F (1.28x)",
+        "With $100/yr IL EV Fee (+$8.33/mo)",
+        "Monthly Savings vs. $0.51 DCFC"
+      ],
+      "rows": [
+        [
+          "ComEd Hourly Pricing Overnight (L2)",
+          "~$0.08/kWh (89%)",
+          "$0.027/mi | $26.97",
+          "$34.52/mo (431.5 kWh)",
+          "$35.30 mild / $42.85 winter",
+          "Saves $135.80/mo mild"
+        ],
+        [
+          "ComEd Standard Residential (L2)",
+          "$0.16/kWh (89%)",
+          "$0.054/mi | $53.93",
+          "$69.03/mo (431.5 kWh)",
+          "$62.26 mild / $77.36 winter",
+          "Saves $108.84/mo mild"
+        ],
+        [
+          "ComEd 120V Outlet (Level 1)",
+          "$0.16/kWh (85%)",
+          "$0.056/mi | $56.47",
+          "$72.28/mo (451.8 kWh)",
+          "$64.80 mild / $80.61 winter",
+          "Saves $106.30/mo mild"
+        ],
+        [
+          "Chicago Apartment Shared L2",
+          "$0.28/kWh (89%)",
+          "$0.094/mi | $94.38",
+          "$120.81/mo (431.5 kWh)",
+          "$102.71 mild / $129.14 winter",
+          "Saves $68.39/mo mild"
+        ],
+        [
+          "Chicago Public DCFC ($0.51/kWh)",
+          "$0.51/kWh (94%)",
+          "$0.163/mi | $162.77",
+          "$208.34/mo (408.5 kWh)",
+          "$171.10 mild / $216.67 winter",
+          "Costs $32.41/mo over $3.65 gas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Amortizing Illinois's $100/Year EV Fee & Rebate Payback"
+    },
+    {
+      "type": "p",
+      "text": "Even after folding in Illinois's **$100/year annual EV registration surcharge** ($8.33/month, or 0.83¢/mi at 12,000 miles/year), an overnight Rate BESH driver pays **$35.30/month in mild weather ($42.85/mo in winter)**—under one-third the cost of $3.65/gal regular gas ($130.36/mo at 28 mpg) and nearly **$136/month cheaper** than $0.51/kWh Chicago fast charging. For households receiving the $3,750 EIEC/income-qualified rebate or $1,000 standard rebate, net installation payback often drops below **6 to 10 months**."
+    },
+    {
+      "type": "h2",
+      "text": "Smart Hardware & Illinois Right-to-Charge for Renters & Condos"
+    },
+    {
+      "type": "p",
+      "text": "Because Rate BESH penalizes daytime summer spikes and rewards 12:00 AM–6:00 AM charging, you need an ENERGY STAR charger on ComEd's approved list. Note also that the **Illinois Electric Vehicle Charging Act** protects condo owners and many apartment renters who request permission to install dedicated Level 2 circuits at their own expense—ideal if your condo stall ties into your unit's ComEd meter:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ChargePoint Home Flex (16A–50A, 240V AC, NEMA 14-50, SAE J1772, UL Listed / ENERGY STAR):** Meets ComEd's ENERGY STAR and UL requirements while supporting automated overnight scheduling to dodge 2 PM–7 PM summer wholesale price spikes.",
+        "**Emporia Smart Level 2 EV Charger (6A–48A, 240V AC, NEMA 14-50, SAE J1772, UL 2594 / ENERGY STAR):** Tracks exact wall kWh per session and supports NEC 80% load-capped installation (40A continuous on a 50A NEMA 14-50 GFCI circuit, or 48A hardwired on a 60A circuit)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four Steps to Claim ComEd's EV Rebate Without Losing Hourly Pricing Savings"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check EIEC map status and active ComEd funding cycle first",
+          "text": "Confirm on ComEd's portal whether your address qualifies for the up-to-$3,750 EIEC/income tier or the standard tier, and verify open budget availability before signing an install contract."
+        },
+        {
+          "name": "Hire an ICC-certified, ComEd EVSP-registered electrician",
+          "text": "Confirm your installer holds active ICC certification and ComEd EVSP status, and verify they will file the rebate package within the 90-day post-installation window."
+        },
+        {
+          "name": "Enroll in Rate BESH and set automated 12 AM–5 AM EV schedules",
+          "text": "Keep your whole-home peak loads (electric dryers, oven, peak A/C) mindful of summer afternoons during the 3-year Rate BESH commitment while locking EV charging strictly overnight."
+        },
+        {
+          "name": "Precondition cabin and pack while plugged in during freezing winter mornings",
+          "text": "Using Level 2 wall power before unplugging at 20°F preserves driving range and lets winter heating draw from $0.08/kWh overnight supply rather than battery state-of-charge."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare ComEd Rate BESH overnight charging against standard residential rates, Chicago public DCFC, and $3.65/gal gas in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Who qualifies for the full $3,750 ComEd EV charger rebate in Illinois?",
+      "a": "ComEd's up-to-$3,750 tier covers up to 100% of eligible hardware and installation costs for residential customers meeting low-income guidelines (<=80% of statewide median income) or living in a state-designated Equity Investment Eligible Community (EIEC), subject to active funding caps."
+    },
+    {
+      "q": "Can I switch off ComEd Hourly Pricing (Rate BESH) right after getting my rebate check?",
+      "a": "No. ComEd's rebate terms require maintaining enrollment in Rate BESH (or an eligible hourly/TOU program) for at least 3 years from rebate approval."
+    },
+    {
+      "q": "What happens to my ComEd Hourly Pricing bill if my EV charges at 5 PM in July?",
+      "a": "During hot July and August late afternoons, PJM real-time supply prices can spike sharply—raising total kWh cost well above ComEd's $0.16/kWh standard rate. Always enable scheduled overnight charging (midnight–6 AM) inside your ENERGY STAR charger or vehicle."
+    },
+    {
+      "q": "How much does Illinois's $100 annual EV surcharge add to ComEd charging costs?",
+      "a": "Across 12,000 miles/year, Illinois's $100/year surcharge adds $8.33/month (0.83¢/mi). Combined with $0.08/kWh Rate BESH overnight power ($26.97/mo mild at 89% L2 efficiency), total fueling and EV fee cost is $35.30/month—less than a third of $3.65/gal gasoline ($130.36/mo at 28 mpg)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/fpl-evolution-home-program-florida/",
+    "/ev-charging-rebates-and-incentives/pse-and-seattle-city-light-multifamily-rebates/",
+    "/ev-charging-rebates-and-incentives/dte-energy-michigan-ev-charger-rebate/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

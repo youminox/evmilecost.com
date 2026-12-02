@@ -1,0 +1,226 @@
+{
+  "slug": "target-and-meijer-ev-charging-costs",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/target-and-meijer-ev-charging-costs/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "target meijer ev charging cost",
+  "title": "Target & Meijer EV Charging Rates, Free L2 Time Limits & Overstay Fees",
+  "seoTitle": "Target & Meijer EV Charging Cost: L2 Time Caps vs. DCFC Rates",
+  "metaDescription": "Target & Meijer EV charging runs $0–$0.34/kWh on L2 and $0.38–$0.56/kWh on DCFC ($0.106–$0.165/mi). Model stops in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Break down Target and Meijer EV charging rates across Tesla Superchargers, Electrify America, EVgo, ChargePoint, and Shell Recharge Level 2 stalls. Learn exact 6.6 kW grocery-dwell kWh yields and how 2-hour overstay penalties spike effective $/kWh.",
+  "quickAnswer": "Target and Meijer EV charging costs span $0.00 promotional or $0.28–$0.34/kWh on retail Level 2 pedestals ($0.087–$0.106/mi at 89% efficiency) up to $0.38–$0.56/kWh on parking-lot DC fast chargers ($0.112–$0.165/mi at 94% efficiency). A 60-minute Target trip on a 6.6 kW L2 stall adds just 5.87 battery kWh (21.1 miles at 3.6 mi/kWh), while staying past a 2-hour retail cap with a $4.00/hour overstay fee pushes a 3-hour session on $0.34/kWh L2 from $0.340/kWh to $0.542/kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US suburban retail superstore parking lot in crisp morning sunlight showing both Level 2 pedestal chargers near the store entrance and DC fast-charging stalls along the perimeter, a dark gray electric hatchback plugged in with a coiled charging cable, 35mm medium-wide shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark gray electric hatchback charging at a suburban US retail plaza Level 2 pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Target and Meijer Lots Mix Four Different EV Networks"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating **target meijer ev charging cost** starts with recognizing that neither retailer operates a single standardized charging brand nationwide. Target properties commonly host **Tesla V3/V4 Superchargers**, **Electrify America** DC fast-charging islands, or front-row **ChargePoint** and **Shell Recharge / Volta** Level 2 pedestals. Across the Midwest, **Meijer** supercenters heavily pair **EVgo** and **Electrify America** fast chargers near outer lot islands with older **ChargePoint** J1772 posts closer to store entrances."
+    },
+    {
+      "type": "p",
+      "text": "Because each operator bills differently—and municipal or mall landlords often attach **1-hour or 2-hour time caps** to storefront Level 2 bays—plugging into the wrong stall for a 45-minute grocery run can either add negligible range or trigger steep hourly overstay fees. Worse, EVgo stalls at Meijer add a **$0.99 per-session initiation fee** unless you hold **EVgo Plus ($6.99/mo)** or **EVgo PlusMAX ($12.99/mo)**."
+    },
+    {
+      "type": "h2",
+      "text": "Grocery-Dwell Economics: Level 2 Time Limits vs. Fast Charging"
+    },
+    {
+      "type": "p",
+      "text": "At **89% Level 2 efficiency**, a typical shared **6.6 kW retail pedestal** draws **6.60 billed kWh per hour** from the meter and places **5.87 kWh** into your battery—enough for **21.1 miles of range** in a **3.6 mi/kWh** EV crossover. Contrast that slow trickle against a **150 kW+ DCFC** island running at **94% efficiency**, which delivers **45.0 battery kWh (47.87 billed kWh, or 162 miles)** in 25 to 30 minutes while you shop:"
+    },
+    {
+      "type": "table",
+      "caption": "Target & Meijer Charging Dwell Scenarios (3.6 mi/kWh SUV, Mild 65°F–75°F)",
+      "headers": [
+        "Store Stall Type & Duration",
+        "Billed kWh",
+        "Battery kWh (Miles Added)",
+        "Base Rate / Plan",
+        "Extra Fees / Overstay",
+        "Total Session Cost",
+        "Effective $/Billed kWh"
+      ],
+      "rows": [
+        [
+          "Promo Free L2 (1 hr @ 6.6 kW, 2-hr cap)",
+          "6.60 kWh",
+          "5.87 kWh (21.1 mi)",
+          "$0.00/kWh",
+          "$0.00",
+          "$0.00",
+          "$0.000/kWh"
+        ],
+        [
+          "Retail ChargePoint L2 (1 hr @ 6.6 kW)",
+          "6.60 kWh",
+          "5.87 kWh (21.1 mi)",
+          "$0.34/kWh",
+          "$0.00",
+          "$2.24",
+          "$0.340/kWh"
+        ],
+        [
+          "Retail L2 Overstay (3 hrs, 2-hr cap + $4/hr)",
+          "19.80 kWh",
+          "17.62 kWh (63.4 mi)",
+          "$0.34/kWh",
+          "+$4.00 (1 hr over)",
+          "$10.73",
+          "$0.542/kWh"
+        ],
+        [
+          "Meijer EVgo DCFC Walk-Up (30 min)",
+          "30.00 kWh",
+          "28.20 kWh (101.5 mi)",
+          "$0.55/kWh",
+          "+$0.99 session fee",
+          "$17.49",
+          "$0.583/kWh"
+        ],
+        [
+          "Meijer EVgo PlusMAX (30 min, $12.99/mo)",
+          "30.00 kWh",
+          "28.20 kWh (101.5 mi)",
+          "$0.39/kWh",
+          "$0.00 session fee",
+          "$11.70 (excl. plan)",
+          "$0.390/kWh"
+        ],
+        [
+          "Target Tesla Supercharger Non-Member",
+          "47.87 kWh",
+          "45.00 kWh (162.0 mi)",
+          "$0.52/kWh",
+          "$0.00",
+          "$24.89",
+          "$0.520/kWh"
+        ],
+        [
+          "Target Tesla Non-Tesla Member ($12.99/mo)",
+          "47.87 kWh",
+          "45.00 kWh (162.0 mi)",
+          "$0.38/kWh",
+          "$0.00",
+          "$18.19 (excl. plan)",
+          "$0.380/kWh"
+        ],
+        [
+          "Target EA Pass+ ($7.00/mo)",
+          "47.87 kWh",
+          "45.00 kWh (162.0 mi)",
+          "$0.42/kWh",
+          "$0.00",
+          "$20.11 (excl. plan)",
+          "$0.420/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The 2-Hour Retail Overstay Fee Trap",
+      "text": "Many Target and lifestyle-center ChargePoint pedestals advertise **$0.28–$0.34/kWh** (or free for the first 2 hours) but impose a **$4.00–$5.00/hour time-limit surcharge** starting at minute 121. Staying 3 hours for dinner and a Target run adds **$4.00** onto a 19.80 kWh draw, pushing your effective rate to **$0.542/kWh ($0.169/mi)**—costlier than fast charging."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Cost for Apartment Drivers Using Target & Meijer Stalls"
+    },
+    {
+      "type": "p",
+      "text": "If an apartment renter drives **1,000 miles per month** in a **3.6 mi/kWh SUV**, relying solely on retail Level 2 at **$0.34/kWh** (312.11 billed kWh) requires **47.3 hours of plugged-in shopping per month** at 6.6 kW and costs **$106.12/month ($0.106/mi)**. Because few drivers spend 11+ hours weekly inside Target or Meijer, most apartment EV owners pair **1–2 free or $0.34/kWh L2 top-ups** with **fast-charging sessions**."
+    },
+    {
+      "type": "p",
+      "text": "On DC fast chargers (**295.51 billed kWh/month** at 94% efficiency), **Meijer EVgo pay-as-you-go** at **$0.55/kWh** plus six **$0.99 session fees** totals **$168.47/month ($0.168/mi)**—well above **$123.21/month** for a **28 MPG gas car at $3.45/gal**. Switching to **EVgo PlusMAX ($12.99/month, $0.39/kWh, $0 fee)** cuts that exact 1,000-mile bill to **$128.24/month ($0.128/mi)**, saving **$40.23 every month**."
+    },
+    {
+      "type": "h2",
+      "text": "How to Time Target & Meijer Stops Without Paying Idle or Session Fees"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check the stall power rating before walking inside",
+          "text": "If a dual-handle **6.6 kW** ChargePoint pedestal splits down to **3.3 kW** when a second EV plugs in, a 45-minute grocery run adds only **8–10 miles**—skip it if a **$0.39–$0.44/kWh** off-peak DCFC sits nearby."
+        },
+        {
+          "name": "Leave DCFC stalls before checkout if the car hits 80%",
+          "text": "Tesla Superchargers bill up to **$1.00/minute ($60/hour)** when a station is busy, and EVgo bills **$0.50/minute** idle fines. Move the car to a regular parking row if your shopping cart takes longer than 25 minutes."
+        },
+        {
+          "name": "Waive EVgo's $0.99 start fee with Plus or PlusMAX",
+          "text": "On Meijer EVgo chargers, pulling even two **45 kWh** sessions per month crosses the **EVgo PlusMAX** break-even threshold when you count both the **$0.16/kWh** discount and **$1.98** in waived initiation fees—see our [2026 public charging session fees breakdown](/public-charging-networks-and-memberships/2026-public-charging-session-fees-compared/)."
+        },
+        {
+          "name": "Avoid metered paid L2 in a plug-in hybrid",
+          "text": "A **48 MPG hybrid/PHEV** burns **$0.072/mile** on **$3.45/gal** regular gas. Plugging a PHEV into **$0.34/kWh** Target L2 (**$0.106/mi** at 3.6 mi/kWh, or **$0.127/mi** at 3.0 mi/kWh) costs **47%–76% more** than running the gas engine."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Essential Adapters for Target Tesla Superchargers & Front-Row L2 Posts"
+    },
+    {
+      "type": "p",
+      "text": "Target parking lots feature a particularly high density of **Tesla V3/V4 Superchargers** alongside legacy **J1772** front-row stalls. Carrying the right adapter pair ensures you never get stuck paying **$0.56/kWh** on a crowded 4-stall CCS1 cabinet when 12 open Supercharger stalls sit two rows over:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Compliant):** Enables Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs to tap into Target Tesla V3/V4 Superchargers at **$0.38/kWh** member pricing instead of **$0.56/kWh** CCS1 rates.",
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, J1772 to NACS, UL / IP54) with Public Charger Security Lock Ring:** Lets NACS drivers use free or low-cost J1772 storefront pedestals at Target and Meijer while locking the coupler against curious passersby."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Verify V3/V4 Supercharger Compatibility & UL 2252 Specs",
+      "text": "Older **Tesla V2 (150 kW)** Superchargers still present at a few legacy shopping centers do not support CCS1 communication even with an adapter. Always confirm V3/V4 NACS partner access in the Tesla app before routing, and insist on a **UL 2252-compliant** NACS-to-CCS1 adapter for sustained 250+ kW DC fast charging. For comparison across similar grocery stops, read our [Whole Foods & Trader Joe's EV charging guide](/public-charging-networks-and-memberships/whole-foods-and-trader-joes-ev-charging/) and [hotel road-trip charging analysis](/public-charging-networks-and-memberships/hotel-ev-charging-fees-for-road-trips/)."
+    },
+    {
+      "type": "cta",
+      "text": "Test your Target or Meijer charging mix—combining free 2-hour Level 2 top-ups with EA Pass+, EVgo PlusMAX, or Tesla Membership—inside our [Membership Break-Even Calculator](/ev-charging-membership-calculator/) or [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are Target EV chargers free to use?",
+      "a": "Only select front-row promotional Level 2 stations (such as ad-supported Volta/Shell Recharge or host-subsidized ChargePoint pedestals) are free, and they almost always enforce a 1-hour to 2-hour session limit. Target's Tesla Superchargers and Electrify America DC fast chargers always bill per kWh ($0.38–$0.56/kWh)."
+    },
+    {
+      "q": "Which EV charging network operates at Meijer stores?",
+      "a": "Meijer primarily hosts EVgo and Electrify America DC fast chargers on outer parking islands alongside ChargePoint Level 2 stalls at many Midwest locations. EVgo walk-up sessions include a $0.99 initiation fee that is waived with EVgo Plus ($6.99/mo) or EVgo PlusMAX ($12.99/mo)."
+    },
+    {
+      "q": "How many miles does 1 hour on a Target Level 2 charger add?",
+      "a": "At 6.6 kW power and 89% Level 2 efficiency, 1 hour bills 6.60 kWh and delivers 5.87 kWh into the battery—adding about 21.1 miles in a 3.6 mi/kWh crossover, or roughly 10.6 miles if a neighbor shares a dual-port 3.3 kW pedestal."
+    },
+    {
+      "q": "Why do retail Level 2 chargers charge an overstay fee after 2 hours?",
+      "a": "Retail hosts configure $3.00–$5.00/hour post-cap fees or $0.25–$0.35/minute idle fees to prevent all-day commuter parking so multiple shoppers can rotate through storefront EV bays."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/airport-long-term-parking-ev-charging-costs/",
+    "/public-charging-networks-and-memberships/hotel-ev-charging-fees-for-road-trips/",
+    "/public-charging-networks-and-memberships/2026-public-charging-session-fees-compared/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

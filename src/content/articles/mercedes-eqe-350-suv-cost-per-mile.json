@@ -1,0 +1,200 @@
+{
+  "slug": "mercedes-eqe-350-suv-cost-per-mile",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/mercedes-eqe-350-suv-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mercedes-benz eqe 350+ suv cost per mile",
+  "title": "Mercedes-Benz EQE 350+ SUV Cost Per Mile & Monthly Charging Spend",
+  "seoTitle": "Mercedes-Benz EQE 350+ SUV Cost Per Mile & Monthly Charging Spend",
+  "metaDescription": "Mercedes-Benz EQE 350+ SUV costs $0.046/mi ($46.49/mo) on home TOU vs $0.205/mi on peak DCFC. Check wall-to-wheel math and run our EV calculator.",
+  "excerpt": "Calculate real wall-to-wheel cost per mile and monthly charging bills for the 90.6 kWh Mercedes-Benz EQE 350+ SUV across home TOU, apartment Level 2, and public DC fast chargers. See where electricity beats $4.15/gal premium fuel and how renters dodge peak-rate surcharges.",
+  "quickAnswer": "At its 2.9 mi/kWh EPA rating (34.5 kWh/100 mi), the Mercedes-Benz EQE 350+ SUV costs $0.046 per mile ($46.49/month for 1,000 miles) on $0.12/kWh overnight home TOU Level 2 power, $0.112 per mile ($112.36/month) on $0.29/kWh apartment garage Level 2, and $0.205 per mile ($205.43/month) on $0.56/kWh peak DC fast charging after accounting for 11% AC or 6% DC charging losses. Against a 28 MPG luxury crossover burning $4.15/gal premium gasoline ($0.148/mi), the EQE 350+ SUV remains cheaper up to $0.383/kWh on mild-weather Level 2.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front view of a pearl white luxury midsize electric SUV parked inside a well-lit concrete American apartment garage plugged into a wall-mounted Level 2 EV charger, warm golden twilight spilling through the open bay door, sharp automotive detail, zero text or logos",
+    "alt": "Mercedes-Benz EQE 350+ SUV charging on a Level 2 wall unit inside an apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mercedes-Benz EQE 350+ SUV Efficiency and Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "The rear-wheel-drive **Mercedes-Benz EQE 350+ SUV** pairs a **90.6 kWh** usable lithium-ion battery pack with an EPA efficiency rating of **2.9 mi/kWh** (**34.5 kWh/100 mi**). Because utility meters and public charging pedestals bill you for electricity pulled from the grid rather than energy stored inside the cells, accurate cost-per-mile budgeting must account for onboard conversion, cable resistance, and pack cooling losses."
+    },
+    {
+      "type": "p",
+      "text": "Delivering 34.48 kWh to the battery per 100 miles on a 120V Level 1 outlet (85% efficiency, 15% loss) draws **40.57 kWh** from the wall. Stepping up to 240V Level 2 AC charging (89% efficiency, 11% loss) cuts wall draw to **38.74 kWh/100 mi**, while DC fast charging (94% efficiency, 6% loss) pulls **36.68 kWh/100 mi**. At a $0.12/kWh overnight residential tariff, that 11% AC loss adds less than $5 a month, yet on a $0.29/kWh apartment sub-meter or $0.34/kWh curbside pedestal it meaningfully raises your annual operating spend."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "1,000-Mile Monthly Baseline",
+      "text": "Covering 1,000 miles per month in mild 65°F–75°F weather requires **387.4 kWh** from a 240V Level 2 charger or **366.8 kWh** at a DC fast charger. On $0.12/kWh overnight TOU power, your monthly fueling bill is **$46.49**—less than a single fill-up of premium gas—whereas relying exclusively on $0.56/kWh peak public DCFC pushes the exact same mileage to **$205.43**."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile Across 7 US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Where you plug in matters far more than vehicle trim when budgeting a luxury electric SUV. The benchmark table below calculates exact wall-to-wheel energy, cost per mile, monthly bills, and annual spend for a **1,000-mile-per-month** (12,000 miles/year) driver in mild weather."
+    },
+    {
+      "type": "table",
+      "caption": "Mercedes-Benz EQE 350+ SUV Cost Per Mile & Monthly Spend (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "Monthly Bill",
+        "Annual Bill"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU (L2)", "$0.12", "89%", "38.74 kWh", "$0.046/mi", "$46.49", "$557.92"],
+        ["US Residential Avg (L2)", "$0.17", "89%", "38.74 kWh", "$0.066/mi", "$65.87", "$790.39"],
+        ["Home 120V Outlet (L1)", "$0.17", "85%", "40.57 kWh", "$0.069/mi", "$68.97", "$827.59"],
+        ["Apartment Shared Garage (L2)", "$0.29", "89%", "38.74 kWh", "$0.112/mi", "$112.36", "$1,348.31"],
+        ["Public Curbside / Retail L2", "$0.34", "89%", "38.74 kWh", "$0.132/mi", "$131.73", "$1,580.78"],
+        ["Public DC Fast Off-Peak", "$0.39", "94%", "36.68 kWh", "$0.143/mi", "$143.07", "$1,716.80"],
+        ["Public DC Fast Peak", "$0.56", "94%", "36.68 kWh", "$0.205/mi", "$205.43", "$2,465.15"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how thin the gap is between retail Level 2 ($0.34/kWh) and off-peak DC fast charging ($0.39/kWh): because DCFC avoids onboard AC-to-DC rectifier losses (94% vs. 89% efficiency), a $0.05/kWh higher sticker rate adds just **$11.34/month** ($131.73 vs. $143.07). Apartment drivers who combine subsidized workplace or shared garage L2 with occasional off-peak fast stops can model their exact split using our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Summer A/C and Freezing Winter Cost Impact"
+    },
+    {
+      "type": "p",
+      "text": "Ambient temperature swings change real-world mi/kWh through cabin climate loads, battery thermal management, and denser cold air resistance. Under hot summer conditions above 95°F (1.13x energy multiplier, 13% penalty), the EQE 350+ SUV drops from **2.90 mi/kWh** to **2.57 mi/kWh**. In freezing winter commuting between 15°F and 25°F (1.28x multiplier, 28% penalty), efficiency settles near **2.27 mi/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Cost Impact on 1,000 Miles/Month (Mercedes-Benz EQE 350+ SUV)",
+      "headers": [
+        "Climate Band",
+        "Real Efficiency",
+        "Home TOU ($0.12 L2)",
+        "Apartment L2 ($0.29 L2)",
+        "Peak DCFC ($0.56 DC)"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F)", "2.90 mi/kWh", "$0.046/mi ($46.49/mo)", "$0.112/mi ($112.36/mo)", "$0.205/mi ($205.43/mo)"],
+        ["Hot Summer A/C (95°F+)", "2.57 mi/kWh", "$0.053/mi ($52.54/mo)", "$0.127/mi ($126.97/mo)", "$0.232/mi ($232.13/mo)"],
+        ["Freezing Winter (15°F–25°F)", "2.27 mi/kWh", "$0.060/mi ($59.51/mo)", "$0.144/mi ($143.82/mo)", "$0.263/mi ($262.95/mo)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Winter Peak Fast-Charging Surcharge",
+      "text": "Running exclusively on $0.56/kWh peak DC fast chargers during 15°F–25°F cold snaps pushes the EQE 350+ SUV to **$0.263/mi** (**$262.95/month**). Preconditioning the cabin while still plugged into Level 2 AC power and keeping tires inflated to factory door-jamb PSI helps preserve winter efficiency."
+    },
+    {
+      "type": "h2",
+      "text": "Gasoline Break-Even vs. Luxury Crossovers and Hybrids"
+    },
+    {
+      "type": "p",
+      "text": "Gas-powered midsize luxury SUVs competing with the EQE 350+ SUV almost universally mandate 91-octane fuel. Against the US benchmark of **$4.15/gal premium gasoline** at **28 MPG**, an equivalent gas SUV costs **$0.148/mi** (**$148.21/month** or **$1,778.57/year** for 1,000 miles/month). A **28 MPG** regular-gas SUV at **$3.45/gal** averages **$0.123/mi** (**$123.21/month**), while a **48 MPG** hybrid runs **$0.072/mi** (**$71.88/month**)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Break-even vs. 28 MPG Premium Gas ($4.15/gal):** The EQE 350+ SUV beats premium gasoline whenever mild-weather Level 2 electricity stays below **$0.383/kWh**, or when mild-weather DCFC stays below **$0.404/kWh** (**$0.316/kWh** in freezing winter).",
+        "**Break-even vs. 28 MPG Regular Gas ($3.45/gal):** On mild-weather Level 2, electricity stays ahead up to **$0.318/kWh**—meaning $0.29/kWh apartment charging still edges out regular gas.",
+        "**Home Off-Peak TOU Savings:** Paying $0.12/kWh overnight ($557.92/yr) instead of fueling a 28 MPG premium-gas crossover ($1,778.57/yr) saves **$101.72/month** or **$1,220.65/year**.",
+        "**Apartment L2 vs. Hybrid Reality:** At $0.29/kWh shared garage rates ($112.36/mo), you save **$35.85/month** ($430.26/yr) versus premium gas, though a 48 MPG hybrid ($71.88/mo) remains cheaper per mile until you unlock workplace L2 or residential TOU power."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment & Garage Charging Strategy for the 90.6 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "The EQE 350+ SUV accepts up to **9.6 kW AC** through its native **CCS1 / J1772** charge port, meaning a 0%–100% Level 2 recharge draws **101.80 kWh** from the wall ($12.22 at $0.12/kWh, $17.31 at $0.17/kWh, or $29.52 at $0.29/kWh) and finishes in roughly **10.6 hours**. Mercedes-Benz also supports **Tesla V3/V4 Superchargers** with an approved NACS-to-CCS1 DC adapter, giving renters strong backup options when garage power is scarce."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match Portable Charger Amperage to NEC Breaker Limits",
+          "text": "Under the National Electrical Code (NEC) 80% continuous-load rule, a 15A/120V NEMA 5-15 garage outlet is limited to 12A continuous (1.44 kW wall, ~1.22 kW net into the pack), restoring 14.69 kWh or ~42.6 miles in 12 hours overnight. On a 50A/240V NEMA 14-50 outlet, continuous charging caps at 40A (9.6 kW wall, ~8.54 kW net), matching the EQE's full 9.6 kW onboard charger."
+        },
+        {
+          "name": "Leverage State Right-to-Charge Rules as a Renter",
+          "text": "Tenants in California, Colorado, Florida, New York, Oregon, Washington, and similar Right-to-Charge jurisdictions can formally request permission to install or sub-meter a dedicated Level 2 outlet in an assigned bay—shifting power from $0.34/kWh retail stations down to residential TOU tariffs."
+        },
+        {
+          "name": "Pack Dual-Standard Adapters and Extension Reach",
+          "text": "Keep a dual-voltage portable EVSE with swappable NEMA 5-15 and 14-50 plugs (16A–40A adjustable, FCC & IP65) for rented garages, a 48A/250V UL 2251 Tesla-to-J1772 AC adapter for apartment Wall Connectors, a 20ft 40A IP66 J1772 extension cable when adjacent bays block shared pedestals, and a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter for V3/V4 Superchargers."
+        },
+        {
+          "name": "Protect Efficiency with Scheduled Off-Peak Windows & Tire PSI",
+          "text": "Set MBUX departure charging schedules to start during utility off-peak hours (typically 9 PM–6 AM) and verify cold tire pressures monthly using a cordless 150 PSI digital inflator so underinflated tires do not silently steal 4%–8% of your 2.9 mi/kWh baseline."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous-Load Compliance",
+      "text": "Never run a 40A portable charger at full 40A output on a 40A circuit breaker. NEC continuous-load rules require derating to 32A on a 40A breaker, 40A on a 50A NEMA 14-50 circuit, and 12A on a standard 15A/120V NEMA 5-15 outlet to prevent breaker trips and receptacle overheating."
+    },
+    {
+      "type": "h2",
+      "text": "Compare EQE 350+ SUV Spend Against Luxury Rivals"
+    },
+    {
+      "type": "p",
+      "text": "If you are weighing Mercedes' midsize SUV against sedan aerodynamics or Audi's crossover lineup, efficiency differences translate directly into monthly utility savings. The [Mercedes-Benz EQS 450+ Sedan](/ev-cost-per-mile-by-model/mercedes-eqs-450-sedan-fast-charging-cost/) achieves 3.2 mi/kWh, trimming monthly TOU bills to $42.13, while the compact [Audi Q4 e-tron 55 Quattro](/ev-cost-per-mile-by-model/audi-q4-e-tron-55-cost-per-mile/) rates 3.0 mi/kWh ($44.94/mo TOU) and the heavier [Audi Q8 e-tron Quattro](/ev-cost-per-mile-by-model/audi-q8-e-tron-fast-charging-cost/) drops to 2.5 mi/kWh ($53.93/mo TOU)."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your exact utility kWh rate, monthly mileage, and winter climate into our EV Cost-Per-Mile Calculator to compare the EQE 350+ SUV against your current gas vehicle."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a full 0%–100% home charge cost on a Mercedes-Benz EQE 350+ SUV?",
+      "a": "Refilling the entire 90.6 kWh usable battery on a 240V Level 2 charger (89% efficiency) draws 101.80 kWh from your utility meter. That costs $12.22 on $0.12/kWh overnight TOU power, $17.31 at the $0.17/kWh US residential average, or $29.52 on a $0.29/kWh shared apartment garage rate."
+    },
+    {
+      "q": "Can I rely on a regular 120V apartment outlet for the Mercedes-Benz EQE 350+ SUV?",
+      "a": "Yes for commutes under 35–40 miles per day. At 12A continuous on a 120V/15A NEMA 5-15 circuit (85% efficiency, ~1.22 kW net), a 12-hour overnight plug-in adds 14.69 kWh—about 42.6 miles of mild-weather range. A full 0%–100% recharge takes 74.0 hours, so longer daily drives require a 240V NEMA 14-50 outlet or periodic public charging."
+    },
+    {
+      "q": "Why does my electric bill show more kWh than the EQE 350+ SUV's 90.6 kWh battery capacity?",
+      "a": "Every EV loses electricity between the wall outlet and battery cells due to AC-to-DC onboard rectifier conversion, cooling pumps, and active vehicle electronics. Across US benchmarks, Level 1 120V charging loses ~15% (85% efficient), Level 2 240V charging loses ~11% (89% efficient), and DC fast charging loses ~6% (94% efficient)."
+    },
+    {
+      "q": "Which adapters does a Mercedes-Benz EQE 350+ SUV need for Tesla chargers?",
+      "a": "The EQE 350+ SUV has a native CCS1/J1772 port and supports Supercharger access with an adapter. Carry two separate units: a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter for DC fast charging at Tesla V3/V4 Superchargers, and a UL 2251 48A/250V Tesla-to-J1772 adapter for AC Tesla Wall Connectors and apartment Destination Chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/mercedes-eqs-450-sedan-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/audi-q4-e-tron-55-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/audi-q8-e-tron-fast-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "slug": "flo-charging-cost-per-kwh-and-fees",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/flo-charging-cost-per-kwh-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "flo curbside & urban l2 cost per kwh",
+  "title": "FLO Curbside & Urban L2: Cost Per kWh, Session & Idle Fees",
+  "seoTitle": "FLO Charging Cost Per kWh & Fees: Curbside $0.25/kWh & $0 Idle Math",
+  "metaDescription": "FLO curbside & urban L2 bills $0.25–$0.28/kWh ($0.078–$0.087/mi) with $0 idle fees on city street poles. Estimate monthly bills in our Cost-Per-Mile tool.",
+  "excerpt": "Analyze FLO Curbside & Urban Level 2 pricing across NYC, Los Angeles, and Northeast municipal street poles: $0.25/kWh member versus $0.28/kWh standard with $0.00/minute idle fees. Learn how 89% L2 efficiency and daytime parking meter charges change your true cost per mile.",
+  "quickAnswer": "FLO Curbside & Urban L2 stations carry a $0/month account fee, $0.25/kWh member pricing versus $0.28/kWh standard, $0.00 session start fees, and $0.00/minute idle fees on J1772 and CCS1 hardware. At 89% Level 2 efficiency, a 3.6 mi/kWh midsize SUV pays $0.078/mile ($78.03 per 1,000 miles) as a member or $0.087/mile ($87.39 per 1,000 miles) standard—saving $45.18/1,000 miles versus $3.45/gal regular gas ($123.21) and nearly matching a 48 MPG hybrid ($71.88).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic morning street-level photograph of a clean US city avenue lined with brick brownstone apartments, a navy blue electric sedan parallel-parked beside a rugged dark metal curbside Level 2 charging pole with a coiled J1772 cable, dappled tree shadows in crisp daylight, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Navy blue electric sedan parallel-parked and charging at a municipal curbside Level 2 street pole in a US city"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "FLO Curbside & Urban L2 Rate Card: Why City Renters Love $0 Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "Built inside heavy-duty aluminum enclosures engineered for North American snow, salt, and street-level durability, **FLO Curbside & Urban L2** is a lifeline for apartment street parkers in **New York City, Los Angeles, Boston, and Northeast metros**. Unlike commercial retail networks that push energy above $0.44/kWh and penalize late returns at $0.40/minute, FLO's municipal curbside programs prioritize predictable, utility-aligned pricing."
+    },
+    {
+      "type": "p",
+      "text": "Under FLO's US network benchmark, creating a FLO account costs **$0/month**, reducing energy pricing from **$0.28/kWh standard** to **$0.25/kWh member** with **$0.00 session fees** and **$0.00/minute idle fees** across **J1772 and CCS1** connectors. Because most urban curbside poles sit inside **9:00 PM–7:00 AM** overnight street parking windows, apartment drivers can plug in before bed and unplug before work without waking up at 3:00 AM to dodge idle fines."
+    },
+    {
+      "type": "h2",
+      "text": "89% L2 & 94% DCFC Cost Per Mile Across Vehicles & Seasons"
+    },
+    {
+      "type": "p",
+      "text": "Applying **89% Level 2 AC wall-to-wheel efficiency (11% conversion loss)**—or **94% efficiency (6% loss)** at regional FLO SmartDC fast chargers—shows just how competitive FLO's $0.25–$0.28/kWh rate card is compared with both **$3.45/gallon regular gas (28 MPG = $123.21 per 1,000 mi)** and a **48 MPG hybrid ($71.88 per 1,000 mi)**:"
+    },
+    {
+      "type": "table",
+      "caption": "FLO Curbside & Urban Cost Per Mile & 1,000-Mile Spend by Vehicle & Climate (89% L2 vs. 94% DCFC)",
+      "headers": [
+        "Scenario (1,000 Miles Driven)",
+        "Billed kWh",
+        "Member ($0.25/kWh)",
+        "Standard ($0.28/kWh)",
+        "Cost / Mile (Mem / Std)",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "4.1 mi/kWh Sedan (Mild, L2 89%)",
+          "274.05 kWh",
+          "$68.51",
+          "$76.73",
+          "$0.069 / $0.077",
+          "Saves $54.70 / $46.48"
+        ],
+        [
+          "3.6 mi/kWh Midsize SUV (Mild, L2 89%)",
+          "312.11 kWh",
+          "$78.03",
+          "$87.39",
+          "$0.078 / $0.087",
+          "Saves $45.18 / $35.82"
+        ],
+        [
+          "2.5 mi/kWh Electric Truck (Mild, L2 89%)",
+          "449.44 kWh",
+          "$112.36",
+          "$125.84",
+          "$0.112 / $0.126",
+          "Saves $10.85 / Costs $2.63 more"
+        ],
+        [
+          "3.6 mi/kWh SUV (Hot 95°F+ +13%, L2 89%)",
+          "352.68 kWh",
+          "$88.17",
+          "$98.75",
+          "$0.088 / $0.099",
+          "Saves $35.04 / $24.46"
+        ],
+        [
+          "3.6 mi/kWh SUV (Winter 15°F–25°F +28%, L2 89%)",
+          "399.50 kWh",
+          "$99.88",
+          "$111.86",
+          "$0.100 / $0.112",
+          "Saves $23.33 / $11.35"
+        ],
+        [
+          "3.6 mi/kWh SUV (Mild, SmartDC 94%)",
+          "295.51 kWh",
+          "$73.88",
+          "$82.74",
+          "$0.074 / $0.083",
+          "Saves $49.33 / $40.47"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Urban Sedans Beat 48 MPG Hybrids on FLO Curbside Poles",
+      "text": "At **$0.25/kWh**, a **4.1 mi/kWh electric sedan** pays **$68.51 per 1,000 miles ($0.069/mile)**—undercutting even a **48 MPG hybrid on $3.45/gal gas ($71.88 per 1,000 miles)** while requiring zero home garage or monthly subscription fee. Even in freezing **15°F–25°F** Northeast winters, a 3.6 mi/kWh SUV spends **$99.88/1,000 miles**, still saving **$23.33** versus a 28 MPG gas car."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Urban Trap: Municipal Parking Meters vs. Zero Idle Fees"
+    },
+    {
+      "type": "p",
+      "text": "While FLO itself bills **$0.00/minute idle fees** and **$0.00 session fees**, municipal street poles obey city parking enforcement rules. Understanding how city street meters interact with FLO's electric meter prevents nasty surprises:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Daytime City Meter Stacks ($1.50–$4.00/Hour):** Plugging into a 6.6 kW curbside FLO pole at 2:00 PM on a metered street that bills $2.00/hour for parking adds **$0.303/kWh** on top of the $0.25/kWh electricity rate—pushing true cost to **$0.553/kWh ($172.60 per 1,000 miles)**.",
+        "**Overnight Meter-Off Window (9 PM–7 AM):** Once city parking meters stop charging in the evening, your only cost is FLO's **$0.25/kWh** electricity rate—restoring true **$0.078/mile** economics.",
+        "**Street Cleaning & Time-Limit Signs:** Zero FLO idle fees do not exempt your car from municipal 2-hour daytime limits or 7:00 AM/8:00 AM street-sweeping tickets ($45–$65 fine).",
+        "**Guest App Roaming vs. Native FLO RFID Card:** Paying via credit card or third-party roaming partners often bills the **$0.28/kWh** standard rate (or adds roaming surcharges) compared with tapping a free FLO app account or physical FLO RFID card."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Checklist to Maximize FLO Curbside Value"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Load the free FLO app and order a $0/month RFID tap card",
+          "text": "Creating an account locks in the **$0.25/kWh member rate** immediately, and a physical RFID card starts curbside poles quickly in winter gloves or weak city alley reception."
+        },
+        {
+          "name": "Check the street pole sign before the FLO app",
+          "text": "Verify the exact hour city parking meters stop enforcing (commonly **7:00 PM, 8:00 PM, or 9:00 PM**) and when morning meters or alternate-side cleaning resume."
+        },
+        {
+          "name": "Use FLO for overnight 20%–80% fills, not 15-minute daytime errands",
+          "text": "Daytime 1-hour metered stops rarely deliver more than 6 kWh while exposing you to $2–$4 parking meter charges; save FLO for full overnight sleeps."
+        },
+        {
+          "name": "Check PHEV math at $0.25/kWh",
+          "text": "At **$0.25/kWh** (89% L2), a **3.2 mi/kWh PHEV pays $0.088/mile**—roughly tying a 39 MPG hybrid on $3.45/gal gas ($0.088/mile), making overnight FLO worthwhile only on meter-free streets."
+        },
+        {
+          "name": "Pair J1772 lock-ring and NACS-to-CCS1 adapters for full urban coverage",
+          "text": "Because FLO poles use **J1772 / CCS1** hardware, native NACS drivers need a lockable J1772 adapter for street parking, while CCS1 city drivers benefit from a DCFC adapter on highway escapes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Adapter Hardware for FLO Curbside Poles & Weekend Highway Trips"
+    },
+    {
+      "type": "p",
+      "text": "Street-parked apartment drivers using **FLO J1772 / CCS1** poles need theft-resistant overnight AC connections alongside fast-charging flexibility for weekend trips outside city limits:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**J1772 to NACS Adapter with Public Charger Security Lock Ring (80A Continuous / 250V AC, J1772 to NACS, UL / IP54):** Connects Tesla and 2025–2026 NACS vehicles to FLO municipal J1772 street poles while mechanically locking the handle against late-night sidewalk tampering.",
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Compliant):** Equips CCS1 city drivers with high-speed Tesla V3/V4 Supercharger access whenever suburban road trips move beyond FLO's curbside footprint."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Curbside Weather Sealing & UL 2252 Safety",
+      "text": "Street-level curbside charging exposes handles and adapters to rain, slush, and road spray overnight. Choose **IP54+ weather-rated J1772 adapters** for street poles and strictly **UL 2252-compliant NACS-to-CCS1 adapters** for highway DC fast charging."
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact monthly FLO curbside savings against gasoline and paid DCFC memberships in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does FLO charge idle fees on US curbside street chargers?",
+      "a": "No. FLO's US curbside and urban L2 benchmark carries $0.00/minute idle fees and $0.00 session fees—allowing apartment street parkers to leave their vehicle plugged in overnight without waking up at 3:00 AM to move it. However, you must still obey posted municipal parking meter and street-sweeping hours."
+    },
+    {
+      "q": "How much does it cost to charge 1,000 miles on FLO Curbside L2?",
+      "a": "At 89% Level 2 efficiency, 1,000 miles in a 3.6 mi/kWh SUV bills 312.11 kWh—costing $78.03 ($0.078/mile) at the $0.25/kWh member rate or $87.39 ($0.087/mile) standard. That saves $35.82 to $45.18 per 1,000 miles compared with a 28 MPG gas car at $3.45/gallon ($123.21)."
+    },
+    {
+      "q": "Can a Tesla charge at a FLO curbside J1772 street pole?",
+      "a": "Yes. FLO curbside L2 poles use standard SAE J1772 handles. Tesla and native NACS drivers simply attach a UL-listed J1772-to-NACS adapter—ideally paired with a mechanical security lock ring so pedestrians cannot unplug the J1772 handle from the adapter overnight."
+    },
+    {
+      "q": "Why can daytime FLO curbside charging cost twice as much as overnight charging?",
+      "a": "Even though FLO's electricity rate stays $0.25–$0.28/kWh, many city curbside stalls sit in metered parking zones during the day. Paying a $2.00–$3.00/hour municipal parking meter while drawing 6.6 kW adds $0.30–$0.45/kWh to your real cost per mile."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/flo-charging-apartment-driver-cost-review/",
+    "/public-charging-networks-and-memberships/ionna-rechargery-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/ionna-rechargery-apartment-driver-cost-review/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

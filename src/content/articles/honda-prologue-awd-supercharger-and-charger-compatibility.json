@@ -1,0 +1,285 @@
+{
+  "slug": "honda-prologue-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/honda-prologue-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "honda prologue ex/touring awd tesla supercharger and nacs compatibility",
+  "title": "Honda Prologue EX/Touring AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Honda Prologue AWD Supercharger, Ultium & NACS Compatibility",
+  "metaDescription": "Honda Prologue EX/Touring AWD Supercharger & charger compatibility: 150 kW 500A Ultium curve, 11.5 kW AC NEMA math & $0.1348/mi cost calculator.",
+  "excerpt": "Understand how the 85.0 kWh Honda Prologue EX/Touring AWD connects to Tesla V3/V4 Superchargers, 500A CCS1 networks, and apartment Level 2 outlets. See why low-voltage Ultium packs need 500A cables, how to park at V3 posts, and exact $/mile costs.",
+  "quickAnswer": "The Honda Prologue EX/Touring AWD uses a native CCS1 port on the front driver-side fender rated for 11.5 kW AC (48A) and 150 kW DC, and unlocks Tesla V3/V4 Superchargers using a UL 2252 NACS-to-CCS1 adapter. Because its 10-module ~300V-class Ultium pack needs ~500A to hit 150 kW, it achieves full speed on 500A V3/V4 Superchargers—adding 20%–80% (51.0 kWh) for $20.62 metered ($0.1348/mi) on Tesla's $0.38/kWh member plan.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Front-left three-quarter view of a pacific blue midsize electric SUV parked at a sunlit American highway fast-charging bay with a matte black NACS-to-CCS1 adapter plugged into the front driver-side fender port, concrete curb and open sky, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Honda Prologue EX/Touring AWD charging at a US highway fast charger via its front driver-side port and NACS adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Honda Prologue EX/Touring AWD Port Specs & Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "The **Honda Prologue EX/Touring AWD** houses a native **CCS1 (SAE J1772 + dual DC pins)** inlet on the **front driver-side (left-front) fender**. Its AC onboard charger supports up to **11.5 kW (48A at 240V)**, and its **85.0 kWh usable Ultium battery** accepts up to **150 kW DC fast charging**. For **honda prologue ex/touring awd tesla supercharger and nacs compatibility**, Honda shares GM Ultium network integration—meaning you can charge across **Tesla V3 and V4 Superchargers** using a **UL 2252 compliant NACS-to-CCS1 DC adapter**, and tap AC Tesla Wall Connectors with a **48A Tesla-to-J1772 AC adapter**."
+    },
+    {
+      "type": "p",
+      "text": "Older **150 kW V2 Tesla Superchargers** (identifiable by silver collars around the cable base) lack PLC communication and never work with non-Tesla CCS1 adapters. Always verify V3/V4 availability in the HondaLink or Tesla app before routing to a Supercharger plaza."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why the 300V-Class Prologue AWD Thrives on 500A Superchargers",
+      "text": "Because the Prologue AWD's 10-module Ultium pack operates around **~300V nominal voltage**, reaching **150 kW** requires pulling nearly **500 amps**. Older 200A–350A CCS1 '150 kW' chargers throttle the Prologue AWD to **70–110 kW**, whereas **500A+ Tesla V3/V4 Superchargers**, **350 kW Electrify America**, and **IONNA** canopies deliver full 150 kW power (~33–39 min 20%–80%)."
+    },
+    {
+      "type": "h2",
+      "text": "Front-Left Fender Port Reach at V3 vs. V4 Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "At **Tesla V3 Superchargers**, short liquid-cooled cables are mounted for rear-left or front-right vehicle corners. Because the Prologue AWD's port sits on the **front driver-side fender**, pulling nose-in directly facing a V3 post leaves the port on the far side—so aim for the **rightmost end stall** (noses in beside an open right-hand curb) or nose slightly right of an end post to prevent side torque on your **NACS-to-CCS1 adapter**. At **V4 Superchargers**, longer centered cords reach the front-left fender cleanly from any centered stall."
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F winter driving**, cold-soaked Ultium cells drop initial charging speed sharply unless preconditioned. Always select your DC fast charger inside the Prologue's built-in **Google Maps** navigation so automatic battery heating warms the 85.0 kWh pack during the final 20–30 miles."
+    },
+    {
+      "type": "h2",
+      "text": "11.5 kW AC Charging, NEC 80% Rules & 208V Apartment Drop"
+    },
+    {
+      "type": "p",
+      "text": "For daily commuting, the Prologue EX/Touring AWD delivers **3.0 mi/kWh (33.3 kWh/100 mi)** and pairs with an **11.5 kW (48A)** onboard AC charger. Under **NEC Article 625 80% continuous load limits**, you must cap continuous charging at **12A (1.44 kW)** on a 15A 120V outlet, **24A (5.76 kW)** on a 30A NEMA 14-30 dryer outlet, **40A (9.60 kW)** on a 50A NEMA 14-50 receptacle, and **48A (11.5 kW)** on a hardwired 60A wallbox."
+    },
+    {
+      "type": "p",
+      "text": "Using standardized wall-to-wheel conversion losses (**85% L1 / 89% L2**), restoring **51.0 kWh (20%–80%, 153.0 mild miles)** pulls **60.00 kWh** on 120V Level 1 or **57.30 kWh** on Level 2 AC. At commercial apartments wired for **208V three-phase power**, a 40A pedestal delivers **8.32 kW** instead of **9.60 kW (-13.3%)**, turning a **6.0-hour** 240V NEMA 14-50 fill into **6.9 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Honda Prologue EX/Touring AWD AC Outlet Speeds & 20%–80% Costs (51.0 kWh / 153.0 Mi Mild)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "80% NEC Amps",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A",
+          "1.44 kW",
+          "41.7 hrs",
+          "~3.7 mi/hr",
+          "$10.20 ($0.0667/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A",
+          "3.84 kW",
+          "14.9 hrs",
+          "~10.3 mi/hr",
+          "$9.74 ($0.0637/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A",
+          "5.76 kW",
+          "9.9 hrs",
+          "~15.4 mi/hr",
+          "$9.74 ($0.0637/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (40A Pedestal, 89% eff.)",
+          "40A",
+          "8.32 kW",
+          "6.9 hrs",
+          "~22.2 mi/hr",
+          "$16.62 ($0.1086/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "40A",
+          "9.60 kW",
+          "6.0 hrs",
+          "~25.6 mi/hr",
+          "$6.88 ($0.0449/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "48A (11.5 kW car cap)",
+          "11.50 kW",
+          "5.0 hrs",
+          "~30.7 mi/hr",
+          "$19.48 ($0.1273/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Public DCFC Networks, Break-Even Plans & Seasonal $/Mile"
+    },
+    {
+      "type": "p",
+      "text": "Applying **94% DCFC efficiency (6% conversion and thermal overhead)**, a **51.0 kWh** 20%–80% DC fast charge meters **54.26 kWh** at the dispenser. In **95°F+ summer A/C driving (1.13x, 2.65 mi/kWh)**, those 51.0 kWh carry the Prologue AWD **135.4 miles**; in **15°F–25°F winter cold (1.28x, 2.34 mi/kWh)**, range drops to **119.5 miles**. At **54.26 kWh metered**, **EA Pass+ ($7.00/mo)** saves **$7.60 on a single visit**—breaking even at **1 stop/month**—while **Tesla Non-Tesla ($12.99/mo)** and **EVgo PlusMAX ($12.99/mo)** break even at **2 stops/month**."
+    },
+    {
+      "type": "table",
+      "caption": "Honda Prologue AWD Public DCFC & Supercharger Compatibility (51.0 kWh Pack / 54.26 kWh Metered)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Typical Prologue Peak",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (3.0)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "150 kW",
+          "$19.38 / $20.62",
+          "$0.1348/mi",
+          "$0.1725/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1 (350 kW)",
+          "150 kW",
+          "$19.89 / $21.16",
+          "$0.1383/mi",
+          "$0.1770/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1 (350 kW)",
+          "150 kW",
+          "$21.42 / $22.79",
+          "$0.1489/mi",
+          "$0.1906/mi"
+        ],
+        [
+          "IONNA Rechargery Standard ($0.44)",
+          "Native CCS1 (400 kW)",
+          "150 kW",
+          "$22.44 / $23.87",
+          "$0.1560/mi",
+          "$0.1997/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "150 kW",
+          "$26.52 / $28.21",
+          "$0.1844/mi",
+          "$0.2360/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1 (350 kW)",
+          "150 kW",
+          "$28.56 / $30.38",
+          "$0.1986/mi",
+          "$0.2542/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Against a **$3.45/gallon** 28 MPG gas SUV (**$0.1232/mile**), **$0.56/kWh** peak DCFC (**$0.1986/mi**) runs 61% higher, while **$0.29/kWh** apartment Level 2 (**$0.1086/mi**) and **$0.17/kWh** residential AC (**$0.0637/mi**) beat gasoline decisively. Watch post-charge idle clocks too: Tesla levies **$1.00/minute**, EVgo charges **$0.50/minute**, and EA bills **$0.40/minute**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 500A Safety & Apartment Right-to-Charge Protections",
+      "text": "Because the ~300V-class Prologue AWD sustains near-500A current for 20+ minutes on V3/V4 Superchargers, only use a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** with thermal cutoffs and dual mechanical latches. Renters and condo owners in Right-to-Charge states (CA, CO, FL, NY, VA, WA) can apply for dedicated Level 2 stall wiring to lock in **$0.0637–$0.1086/mi** charging."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Adapter & Charging Kit for Honda Prologue Owners"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**500A Supercharger adapter:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) handles the Prologue's continuous ~500A DC pull safely on V3 and V4 Superchargers.",
+        "**48A Tesla Wall Connector AC adapter:** Pair a **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) to unlock full **11.5 kW** AC speeds at Tesla Destination Chargers.",
+        "**Dual-voltage apartment & home cordset:** Carry the **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) for NEMA 5-15 120V outlets or 240V NEMA 14-50 receptacles.",
+        "**Tight-bay garage cable:** A **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) spans from rear-wall apartment stations to the Prologue's front-left fender when backed into a spot.",
+        "**Tire PSI range insurance:** Keep exact cold tire pressure with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**) to avoid 4%–8% efficiency losses."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Honda Prologue Charging Compatibility Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target 500A Superchargers or 350 kW CCS1 stalls",
+          "text": "Skip older 200A–350A CCS1 units that throttle the Prologue AWD to 70–110 kW; choose V3/V4 Superchargers, IONNA, or 350 kW EA stalls."
+        },
+        {
+          "name": "Favor V4 or rightmost V3 Supercharger bays",
+          "text": "Align your front driver-side port with long V4 hoses or rightmost V3 end stalls so your adapter never sits under cable tension."
+        },
+        {
+          "name": "Route through built-in Google Maps before winter stops",
+          "text": "Preconditioning warms the 85.0 kWh pack en route so freezing 15°F–25°F sessions stay near full 150 kW curve speed."
+        },
+        {
+          "name": "Turn on EA Pass+ for 1+ stop or Tesla Member for 2+ stops",
+          "text": "At 54.26 kWh metered per 20%–80% stop, EA Pass+ pays for itself on visit one ($7.60 saved) and Tesla Membership pays off by visit two."
+        },
+        {
+          "name": "Shift baseline miles to 240V/208V Level 2 AC",
+          "text": "Charging overnight at home or apartment Level 2 ($0.0449–$0.1086/mi) cuts fuel spend in half compared to peak fast charging ($0.1986/mi)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your Honda Prologue utility rate, winter commute, and Supercharger break-even inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Honda Prologue EX/Touring AWD charge at Tesla Superchargers?",
+      "a": "Yes. Equipped with a UL 2252 compliant NACS-to-CCS1 adapter (500A / 1000V DC), the Honda Prologue AWD charges on V3 and V4 Tesla Superchargers at up to 150 kW."
+    },
+    {
+      "q": "Why does the Honda Prologue AWD charge slower on some 150 kW CCS1 chargers?",
+      "a": "Its 10-module Ultium pack runs around ~300V nominal voltage, so hitting 150 kW requires ~500A of cable current. Legacy 150 kW CCS1 dispensers limited to 200A–350A throttle the Prologue to 70–110 kW, whereas 500A V3/V4 Superchargers and 350 kW CCS1 stations deliver full speed."
+    },
+    {
+      "q": "Where is the Honda Prologue charge port located?",
+      "a": "The Prologue's CCS1 charge port is on the front driver-side fender. At short-cord Tesla V3 Superchargers, use V4 stalls when available or pull into rightmost end bays so the cable reaches comfortably."
+    },
+    {
+      "q": "How long does a 20%–80% Level 2 charge take on a Honda Prologue AWD?",
+      "a": "Adding 51.0 kWh (57.30 kWh metered at 89% Level 2 efficiency) takes 6.0 hours on a 240V / 40A NEMA 14-50 home outlet (9.60 kW), 6.9 hours on a 208V apartment pedestal (8.32 kW), or 5.0 hours on a 48A hardwired wallbox (11.5 kW)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/volkswagen-id-buzz-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/nissan-ariya-engage-fwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/subaru-solterra-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

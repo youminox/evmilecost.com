@@ -1,0 +1,213 @@
+{
+  "slug": "michigan-detroit-right-to-charge-law",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/michigan-detroit-right-to-charge-law/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "michigan & detroit right to charge law ev",
+  "title": "Michigan & Detroit: Right-to-Charge Law for Apartment Renters & Condos",
+  "seoTitle": "Michigan & Detroit Right-to-Charge Law: PA 68 Condo & Renter Rules",
+  "metaDescription": "Michigan & Detroit Right-to-Charge guide: 2024 PA 68 HEPA rules, condo limits & $0.059/mi vs. $0.148/mi DCFC math. Compare in our Charging Comparator.",
+  "excerpt": "Navigate Michigan's Homeowners' Energy Policy Act (2024 PA 68), Michigan Condominium Act common-element limits, and rental apartment rules in Metro Detroit. Compare DTE Energy residential and TOU rates against $0.50/kWh Detroit DC fast charging and local install payback.",
+  "quickAnswer": "Michigan's Homeowners' Energy Policy Act (HEPA, 2024 PA 68, effective April 2, 2025) voids HOA rules that ban EV chargers on member-owned lots, but it excludes common areas, shared roofs, and rental apartments—leaving shared Detroit condo garages subject to Michigan Condominium Act (MCL 559.313) board approval. Securing a resident-metered Level 2 stall on DTE Energy's $0.19/kWh residential rate ($59.30/mo mild, $75.91/mo winter) or $0.12/kWh TOU ($37.45/mo) saves $88.45 to $110.30/month versus $0.50/kWh Detroit public DCFC ($147.75/mo mild), paying back a $1,200 NEMA 6-20 install in 10.9 to 13.6 months.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic morning exterior photograph of a brick Detroit townhome and condominium parking court with a dark silver electric SUV plugged into a neat wall-mounted Level 2 charger beside a townhouse garage door, crisp Great Lakes autumn sunlight, natural architectural perspective, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric SUV charging beside a Detroit townhome condominium garage door at a wall-mounted Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What Michigan's Homeowners' Energy Policy Act (2024 PA 68) Covers—and Excludes"
+    },
+    {
+      "type": "p",
+      "text": "Michigan fundamentally reshaped HOA energy rules with the **Homeowners' Energy Policy Act (HEPA, 2024 PA 68 / HB 5028)**, signed in July 2024 and effective **April 2, 2025** (with an **April 2, 2026** deadline for associations to adopt compliant written energy policies). HEPA explicitly defines **electric vehicle supply equipment (EVSE)** as a protected energy-saving improvement and declares invalid any HOA covenant, master deed restriction, or bylaw provision that prohibits—or forces unreasonable auxiliary changes to block—an owner from installing and operating an EV charger."
+    },
+    {
+      "type": "p",
+      "text": "However, Detroit condo owners and apartment renters must watch two decisive statutory boundaries. First, HEPA **excludes common areas and shared roofs**, and its statutory wording targets \"homeowners' associations\" rather than cleanly overriding traditional condominium common-element governance under the **Michigan Condominium Act (1978 PA 59 / MCL 559.313)**. If you own a fee-simple townhome with a private garage or driveway, HEPA gives you strong statutory protection; if your charger requires running conduit across a shared condo garage ceiling or tying into a common house panel, the condo board still controls common elements. Second, HEPA **does not apply to rental apartments**, so Detroit tenants still require landlord lease permission."
+    },
+    {
+      "type": "h2",
+      "text": "Detroit & DTE Energy Cost Math vs. $0.50/kWh Public Fast Charging"
+    },
+    {
+      "type": "p",
+      "text": "Under **DTE Energy** tariffs serving Detroit, Royal Oak, Dearborn, and Ann Arbor (with **Consumers Energy** matching similar pricing across Grand Rapids), standard residential power averages **$0.19/kWh**, overnight Time-of-Use (**TOU**) EV plans drop to **$0.12/kWh**, apartment shared Level 2 averages **$0.29/kWh**, and Metro Detroit public DC fast charging (**DCFC**) averages **$0.50/kWh** (up to **$0.56/kWh** at peak national corridors)."
+    },
+    {
+      "type": "p",
+      "text": "Factoring in **wall-to-wheel charging efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, **94%** on DCFC), driving **1,000 mild miles/month** in a **3.6 mi/kWh** EV consumes **326.80 wall kWh** (L1), **312.11 wall kWh** (L2), or **295.51 wall kWh** (DCFC). During **15°F–25°F Michigan winters**, cabin and battery heating add a **1.28x (+28%) consumption penalty**, raising wall demand to **418.30 kWh** (L1), **399.50 kWh** (L2), and **378.25 kWh** (DCFC)."
+    },
+    {
+      "type": "table",
+      "caption": "Detroit & Michigan EV Charging Cost Matrix (3.6 mi/kWh EV, 1,000 Miles/Month)",
+      "headers": [
+        "Detroit / DTE Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "15°F–25°F Winter (1.28x)",
+        "Savings vs. $0.50 Detroit DCFC"
+      ],
+      "rows": [
+        [
+          "DTE Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.037/mi",
+          "$37.45/mo",
+          "$47.94/mo ($0.048/mi)",
+          "Saves $110.30/mo mild"
+        ],
+        [
+          "DTE Standard Residential (Level 2)",
+          "$0.19",
+          "89%",
+          "$0.059/mi",
+          "$59.30/mo",
+          "$75.91/mo ($0.076/mi)",
+          "Saves $88.45/mo mild"
+        ],
+        [
+          "DTE Standard 120V Outlet (Level 1)",
+          "$0.19",
+          "85%",
+          "$0.062/mi",
+          "$62.09/mo",
+          "$79.48/mo ($0.079/mi)",
+          "Saves $85.66/mo mild"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29",
+          "89%",
+          "$0.091/mi",
+          "$90.51/mo",
+          "$115.86/mo ($0.116/mi)",
+          "Saves $57.24/mo mild"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.106/mi",
+          "$106.12/mo",
+          "$135.83/mo ($0.136/mi)",
+          "Saves $41.63/mo mild"
+        ],
+        [
+          "Detroit Public DC Fast Charging",
+          "$0.50",
+          "94%",
+          "$0.148/mi",
+          "$147.75/mo",
+          "$189.13/mo ($0.189/mi)",
+          "Baseline ($0 savings)"
+        ],
+        [
+          "28 MPG Gas Benchmark ($3.38/gal)",
+          "N/A",
+          "ICE",
+          "$0.121/mi",
+          "$120.71/mo",
+          "$120.71/mo",
+          "Beats $0.50 DCFC by $27.04/mo"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Detroit $0.387/kWh Gas Break-Even & Condo Install Payback",
+      "text": "At **$3.38/gal** local regular gasoline (**$120.71/mo** at 28 MPG; **$70.42/mo** in a 48 MPG hybrid), a 3.6 mi/kWh EV breaks even with a 28 MPG gas car at **$0.387/kWh** on Level 2 mild (**$0.302/kWh** in 15°F–25°F winters) and **$0.408/kWh** on DCFC (**$0.319/kWh** winter). Unsubsidized **$0.50/kWh** Detroit DCFC exceeds 28 MPG gas by **$27.04/mo** mild and **$68.42/mo** in winter. Installing a **$1,200 NEMA 6-20** circuit at home pays back in **13.6 months** on DTE's **$0.19/kWh** rate—or **10.9 months** on **$0.12/kWh** TOU—while a **$2,800** condo sub-meter conduit run pays back in **31.7 months** (standard) or **25.4 months** (TOU)."
+    },
+    {
+      "type": "h2",
+      "text": "HOA Reasonable Conditions, Insurance & DTE Charging Forward Rebates"
+    },
+    {
+      "type": "p",
+      "text": "Even where **2024 PA 68 (HEPA)** protects your right to install EVSE on an owner-controlled townhome or lot, Michigan associations retain legal authority under their written energy policies to enforce reasonable safety and aesthetic standards. Expect boards to require: (1) a Michigan-licensed, insured electrical contractor pulling a city permit, (2) architectural approval of exterior conduit color and placement, (3) **NEC Article 625** compliance (**80% continuous load cap** and **NEC 625.54** GFCI protection on garage outlets), and (4) proof of liability insurance (commonly an HO-6 umbrella endorsement naming the association) plus written owner responsibility for electricity, maintenance, and removal upon sale if modifying common elements."
+    },
+    {
+      "type": "p",
+      "text": "To cut upfront quotes, check **DTE Energy's Charging Forward** program, which provides residential charger rebates for qualifying smart Level 2 units enrolled in off-peak rate plans alongside substantial per-port make-ready incentives for multifamily condo associations and apartment owners installing shared Level 2 pedestals."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Approval Strategy for Detroit Condos & Rentals"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Distinguish deeded unit property vs. MCL 559.313 common elements",
+          "text": "Review your master deed: if wiring stays inside your unit's garage or private lot, cite **Michigan 2024 PA 68 (HEPA)**; if conduit crosses shared concrete walls, frame the request cooperatively under **MCL 559.313**."
+        },
+        {
+          "name": "Submit a low-impact 16A NEMA 6-20 or NEC 625.42 load-share spec",
+          "text": "Proposing a **240V/20A NEMA 6-20 (16A continuous, 3.84 kW)** line or an **NEC 625.42 Energy Management System (EMS)** eliminates transformer-overload objections in older Detroit buildings."
+        },
+        {
+          "name": "Attach contractor COI, city permit plan & DTE rebate details",
+          "text": "Pair your electrician's load calculation with DTE Charging Forward multifamily rebate info for shared garages, or follow our [HOA Right-to-Charge packet template](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/)."
+        },
+        {
+          "name": "For apartment renters, propose metered logs or a $60–$70/mo addendum",
+          "text": "Since HEPA excludes rentals, show landlords exact DTE math (**$62.09/mo** mild to **$79.48/mo** winter on 120V for 1,000 miles) using our [landlord outlet pitch guide](/apartment-ev-charging-guides/how-to-ask-apartment-landlord-for-ev-outlet/)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware for Shared Detroit Condos & Carports"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable **NEMA 5-15** and **NEMA 14-50** plugs plus adjustable current limiting let you stay within board-approved **16A–32A** breaker limits while withstanding Great Lakes sleet and snow.",
+        "**Weatherproof Steel EV Charger Lockbox (Universal Fit, NEMA 3R Cold-Rolled Steel / IP65, J1772 / NACS):** Secures plug-in chargers mounted in shared condo bays or carports with a combination key lock and bottom cable-exit channel.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (11,000 lb Load, ADA Slope / Rubber, Universal Cord):** Prevents trip hazards and cord abrasion wherever an approved charger cable crosses a shared apartment walkway."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your Detroit commute mileage, DTE TOU savings, and condo install payback months inside our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Michigan's Homeowners' Energy Policy Act (PA 68) cover condo parking garages and apartments?",
+      "a": "PA 68 (HEPA, effective April 2, 2025) bars HOAs from banning EV chargers on owner-controlled lots and driveways, but it explicitly excludes common areas and shared roofs—creating limits for traditional condo garages governed by MCL 559.313—and it does not apply to rental apartment tenants."
+    },
+    {
+      "q": "How much does DTE Energy off-peak TOU save Detroit EV drivers compared with public DCFC?",
+      "a": "On DTE's $0.12/kWh overnight TOU plan at 89% Level 2 efficiency, 1,000 mild miles cost $37.45/month ($0.037/mi) versus $147.75/month ($0.148/mi) on $0.50/kWh Detroit DCFC—saving $110.30/month ($1,323.60/year) before winter cold adjustments."
+    },
+    {
+      "q": "Can an apartment landlord in Detroit deny a tenant's EV charger request?",
+      "a": "Yes. Michigan's PA 68 applies to homeowner associations, not landlord-tenant leases. Tenants gain the highest approval rates by requesting permission to use an existing 120V GFCI carport outlet capped at 12A continuous alongside a $65/month flat utility addendum or smart-plug kWh reimbursement."
+    },
+    {
+      "q": "What NEC safety rules apply if my condo approves a 240V outlet instead of a hardwired charger?",
+      "a": "Under NEC Article 625, continuous charging is limited to 80% of breaker capacity (16A on 20A, 24A on 30A, 40A on 50A), and NEC 625.54 requires GFCI breaker protection on garage 240V receptacles. Always confirm your electrician uses an industrial-grade receptacle rated for continuous EV load."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/pennsylvania-philadelphia-right-to-charge-law/",
+    "/apartment-ev-charging-guides/pennsylvania-philadelphia-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/north-carolina-charlotte-high-rise-condo-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

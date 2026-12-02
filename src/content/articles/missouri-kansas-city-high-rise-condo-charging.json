@@ -1,0 +1,186 @@
+{
+  "slug": "missouri-kansas-city-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/missouri-kansas-city-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "missouri & kansas city high rise condo charging ev",
+  "title": "Missouri & Kansas City: High-Rise Condo & Tower Garage EV Charging Costs",
+  "seoTitle": "Kansas City High-Rise Condo EV Charging: Submeters & Evergy TOU",
+  "metaDescription": "Kansas City high-rise condo EV charging: compare HOA submeters ($0.025/mi Evergy TOU) vs. $0.25 shared L2 & $0.46 DCFC in our Home vs. Public Comparator.",
+  "excerpt": "Compare HOA submetering, 208V load-sharing pedestals, and public DC fast charging for Downtown Kansas City, River Market, Crossroads, and Country Club Plaza high-rise condo garages. See exact Evergy TOU vs. commercial network math and winter kWh budgets.",
+  "quickAnswer": "High-rise condo drivers in Kansas City who secure sub-metered garage access on Evergy's $0.08/kWh overnight TOU rate pay just $24.97/month ($0.025/mi) for 1,000 mild miles—versus $78.03/month ($0.078/mi) on $0.25/kWh shared commercial apartment pedestals and $135.93/month ($0.136/mi) on $0.46/kWh peak public DC fast charging. In 15°F–25°F winters, Evergy TOU stays at $31.96/month while public DCFC jumps to $174.00/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior photograph of a converted brick loft and concrete high-rise condominium parking garage in Downtown Kansas City Missouri, showing a black electric sedan parked in an assigned numbered bay beside a concrete column with a tidy gray EMT conduit run and wall-mounted Level 2 charger enclosed in a steel lockbox, warm overhead industrial lighting, 35mm architectural wide angle, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Black electric sedan charging at a column-mounted Level 2 unit inside a Downtown Kansas City condo garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Downtown KC, River Market & Plaza Condo Tower Garage Economics"
+    },
+    {
+      "type": "p",
+      "text": "High-rise towers and converted brick warehouse lofts across Downtown Kansas City, River Market, Crossroads, and Country Club Plaza share a common electrical hurdle: multi-level garages sit far below residential unit meter banks, and older **208V three-phase** house panels often lack headroom for uncoordinated 40A–48A chargers. Because Missouri has **no statutory Right-to-Charge law**, condo boards typically choose between letting owners install **revenue-grade sub-meters** off a garage house panel or hiring a third-party **load-sharing pedestal vendor**."
+    },
+    {
+      "type": "p",
+      "text": "That board decision swings annual charging costs by **$600 to $1,300+ per driver**. Driving **1,000 miles per month** in a **3.6 mi/kWh** EV (**312.1 kWh** at **89% Level 2 efficiency**) costs **$24.97/month ($0.025/mi)** on **Evergy's $0.08/kWh overnight TOU tier** or **$40.57/month ($0.041/mi)** on standard **$0.13/kWh** residential rates. When a building outsources parking stalls to a commercial network billing **$0.25/kWh**, monthly electricity doubles or triples to **$78.03/month ($0.078/mi)** before monthly portal fees—yet still saves **$57.90/month** over **$0.46/kWh** peak public DCFC (**$135.93/month**) and beats **$3.02/gallon** gasoline (**$107.86/month** at 28 MPG)."
+    },
+    {
+      "type": "table",
+      "caption": "Kansas City High-Rise Condo Charging Tiers (3.6 mi/kWh EV, 1,000 Mi/Mo, Mild vs. 15°F–25°F Winter)",
+      "headers": [
+        "KC Tower Garage Tier (Efficiency)",
+        "Rate ($/kWh)",
+        "Mild Monthly ($/mi)",
+        "Winter Monthly (1.28x)",
+        "Annual Savings vs. $0.46 DCFC"
+      ],
+      "rows": [
+        [
+          "HOA Sub-Meter — Evergy Overnight TOU (89%)",
+          "$0.08/kWh",
+          "$24.97/mo ($0.025/mi)",
+          "$31.96/mo ($0.032/mi)",
+          "$1,331.52/yr mild"
+        ],
+        [
+          "HOA Sub-Meter — Standard Residential (89%)",
+          "$0.13/kWh",
+          "$40.57/mo ($0.041/mi)",
+          "$51.94/mo ($0.052/mi)",
+          "$1,144.32/yr mild"
+        ],
+        [
+          "Shared Condo Commercial L2 Pedestal (89%)",
+          "$0.25/kWh",
+          "$78.03/mo ($0.078/mi)",
+          "$99.88/mo ($0.100/mi)",
+          "$694.80/yr mild"
+        ],
+        [
+          "Public Curbside / Garage L2 (89%)",
+          "$0.34/kWh",
+          "$106.12/mo ($0.106/mi)",
+          "$135.83/mo ($0.136/mi)",
+          "$357.72/yr mild"
+        ],
+        [
+          "Public DC Fast Off-Peak (94%)",
+          "$0.39/kWh",
+          "$115.25/mo ($0.115/mi)",
+          "$147.52/mo ($0.148/mi)",
+          "$248.16/yr mild"
+        ],
+        [
+          "Public DC Fast Peak (94%)",
+          "$0.46/kWh",
+          "$135.93/mo ($0.136/mi)",
+          "$174.00/mo ($0.174/mi)",
+          "Baseline ($0 savings)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "208V Three-Phase Panels & NEC 625.42 Load-Sharing Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "Most Kansas City mid-rise and high-rise garages operate on **208V three-phase** commercial feeders rather than **240V** single-family split-phase power. At **16 amps continuous** (**20A breaker** under the **NEC 80% rule**), a 208V circuit supplies **3.33 kW** from the wall (**2.96 kW net** at **89% efficiency**), recovering **10.7 miles per hour** or **107 miles in 10 hours**. At **24 amps (30A breaker)**, 208V delivers **4.99 kW** wall power (**4.44 kW net**), adding **160 miles overnight**."
+    },
+    {
+      "type": "p",
+      "text": "When five or more unit owners apply simultaneously in an older Crossroads loft garage, an electrical engineer can deploy an **NEC 625.42 Energy Management System (EMS)** or **Evergy-rebate-eligible load-sharing pedestals**. By capping total garage EV demand at **100A–150A** and dynamically dividing current among plugged-in stalls overnight, buildings serve up to **10–12 stalls** on existing switchgear—especially when paired with **Evergy's up-to-$25,000 Multifamily EV Rebate**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Winter DCFC Reliance Hurts KC High-Rise Drivers",
+      "text": "Kansas City cold snaps in January and February trigger our **1.28x freezing-winter multiplier (+28% kWh)** for battery conditioning and cabin heat. On **$0.46/kWh** peak public DCFC, winter charging climbs from **$135.93/month** to **$174.00/month ($0.174/mi)**—and forces drivers to sit in cold retail parking lots waiting on slower cold-soaked fast-charge curves. Even **$0.25/kWh** shared condo Level 2 (**$99.88/month winter**) keeps your pack preconditioned at dawn and saves **$74.12/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Submetering vs. Commercial Networks: Evaluating HOA Proposals"
+    },
+    {
+      "type": "p",
+      "text": "Before your condo association signs a multi-year vendor contract for commercial garage pedestals, walk your board through four evaluation steps:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare commercial kWh markups and hidden monthly SaaS fees",
+          "text": "Ask whether a third-party network adds cellular/billing surcharges on top of **$0.25/kWh**; review our [Xeal and EverCharge pricing breakdown](/apartment-ev-charging-guides/apartment-xeal-and-evercharge-pricing-explained/) so your board knows the true lifetime cost."
+        },
+        {
+          "name": "Price ANSI C12.20 sub-meters against Evergy's commercial TOU rate",
+          "text": "If the garage house meter sits on an Evergy commercial TOU tariff, **ANSI C12.20** sub-meters let owners pay near-utility **$0.08–$0.13/kWh** rates with zero ongoing third-party network middleman."
+        },
+        {
+          "name": "Enforce clear shared-stall etiquette and idle limits",
+          "text": "If your tower shares 4–6 communal pedestals rather than wiring deeded stalls, establish fair turnover windows and idle fees using our [shared apartment garage etiquette guide](/apartment-ev-charging-guides/apartment-shared-garage-ev-charging-etiquette-and-fees/)."
+        },
+        {
+          "name": "Request a 16A–24A NEC 625.42 load calculation for deeded stalls",
+          "text": "Even without a Missouri Right-to-Charge statute, pairing a low-amperage **208V/20A** request with Evergy's multifamily rebate gives boards a clean, zero-subsidy path to approval."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Picks for High-Rise Deeded & Shared Garage Stalls"
+    },
+    {
+      "type": "p",
+      "text": "If your KC condo board approves a metered 208V/240V outlet or standard 120V column receptacle at your deeded parking stall, lockable and amperage-adjustable gear keeps shared garages compliant:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs plus selectable 16A/24A/32A/40A settings allow you to respect 208V/20A or 30A HOA panel limits while reading exact session kWh on the LCD.",
+        "**VEVOR Weatherproof Steel EV Charger Lockbox (Universal Fit, NEMA 3R, Cold-Rolled Steel / IP65):** Cold-rolled steel combination lockbox with bottom cable pass-through protects plug-in EVSE units from tampering and condensation in multi-resident underground decks.",
+        "**Pyle Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber):** Bridges garage walkway thresholds or expansion joints safely when conduit terminates adjacent to your assigned pillar."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare HOA submeter savings against $0.25/kWh shared pedestals and $0.46/kWh public DCFC in our **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much faster is a 208V Kansas City condo charger than a 120V garage outlet?",
+      "a": "A 120V/15A outlet (12A max) adds about 4.4 miles/hour (~44 miles in 10 hours) at 85% efficiency. Even on 208V three-phase condo power, a 20A circuit (16A continuous) delivers 3.33 kW wall power (2.96 kW net at 89% efficiency), adding ~107 miles in 10 hours—nearly 2.5x faster."
+    },
+    {
+      "q": "Why does Evergy TOU ($0.08/kWh) beat $0.25/kWh commercial condo pedestals by so much?",
+      "a": "For 1,000 mild miles (312.1 kWh wall draw at 89% efficiency), $0.08/kWh Evergy overnight TOU costs $24.97/month versus $78.03/month at $0.25/kWh—saving $53.06/month ($636.72/year) before any commercial network software fees."
+    },
+    {
+      "q": "Can my Kansas City HOA block a charger in my deeded garage stall?",
+      "a": "Because Missouri has no Right-to-Charge statute, an HOA can enforce CC&R architectural and electrical restrictions over common-element conduit runs. However, boards often approve owner-funded requests when backed by a licensed electrician's load calc, NEC 625.42 load sharing, submetering, and Evergy's up-to-$25,000 multifamily rebate."
+    },
+    {
+      "q": "Is a public DCFC membership worth it if my KC high-rise has zero charging?",
+      "a": "If a $7–$13/month fast-charging pass lowers public DCFC from $0.46/kWh ($135.93/month) to $0.39/kWh ($115.25/month), you save $20.68/month in kWh charges—clearing a $7–$13 monthly fee once you draw roughly 100–185 kWh/month, though home or HOA Level 2 remains far cheaper."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/indiana-indianapolis-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/indiana-indianapolis-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/south-carolina-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

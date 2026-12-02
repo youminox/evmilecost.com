@@ -1,0 +1,308 @@
+{
+  "slug": "cambridge-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/cambridge-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost cambridge ma",
+  "title": "EV Charging Cost in Cambridge, MA: Eversource, Apartments & Public DCFC",
+  "seoTitle": "Cambridge, MA EV Charging Cost: Eversource TOU, Apt L2 & DCFC",
+  "metaDescription": "Cambridge, MA EV charging costs $0.066/mi on $0.21/kWh Eversource TOU ($65.54/mo) vs $174.35/mo DCFC and $3.48/gal gas. Run our calculator.",
+  "excerpt": "High New England Eversource electric rates and freezing winter consumption penalties make overnight Time-of-Use and Make-Ready apartment stalls crucial in Cambridge. Compare home, apartment L2, and public DCFC costs against $3.48/gal gas and 48 MPG hybrids.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Cambridge, MA costs **$65.54/mo ($0.066/mi)** on **$0.21/kWh Eversource off-peak TOU**, **$93.63/mo ($0.094/mi)** on **$0.30/kWh standard residential**, and **$112.36/mo ($0.112/mi)** on **$0.36/kWh apartment Level 2**. Relying on **$0.59/kWh peak DC fast charging** jumps to **$174.35/mo ($0.174/mi)** in mild weather and **$223.17/mo** in freezing winters—nearly double **$3.48/gal gas at 28 MPG ($124.29/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter morning street-level photograph in Cambridge Massachusetts of a dark blue electric SUV parked beside a brick triple-decker residential driveway, plugged into a wall-mounted Level 2 EV charger with light snow flurries on the pavement, soft overcast winter daylight, realistic editorial photography, no text, no license plate letters, no logos, no watermarks.",
+    "alt": "Dark blue electric SUV charging beside a Cambridge Massachusetts brick residential driveway in light snow"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Eversource Electricity Rates vs. Cambridge Gas Prices"
+    },
+    {
+      "type": "p",
+      "text": "Greater Boston utilities carry steep New England supply and delivery charges, and Cambridge is no exception. Under **Eversource**, standard residential power averages **$0.30/kWh**, while off-peak EV **Time-of-Use (TOU)** pricing brings overnight charging down to **$0.21/kWh**. Multi-family garages around Kendall Square, Porter, and Alewife average **$0.36/kWh** on shared Level 2 stations, and peak public DC fast charging runs **$0.59/kWh**—all competing against **$3.48/gal regular gasoline**."
+    },
+    {
+      "type": "p",
+      "text": "To capture real utility-bill costs, divide EPA battery draw (`1,000 mi / 3.6 mi/kWh = 277.8 battery kWh` for a **Tesla Model Y Long Range AWD**) by **wall-to-wheel charging efficiency**: **85% on 120V Level 1** (`326.8 wall kWh`), **89% on 240V Level 2** (`312.1 wall kWh`), and **94% on DC fast chargers** (`295.5 wall kWh`). Because a 28 MPG gas car costs **$124.29/mo ($0.124/mi)** at $3.48/gal, Cambridge home and apartment Level 2 charging saves money in mild months, while public DCFC costs **$50.06/mo more** than gas even before winter hits."
+    },
+    {
+      "type": "table",
+      "caption": "Cambridge, MA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "Eversource Off-Peak TOU (L2)",
+          "$0.21/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.066/mi",
+          "$65.54/mo",
+          "$786.52/yr"
+        ],
+        [
+          "Eversource Residential Standard (L2)",
+          "$0.30/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.094/mi",
+          "$93.63/mo",
+          "$1,123.60/yr"
+        ],
+        [
+          "Home / Driveway 120V Outlet (L1)",
+          "$0.30/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.098/mi",
+          "$98.04/mo",
+          "$1,176.47/yr"
+        ],
+        [
+          "Cambridge Apartment Shared L2",
+          "$0.36/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.112/mi",
+          "$112.36/mo",
+          "$1,348.31/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.45/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.133/mi",
+          "$132.98/mo",
+          "$1,595.74/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.59/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.174/mi",
+          "$174.35/mo",
+          "$2,092.20/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — Home TOU",
+          "$0.21/kWh",
+          "89% (L2)",
+          "399.5 kWh",
+          "$0.084/mi",
+          "$83.90/mo",
+          "$1,006.74/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — DCFC Peak",
+          "$0.59/kWh",
+          "94% (DCFC)",
+          "378.3 kWh",
+          "$0.223/mi",
+          "$223.17/mo",
+          "$2,678.01/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($3.48/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.124/mi",
+          "$124.29/mo",
+          "$1,491.43/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($3.48/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.072/mi",
+          "$72.50/mo",
+          "$870.00/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "TOU vs. 48 MPG Hybrid vs. $3.48/gal Gas in Cambridge",
+      "text": "At **$3.48/gal**, a 28 MPG gas car runs **$124.29/mo** and a 48 MPG hybrid runs **$72.50/mo**. Only **$0.21/kWh Eversource TOU ($65.54/mo)** undercuts a 48 MPG hybrid in mild weather—saving **$58.75/mo ($704.91/yr)** against 28 MPG gas. On **$0.30/kWh standard residential ($93.63/mo)** or **$0.36/kWh apartment L2 ($112.36/mo)**, an EV beats 28 MPG gas in spring and fall, but loses to a 48 MPG hybrid, while **winter peak DCFC hits $223.17/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Eversource Off-Peak Timing, Curbside L2 & DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Because Eversource's standard **$0.30/kWh** residential rate leaves slim margin against **$3.48/gal** gas, shifting charging into off-peak hours at **$0.21/kWh** is essential—cutting monthly Model Y fueling from **$93.63/mo to $65.54/mo** (**30% savings**). For Cambridge renters street-parking near Massachusetts Avenue or Central Square, municipal garage and curbside Level 2 posts (FLO and ChargePoint) typically stay well below `$0.59/kWh` DC fast-charging rates. Compare Northeast rate structures in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging guide](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "When winter range drops force extra I-90, Route 2, or I-93 fast-charging stops, a membership plan prevents full walk-up surcharges. On `45 kWh` 20%–80% fills, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh savings) breaks even at **`50 kWh/mo`** (**2 sessions/month**). **EVgo PlusMAX** (`$12.99/mo`, waiving the $0.99 session fee and reducing rates by ~$0.16/kWh) also breaks even at **2 sessions/month**, and **Tesla Supercharger Membership** (`$12.99/mo` for non-Tesla EVs) pays off at **3 sessions/month** (`93 kWh`). Calculate your exact session break-even in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Cambridge (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Moderate **$3.48/gal** gas paired with **$0.30/kWh** baseline electricity creates a strict break-even threshold for Cambridge plug-in hybrid (PHEV) owners. A **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid) costs **$0.092/mi ($91.58/mo)** on gas, putting its Level 2 electric break-even at **`$0.236/kWh`** (**`$0.226/kWh`** on Level 1). That means **$0.21/kWh Eversource TOU ($81.36/mo)** saves money over gas, whereas **$0.30/kWh residential ($116.23/mo)** and **$0.36/kWh apartment L2 ($139.48/mo)** cost more than burning gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Cambridge, MA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "Eversource TOU ($0.21)",
+        "Residential ($0.30)",
+        "Apartment L2 ($0.36)",
+        "Public DCFC ($0.59)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$54.87/mo",
+          "$78.39/mo",
+          "$94.07/mo",
+          "$145.97/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$65.54/mo",
+          "$93.63/mo",
+          "$112.36/mo",
+          "$174.35/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$69.40/mo",
+          "$99.14/mo",
+          "$118.97/mo",
+          "$184.61/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$76.11/mo",
+          "$108.74/mo",
+          "$130.48/mo",
+          "$202.47/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$107.25/mo",
+          "$153.22/mo",
+          "$183.86/mo",
+          "$285.30/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$81.36/mo (EV)",
+          "$116.23/mo (EV)",
+          "$139.48/mo (EV)",
+          "$91.58/mo (Gas)",
+          "$0.236/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Massachusetts Make-Ready Programs & Cambridge Garage Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Boston and **Massachusetts Eversource Make-Ready** grants actively fund apartment garage Level 2 stalls, helping Cambridge multi-family buildings add networked pedestals despite high baseline kWh tariffs. Renters in older triple-deckers or condo buildings should check property eligibility alongside condo rules and Mass Save incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "New England Cold-Weather Wiring, NEC 80% Limits & UL 2252 Specs",
+      "text": "For Cambridge driveways and shared garages, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** pairs swappable NEMA 5-15 and 14-50 plugs with `16A–40A Adjustable` output (`110V–240V Dual`, `SAE J1772`, `FCC & IP65` weather sealing). Respect the **NEC 80% continuous-load limit**: **12A** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A 120V circuit, and **40A** on a 50A 240V NEMA 14-50 receptacle—especially in winter when long overnight preheating runs continuously. To access Tesla V3/V4 Superchargers with a CCS1 vehicle, carry a **UL 2252 Compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC)**; NACS owners using public ChargePoint or FLO posts need a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Freezing Winter Penalties and Action Plan to Cut Cambridge Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Freezing winter consumption spike (15°F–25°F, 1.28x):** New England winter cold adds **22%–28%** (`1.28x` benchmark) for cabin resistance heating, battery warming, and denser winter air—pushing Model Y Level 2 wall energy from `312.1` to **`399.5 kWh/mo`** (`$83.90/mo` on TOU, `$143.82/mo` on `$0.36/kWh` apartment L2, and **`$223.17/mo`** on `$0.59/kWh` peak DCFC).",
+        "**Level 1 loses efficiency in sub-freezing air:** At 120V (1.4 kW), most early-session power warms the battery pack rather than adding miles; prioritize 240V Level 2 whenever possible.",
+        "**Precondition on grid power:** Warming the cabin and battery pack 15 minutes before unplugging shifts winter startup draw onto `$0.21/kWh` off-peak utility power."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Eversource off-peak EV charging",
+          "text": "Shift all overnight charging to off-peak hours (~$0.21/kWh) to save $28.09/mo ($337.08/yr) compared to standard $0.30/kWh residential billing."
+        },
+        {
+          "name": "Ask your property manager about Eversource Make-Ready",
+          "text": "Point multi-unit landlords toward Massachusetts Make-Ready incentives that subsidize apartment L2 electrical upgrades."
+        },
+        {
+          "name": "Avoid un-discounted $0.59/kWh DCFC in January and February",
+          "text": "Use off-peak Superchargers or EA Pass+ / EVgo PlusMAX ($0.45/kWh equivalent) if winter range loss forces mid-week fast charging."
+        },
+        {
+          "name": "Model winter vs. mild costs before signing a lease",
+          "text": "Run your exact Eversource TOU and apartment L2 split in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your Eversource kWh rate and winter mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. home TOU in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or calculate fast-charge pass ROI in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Cambridge, MA?",
+      "a": "In mild weather at 89% Level 2 efficiency, a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $0.066/mi ($65.54 per 1,000 miles) on $0.21/kWh Eversource TOU, $0.094/mi ($93.63/mo) on $0.30/kWh standard residential, and $0.112/mi ($112.36/mo) on $0.36/kWh apartment L2. Peak $0.59/kWh DCFC costs $0.174/mi ($174.35/mo) mild and $0.223/mi ($223.17/mo) in freezing winter conditions."
+    },
+    {
+      "q": "Are there apartment EV charger programs in Cambridge, MA?",
+      "a": "Yes. Massachusetts and Eversource Make-Ready programs provide utility-backed infrastructure funding for multi-unit apartment garages, helping landlords install shared Level 2 stalls even in dense Cambridge neighborhoods."
+    },
+    {
+      "q": "What is the PHEV electricity break-even rate in Cambridge at $3.48/gal gas?",
+      "a": "At $3.48/gal gasoline, a Toyota RAV4 Prime PHEV (2.9 mi/kWh EV, 38 MPG hybrid) breaks even at $0.236/kWh on Level 2 (89% efficiency) or $0.226/kWh on Level 1 (85% efficiency). Only $0.21/kWh Eversource off-peak TOU beats gasoline; $0.30/kWh residential and $0.36/kWh apartment L2 cost more per mile than hybrid fuel."
+    },
+    {
+      "q": "Why does NEC 80% continuous-load wiring matter for Cambridge winter charging?",
+      "a": "EV chargers run continuously for hours, especially during winter battery preheating, so NEC rules limit continuous draw to 80% of breaker capacity: 12A on a 15A 120V NEMA 5-15 outlet, 16A on a 20A 120V circuit, and 40A on a 50A 240V NEMA 14-50 outlet."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/overland-park-ev-charging-cost/",
+    "/city-ev-charging-costs/new-york-ev-charging-cost/",
+    "/city-ev-charging-costs/houston-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

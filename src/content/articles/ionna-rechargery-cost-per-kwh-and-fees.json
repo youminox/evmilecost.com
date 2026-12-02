@@ -1,0 +1,217 @@
+{
+  "slug": "ionna-rechargery-cost-per-kwh-and-fees",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/ionna-rechargery-cost-per-kwh-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ionna rechargery network cost per kwh",
+  "title": "IONNA Rechargery Network: Cost Per kWh, Idle Fees & Native Connector Breakdown",
+  "seoTitle": "IONNA Rechargery Cost Per kWh, $0.50/Min Idle Fees & Connectors",
+  "metaDescription": "IONNA Rechargery charges $0.44/kWh guest or $0.42/kWh member ($0/mo, $0.50/min idle). Calculate your exact $/mile in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Break down every line item on the IONNA Rechargery Network rate card, including $0.44/kWh standard vs. $0.42/kWh member pricing, $0.00 session fees, and $0.50/minute idle fines. See what dual native NACS and CCS1 400 kW canopies actually cost per mile after 6% DCFC conversion losses.",
+  "quickAnswer": "IONNA Rechargery charges $0.44/kWh standard and $0.42/kWh for registered members with a $0.00 monthly fee, $0.00 session fee, and $0.50/minute ($30/hour) idle fee after charging ends. Accounting for 94% DC fast-charging efficiency (6% conversion loss), a 3.6 mi/kWh SUV pays $0.124/mile ($124.11/month at 1,000 miles) as a member or $0.130/mile ($130.02/month) as a guest—nearly matching a 28 MPG gas car ($0.123/mi) without paying any subscription.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic modern US highway travel plaza featuring a bright covered multi-bay EV fast-charging canopy at late afternoon, dark green electric SUV connected to a sleek 400 kW dispenser with dual native charging cables, clean concrete apron and desert hills in background, 24mm wide architectural shot, zero text, zero words, zero network logos, zero watermarks.",
+    "alt": "Electric SUV fast charging under a modern US covered 400 kW multi-bay canopy plaza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2026 IONNA Rechargery Network Rate Card & Fee Schedule"
+    },
+    {
+      "type": "p",
+      "text": "Backed by eight major automakers, the **IONNA Rechargery Network** is built to solve the two biggest headaches of US fast charging: adapter clutter and opaque subscription pricing. Every IONNA canopy station deploys high-power **400 kW cabinets outfitted with both native NACS (SAE J3400) and native CCS1 cables**, eliminating the need to carry heavy DC adapters at IONNA sites while keeping pricing simple."
+    },
+    {
+      "type": "p",
+      "text": "Unlike Electrify America Pass+ (**$7.00/mo**) or EVgo PlusMAX (**$12.99/mo**), IONNA levies **$0.00 per month** and **$0.00 per session**—relying on transparent per-kWh pricing (**$0.44/kWh standard** vs. **$0.42/kWh member**) paired with an aggressive **$0.50/minute idle fee** to keep 400 kW bays turning over."
+    },
+    {
+      "type": "table",
+      "caption": "IONNA Rechargery Network Complete Rate Card vs. US DCFC Benchmarks",
+      "headers": [
+        "Fee / Rate Component",
+        "IONNA Standard (Guest)",
+        "IONNA Member (Free App)",
+        "Public DCFC Peak Benchmark",
+        "Notes for US Drivers"
+      ],
+      "rows": [
+        [
+          "Monthly Subscription Fee",
+          "$0.00/mo",
+          "$0.00/mo",
+          "$7.00–$12.99/mo (paid plans)",
+          "No paid tier needed for $0.42/kWh"
+        ],
+        [
+          "Energy Rate (Mild / Base)",
+          "$0.44/kWh",
+          "$0.42/kWh",
+          "$0.56/kWh",
+          "Saves $0.02/kWh over guest tap"
+        ],
+        [
+          "Per-Session Initiation Fee",
+          "$0.00",
+          "$0.00",
+          "$0.00–$0.99",
+          "No connection surcharge"
+        ],
+        [
+          "Post-Charge Idle Fee",
+          "$0.50/min ($30/hr)",
+          "$0.50/min ($30/hr)",
+          "$0.40–$1.00/min",
+          "Applies after grace period at 100%"
+        ],
+        [
+          "Connectors Supported",
+          "Native NACS + CCS1",
+          "Native NACS + CCS1",
+          "Single-standard or adapter",
+          "400 kW canopies, zero adapter needed"
+        ],
+        [
+          "Wall-to-Wheel Efficiency",
+          "94% (6% loss)",
+          "94% (6% loss)",
+          "94% (6% loss)",
+          "AC-to-DC occurs inside cabinet"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real Cost Per Session & Per Mile After 6% DCFC Conversion Loss"
+    },
+    {
+      "type": "p",
+      "text": "Every public DC fast charger bills for kilowatt-hours leaving the dispenser handle, not net energy entering your battery cells. Because DCFC averages **94% wall-to-wheel efficiency (6% conversion and cable thermal loss)**, delivering **45.0 kWh** into a 75 kWh battery pack (a standard **20%–80% session**) bills **47.87 kWh** at the IONNA terminal—plus any energy drawn by active cabin HVAC or battery thermal management while plugged in."
+    },
+    {
+      "type": "table",
+      "caption": "IONNA Rechargery Session Cost & Cost Per Mile by Vehicle Class (Mild 65°F–75°F Weather)",
+      "headers": [
+        "EV Class & Efficiency",
+        "20%–80% Stored (Billed @ 94%)",
+        "Guest Session ($0.44/kWh)",
+        "Member Session ($0.42/kWh)",
+        "Member $/Mile",
+        "1,000 Mi/Mo Spend ($0.42/kWh)"
+      ],
+      "rows": [
+        [
+          "Compact Sedan (4.1 mi/kWh, 60 kWh)",
+          "36.0 kWh (38.30 billed)",
+          "$16.85",
+          "$16.09",
+          "$0.109/mi",
+          "$108.98/mo"
+        ],
+        [
+          "Benchmark SUV (3.6 mi/kWh, 75 kWh)",
+          "45.0 kWh (47.87 billed)",
+          "$21.06",
+          "$20.11",
+          "$0.124/mi",
+          "$124.11/mo"
+        ],
+        [
+          "Heavy AWD SUV/Truck (3.0 mi/kWh, 100 kWh)",
+          "60.0 kWh (63.83 billed)",
+          "$28.09",
+          "$26.81",
+          "$0.149/mi",
+          "$148.94/mo"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare those numbers against **$3.45/gal regular gasoline**: a **28 MPG gas car pays $0.123/mile ($123.21/month at 1,000 miles)**, meaning an aerodynamic **4.1 mi/kWh** EV charging exclusively at IONNA (**$0.109/mi**) still beats gasoline by **$14.23/month**, while a **3.6 mi/kWh SUV ($0.124/mi)** essentially ties gas without paying a single dollar in monthly membership fees—and undercuts **$0.56/kWh** peak DCFC (**$165.48/mo**) by **$41.37/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Idle Fees ($0.50/Min), Grace Periods & Plug & Charge Pitfalls"
+    },
+    {
+      "type": "p",
+      "text": "IONNA's **$0.50/minute idle fee ($30.00/hour)** is the fastest way to ruin low per-kWh economics. On a 75 kWh SUV, registering for the free **$0.42/kWh** member tier saves **$0.96 per 20%–80% session** compared to **$0.44/kWh** guest pricing. Sitting idle for just **15 minutes** after charging finishes triggers **$7.50 in idle penalties**—wiping out nearly **eight sessions** of member discounts in a single coffee stop."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware Automatic Plug & Charge vs. Member App Billing",
+      "text": "Because IONNA partners with multiple founding automakers, in-vehicle **Plug & Charge** may automatically bill your OEM wallet at the **$0.44/kWh standard rate** instead of your **$0.42/kWh** app rate—or fail to apply corridor off-peak promos. Always confirm your active billing method inside the IONNA app before plugging in, and set your vehicle charge limit to **80%–85%** so taper slowdown doesn't trap you near idle windows."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Climate Multipliers: Summer A/C & Winter Heating Impact"
+    },
+    {
+      "type": "p",
+      "text": "High-power 400 kW corridors shine in extreme weather because shorter dwell times reduce stationary HVAC draw, yet road efficiency still drops sharply away from 65°F–75°F. For a **3.6 mi/kWh SUV** driving **1,000 miles/month** at IONNA's **$0.42/kWh** member rate (94% DCFC efficiency):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Mild (65°F–75°F, 1.00x):** **295.5 billed kWh** = **$124.11/month** ($0.124/mi).",
+        "**Hot Summer A/C (95°F+, 1.13x):** **333.9 billed kWh** = **$140.25/month** ($0.140/mi)—still **$46.76/mo cheaper** than summer peak $0.56/kWh DCFC ($187.01/mo).",
+        "**Freezing Winter Heat (15°F–25°F, 1.28x):** **378.3 billed kWh** = **$158.87/month** ($0.159/mi)—plus cold packs take longer to reach 200+ kW unless you precondition 15–20 minutes prior to arrival."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Adapter Strategy Outside IONNA Rechargery Corridors"
+    },
+    {
+      "type": "p",
+      "text": "While IONNA stations equip every stall with **native NACS and CCS1 handles**, IONNA's footprint is still scaling along US interstates. When an urban detour forces you onto a **Tesla Supercharger**, **ChargePoint**, or **FLO** pole, carrying certified adapters prevents paying **$0.56/kWh** at an uncooperative backup stall:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant):** Unlocks Tesla V3/V4 Superchargers for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs along gaps between IONNA Rechargeries.",
+        "**J1772 to NACS Adapter (80A Continuous, 250V AC, J1772 to NACS, UL / IP54) with Public Charger Security Lock Ring:** Connects native-NACS drivers to ChargePoint, Blink, and FLO apartment/retail Level 2 stations while blocking unauthorized unplugging."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug IONNA's $0.42–$0.44/kWh rates, your vehicle's exact mi/kWh, and seasonal weather into our **EV Cost-Per-Mile Calculator** to compare against gas and nearby networks."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you need an adapter to charge at an IONNA Rechargery station?",
+      "a": "No. IONNA Rechargery 400 kW canopies are built with both native NACS (SAE J3400) and native CCS1 liquid-cooled cables at the dispenser, allowing Tesla, Rivian, Hyundai, Kia, GM, Ford, and other US EVs to plug in directly without an adapter."
+    },
+    {
+      "q": "How much does IONNA charge per kWh for members vs. non-members?",
+      "a": "IONNA's benchmark rate card averages $0.44/kWh for standard pay-as-you-go users and $0.42/kWh for registered app members, with $0.00 monthly subscription fees and $0.00 session initiation fees—saving $0.96 per 20%–80% session on a 75 kWh SUV."
+    },
+    {
+      "q": "How expensive are IONNA idle fees if you leave your EV plugged in?",
+      "a": "IONNA assesses $0.50 per minute ($30.00/hour) once your charging session ends and the station's grace period expires. A 20-minute delay adds $10.00 to your receipt, effectively raising a 47.9 kWh charge from $0.42/kWh to $0.63/kWh."
+    },
+    {
+      "q": "Does charging at IONNA save money for a plug-in hybrid (PHEV)?",
+      "a": "Most PHEVs lack DC fast charging entirely, and even DCFC-capable PHEVs break even against $3.45/gal regular gas (38 MPG) at roughly $0.247/kWh at 94% DCFC efficiency. At IONNA's $0.42/kWh, a 2.9 mi/kWh PHEV pays $0.154/mile—69% more than burning gasoline in hybrid mode."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/ionna-rechargery-apartment-driver-cost-review/",
+    "/public-charging-networks-and-memberships/rivian-adventure-network-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/rivian-adventure-network-apartment-driver-cost-review/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

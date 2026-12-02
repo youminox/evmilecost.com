@@ -1,0 +1,274 @@
+{
+  "slug": "chevy-bolt-euv-cost-per-mile",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/chevy-bolt-euv-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chevrolet bolt euv cost per mile",
+  "title": "Chevrolet Bolt EUV Cost Per Mile & Monthly Charging Spend",
+  "seoTitle": "Chevrolet Bolt EUV Cost Per Mile: $0.039–$0.170/mi Real-World Math",
+  "metaDescription": "Chevrolet Bolt EUV cost per mile runs $0.039/mi on off-peak L2 ($39/1,000 mi) to $0.170/mi on peak DCFC. Run your tariff in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "See how much a Chevrolet Bolt EUV costs per mile and per month across home Time-of-Use, apartment Level 2, 120V outlets, and public DC fast chargers. Includes wall-to-wheel efficiency losses, seasonal weather penalties, and gas crossover comparisons.",
+  "quickAnswer": "At its EPA-rated 3.5 mi/kWh efficiency (28.6 kWh/100 mi), the Chevrolet Bolt EUV costs $0.039 per mile ($38.52 per 1,000 miles) on $0.12/kWh overnight home Level 2 charging after accounting for 11% AC conversion loss. On a $0.29/kWh shared apartment Level 2 pedestal, driving climbs to $0.093 per mile ($93.10/month), while relying solely on $0.56/kWh peak public DC fast charging pushes costs to $0.170 per mile ($170.21/month)—more than a 28 MPG gas crossover at $3.45/gallon ($0.123/mi).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a silver compact electric crossover SUV parked in a clean US residential apartment covered garage plugged into a wall-mounted Level 2 charger at dusk, warm overhead LED garage lighting, crisp asphalt shadows, zero text, zero logos, zero watermarks",
+    "alt": "Compact electric crossover SUV charging on a Level 2 charger inside a US apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Chevrolet Bolt EUV Efficiency & Wall-to-Wheel Baseline"
+    },
+    {
+      "type": "p",
+      "text": "The Chevrolet Bolt EUV pairs a **65.0 kWh usable battery pack** with a rated efficiency of **3.5 mi/kWh** (**28.6 kWh/100 mi**), making it one of the most economical used and commuter EVs on American roads. However, dashboard efficiency numbers only tell half the story because your utility meter and public charging networks bill for **wall energy delivered**, not battery energy stored."
+    },
+    {
+      "type": "p",
+      "text": "Because the Bolt EUV converts grid alternating current (AC) to battery direct current (DC) through an **11.5 kW onboard charger**, every AC session incurs thermal and inverter losses. Under standard US charging benchmarks, **Level 1 (120V)** runs at **85% efficiency** (15% loss), **Level 2 (240V)** averages **89% efficiency** (11% loss), and **public DC fast charging (DCFC)** operates at **94% efficiency** (6% loss). In mild 65°F–75°F weather, driving 100 miles requires **32.1 kWh from a Level 2 wall outlet** or **33.6 kWh from a 120V Level 1 outlet**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Wall-to-Wheel Formula Used in This Analysis",
+      "text": "Cost per mile equals **(1 ÷ real-world mi/kWh ÷ charging efficiency) × electricity rate ($/kWh)**. For a Bolt EUV in mild weather on Level 2 ($0.17/kWh US residential average, 89% efficiency), that is (1 ÷ 3.5 ÷ 0.89) × $0.17 = **$0.0546/mi**, or **$54.57 for 1,000 miles**."
+    },
+    {
+      "type": "h2",
+      "text": "Bolt EUV Cost Per Mile Across Every US Charging Tier"
+    },
+    {
+      "type": "p",
+      "text": "Where you plug in changes your monthly fuel budget by more than **4×**. An apartment renter using a $0.17/kWh standard 120V garage outlet pays less than a third of what a driver paying $0.56/kWh peak DC fast-charging rates spends for the exact same 1,000 miles."
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Bolt EUV Charging Cost Per Mile & Monthly Spend (Mild 65°F–75°F)",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "1,000 mi / mo",
+        "1,200 mi / mo"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "32.1 kWh",
+          "$0.039/mi",
+          "$38.52",
+          "$46.23"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "32.1 kWh",
+          "$0.055/mi",
+          "$54.57",
+          "$65.49"
+        ],
+        [
+          "Home / Garage 120V Outlet (Level 1)",
+          "$0.17",
+          "85%",
+          "33.6 kWh",
+          "$0.057/mi",
+          "$57.14",
+          "$68.57"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "32.1 kWh",
+          "$0.093/mi",
+          "$93.10",
+          "$111.72"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "32.1 kWh",
+          "$0.109/mi",
+          "$109.15",
+          "$130.98"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "30.4 kWh",
+          "$0.119/mi",
+          "$118.54",
+          "$142.25"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "30.4 kWh",
+          "$0.170/mi",
+          "$170.21",
+          "$204.26"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how **Level 1 120V charging** holds up remarkably well for a compact crossover like the Bolt EUV. At 12 amps continuous on a dedicated 15A/120V circuit (1.44 kW gross, ~1.22 kW net into the pack), an overnight 11-hour plug-in adds roughly **13.4 kWh**—enough for **47 miles of mild-weather driving** every single night. A dual-voltage cordset like the Lectron Portable Level 1 & Level 2 EV Charger (16A–40A, 110V–240V, SAE J1772, FCC & IP65) gives apartment residents flexibility to pull 120V power today and scale to 240V NEMA 14-50 outlets later."
+    },
+    {
+      "type": "h2",
+      "text": "How Summer Heat & Freezing Winters Shift Your Bolt EUV Bill"
+    },
+    {
+      "type": "p",
+      "text": "Unlike vehicles with heat pumps, the Bolt EUV uses a resistive cabin heater in cold climates and actively cools its 65.0 kWh pack during summer heat waves. Standard US climate multipliers reduce real-world efficiency by **13% in hot summer A/C conditions (95°F+)**—dropping the Bolt EUV from 3.5 to **3.10 mi/kWh**—and by **28% in freezing winter weather (15°F–25°F)**, lowering output to **2.73 mi/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Cost Sensitivity for 1,000 Monthly Miles (Bolt EUV)",
+      "headers": [
+        "Charging Scenario",
+        "Mild (65°F–75°F)",
+        "Hot Summer (95°F+, +13%)",
+        "Freezing Winter (15°F–25°F, +28%)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh, L2)",
+          "$0.039/mi ($38.52)",
+          "$0.044/mi ($43.53)",
+          "$0.049/mi ($49.31)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh, L2)",
+          "$0.055/mi ($54.57)",
+          "$0.062/mi ($61.67)",
+          "$0.070/mi ($69.86)"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "$0.093/mi ($93.10)",
+          "$0.105/mi ($105.20)",
+          "$0.119/mi ($119.17)"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "$0.119/mi ($118.54)",
+          "$0.134/mi ($133.95)",
+          "$0.152/mi ($151.73)"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "$0.170/mi ($170.21)",
+          "$0.192/mi ($192.34)",
+          "$0.218/mi ($217.87)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Winter DCFC vs. Gasoline Crossover Alert",
+      "text": "At **$0.56/kWh peak DCFC in freezing winter weather**, the Bolt EUV hits **$0.218/mi ($217.87 per 1,000 miles)**. That is 77% more expensive per mile than a 28 MPG gas car at $3.45/gallon ($0.123/mi) and three times the cost of a 48 MPG hybrid ($0.072/mi). Shift winter sessions to off-peak DCFC or workplace/apartment Level 2 whenever possible."
+    },
+    {
+      "type": "h2",
+      "text": "Bolt EUV vs. 28 MPG Gas & 48 MPG Hybrid Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Using US benchmark fuel prices of **$3.45/gallon regular** and **$4.15/gallon premium**, a typical **28 MPG gas crossover costs $0.123/mi** ($123.21 per 1,000 miles), while a **48 MPG hybrid costs $0.072/mi** ($71.88 per 1,000 miles). For the Chevrolet Bolt EUV to stay cheaper per mile than a 28 MPG gasoline SUV in mild weather, your all-in electricity rate must stay below **$0.384/kWh on Level 2 (89% efficiency)** or **$0.405/kWh on DCFC (94% efficiency)**."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Home Off-Peak TOU ($0.12/kWh):** Saves **$84.69/month** ($1,016/year) vs. a 28 MPG gas vehicle and **$33.36/month** vs. a 48 MPG hybrid at 1,000 miles/month.",
+        "**Apartment Shared Level 2 ($0.29/kWh):** Saves **$30.11/month** ($361/year) vs. a 28 MPG gas car, though a 48 MPG hybrid still edges it out by $21.22/month.",
+        "**Public Curbside Level 2 ($0.34/kWh):** Costs **$109.15/month**—still $14.06 cheaper per 1,000 miles than regular gas.",
+        "**Break-Even vs. 48 MPG Hybrid:** You need **$0.224/kWh or lower** on Level 2 (89% efficiency) to beat a 48 MPG hybrid's $0.072/mi fuel spend."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment & Condo Charging Playbook for Bolt EUV Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Because the Bolt EUV uses a **CCS1 / SAE J1772** port and caps DC fast charging at **55 kW**, apartment renters save the most money by avoiding slow, expensive DCFC queues and maximizing overnight AC access. Even if your complex has Tesla Destination Chargers or Wall Connectors instead of J1772 pedestals, a **48A / 250V AC NACS-to-J1772 adapter** (UL 2251 / IP65) unlocks those stalls immediately."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit 120V Garage Outlets and NEC 80% Limits",
+          "text": "Ask property management about dedicated 15A or 20A receptacles near your assigned stall. Under National Electrical Code (NEC) continuous-load rules, limit a 15A/120V outlet to 12A (1.44 kW) and verify the Bolt EUV dashboard charge-current setting stays at 8A if the circuit is shared."
+        },
+        {
+          "name": "Solve Shared Pedestal Reach",
+          "text": "If an adjacent tenant blocks your complex's shared Level 2 pedestal, a **20ft 40A J1772 extension cable** (UL cable, IP66) lets you park one bay over without tripping idle-blocking etiquette."
+        },
+        {
+          "name": "Carry a UL 2252 NACS-to-CCS1 Adapter for Road Trips",
+          "text": "GM vehicles can access compatible Tesla V3 and V4 Superchargers using a 500A / 1000V UL 2252 compliant NACS-to-CCS1 adapter, giving Bolt EUV owners reliable off-peak highway backup."
+        },
+        {
+          "name": "Protect 3.5 mi/kWh Efficiency with Tire PSI Checks",
+          "text": "Underinflated tires drop Bolt EUV efficiency by 4%–8%—wiping out $4 to $9 per 1,000 miles at public rates. Check cold tire PSI monthly with a cordless 150 PSI digital inflator."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Precondition While Plugged In",
+      "text": "On cold mornings, use the Bolt EUV remote start for 10 minutes while still tethered to a Level 2 pedestal. Drawing cabin heat from the wall instead of the 65.0 kWh pack cuts the first 15 miles of winter resistive-heating drain."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your local utility TOU rate, monthly commute mileage, and seasonal climate into our interactive EV Cost-Per-Mile Calculator or Home vs. Public Comparator to see exact Bolt EUV savings against your current gas car."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fully charge a Chevrolet Bolt EUV from 0% to 100% at home?",
+      "a": "Charging the Bolt EUV's 65.0 kWh usable pack from empty to full on a Level 2 home charger (89% efficiency) draws 73.03 kWh from the wall meter. At the $0.17/kWh US residential average, a full 0%–100% fill costs $12.42; on a $0.12/kWh overnight Time-of-Use tariff, it drops to $8.76."
+    },
+    {
+      "q": "How many miles of range does a Bolt EUV get on a standard 120V apartment outlet overnight?",
+      "a": "At the NEC 80% continuous limit on a 15A/120V outlet (12A, 1.44 kW from the wall) and 85% Level 1 charging efficiency, the Bolt EUV stores roughly 1.22 kWh per hour. Over a 10-hour overnight plug-in, that adds 12.2 kWh—about 43 miles of mild-weather range—at $0.057 per mile under $0.17/kWh electricity."
+    },
+    {
+      "q": "Can I use Right-to-Charge laws to install a charger for a Bolt EUV in an apartment or condo?",
+      "a": "In Right-to-Charge states such as California, Colorado, Florida, Maryland, New York, Oregon, and Virginia, condo owners—and in several jurisdictions, renters—cannot be unreasonably barred from installing a dedicated EV charger at their own expense. You typically still need HOA or landlord architectural approval, licensed electrical permits, and proof of liability coverage."
+    },
+    {
+      "q": "Is the Bolt EUV still cheaper than a gas car if I rely on apartment Level 2 at $0.29/kWh?",
+      "a": "Yes, compared with a typical 28 MPG gas car at $3.45/gallon ($0.123/mi). At $0.29/kWh on Level 2 (89% efficiency), the Bolt EUV runs $0.093/mi in mild weather ($93.10 per 1,000 miles), saving $30.11 per 1,000 miles over regular gas—though a 48 MPG hybrid ($0.072/mi) remains cheaper unless you mix in lower-cost workplace or home charging."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-vortex-nacs-to-ccs1",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/chevy-silverado-ev-rst-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/gmc-sierra-ev-denali-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/gmc-hummer-ev-suv-fast-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

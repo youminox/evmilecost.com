@@ -1,0 +1,265 @@
+{
+  "slug": "omaha-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/omaha-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost omaha ne",
+  "title": "EV Charging Cost in Omaha, NE: OPPD Home Rates vs. Apartment & Public",
+  "seoTitle": "Omaha, NE EV Charging Cost: OPPD TOU vs. Public DCFC",
+  "metaDescription": "Omaha, NE EV charging costs $0.028/mi ($28.09/mo) on OPPD TOU vs. $0.133/mi on DCFC and $3.12/gal gas. Check winter bills in our Cost-Per-Mile Calculator.",
+  "excerpt": "Compare exact wall-to-wheel EV and PHEV charging costs in Omaha, NE across Omaha Public Power District (OPPD) rates, apartment Level 2 garages, and public DC fast chargers. See how freezing Great Plains winters and $3.12/gal gas shape real monthly savings.",
+  "quickAnswer": "In Omaha, NE, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.028/mi ($28.09/mo) on OPPD's $0.09/kWh off-peak Time-of-Use schedule, $0.037/mi ($37.45/mo) on $0.12/kWh flat residential Level 2, and $0.075/mi ($74.91/mo) on $0.24/kWh apartment shared Level 2 after 11% AC losses. Compared with $3.12/gal regular gasoline ($111.43/mo at 28 MPG), home and apartment Level 2 save $15 to $83/mo year-round, while $0.45/kWh public DCFC ($132.98/mo mild, or $170.21/mo in 15°F–25°F winters) costs more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter front photograph of a white electric crossover SUV plugged into a wall-mounted Level 2 charger outside a midwestern brick townhouse garage in Omaha Nebraska at dusk, crisp winter air with light snow dusting along the curb and warm porch lighting, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric crossover charging outside a brick townhouse garage in Omaha, Nebraska on a winter evening"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Omaha EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Because Nebraska relies exclusively on consumer-owned public power, Omaha drivers served by the Omaha Public Power District (**OPPD**) enjoy some of the lowest and most predictable flat residential electricity rates in the country—**$0.12/kWh** standard residential and **$0.09/kWh** on off-peak Time-of-Use (**TOU**) schedules. Shared apartment Level 2 stations average **$0.24/kWh**, while commercial public DC fast chargers (**DCFC**) sit near **$0.45/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Every kilowatt-hour billed at the meter experiences **wall-to-wheel conversion losses** before reaching the battery. A **120V Level 1 outlet** averages **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** reaches **94% efficiency** (6% loss). Across 1,000 mild-weather miles in a **3.6 mi/kWh** SUV (27.78 kWh/100 mi), wall draw equals **326.80 kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment, and Public Charging Costs in Omaha, NE"
+    },
+    {
+      "type": "p",
+      "text": "Omaha pairs cheap **$3.12/gal gasoline** (**$111.43/mo** at 28 MPG) with sharp Great Plains winters that lift heating demand. The matrix below models **1,000 miles per month** in mild spring/fall driving versus **15°F–25°F winter commutes** (`1.28x` cabin and battery-heating multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Omaha, NE EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Omaha Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "15°F–25°F Winter (1.28x)",
+        "vs. 28 MPG Gas ($111.43/mo)"
+      ],
+      "rows": [
+        [
+          "OPPD Off-Peak TOU (Level 2)",
+          "$0.09",
+          "89%",
+          "$0.028/mi",
+          "$28.09",
+          "$35.96",
+          "Saves $83.34/mo mild"
+        ],
+        [
+          "OPPD Residential Standard (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.037/mi",
+          "$37.45",
+          "$47.94",
+          "Saves $73.98/mo mild"
+        ],
+        [
+          "OPPD Residential 120V Outlet (Level 1)",
+          "$0.12",
+          "85%",
+          "$0.039/mi",
+          "$39.22",
+          "$50.20",
+          "Saves $72.21/mo mild"
+        ],
+        [
+          "Apartment Shared Garage Pedestal (L2)",
+          "$0.24",
+          "89%",
+          "$0.075/mi",
+          "$74.91",
+          "$95.88",
+          "Saves $36.52/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.45",
+          "94%",
+          "$0.133/mi",
+          "$132.98",
+          "$170.21",
+          "Costs $21.55/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($3.12/gal)",
+          "N/A",
+          "ICE",
+          "$0.065/mi",
+          "$65.00",
+          "$65.00",
+          "Saves $46.43/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Omaha $0.357/kWh Gas Break-Even Ceiling",
+      "text": "With **$3.12/gal regular gas** costing **$111.43/mo** (`$0.111/mi`) in a 28 MPG car, a 3.6 mi/kWh EV breaks even at **$0.357/kWh** on mild Level 2 (`$0.279/kWh` in 15°F–25°F winters) and **$0.377/kWh** on mild DCFC (`$0.295/kWh` in winter). Even in January, **$0.24/kWh** apartment Level 2 ($95.88/mo) undercuts 28 MPG gasoline by **$15.55/month**, whereas **$0.45/kWh** public DCFC ($170.21/mo) runs **$58.78/mo higher**."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Omaha"
+    },
+    {
+      "type": "p",
+      "text": "Whether you commute along I-80 in an aerodynamic sedan, a family three-row SUV, or a plug-in hybrid (**PHEV**), OPPD's low residential baseline keeps home charging far below gasoline—while apartment PHEV owners must watch shared garage pricing closely."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Omaha (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "OPPD TOU ($0.09 L2)",
+        "Apartment L2 ($0.24 L2)",
+        "Public DCFC ($0.45 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$23.52/mo ($0.024/mi)",
+          "$62.71/mo ($0.063/mi)",
+          "$111.33/mo ($0.111/mi)",
+          "L2 beats $3.12 gas <$0.427/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$28.09/mo ($0.028/mi)",
+          "$74.91/mo ($0.075/mi)",
+          "$132.98/mo ($0.133/mi)",
+          "L2 beats $3.12 gas <$0.357/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$40.45/mo ($0.040/mi)",
+          "$107.87/mo ($0.108/mi)",
+          "$191.49/mo ($0.191/mi)",
+          "Beats 20 MPG gas ($156.00) <$0.347/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$34.87/mo ($0.035/mi)",
+          "$92.99/mo ($0.093/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $82.11/mo; L2 BE = $0.212/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid) runs on **$3.12/gal gasoline** for **$82.11/month** (`$0.082/mi`). Factoring in 11% Level 2 charging losses, its electric break-even rate is **$0.212/kWh** in mild weather (`$0.166/kWh` in freezing winters). Charging on OPPD residential ($0.12/kWh = $46.49/mo) or TOU ($0.09/kWh = $34.87/mo) saves $36 to $47/month, whereas **$0.24/kWh** apartment shared Level 2 (**$92.99/mo**) costs **$10.88/month more** than hybrid gas mode."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "While Nebraska's public power districts provide stable **$0.12/kWh** electricity, the state does not have a statutory tenant Right-to-Charge law. Omaha apartment and townhome renters therefore prioritize pre-equipped **$0.24/kWh** shared garages or propose flat-fee access to existing **120V** garage outlets. Find ready-to-use landlord negotiation templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and compare Midwest cities in the [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V NEMA 5-15 Garage Outlet Economics:** At the National Electrical Code (**NEC Article 625**) 80% continuous-load cap (**12A on a 15A circuit = 1.44 kW wall, ~1.22 kW net**), a basic 120V outlet adds **4.4 miles/hour** (44–53 miles in 10–12 hours) for **$39.22/month** on OPPD's $0.12/kWh residential tariff—saving **$93.76/month** vs. DCFC.",
+        "**Weather-Sealed Portable Dual-Voltage EVSE:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** ships with swappable NEMA 5-15 and NEMA 14-50 plugs plus amperage control for shared townhome or garage sub-panels.",
+        "**Midwest Corridor Supercharging for CCS1 EVs:** CCS1 owners (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) unlock I-80 and West Omaha V3/V4 Superchargers using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Locking Public J1772 Adapters for NACS Cars:** NACS drivers using Aksarben, Midtown Crossing, or workplace J1772 stations can install a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring to prevent tampering."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Cold-Soaked 120V Outlets in Sub-Freezing Omaha Garages",
+      "text": "During **15°F–25°F** Nebraska cold snaps, uninsulated garages force battery heaters to consume ~300W–500W continuously before storing range on a **1.44 kW** 120V plug. Requesting a **20A 240V NEMA 6-20 (16A continuous, 3.84 kW)** or **50A NEMA 14-50 (40A continuous, 9.6 kW)** outlet under NEC 80% limits keeps overnight winter recovery effortless."
+    },
+    {
+      "type": "h2",
+      "text": "Freezing Plains Winters & How to Cut Your Omaha Charging Bill"
+    },
+    {
+      "type": "p",
+      "text": "Omaha's **15°F–25°F winter commutes** add roughly **22% to 28%** (`1.28x` multiplier) to EV energy usage. Thanks to OPPD's low tariffs, winter pushes 1,000-mile residential Level 2 bills only from **$37.45 to $47.94/month** ($35.96/mo on TOU)—whereas **$0.45/kWh** public DCFC surges from **$132.98 to $170.21/month**. Follow these five steps to keep winter charging costs near $36–$48/month:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare OPPD flat residential vs. TOU rates",
+          "text": "OPPD's **$0.12/kWh** residential rate ($37.45/mo mild, $47.94/mo winter) is already low; shifting overnight sessions onto **$0.09/kWh** TOU trims another **$9.36 to $11.98/month**."
+        },
+        {
+          "name": "Preheat your cabin and battery while plugged in",
+          "text": "Conditioning your vehicle on garage AC power 15 minutes before departure avoids burning traction battery capacity on frosty mornings."
+        },
+        {
+          "name": "Offer landlords a $45/month garage outlet stipend",
+          "text": "Since 1,000 miles on OPPD residential power draws just **$37.45–$39.22/mo**, a **$45–$50/month** utility addendum covers landlord electricity with margin to spare."
+        },
+        {
+          "name": "Activate DCFC memberships for winter highway travel",
+          "text": "**Electrify America Pass+** ($7.00/mo, cutting $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), while **Tesla Supercharger Membership** ($12.99/mo, cutting $0.52 to $0.38/kWh) breaks even at **92.8 kWh/month**."
+        },
+        {
+          "name": "Check seasonal totals in our calculators",
+          "text": "Compare winter vs. mild Omaha fueling costs inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your OPPD rate, winter climate penalty, and vehicle efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. DCFC inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per month in Omaha, NE?",
+      "a": "Driving 1,000 mild miles in a 3.6 mi/kWh SUV costs $28.09/mo ($0.028/mi) on OPPD's $0.09/kWh TOU schedule, $37.45/mo ($0.037/mi) on $0.12/kWh flat residential Level 2, $74.91/mo ($0.075/mi) on $0.24/kWh apartment shared Level 2, and $132.98/mo ($0.133/mi) on $0.45/kWh public DCFC after 11% AC or 6% DC conversion losses."
+    },
+    {
+      "q": "Do Omaha winter temperatures make EVs more expensive than gas cars?",
+      "a": "Not if you charge at home or an apartment garage. Freezing 15°F–25°F winters add roughly 22% to 28% (1.28x) to consumption, raising OPPD residential Level 2 from $37.45 to $47.94/mo and $0.24/kWh apartment L2 from $74.91 to $95.88/mo—both well below $3.12/gal gasoline in a 28 MPG car ($111.43/mo). Only unsubsidized $0.45/kWh public DCFC ($170.21/mo in winter) exceeds gas."
+    },
+    {
+      "q": "Is a PHEV cheaper to drive on electricity or gasoline in Omaha?",
+      "a": "For a 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime, $3.12/gal gasoline costs $0.082/mi ($82.11/mo). After 11% Level 2 losses, electricity beats gas below $0.212/kWh in mild weather and $0.166/kWh in freezing winters—meaning OPPD home charging ($0.09–$0.12/kWh) saves $36 to $47/mo, whereas $0.24/kWh shared apartment pedestals ($92.99/mo) cost more than hybrid gas."
+    },
+    {
+      "q": "How can Omaha apartment renters lower charging costs without a Right-to-Charge law?",
+      "a": "Because Nebraska has no tenant Right-to-Charge statute, renters get the best results by choosing complexes with $0.24/kWh shared Level 2 or offering landlords a $45/month utility stipend for a NEC 80% compliant 12A 120V outlet ($39.22/mo actual OPPD cost). Renters reliant on DCFC can add Electrify America Pass+ ($7/mo, 50 kWh/mo break-even) or Tesla's $12.99/mo pass (92.8 kWh/mo break-even) with a UL 2252 NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/miami-ev-charging-cost/",
+    "/city-ev-charging-costs/virginia-beach-ev-charging-cost/",
+    "/city-ev-charging-costs/tulsa-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

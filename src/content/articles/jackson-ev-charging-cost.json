@@ -1,0 +1,266 @@
+{
+  "slug": "jackson-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/jackson-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost jackson ms",
+  "title": "EV Charging Cost in Jackson, MS: Home vs. Public",
+  "seoTitle": "Jackson, MS EV Charging Cost: Entergy MS TOU vs. Public DCFC",
+  "metaDescription": "Jackson, MS EV charging averages $0.031/mi ($31.21/mo) on Entergy TOU vs. $0.075/mi apt L2 and $2.88/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Entergy Mississippi's $0.10/kWh off-peak TOU rate and $0.13/kWh residential tier keep Jackson EV fueling far below $2.88/gal gasoline—even after factoring Mississippi's $150/year EV surcharge. See how apartment Level 2, 120V outlets, and summer heat reshape your monthly budget.",
+  "quickAnswer": "Powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Jackson, MS costs $31.21/mo ($0.0312/mi) on Entergy Mississippi's $0.10/kWh off-peak TOU schedule or $40.57/mo ($0.0406/mi) on $0.13/kWh standard residential Level 2 after 11% AC losses. Against $2.88/gal local gas ($102.86/mo at 28 MPG), home charging saves $62.28 to $71.65/mo—easily covering Mississippi's $150/year ($12.50/mo) EV registration surcharge—while $0.24/kWh apartment L2 runs $74.91/mo and $0.45/kWh public DCFC hits $132.98/mo mild ($150.27/mo in 95°F+ summer traffic).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm late-afternoon sunlight photograph of a pearl white electric SUV parked beside a brick townhome driveway in the Fondren district of Jackson, Mississippi, connected to a portable Level 2 charger with crepe myrtle trees and leafy Southern pines framing the street, realistic photography, no text, no street signs with words, no logos, no watermarks.",
+    "alt": "White electric SUV charging beside a brick townhome in Fondren, Jackson, Mississippi"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Entergy Mississippi Rates vs. $2.88/gal Jackson Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Across the Jackson metro—from Fondren and Belhaven to Ridgeland, Flowood, and Pearl—**Entergy Mississippi** supplies residential electricity near **$0.13/kWh**, with off-peak Time-of-Use (**TOU**) schedules dropping overnight charging to **$0.10/kWh**. Apartment complexes with shared Level 2 stations typically price power around **$0.24/kWh**, while public DC fast chargers (**DCFC**) along the I-55 and I-20 corridors average **$0.45/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Wall-to-wheel conversion physics determine what actually lands on your utility statement. Standard **120V Level 1 outlets** operate at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** reaches **94% efficiency** (6% loss). Driving 1,000 miles in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh`) draws **326.80 wall kWh** on Level 1, **312.11 wall kWh** on Level 2, and **295.51 wall kWh** on DCFC. With Jackson regular gasoline around **$2.88/gal**, a **28 MPG gas sedan** costs **$0.1029/mi ($102.86/mo)** and a **48 MPG hybrid** costs **$0.0600/mi ($60.00/mo)**."
+    },
+    {
+      "type": "h2",
+      "text": "Jackson EV Charging Cost Matrix by Tier & Summer Cooling Load"
+    },
+    {
+      "type": "p",
+      "text": "Central Mississippi summers push afternoon highs above **95°F** with heavy Gulf humidity, imposing a **10% to 14%** (`1.13x` Hot Summer A/C benchmark) cooling penalty in traffic, whereas Jackson's mild winters keep cold-weather range losses minimal. Compare every local tier at **1,000 miles/month**:"
+    },
+    {
+      "type": "table",
+      "caption": "Jackson, MS 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Entergy MS / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild Savings vs. $2.88/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.13/kWh (85%)",
+          "326.80 kWh",
+          "$0.0425/mi | $42.48/mo",
+          "$0.0480/mi | $48.01/mo",
+          "Saves $60.37/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Entergy MS)",
+          "$0.10/kWh (89%)",
+          "312.11 kWh",
+          "$0.0312/mi | $31.21/mo",
+          "$0.0353/mi | $35.27/mo",
+          "Saves $71.65/mo"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.13/kWh (89%)",
+          "312.11 kWh",
+          "$0.0406/mi | $40.57/mo",
+          "$0.0458/mi | $45.85/mo",
+          "Saves $62.28/mo"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.24/kWh (89%)",
+          "312.11 kWh",
+          "$0.0749/mi | $74.91/mo",
+          "$0.0846/mi | $84.64/mo",
+          "Saves $27.95/mo"
+        ],
+        [
+          "Public DC Fast Charging (DCFC)",
+          "$0.45/kWh (94%)",
+          "295.51 kWh",
+          "$0.1330/mi | $132.98/mo",
+          "$0.1503/mi | $150.27/mo",
+          "Costs $30.12/mo more"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark",
+          "$2.88/gal (ICE)",
+          "20.83 gal",
+          "$0.0600/mi | $60.00/mo",
+          "$0.0600/mi | $60.00/mo",
+          "Saves $42.86/mo vs. 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.330/kWh on Level 2 and $0.348/kWh on DCFC",
+      "text": "Because **$2.88/gal** gas puts a 28 MPG vehicle at **$102.86/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.330/kWh** on Level 2 (`$0.292/kWh` in 95°F+ summer traffic) and **$0.348/kWh** on public DCFC (`$0.308/kWh` in summer). Apartment Level 2 at **$0.24/kWh** (`$74.91/mo` mild) stays well below gas, while un-discounted **$0.45/kWh** DC fast charging runs **$30.12 to $47.41/mo higher** than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Fueling Comparison Across Jackson Commuters"
+    },
+    {
+      "type": "p",
+      "text": "Drivers commuting along I-55 from Madison or I-20 from Brandon see dramatic spread across vehicle efficiency tiers. An efficient sedan like a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) stays under **$28/mo** on Entergy TOU, while a **Ford F-150 Lightning ER** (`2.2 mi/kWh`) reaches **$217.60/mo** if fed exclusively by `$0.45/kWh` fast chargers. Meanwhile, cheap `$2.88/gal` gas sets tight boundaries for plug-in hybrids (**PHEVs**)."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Jackson (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Entergy TOU ($0.10)",
+        "Residential ($0.13)",
+        "Apartment L2 ($0.24)",
+        "Public DCFC ($0.45)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$27.40/mo ($0.0274/mi)",
+          "$35.63/mo ($0.0356/mi)",
+          "$65.77/mo ($0.0658/mi)",
+          "$116.76/mo ($0.1168/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$31.21/mo ($0.0312/mi)",
+          "$40.57/mo ($0.0406/mi)",
+          "$74.91/mo ($0.0749/mi)",
+          "$132.98/mo ($0.1330/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo ($0.0330/mi)",
+          "$42.96/mo ($0.0430/mi)",
+          "$79.31/mo ($0.0793/mi)",
+          "$140.80/mo ($0.1408/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$36.25/mo ($0.0362/mi)",
+          "$47.12/mo ($0.0471/mi)",
+          "$86.99/mo ($0.0870/mi)",
+          "$154.43/mo ($0.1544/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo ($0.0511/mi)",
+          "$66.39/mo ($0.0664/mi)",
+          "$122.57/mo ($0.1226/mi)",
+          "$217.60/mo ($0.2176/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$38.74/mo ($0.0387/mi)",
+          "$50.37/mo ($0.0504/mi)",
+          "$92.99/mo ($0.0930/mi)",
+          "AC Only (Gas = $0.0758/mi)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$28.09/mo ($0.0281/mi)",
+          "$36.52/mo ($0.0365/mi)",
+          "$67.42/mo ($0.0674/mi)",
+          "AC Only (Gas = $0.0554/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **$2.88/gal** gasoline, a 38 MPG **Toyota RAV4 Prime** spends **$0.0758/mi ($75.79/mo)** on fuel, putting its Level 2 electricity parity at **$0.196/kWh** (`$0.173/kWh` in summer, `$0.187/kWh` on Level 1). A 52 MPG **Toyota Prius Prime** costs **$0.0554/mi ($55.38/mo)** on gas, breaking even at **$0.197/kWh** on Level 2 (`$0.188/kWh` on Level 1). Home Entergy charging (`$0.10–$0.13/kWh`) undercuts gasoline cleanly, while **$0.24/kWh** apartment shared Level 2 costs more per mile than running in hybrid gas mode. Explore more hybrid cutoffs in our [PHEV electric vs. gas cost guides](/phev-electric-vs-gas-costs/)."
+    },
+    {
+      "type": "h2",
+      "text": "Mississippi's $150/Year EV Surcharge, Apartment Rules & NEC 80% Caps"
+    },
+    {
+      "type": "p",
+      "text": "Mississippi assesses a **$150/year** electric vehicle road-use registration surcharge (`$12.50/mo`, or `$0.0125/mi` at 12,000 miles/year), and the state has no statewide tenant Right-to-Charge law. Fortunately, Entergy Mississippi's low rates easily absorb that surcharge: a Model Y driver on `$0.10/kWh` TOU saves **$71.65/mo** on fuel versus `$2.88/gal` gas, leaving **$59.15/mo net savings** even after setting aside `$12.50/mo` for registration! Apartment renters without a Level 2 pedestal can unlock **120V** carport outlets (**$42.48/mo** at `$0.13/kWh`), saving **$90.50/mo** compared to `$0.45/kWh` fast chargers. Review landlord stipend templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and state fee analysis in our [EV charging rebates and incentives hub](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Circuit Caps & Portable/Adapter Hardware Specs for Jackson Drivers",
+      "text": "Protect older rental panels by observing **NEC 80% continuous load limits**: **12A max** on a 15A 120V outlet, **24A max** on a 30A dryer plug, and **40A max** on a 50A circuit. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** pairs swappable **NEMA 5-15 and 14-50 plugs** with adjustable current for duplexes and apartments. CCS1 drivers traveling I-55 or I-20 can access **Tesla V3/V4 Superchargers** with a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS owners using public ChargePoint, Blink, or FLO stalls should keep an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "4 Practical Steps to Trim Jackson EV Charging Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in Entergy Mississippi off-peak TOU ($0.10/kWh):** Shifting from $0.13/kWh flat residential power saves **$9.36/mo** on 1,000 miles of Model Y driving ($31.21/mo vs. $40.57/mo).",
+        "**Use a 25% DCFC membership pass if fast-charging often:** On **$0.45/kWh** DCFC, a **$7/mo** pass drops rates to roughly **$0.338/kWh** (saving **$0.113/kWh**), breaking even at **62.2 wall kWh/mo** (~**1.30 Model Y 20%–80% sessions** of 47.9 wall kWh) and dipping under the `$0.348/kWh` gas ceiling.",
+        "**Pre-cool cabins while plugged into wall power:** Conditioning your interior before leaving work or home avoids battery-draining A/C spikes during 95°F+ afternoon traffic.",
+        "**Compare regional peers:** Check neighboring Southern and East Coast utility spreads in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Entergy Mississippi TOU or apartment Level 2 availability",
+          "text": "Lock in $0.10/kWh overnight home power or $0.24/kWh shared apartment L2 before relying on $0.45/kWh corridor fast chargers."
+        },
+        {
+          "name": "Propose a $45–$50/month 120V carport stipend if L2 is absent",
+          "text": "At $0.13/kWh, 1,000 monthly miles on Level 1 consume $42.48 of electricity—making a flat parking addendum attractive to landlords."
+        },
+        {
+          "name": "Reserve $0.24/kWh apartment L2 for BEVs, not PHEVs",
+          "text": "With $2.88/gal gas, BEVs save $27.95/mo at $0.24/kWh, whereas RAV4 Prime and Prius Prime PHEVs run cheaper on gas above $0.197/kWh."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Jackson, MS Numbers"
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Entergy Mississippi tariff, annual mileage, and vehicle efficiency into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 1/2 against DC fast stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per month in Jackson, MS?",
+      "a": "Driving 1,000 miles per month in a 3.6 mi/kWh Model Y Long Range costs $31.21/mo ($0.0312/mi) on Entergy Mississippi's $0.10/kWh TOU rate, $40.57/mo ($0.0406/mi) on $0.13/kWh standard residential Level 2, and $74.91/mo ($0.0749/mi) on $0.24/kWh apartment shared Level 2 after 11% AC losses, versus $102.86/mo for $2.88/gal gas at 28 MPG."
+    },
+    {
+      "q": "Does Entergy Mississippi's low rate offset Mississippi's $150/year EV registration fee?",
+      "a": "Yes. Mississippi's $150/year EV surcharge equals $12.50/month ($0.0125/mi across 12,000 miles/year). Even after adding $12.50/mo to $31.21/mo TOU electricity, total fueling plus surcharge is $43.71/mo—saving $59.15/mo against $2.88/gal gasoline."
+    },
+    {
+      "q": "When is public DC fast charging cheaper than gas in Jackson, MS?",
+      "a": "At $2.88/gal gas, a Model Y breaks even at $0.348/kWh on DCFC (94% efficiency) in mild weather and $0.308/kWh in 95°F+ summer traffic. Walk-up $0.45/kWh fast charging costs $132.98/mo mild ($30.12/mo more than gas), though a $7/mo 25%-discount membership lowers the effective rate near $0.338/kWh and breaks even at 62.2 wall kWh/month."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or gas at a Jackson apartment Level 2 charger?",
+      "a": "On gas. With Jackson regular gas at $2.88/gal, a 38 MPG RAV4 Prime costs $0.0758/mi and a 52 MPG Prius Prime costs $0.0554/mi on gasoline—putting Level 2 electricity parity at $0.196–$0.197/kWh. Home Entergy power ($0.10–$0.13/kWh) beats gas easily, whereas $0.24/kWh apartment Level 2 costs more per mile than hybrid driving."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/new-haven-ev-charging-cost/",
+    "/city-ev-charging-costs/albany-ev-charging-cost/",
+    "/city-ev-charging-costs/allentown-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

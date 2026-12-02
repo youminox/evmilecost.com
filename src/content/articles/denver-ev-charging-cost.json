@@ -1,0 +1,290 @@
+{
+  "slug": "denver-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/denver-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost denver co",
+  "title": "EV Charging Cost in Denver, CO: Home vs. Public",
+  "seoTitle": "Denver EV Charging Cost: Xcel Energy TOU, Apt L2 & DCFC",
+  "metaDescription": "Denver EV charging costs $0.028/mi on Xcel $0.09/kWh TOU ($28.09/mo) vs $0.142/mi DCFC and $3.30/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Denver EV and PHEV drivers combine cheap Xcel Energy Time-of-Use electricity with $3.30/gal Front Range gasoline and freezing winter efficiency drops. Compare residential TOU, apartment Level 2 garages, public DCFC rates, and Colorado Right-to-Charge statutes.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Denver, CO costs $28.09/mo ($0.0281/mi) on Xcel Energy $0.09/kWh off-peak Time-of-Use rates, $46.82/mo ($0.0468/mi) on $0.15/kWh standard residential L2, and $81.15/mo ($0.0811/mi) at $0.26/kWh apartment Level 2 garages. Every AC option easily beats $3.30/gal gasoline ($117.86/mo at 28 MPG), whereas $0.48/kWh public DC fast charging ($141.84/mo mild, $181.56/mo freezing winter) costs $23.98 to $63.70/mo more than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter morning photograph of a Denver brick apartment parking courtyard with light snow dusted along the concrete curb and distant snow-capped Front Range mountains on the horizon, an electric AWD crossover plugged into an outdoor Level 2 pedestal in bright low-angle sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric crossover charging at a snowy Denver apartment Level 2 pedestal with mountains behind"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Xcel Energy Tariffs vs. Denver Gasoline: The Real $/Mile Baseline"
+    },
+    {
+      "type": "p",
+      "text": "In the Denver metro area, **Xcel Energy** keeps residential electricity affordable—**$0.15/kWh** flat residential and **$0.09/kWh** overnight Time-of-Use—while local regular gasoline averages **$3.30/gal**. Accounting for wall-to-wheel conversion losses (**85% efficiency** on 120V Level 1, **89% efficiency** on 240V Level 2, and **94% efficiency** on DC fast charging), a `3.6 mi/kWh` **Tesla Model Y Long Range AWD** draws **326.8 wall kWh** (L1), **312.1 wall kWh** (L2), or **295.5 wall kWh** (DCFC) to cover **1,000 miles**."
+    },
+    {
+      "type": "p",
+      "text": "At **$3.30/gal**, an average **28 MPG gas car** spends **$0.1179/mi ($117.86/mo)** and a **48 MPG hybrid** spends **$0.0687/mi ($68.75/mo)**. That sets Denver's gas break-even ceiling at **$0.378/kWh** for Model Y Level 2 and **$0.399/kWh** for DC fast charging. Every home and apartment AC tier sits comfortably below that line, while unsubsidized **$0.48/kWh public DCFC ($141.84/mo)** overshoots 28 MPG gasoline by **$23.98/mo** even before winter cold arrives."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Denver Gas Break-Even: $0.378/kWh L2 ($0.224/kWh for 38 MPG PHEVs)",
+      "text": "Xcel Energy's **$0.09/kWh TOU ($28.09/mo)** saves **$89.77/mo** against $3.30/gal gas ($117.86/mo), and **$0.26/kWh apartment L2 ($81.15/mo)** still saves **$36.71/mo**. However, for a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG` hybrid gas at **$0.0868/mi**), L2 electricity breaks even at **$0.224/kWh**—meaning Xcel TOU (`$0.0349/mi`) and flat residential (`$0.0581/mi`) beat gas, while `$0.26/kWh` apartment L2 (`$0.1007/mi`) runs pricier than burning $3.30/gal fuel."
+    },
+    {
+      "type": "h2",
+      "text": "Denver EV Charging Cost Table by Tier & Seasonal Weather"
+    },
+    {
+      "type": "p",
+      "text": "Front Range **15°F–25°F freezing winter mornings** add **22%–28%** consumption (`1.28x` heating multiplier) for cabin warmth and battery preheating, while **95°F+ July/August afternoons** add **13%** (`1.13x`). Compare every Denver charging rate across all three weather bands:"
+    },
+    {
+      "type": "table",
+      "caption": "Denver, CO Charging Cost per Mile & Monthly Spend (1,000 mi/mo Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier & Rate",
+        "Wall Eff.",
+        "Mild $/mi (Mo)",
+        "Hot Summer 95°F+",
+        "Freezing Winter 15°F–25°F",
+        "vs. 28 MPG Gas ($117.86)"
+      ],
+      "rows": [
+        [
+          "Xcel Energy Off-Peak TOU ($0.09/kWh)",
+          "89%",
+          "**$0.0281/mi** ($28.09)",
+          "$0.0317/mi ($31.74)",
+          "$0.0360/mi ($35.96)",
+          "Saves $89.77/mo"
+        ],
+        [
+          "Xcel Flat Residential L2 ($0.15/kWh)",
+          "89%",
+          "**$0.0468/mi** ($46.82)",
+          "$0.0529/mi ($52.90)",
+          "$0.0599/mi ($59.93)",
+          "Saves $71.04/mo"
+        ],
+        [
+          "Xcel Flat Residential 120V L1 ($0.15/kWh)",
+          "85%",
+          "**$0.0490/mi** ($49.02)",
+          "$0.0554/mi ($55.39)",
+          "$0.0627/mi ($62.75)",
+          "Saves $68.84/mo"
+        ],
+        [
+          "Denver Apartment Shared L2 ($0.26/kWh)",
+          "89%",
+          "**$0.0811/mi** ($81.15)",
+          "$0.0917/mi ($91.70)",
+          "$0.1039/mi ($103.87)",
+          "Saves $36.71/mo"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1061/mi** ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $11.74/mo (mild)"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh)",
+          "94%",
+          "**$0.1152/mi** ($115.25)",
+          "$0.1302/mi ($130.23)",
+          "$0.1475/mi ($147.52)",
+          "Saves $2.61/mo (mild)"
+        ],
+        [
+          "Denver Peak Public DCFC ($0.48/kWh)",
+          "94%",
+          "**$0.1418/mi** ($141.84)",
+          "$0.1603/mi ($160.28)",
+          "$0.1816/mi ($181.56)",
+          "+$23.98 to +$63.70/mo"
+        ],
+        [
+          "28 MPG Regular Gas / 48 MPG Hybrid ($3.30/gal)",
+          "—",
+          "**$0.1179/mi** / $0.0687/mi",
+          "$117.86 / $68.75 mo",
+          "$117.86 / $68.75 mo",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Popular EV & PHEV Monthly Costs in Denver (1,000 Miles/Month)"
+    },
+    {
+      "type": "p",
+      "text": "All-wheel-drive crossovers and electric trucks dominate Colorado registrations. Compare monthly electricity spending across six popular vehicles on Denver's utility and public charging rates:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost Across Popular EVs & PHEVs in Denver (Mild Weather, 1,000 mi/mo)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "Xcel TOU ($0.09)",
+        "Xcel Res L2 ($0.15)",
+        "Apt Garage L2 ($0.26)",
+        "Public DCFC ($0.48)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh, NACS)",
+          "$0.0235/mi ($23.52)",
+          "$0.0392/mi ($39.20)",
+          "$0.0679/mi ($67.94)",
+          "$0.1188/mi ($118.75)"
+        ],
+        [
+          "Tesla Model Y Long Range AWD (3.6 mi/kWh, NACS)",
+          "$0.0281/mi ($28.09)",
+          "$0.0468/mi ($46.82)",
+          "$0.0811/mi ($81.15)",
+          "$0.1418/mi ($141.84)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh, CCS1)",
+          "$0.0297/mi ($29.74)",
+          "$0.0496/mi ($49.57)",
+          "$0.0859/mi ($85.92)",
+          "$0.1502/mi ($150.19)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh, CCS1)",
+          "$0.0326/mi ($32.62)",
+          "$0.0544/mi ($54.37)",
+          "$0.0942/mi ($94.24)",
+          "$0.1647/mi ($164.72)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh, CCS1)",
+          "$0.0460/mi ($45.97)",
+          "$0.0766/mi ($76.61)",
+          "$0.1328/mi ($132.79)",
+          "$0.2321/mi ($232.11)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh EV / 38 MPG)",
+          "$0.0349/mi ($34.87)",
+          "$0.0581/mi ($58.12)",
+          "$0.1007/mi ($100.74)",
+          "$0.1860/mi ($185.97)*"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note: PHEVs use AC charging only; at $3.30/gal, RAV4 Prime hybrid gas mode runs **$0.0868/mi ($86.84/mo)**, beating $0.26/kWh apartment L2. Check state and utility programs in our [Colorado EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/colorado-ev-registration-fee-and-charging-rebates/) and [Xcel Energy EV Accelerate at Home guide](/ev-charging-rebates-and-incentives/xcel-energy-ev-accelerate-at-home-colorado-mn/)."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Renters, Condo Right-to-Charge Rules & Multifamily Workarounds"
+    },
+    {
+      "type": "p",
+      "text": "Colorado leads the Mountain West in statutory apartment charging protections. Under **Colorado SB23-178 and HB1236**, both HOA/condo owners and qualifying apartment tenants hold formal **Right-to-Charge** protections to request Level 1 or Level 2 charging in an assigned space at their own expense. Even a modest **120V NEMA 5-15 carport outlet** on `$0.15/kWh` residential service costs **$49.02/mo** (`$0.0490/mi`)—saving **$68.84/mo** against $3.30/gal gasoline and **$92.82/mo** against `$0.48/kWh` DCFC."
+    },
+    {
+      "type": "p",
+      "text": "When wiring or plugging into a shared Denver garage, observe **NEC 80% continuous-load limits**: **12A (1.44 kW)** maximum on a dedicated 15A 120V breaker and **40A (9.6 kW)** maximum on a 50A **NEMA 14-50** circuit. Review installation templates in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Colorado SB23-178 / HB1236 Hardware & Winter Adapter Readiness",
+      "text": "Landlords and Denver condo boards expect weather-sealed, standards-certified EVSEs. A **Lectron Portable Level 1 & Level 2 EV Charger (110V–240V Dual, 16A–40A Adjustable, SAE J1772, FCC & IP65)** handles wet winter snowmelt and swaps cleanly between NEMA 5-15 and NEMA 14-50 outlets. For CCS1 owners traveling I-70 or relying on Denver Tesla V3/V4 Superchargers, keep a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** in the frunk, while NACS drivers using Denver ChargePoint or Blink public AC stalls should use an **80A / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Climate Impact & Public Fast-Charging Membership Math"
+    },
+    {
+      "type": "p",
+      "text": "Denver's 5,280-foot elevation and wide daily winter temperature swings reward drivers who plan charging windows around cold soak and rate tiers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Winter cold penalty (`15°F–25°F`):** At `1.28x` consumption, Xcel `$0.09/kWh` TOU rises slightly from **$28.09/mo to $35.96/mo** and apartment L2 rises from **$81.15/mo to $103.87/mo**—both still beating $3.30/gal gas (**$117.86/mo**). By contrast, winter DCFC at `$0.48/kWh` jumps to **$181.56/mo**.",
+        "**Precondition while plugged in:** Running cabin heat and battery warming for 15 minutes before leaving an Xcel TOU or apartment Level 2 plug prevents steep winter range loss on I-25 and E-470 commutes.",
+        "**Membership break-even for non-home chargers:** At `$0.48/kWh` walk-up DCFC, an **Electrify America Pass+ ($7.00/mo)** or **Tesla Supercharger / EVgo PlusMAX ($12.99/mo)** subscription trimming rates by **$0.13–$0.17/kWh** pays back at **55 to 95 wall kWh/month** and pulls fast-charging back near **$0.34–$0.36/kWh**—below Denver's `$0.399/kWh` gas break-even. See full rate curves in our [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lower Your Denver EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Xcel Energy's off-peak Time-of-Use schedule",
+          "text": "Charging overnight drops your effective residential rate from $0.15/kWh ($46.82/mo) to $0.09/kWh ($28.09/mo)."
+        },
+        {
+          "name": "Use Colorado SB23-178 & HB1236 for apartment or condo outlets",
+          "text": "Submit a formal tenant or HOA request with FCC/IP65 or UL-rated portable EVSE specs to unlock $0.15/kWh Level 1/2 instead of $0.48/kWh DCFC."
+        },
+        {
+          "name": "Schedule cabin preconditioning before unplugging in winter",
+          "text": "Drawing morning heating power from your garage wall circuit preserves battery range during 15°F–25°F cold snaps."
+        },
+        {
+          "name": "Reserve $0.26/kWh apartment L2 for BEVs, not PHEVs",
+          "text": "PHEVs with 38 MPG hybrid fuel economy break even at $0.224/kWh in Denver, so charge PHEVs on Xcel TOU ($0.09/kWh), residential ($0.15/kWh), or free office plugs."
+        },
+        {
+          "name": "Run your seasonal numbers in our interactive calculators",
+          "text": "Test winter DCFC share, Xcel TOU savings, and pass break-even inside the EV Cost-Per-Mile Calculator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Xcel Energy TOU, apartment garages, and winter DCFC for your vehicle in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), test renter splits in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per month in Denver on Xcel Energy?",
+      "a": "Driving 1,000 miles per month in a 3.6 mi/kWh Model Y Long Range costs $28.09/mo ($0.0281/mi) on Xcel Energy's $0.09/kWh off-peak TOU plan and $46.82/mo ($0.0468/mi) on $0.15/kWh flat residential L2 (89% efficiency). Apartment shared L2 ($0.26/kWh) runs $81.15/mo, saving $36.71/mo vs. $3.30/gal gasoline ($117.86/mo at 28 MPG), whereas $0.48/kWh public DCFC ($141.84/mo) costs $23.98/mo more than gas."
+    },
+    {
+      "q": "How much does Denver winter weather increase EV charging costs?",
+      "a": "Sustained 15°F–25°F winter cold adds roughly 22%–28% to EV kWh/100 mi consumption (1.28x) for cabin and battery heating. On Xcel TOU ($0.09/kWh), monthly 1,000-mile costs edge up only $7.87 to $35.96/mo, and apartment L2 rises to $103.87/mo—both still cheaper than $3.30/gal gas. Peak $0.48/kWh DCFC jumps to $181.56/mo in freezing weather."
+    },
+    {
+      "q": "Do Denver apartment renters have legal Right-to-Charge protections?",
+      "a": "Yes. Colorado SB23-178 and HB1236 establish Right-to-Charge protections for both HOA/condo owners and qualifying apartment tenants who fund installation and electricity use under safety standards, including NEC 80% continuous-load limits (12A on 15A 120V circuits or 40A on 50A 240V circuits)."
+    },
+    {
+      "q": "Can non-Tesla EVs use Denver Superchargers safely?",
+      "a": "Yes, provided your vehicle brand has NACS Supercharger access enabled and you use a UL 2252 compliant NACS-to-CCS1 adapter rated to 500A / 1000V DC (such as the Lectron Vortex Plug). Pairing Supercharger access with a monthly membership lowers per-kWh rates closer to Denver's $0.399/kWh DCFC break-even against $3.30/gal gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/nashville-ev-charging-cost/",
+    "/city-ev-charging-costs/detroit-ev-charging-cost/",
+    "/city-ev-charging-costs/memphis-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

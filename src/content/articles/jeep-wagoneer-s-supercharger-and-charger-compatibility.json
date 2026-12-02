@@ -1,0 +1,288 @@
+{
+  "slug": "jeep-wagoneer-s-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/jeep-wagoneer-s-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "jeep wagoneer s tesla supercharger and nacs compatibility",
+  "title": "Jeep Wagoneer S Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Jeep Wagoneer S Supercharger, CCS1 Port & Adapter Guide (200 kW)",
+  "metaDescription": "Jeep Wagoneer S features CCS1 (11 kW AC, 200 kW DC) with destination-only Tesla access and $0.048–$0.213/mi spend. Test our EV Calculator.",
+  "excerpt": "Confirm which Tesla stations accept the CCS1-equipped Jeep Wagoneer S, how fast its 93.9 kWh pack charges on 120V vs. 240V NEMA outlets and 208V apartment pedestals, and which UL-rated adapters you need. Includes 80% NEC amp rules and exact $/mile math.",
+  "quickAnswer": "The Jeep Wagoneer S uses a native CCS1 port (11.0 kW max AC, 200 kW max DC) with destination-only Tesla access: standard V3/V4 Superchargers do not authorize Jeep CCS1 VINs yet, whereas Tesla Magic Dock CCS1 stations and AC Tesla Wall Connectors (with a UL 2251 Tesla-to-J1772 adapter) work at full AC/DC speed. A 20%–80% refill (56.3 kWh) on its 93.9 kWh battery takes 6.59 hours on a 40A NEMA 14-50 outlet ($7.59 on $0.12/kWh TOU) or 7.60 hours on a 208V apartment pedestal, compared with 46.00 hours on a 120V NEMA 5-15 plug (3.4 mi/hr).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front view of a pearl-white luxury midsize electric SUV parked at a modern US suburban apartment EV charging bay, plugged into an outdoor commercial Level 2 pedestal with a sleek black charging cable, crisp morning sunlight with long shadows on clean concrete pavement, 35mm architectural lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Jeep Wagoneer S midsize electric SUV plugged into a US apartment Level 2 pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Jeep Wagoneer S Port Architecture & Destination-Only Tesla Access"
+    },
+    {
+      "type": "p",
+      "text": "For buyers and apartment renters checking **jeep wagoneer s tesla supercharger and nacs compatibility**, the Wagoneer S pairs Stellantis's **93.9 kWh usable battery** (**2.8 mi/kWh**, or **35.7 kWh/100 mi**) with a standard North American **CCS1** charging port. Its upper **J1772** pins accept up to **11.0 kW AC**, while its lower DC pins handle up to **200 kW DC**."
+    },
+    {
+      "type": "p",
+      "text": "In the US, the Jeep Wagoneer S currently operates under **destination-only** Tesla access—meaning physical adapter fitment does not equal Supercharger authorization:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Standard Tesla V3 & V4 Superchargers (Not Authorized):** Even with a UL 2252 NACS-to-CCS1 DC adapter, standard Supercharger stalls reject Wagoneer S authentication until Stellantis completes official network onboarding.",
+        "**Tesla Magic Dock Superchargers (Authorized CCS1):** Stations fitted with integrated Magic Dock CCS1 adapters activate via the Tesla app and fast-charge the Wagoneer S up to its **200 kW DC** ceiling.",
+        "**Tesla Wall Connectors & Destination Chargers (Authorized via AC Adapter):** Apartment garages, hotels, and workplace NACS AC units deliver full **11.0 kW AC** through a **48A UL 2251 Tesla-to-J1772 adapter**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Buy a DC NACS-to-CCS1 Adapter for AC Destination Chargers",
+      "text": "A DC NACS-to-CCS1 adapter leaves the J1772 AC pins unconnected, so it will never charge on a Tesla Wall Connector—and Tesla's V3/V4 DC network still blocks the Wagoneer S. Until Jeep gains official Supercharger authorization, the **AC Tesla-to-J1772 adapter** is the essential Tesla-network tool to carry."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Compatibility, NEC 80% Caps & 208V Apartment Drop"
+    },
+    {
+      "type": "p",
+      "text": "Refilling a **93.9 kWh** midsize electric SUV requires real amperage. Under **NEC Article 625**, continuous EV charging is limited to **80% of the breaker's ampacity**: **12A** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A NEMA 5-20, **24A** on a 30A NEMA 14-30 dryer outlet, **40A** on a 50A NEMA 14-50, and **48A** on a hardwired 60A wallbox (hitting the Wagoneer S's **11.0 kW** onboard AC limit)."
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Wagoneer S (93.9 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "20%–80% Time (56.3 kWh)",
+        "0%–100% Time (93.9 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.4 mi/hr",
+          "46.00 hrs",
+          "76.72 hrs"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "4.6 mi/hr",
+          "34.50 hrs",
+          "57.54 hrs"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "14.4 mi/hr",
+          "10.98 hrs",
+          "18.32 hrs"
+        ],
+        [
+          "Apartment 208V Pedestal (40A cont.)",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "20.7 mi/hr",
+          "7.60 hrs",
+          "12.68 hrs"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "23.9 mi/hr",
+          "6.59 hrs",
+          "10.99 hrs"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "11.00 kW (car cap)",
+          "9.79 kW (89% eff.)",
+          "27.4 mi/hr",
+          "5.75 hrs",
+          "9.59 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **3.4 miles/hour** on a **120V NEMA 5-15** wall plug (**34–41 miles** overnight in 10–12 hours), Level 1 handles short commutes only and takes **46.00 hours** for a 20%–80% recovery. Stepping up to a **40A NEMA 14-50 (6.59 hrs)** or even a **208V commercial apartment pedestal (7.60 hrs, 13.3% slower than 240V)** ensures full morning range after overnight charging."
+    },
+    {
+      "type": "h2",
+      "text": "200 kW CCS1 Fast Charging & Wall-Metered Cost Per Mile"
+    },
+    {
+      "type": "p",
+      "text": "On road trips, the Wagoneer S's **200 kW DC** ceiling lets it take advantage of 350 kW CCS1 dispensers on **Electrify America, EVgo, ChargePoint, Ionna, and Tesla Magic Dock**, adding **56.3 kWh (20%–80%, or 59.89 kWh billed at 94% DCFC efficiency)** in roughly 23–28 minutes. Using canonical **85% L1, 89% L2, and 94% DCFC** wall-to-wheel efficiencies, monthly energy costs split cleanly across US charging tiers:"
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Wagoneer S Cost Per Mile & Monthly Spend (Mild 65°F–75°F vs. Winter 1.28x)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / 100 mi",
+        "Cost / Mile (Mild)",
+        "20%–80% Fill (56.3 kWh)",
+        "1,000 mi/mo (Mild / Winter 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "40.13 kWh",
+          "$0.0482/mi",
+          "$7.59",
+          "$48.15 / $61.64"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "42.02 kWh",
+          "$0.0714/mi",
+          "$11.26",
+          "$71.43 / $91.43"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "40.13 kWh",
+          "$0.0682/mi",
+          "$10.75",
+          "$68.22 / $87.32"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "40.13 kWh",
+          "$0.1164/mi",
+          "$18.34",
+          "$116.37 / $148.95"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "40.13 kWh",
+          "$0.1364/mi",
+          "$21.51",
+          "$136.43 / $174.63"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh · 94%",
+          "37.99 kWh",
+          "$0.1482/mi",
+          "$23.36",
+          "$148.18 / $189.67"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh · 94%",
+          "37.99 kWh",
+          "$0.2128/mi",
+          "$33.54",
+          "$212.77 / $272.34"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **1,000 miles/month**, **$0.12/kWh home TOU ($48.15/mo)** saves **$75.06/month** vs. a **28 MPG regular-gas SUV at $3.45/gal ($123.21/mo)** and **$100.06/month** vs. a **28 MPG premium-gas luxury SUV at $4.15/gal ($148.21/mo)**. Shared **$0.29/kWh apartment L2 ($116.37/mo)** still beats regular gas, whereas **$0.56/kWh peak DCFC ($212.77/mo mild; $272.34/mo in 15°F–25°F winters)** costs far more than gasoline unless offset with off-peak rates or a monthly pass (one 59.89-kWh 20%–80% stop breaks even on a $7/mo pass saving $0.14/kWh)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEMA 14-50 GFCI Tripping & Apartment Right-to-Charge Protections",
+      "text": "Under 2020/2023 NEC rules, newly wired garage NEMA 14-50 outlets require GFCI breakers—which can nuisance-trip when combined with a portable EVSE's internal ground-fault sensor during 7-hour Wagoneer S sessions. Hardwiring a wallbox on a non-GFCI 60A breaker solves this and unlocks the full 11.0 kW AC speed; renters in Right-to-Charge states can also pursue tenant-funded Level 2 installs."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Chargers, Adapters & Road-Trip Gear for the Wagoneer S"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**40A Portable NEMA 5-15 / 14-50 EVSE:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** adjusts down to 16A/24A on smaller circuits or hits 40A (9.60 kW) on NEMA 14-50 outlets.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks full 11.0 kW AC power at NACS Wall Connectors.",
+        "**20ft Shared-Pedestal Extension:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66)** bridges tight apartment stalls when an adjacent space blocks cord reach.",
+        "**12V & Tire Pressure Backup:** Keep a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (12V Lithium, UL 2743)** for winter 12V battery lockouts and a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, Auto Shutoff ±1 PSI)** to keep 2.8 mi/kWh efficiency steady."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Jeep Wagoneer S Charging Compatibility Guide"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Filter route planners for CCS1 and Tesla Magic Dock hubs",
+          "text": "Skip standard V3/V4 Superchargers until Jeep receives official network authorization; stick to 200–350 kW CCS1 stalls."
+        },
+        {
+          "name": "Pack a 48A UL 2251 Tesla-to-J1772 adapter for AC stops",
+          "text": "Turn hotel and apartment Tesla Wall Connectors into 11.0 kW Level 2 chargers overnight."
+        },
+        {
+          "name": "Enforce NEC 80% amperage limits on garage outlets",
+          "text": "Cap continuous draw at 12A (15A 120V), 24A (30A NEMA 14-30), or 40A (50A NEMA 14-50)."
+        },
+        {
+          "name": "Account for 208V commercial voltage drop in apartments",
+          "text": "Expect 8.32 kW instead of 9.60 kW on 40A apartment pedestals—still fast enough for a 7.60-hour overnight 20%–80% charge."
+        },
+        {
+          "name": "Activate a DCFC pass whenever taking road trips",
+          "text": "At 59.89 billed kWh per 20%–80% fill, a single fast-charge session covers a typical $7/mo discount membership."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Jeep Wagoneer S electricity costs across 120V, 208V apartment L2, and 200 kW CCS1 fast chargers with the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Jeep Wagoneer S charge at Tesla Superchargers?",
+      "a": "Only at Tesla Magic Dock Superchargers equipped with built-in CCS1 adapters. Because Jeep currently has destination-only Tesla status, standard V3 and V4 Superchargers reject Wagoneer S vehicles even if you use a third-party NACS-to-CCS1 DC adapter."
+    },
+    {
+      "q": "How fast does a Jeep Wagoneer S charge at Tesla Destination Chargers?",
+      "a": "With a 48A UL 2251 Tesla-to-J1772 AC adapter, the Wagoneer S accepts up to its full 11.0 kW onboard AC limit on 240V Tesla Wall Connectors (or ~9.5 kW at 48A on 208V commercial units), refilling 20%–80% in roughly 5.75 to 6.7 hours."
+    },
+    {
+      "q": "Is a NEMA 14-50 outlet fast enough for a 93.9 kWh Jeep Wagoneer S?",
+      "a": "Yes. At the NEC 80% limit of 40A on 240V (9.60 kW wall / 8.54 kW net), a NEMA 14-50 adds 23.9 miles/hour and completes a 20%–80% refill (56.3 kWh) in 6.59 hours—easily fitting inside an overnight window."
+    },
+    {
+      "q": "Why does 120V Level 1 take so long on the Jeep Wagoneer S?",
+      "a": "A 15A 120V NEMA 5-15 outlet caps at 12A continuous (1.44 kW wall / 1.22 kW net after 15% Level 1 loss). On a 2.8 mi/kWh, 93.9 kWh SUV, that adds only 3.4 miles/hour—taking 46.00 hours for a 20%–80% charge."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/toyota-prius-prime-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-wrangler-4xe-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-sportage-phev-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

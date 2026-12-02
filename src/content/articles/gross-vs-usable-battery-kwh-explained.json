@@ -1,0 +1,238 @@
+{
+  "slug": "gross-vs-usable-battery-kwh-explained",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/gross-vs-usable-battery-kwh-explained/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "gross vs usable ev battery capacity",
+  "title": "Gross vs. Usable kWh Battery Capacity: Why a 77 kWh Pack Bills 82 kWh",
+  "seoTitle": "Gross vs. Usable EV Battery kWh: Why a 77 kWh Pack Bills 82+ kWh",
+  "metaDescription": "Gross vs. usable battery buffers (4%–22%) plus 85%–94% wall losses mean a 77 kWh pack bills 81.9–90.6 kWh from 0–100%. Run your pack in our EV calculator.",
+  "excerpt": "Decode why EV window stickers list one battery size, EPA specs show another, and your utility meter or DC fast-charger receipt bills even more. Understand top-and-bottom lithium-ion buffers on US EVs and PHEVs plus exact 85%–94% wall-to-battery session costs.",
+  "quickAnswer": "Automakers lock away 4% to 10% of gross battery capacity on BEVs (such as 77.0 kWh usable inside an 82.0 kWh gross pack) and 18% to 25% on PHEVs (such as 14.5 kWh usable inside an 18.1 kWh gross pack) to prevent premature voltage degradation. Yet recharging a 77.0 kWh usable pack from 0% to 100% still bills 81.91 kWh at a DC fast charger (94% efficiency, $45.87 at $0.56/kWh), 86.52 kWh on a 240V Level 2 meter (89% efficiency, $14.71 at $0.17/kWh), and 90.59 kWh on a 120V outlet (85% efficiency, $15.40 at $0.17/kWh)—explaining why a '77 kWh' pack regularly bills 82+ kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial three-quarter photograph of a modern electric crossover SUV parked inside a clean US residential garage beside a wall-mounted Level 2 charger with illuminated status bar, subtle concrete floor reflection, soft cool daylight entering from the open garage doorway, shallow depth of field, photorealistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Modern electric crossover charging from a residential wall-mounted Level 2 charger in a clean garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Three Different kWh Numbers Attached to Every EV Pack"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers and new owners regularly spot three conflicting numbers for the same car: **gross battery capacity** (`82.0 kWh`), **net usable capacity** (`77.0 kWh`), and **wall-billed kWh** (`81.9 to 90.6 kWh` on a full fill). Mixing them up leads to flawed range expectations, confusing fast-charging receipts, and miscalculated cost-per-mile budgets."
+    },
+    {
+      "type": "p",
+      "text": "**Gross kWh** is the raw nameplate energy stored across every lithium-ion cell inside the pack from absolute physical empty (~2.5V–2.8V per cell) to maximum chemical full (~4.2V per cell). Because running lithium cells all the way to those voltage cliffs triggers rapid electrolyte breakdown and plating, battery management systems (BMS) reserve hidden **top and bottom buffers**, leaving **usable kWh**—the exact energy actually available to spin your wheels between 0% and 100% on the dashboard."
+    },
+    {
+      "type": "h2",
+      "text": "Gross vs. Usable Buffers: BEVs (4%–10%) vs. PHEVs (18%–25%)"
+    },
+    {
+      "type": "p",
+      "text": "While pure battery EVs typically reserve **4% to 10%** of gross pack size, **plug-in hybrids (PHEVs)** hold back **18% to 25%** because their tiny packs experience **200 to 350 full equivalent cycles per year** (versus ~40 cycles/year on a 77 kWh BEV) and must retain reserve charge for hybrid boost when the dashboard shows `0 EV miles`:"
+    },
+    {
+      "type": "table",
+      "caption": "Typical US BEV & PHEV Gross Capacity, Hidden Buffer & Wall-Billed Full-Charge Math",
+      "headers": [
+        "Representative US Pack Profile",
+        "Gross kWh",
+        "Usable kWh (Buffer %)",
+        "120V L1 Bill (85% Eff)",
+        "240V L2 Bill (89% Eff)",
+        "DCFC Bill (94% Eff)"
+      ],
+      "rows": [
+        [
+          "Compact BEV (e.g., 64 kWh class)",
+          "64.0 kWh",
+          "60.0 kWh (6.3%)",
+          "70.59 kWh ($12.00 @ $0.17)",
+          "67.42 kWh ($11.46 @ $0.17)",
+          "63.83 kWh ($35.74 @ $0.56)"
+        ],
+        [
+          "Midsize BEV (77 kWh class)",
+          "82.0 kWh",
+          "77.0 kWh (6.1%)",
+          "90.59 kWh ($15.40 @ $0.17)",
+          "86.52 kWh ($14.71 @ $0.17)",
+          "81.91 kWh ($45.87 @ $0.56)"
+        ],
+        [
+          "Long-Range SUV (98 kWh class)",
+          "98.0 kWh",
+          "91.0 kWh (7.1%)",
+          "107.06 kWh ($18.20 @ $0.17)",
+          "102.25 kWh ($17.38 @ $0.17)",
+          "96.81 kWh ($54.21 @ $0.56)"
+        ],
+        [
+          "Midsize PHEV (18.1 kWh class)",
+          "18.1 kWh",
+          "14.5 kWh (19.9%)",
+          "17.06 kWh ($2.90 @ $0.17)",
+          "16.29 kWh ($2.77 @ $0.17)",
+          "N/A (AC L2 Only)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why a 77 kWh Usable Pack Still Bills 82+ kWh on a Full Charge"
+    },
+    {
+      "type": "p",
+      "text": "When drivers plug a nearly empty **77.0 kWh usable** crossover into a public DC fast charger or home wallbox and see **81.9 to 86.5 kWh billed**, many suspect a faulty dispenser meter or hidden battery capacity. In reality, you are strictly paying **wall-to-battery conversion losses** on the **77.0 kWh usable** space:"
+    },
+    {
+      "type": "table",
+      "caption": "Exact Session Costs for a 77.0 kWh Usable Pack (0%–100% vs. 10%–90% = 61.6 kWh Net)",
+      "headers": [
+        "Charging Tier & Rate",
+        "Efficiency",
+        "0%–100% Fill (77.0 Net kWh)",
+        "10%–90% Fill (61.6 Net kWh)",
+        "PHEV Fill (14.5 Net kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh L2)",
+          "89%",
+          "86.52 kWh ($10.38)",
+          "69.21 kWh ($8.31)",
+          "16.29 kWh ($1.96)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L1 120V)",
+          "85%",
+          "90.59 kWh ($15.40)",
+          "72.47 kWh ($12.32)",
+          "17.06 kWh ($2.90)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2 240V)",
+          "89%",
+          "86.52 kWh ($14.71)",
+          "69.21 kWh ($11.77)",
+          "16.29 kWh ($2.77)"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh L2)",
+          "89%",
+          "86.52 kWh ($25.09)",
+          "69.21 kWh ($20.07)",
+          "16.29 kWh ($4.72)"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh L2)",
+          "89%",
+          "86.52 kWh ($29.42)",
+          "69.21 kWh ($23.53)",
+          "16.29 kWh ($5.54)"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "81.91 kWh ($31.95)",
+          "65.53 kWh ($25.56)",
+          "N/A"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "81.91 kWh ($45.87)",
+          "65.53 kWh ($36.70)",
+          "N/A"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Calculate Cost Per Mile Using Gross Pack Size",
+      "text": "Your driving range comes exclusively from usable kWh (77.0 kWh, not 82.0 kWh gross), while your electric bill comes from wall kWh (usable kWh ÷ 0.85, 0.89, or 0.94). Assuming 82 kWh of driving energy inflates expected highway range by 6.5%—a risky miscalculation on winter interstates."
+    },
+    {
+      "type": "h2",
+      "text": "How Buffers Affect Apartment 120V Timers, Cold Weather & Used-EV Health"
+    },
+    {
+      "type": "p",
+      "text": "Understanding gross versus usable buffers clears up three practical US ownership puzzles:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Why '100% Daily' Hurts Some EVs Less Than Others:** Vehicles with a generous 7% to 9% top/bottom buffer protect cells even at 100% dash display, whereas packs with tight 3% to 4% buffers benefit much more from an 80% daily limit on NMC chemistry.",
+        "**Why Early Degradation Feels Invisible:** Some automakers slowly unlock small portions of the hidden buffer or maintain steady usable kWh during the first 30,000 miles—even as gross capacity edges down 2%.",
+        "**PHEV Gas Break-Even Math:** On a `14.5 kWh usable` PHEV delivering `38 EV miles` (`38.2 kWh/100 mi`), a `$4.72` fill at `$0.29/kWh` apartment Level 2 equals **`$0.124/mi`**, essentially tying `$3.45/gal` regular gas at `28 mpg` (`$0.123/mi`)—so PHEVs at shared apartment L2 stations rely on lower utility rates (`$0.12–$0.17/kWh`) to generate real fuel savings."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Verify Your Vehicle's True Usable kWh & Wall Loss"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Separate EPA usable kWh from automaker marketing gross kWh",
+          "text": "Check EPA test certification sheets or OBD-II data rather than brochure headlines; European and US brochures often cite gross kWh even when 5 to 7 kWh are locked away."
+        },
+        {
+          "name": "Read real 'Remaining Energy (kWh)' via OBD-II",
+          "text": "Plug an OBDLink CX BLE 5.1 OBD-II adapter (Overvoltage Safe, CCS1/J1772/NACS compatible) into your diagnostic port to view exact BMS usable energy vs. raw cell pack capacity before buying a used EV."
+        },
+        {
+          "name": "Plan road trips around 10%–80% usable kWh only",
+          "text": "On a 77.0 kWh usable crossover, the fast-charging sweet spot (10% to 80%) holds 53.9 net kWh—not 82 kWh. Plan highway legs around 70% of usable capacity to avoid 80%–100% taper wait times."
+        },
+        {
+          "name": "Keep tire rolling losses in check so usable kWh goes farther",
+          "text": "Every 1% efficiency loss effectively shrinks your usable pack. Keep tires at cold door-jamb PSI with a Fanttik X8 Apex cordless inflator (Auto Shutoff ±1 PSI) to protect full usable range."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact fill-up cost using usable kWh and wall efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), or compare home vs. public rates in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why did my DC fast charger bill me 82 kWh when my car only has a 77 kWh battery?",
+      "a": "Because a 77.0 kWh usable battery running at 94% DC fast-charging efficiency (6% conversion, cable, and cooling loss) requires 81.91 billed kWh from the dispenser to refill from 0% to 100%. You are not unlocking the 82 kWh gross buffer—you are paying for normal charging losses on the 77 kWh usable space."
+    },
+    {
+      "q": "Why do PHEVs hide 18% to 25% of gross capacity compared with 5% to 7% on BEVs?",
+      "a": "A plug-in hybrid drains and recharges its smaller 10–18 kWh battery 200 to 350 times per year versus ~40 cycles per year on a 77 kWh BEV, and it must always retain a bottom charge reserve to run hybrid regenerative assist even when EV range reads zero. Wide top and bottom buffers keep the pack within a gentle state-of-charge window for 10+ years."
+    },
+    {
+      "q": "Does charging on a 120V apartment outlet cost more per full battery fill than 240V Level 2?",
+      "a": "Yes. Because 120V Level 1 runs at 85% efficiency (15% loss) compared with 89% (11% loss) on 240V Level 2, refilling 77.0 usable kWh pulls 90.59 wall kWh on 120V versus 86.52 wall kWh on 240V. At the $0.17/kWh US residential average, that costs $15.40 versus $14.71 per full 0%–100% fill."
+    },
+    {
+      "q": "Can I unlock my EV's gross battery buffer for extra emergency range?",
+      "a": "No—automakers lock gross buffers inside firmware to prevent cell damage and warranty claims. A tiny bottom reserve below 0% dashboard display exists on most EVs (often 1 to 3 kWh, giving 3 to 10 emergency crawl miles), but relying on it risks sudden high-voltage contactor shutdown and towing bills."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/800-volt-vs-400-volt-dc-fast-charging-losses/",
+    "/ev-charging-efficiency-and-kwh-math/why-dashboard-mi-per-kwh-undercounts-electric-bill/",
+    "/ev-charging-efficiency-and-kwh-math/rain-and-wet-pavement-rolling-resistance-ev/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "slug": "portland-me-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/portland-me-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost portland me",
+  "title": "EV Charging Cost in Portland, ME: Home vs. Public",
+  "seoTitle": "Portland, ME EV Charging Cost: CMP TOU vs. Public DCFC",
+  "metaDescription": "Portland, ME EV charging runs $0.056/mi ($56.18/mo) on CMP TOU vs. $0.106/mi apartment L2 and $3.42/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Central Maine Power residential rates of $0.26/kWh and $0.18/kWh off-peak TOU shape EV economics against $3.42/gal Portland gasoline, while Efficiency Maine rebates help unlock apartment Level 2 stalls. Compare every charging tier, winter heating draw, and PHEV break-even thresholds.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Portland, ME costs $56.18/mo ($0.0562/mi) on Central Maine Power's $0.18/kWh off-peak Time-of-Use tier, $81.15/mo ($0.0811/mi) on $0.26/kWh standard residential Level 2, and $106.12/mo ($0.1061/mi) at $0.34/kWh apartment shared Level 2. Compared to $3.42/gal local regular gasoline ($122.14/mo at 28 MPG), CMP TOU saves $65.96/mo, whereas $0.55/kWh public DC fast charging ($162.53/mo) runs $40.39/mo higher than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp coastal morning photograph of a silver electric hatchback plugged into a wall-mounted Level 2 charger beside a cedar-shingled and brick duplex apartment driveway in Portland, Maine, bare winter oaks and Casco Bay mist in the distance, soft natural daylight, realistic photography, zero text, zero street signs with words, zero logos, zero watermarks.",
+    "alt": "Silver electric hatchback charging outside a cedar-shingled apartment duplex in Portland, Maine"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Central Maine Power Tariffs vs. $3.42/gal Portland Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "**Central Maine Power (CMP)** bills standard Portland residential electricity near **$0.26/kWh**, while off-peak **Time-of-Use (TOU)** lowers overnight EV charging to **$0.18/kWh**. At **$3.42/gal regular gasoline**, a **28 MPG** ICE commuter spends **$0.1221/mi ($122.14 per 1,000 miles)** and a **48 MPG** hybrid spends **$0.0712/mi ($71.25/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Factoring in real **wall-to-wheel conversion efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DCFC), a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DC fast chargers. On CMP's `$0.18/kWh` off-peak rate, 1,000 miles drops to **$56.18/mo**—undercutting both 28 MPG gasoline (**$65.96/mo saved**) and a 48 MPG hybrid (**$15.07/mo saved**)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Portland, ME Break-Even: $0.391/kWh on Level 2 vs. $0.413/kWh on DCFC",
+      "text": "Against **$3.42/gal** gas (**$122.14/mo** at 28 MPG), a 3.6 mi/kWh Model Y breaks even at **$0.391/kWh** on Level 2 and **$0.413/kWh** on DC fast charging. Standard `$0.26/kWh` residential (**$81.15/mo**) and `$0.34/kWh` apartment Level 2 (**$106.12/mo**) beat gasoline in mild weather, while un-discounted **$0.55/kWh** Portland DCFC (**$162.53/mo**) costs **$40.39/mo more** than gas."
+    },
+    {
+      "type": "h2",
+      "text": "Portland, ME EV Charging Cost by Tier and Coastal Winter Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Freezing winters in Portland, ME (`15°F–25°F`) add **~22% to 28%** (`1.28x` Freezing Winter benchmark) to `kWh/100 mi` consumption for cabin and pack heating, while **95°F+** summer days add **13%** (`1.13x`). In winter cold, `$0.34/kWh` apartment Level 2 rises to **$135.83/mo**—crossing above `$122.14/mo` gasoline—while CMP off-peak TOU stays at **$71.91/mo**, preserving over **$50/mo** in winter fuel savings."
+    },
+    {
+      "type": "table",
+      "caption": "Portland, ME 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (CMP / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x",
+        "15°F–25°F Winter 1.28x",
+        "Mild vs. $3.42/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU (CMP)",
+          "$0.18/kWh (89%)",
+          "312.1 kWh",
+          "$0.0562/mi | $56.18/mo",
+          "$0.0635/mi | $63.48/mo",
+          "$0.0719/mi | $71.91/mo",
+          "Saves $65.96/mo"
+        ],
+        [
+          "Home L2 Standard Res (CMP)",
+          "$0.26/kWh (89%)",
+          "312.1 kWh",
+          "$0.0811/mi | $81.15/mo",
+          "$0.0917/mi | $91.70/mo",
+          "$0.1039/mi | $103.87/mo",
+          "Saves $40.99/mo"
+        ],
+        [
+          "Home L1 120V Outlet (CMP)",
+          "$0.26/kWh (85%)",
+          "326.8 kWh",
+          "$0.0850/mi | $84.97/mo",
+          "$0.0960/mi | $96.01/mo",
+          "$0.1088/mi | $108.76/mo",
+          "Saves $37.18/mo"
+        ],
+        [
+          "Apartment Shared L2 / Public L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.1061/mi | $106.12/mo",
+          "$0.1199/mi | $119.91/mo",
+          "$0.1358/mi | $135.83/mo",
+          "Saves $16.03/mo"
+        ],
+        [
+          "Public DCFC Off-Peak",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.1152/mi | $115.25/mo",
+          "$0.1302/mi | $130.23/mo",
+          "$0.1475/mi | $147.52/mo",
+          "Saves $6.89/mo"
+        ],
+        [
+          "Portland Peak Public DCFC",
+          "$0.55/kWh (94%)",
+          "295.5 kWh",
+          "$0.1625/mi | $162.53/mo",
+          "$0.1837/mi | $183.66/mo",
+          "$0.2080/mi | $208.04/mo",
+          "Costs $40.39/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Economics Across Greater Portland Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "At CMP rates, an aerodynamic **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) spends **$49.33/mo** on TOU and **$93.18/mo** on `$0.34/kWh` apartment Level 2, while a **Chevy Equinox EV FWD** (`3.4 mi/kWh`) runs **$59.48/mo** on TOU and **$112.36/mo** on apartment Level 2. Heavy pickups like the **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) reach **$132.79/mo** on flat residential power and **$265.96/mo** on `$0.55/kWh` DCFC. For PHEV drivers facing **$3.42/gal** gas, a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.0900/mi** gas) breaks even at **$0.232/kWh** on Level 2, and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0658/mi** gas) breaks even at **$0.234/kWh**. Only `$0.18/kWh` CMP TOU beats gasoline per mile for those PHEVs; `$0.26/kWh` residential and `$0.34/kWh` apartment Level 2 do not."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Portland, ME (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "CMP TOU ($0.18)",
+        "Residential ($0.26)",
+        "Apartment L2 ($0.34)",
+        "Public DCFC ($0.55)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$49.33/mo ($0.049/mi)",
+          "$71.25/mo ($0.071/mi)",
+          "$93.18/mo ($0.093/mi)",
+          "$142.71/mo ($0.143/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$56.18/mo ($0.056/mi)",
+          "$81.15/mo ($0.081/mi)",
+          "$106.12/mo ($0.106/mi)",
+          "$162.53/mo ($0.163/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$59.48/mo ($0.059/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$172.09/mo ($0.172/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$91.93/mo ($0.092/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$173.65/mo ($0.174/mi)",
+          "$265.96/mo ($0.266/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.090/mi)",
+          "$0.0697/mi EV",
+          "$0.1007/mi EV (gas cheaper)",
+          "$0.1317/mi EV (gas cheaper)",
+          "Gas cheaper above $0.232/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.066/mi)",
+          "$0.0506/mi EV",
+          "$0.0730/mi EV (gas cheaper)",
+          "$0.0955/mi EV (gas cheaper)",
+          "Gas cheaper above $0.234/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Efficiency Maine Multifamily Rebates, NEC 80% Caps & Adapters"
+    },
+    {
+      "type": "p",
+      "text": "Maine renters in Bayside, the West End, or South Portland benefit from **Efficiency Maine rebates** that subsidize multifamily property Level 2 installations—giving apartment associations and landlords a direct financial incentive to wire dedicated charging bays rather than forcing tenants onto `$0.55/kWh` corridor fast chargers. Even accessing a 120V residential outlet (`$84.97/mo` at `$0.26/kWh`) cuts monthly costs by **$77.56/mo** compared to peak public DCFC."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rules & Coastal Maine Hardware Specs",
+      "text": "Enforce **NEC 80% continuous load limits** whenever plugging into duplex or garage outlets: **12A max** on a 15A 120V circuit, **24A max** on a 30A 240V dryer outlet, and **40A max** on a 50A circuit. A **16A–40A adjustable SAE J1772 portable EVSE** (**110V–240V Dual**) with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** moisture resistance stands up to coastal Maine sleet and salt air. Heading up I-95 or I-295, CCS1 EVs gain Tesla V3/V4 Supercharger compatibility with a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS drivers using ChargePoint, Blink, or FLO public Level 2 chargers should keep an **80A continuous / 250V AC J1772-to-NACS adapter** (**UL / IP54**) with a **security lock ring**. Review landlord outreach templates in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "Practical Ways to Cut Your Portland, ME Charging Bill"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in CMP off-peak TOU:** Dropping from `$0.26/kWh` residential (`$81.15/mo`) to `$0.18/kWh` overnight (`$56.18/mo`) saves **$24.97/mo**—and flips PHEVs back into EV savings.",
+        "**Use a 25% DCFC pass on highway trips:** On `$0.55/kWh` stations, a **$7/mo** discount pass drops the rate to **$0.413/kWh**, breaking even at **50.9 wall kWh/mo** (~**1.06 Model Y 20%–80% sessions** of 47.9 wall kWh) and matching `$0.413/kWh` gas parity.",
+        "**Pitch Efficiency Maine multifamily rebates to your landlord:** Subsidized installation costs help convert `$0.55/kWh` public reliance into predictable AC garage charging.",
+        "**Compare regional city costs:** See [Sioux Falls, SD](/city-ev-charging-costs/sioux-falls-ev-charging-cost/), [Billings, MT](/city-ev-charging-costs/billings-ev-charging-cost/), and [Columbia, SC](/city-ev-charging-costs/columbia-ev-charging-cost/) on our [US city EV charging costs hub](/city-ev-charging-costs/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Ask your property manager about Efficiency Maine L2 rebates",
+          "text": "Multifamily incentives lower landlord installation costs and get renters off $0.55/kWh corridor fast chargers."
+        },
+        {
+          "name": "Match portable EVSE current to 80% of circuit capacity",
+          "text": "Keep 120V outlets at 12A and 240V dryer/range outlets at 24A–40A for safe overnight winter charging."
+        },
+        {
+          "name": "Pair off-peak charging with a DCFC pass on Maine Turnpike trips",
+          "text": "Past 51 wall kWh/month of fast charging, a 25% pass pays for itself and erases the walk-up premium."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calculate Your Exact Portland, ME Charging Cost"
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Central Maine Power rate and vehicle efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does home EV charging cost in Portland, ME with CMP?",
+      "a": "On Central Maine Power's $0.18/kWh off-peak TOU rate at 89% Level 2 efficiency, 1,000 miles/month in a 3.6 mi/kWh Model Y costs $56.18/mo ($0.0562/mi). Standard $0.26/kWh residential Level 2 costs $81.15/mo ($0.0811/mi), saving $40.99 to $65.96/mo versus $3.42/gal gasoline ($122.14/mo at 28 MPG)."
+    },
+    {
+      "q": "Do Maine programs help apartment renters get Level 2 charging in Portland?",
+      "a": "Yes. Efficiency Maine rebates subsidize multifamily property Level 2 installations, helping landlords and condo associations add shared chargers so residents can avoid $0.55/kWh ($162.53/mo) public DC fast charging."
+    },
+    {
+      "q": "How much do Maine winters increase Portland EV charging costs?",
+      "a": "Freezing 15°F–25°F winters add roughly 22% to 28% (1.28x multiplier) to EV kWh/100 mi demand for cabin and battery heating. That moves CMP TOU from $56.18/mo to $71.91/mo and $0.34/kWh apartment Level 2 from $106.12/mo to $135.83/mo."
+    },
+    {
+      "q": "Is electricity cheaper than gas for a PHEV in Portland, ME?",
+      "a": "Only on CMP's $0.18/kWh TOU tier. Against $3.42/gal gas, a 38 MPG RAV4 Prime ($0.0900/mi) breaks even at $0.232/kWh on Level 2, and a 52 MPG Prius Prime ($0.0658/mi) breaks even at $0.234/kWh—making $0.26/kWh residential and $0.34/kWh apartment Level 2 pricier than burning gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/sioux-falls-ev-charging-cost/",
+    "/city-ev-charging-costs/billings-ev-charging-cost/",
+    "/city-ev-charging-costs/columbia-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

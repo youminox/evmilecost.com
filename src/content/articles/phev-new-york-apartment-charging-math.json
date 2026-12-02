@@ -1,0 +1,249 @@
+{
+  "slug": "phev-new-york-apartment-charging-math",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-new-york-apartment-charging-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev new york apartment charging cost",
+  "title": "NYC & Northeast PHEV Math: ConEd Rates vs. Local Gas",
+  "seoTitle": "NYC & Northeast PHEV Math: ConEd Rates vs. $3.55/Gal Local Gas",
+  "metaDescription": "New York PHEV apartment math: ConEd $0.27/kWh and $0.35 garage L2 lose to $3.55 gas, while $0.16 off-peak TOU wins. Model winter math in our calculator.",
+  "excerpt": "High Con Edison utility tariffs, $0.35/kWh apartment garages, and freezing Northeast winters create treacherous math for New York plug-in hybrid drivers. Compare ConEd TOU, NYC curbside FLO poles, Upstate rates, and $3.55/gal gas before paying to plug in.",
+  "quickAnswer": "At New York's $3.55/gal regular gasoline benchmark ($4.25/gal premium), a Toyota RAV4 Prime (38 MPG, 2.9 mi/kWh) breaks even on 89% Level 2 electricity at $0.241/kWh in mild weather—and just $0.188/kWh in freezing 15°F–25°F Northeast winters (1.28x penalty). That means Con Edison's $0.27/kWh standard residential rate ($0.1046/mi mild, $0.1339/mi winter), NYC FLO curbside poles ($0.25–$0.28/kWh), and $0.35/kWh NYC apartment garages ($0.1356–$0.1736/mi) all cost more per mile than $3.55/gal gas ($0.0934/mi). Only ConEd's $0.16/kWh off-peak TOU ($0.0620–$0.0793/mi) and Upstate NY $0.12/kWh TOU tariffs beat gasoline year-round.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial overcast winter street photograph in a New York City residential neighborhood showing a plug-in hybrid crossover parked curbside next to a sleek dark municipal Level 2 street-pole charger alongside brownstone apartment buildings, crisp urban pavement with light winter frost, 35mm documentary style, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Plug-in hybrid crossover parked beside an urban curbside Level 2 pole charger in New York City"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why New York City Electricity Tariffs Defeat Standard PHEV Math"
+    },
+    {
+      "type": "p",
+      "text": "New York drivers face a deceptive utility trap: **Con Edison** charges **$0.27/kWh** on standard residential meters across NYC and Westchester, while **NYC apartment shared garages average $0.35/kWh** and **FLO curbside poles bill $0.25/kWh (member) to $0.28/kWh (standard)**. Meanwhile, local regular gasoline averages **$3.55/gallon** (`$4.25/gal` for premium)—meaning [plug-in hybrid](/phev-electric-vs-gas-costs/) drivers who plug in without checking their meter rate silently pay *more* per mile than buying gas."
+    },
+    {
+      "type": "p",
+      "text": "Using 89% Level 2 wall-to-wheel efficiency (`85%` on 120V Level 1), a **52 MPG Toyota Prius Prime** (`$0.0683/mi` on `$3.55/gal` gas) breaks even at **$0.243/kWh** in mild weather—and drops to **$0.190/kWh** in `15°F–25°F` freezing winters (`1.28x` energy penalty). A **38 MPG Toyota RAV4 Prime** (`$0.0934/mi` gas) breaks even at **$0.241/kWh** mild and **$0.188/kWh** in winter. Every single non-TOU residential, curbside, and apartment garage rate in NYC sits *above* those thresholds."
+    },
+    {
+      "type": "h2",
+      "text": "ConEd, NYC Curbside FLO & Upstate NY Rates vs. $3.55/Gal Gas"
+    },
+    {
+      "type": "p",
+      "text": "Upstate metros like **Buffalo, Rochester, and Albany** (served by National Grid and RG&E) enjoy lower **$0.19–$0.21/kWh residential** and **$0.12/kWh off-peak TOU** rates, though **`$0.32–$0.33/kWh` apartment garages** still lose to `$3.55/gal` gas. The table below compares mild and `15°F–25°F` winter costs across New York's real tariffs."
+    },
+    {
+      "type": "table",
+      "caption": "New York State PHEV Electric Cost/Mi (Mild 65°F–75°F vs. 15°F–25°F Winter 1.28x) vs. $3.55/gal Regular Gas",
+      "headers": [
+        "NY Utility / Charging Tier",
+        "Rate ($/kWh)",
+        "Prius Prime (Gas: $0.0683/mi)",
+        "RAV4 Prime (Gas: $0.0934/mi)",
+        "Volvo XC60 ($4.25 Prem: $0.1518/mi)"
+      ],
+      "rows": [
+        [
+          "Upstate NY TOU (Buffalo / Albany)",
+          "$0.12 L2",
+          "$0.0337 mild / $0.0431 winter",
+          "$0.0465 mild / $0.0595 winter",
+          "$0.0586 mild / $0.0750 winter"
+        ],
+        [
+          "ConEd Off-Peak TOU (NYC / Westchester)",
+          "$0.16 L2",
+          "$0.0449 mild / $0.0575 winter",
+          "$0.0620 mild / $0.0793 winter",
+          "$0.0782 mild / $0.1000 winter"
+        ],
+        [
+          "Upstate NY Residential Avg (RG&E)",
+          "$0.20 L2",
+          "$0.0562 mild / $0.0719 winter",
+          "$0.0775 mild / $0.0992 winter",
+          "$0.0977 mild / $0.1251 winter"
+        ],
+        [
+          "NYC Curbside FLO Member L2",
+          "$0.25 L2",
+          "$0.0702 mild / $0.0899 winter",
+          "$0.0969 mild / $0.1240 winter",
+          "$0.1221 mild / $0.1563 winter"
+        ],
+        [
+          "ConEd Standard Residential (L2)",
+          "$0.27 L2",
+          "$0.0758 mild / $0.0971 winter",
+          "$0.1046 mild / $0.1339 winter",
+          "$0.1319 mild / $0.1688 winter"
+        ],
+        [
+          "ConEd Standard Residential (120V L1)",
+          "$0.27 L1 (85%)",
+          "$0.0794 mild / $0.1016 winter",
+          "$0.1095 mild / $0.1402 winter",
+          "$0.1381 mild / $0.1768 winter"
+        ],
+        [
+          "NYC Curbside FLO Standard L2",
+          "$0.28 L2",
+          "$0.0787 mild / $0.1007 winter",
+          "$0.1085 mild / $0.1389 winter",
+          "$0.1368 mild / $0.1751 winter"
+        ],
+        [
+          "NYC Apartment Garage Shared L2",
+          "$0.35 L2",
+          "$0.0983 mild / $0.1258 winter",
+          "$0.1356 mild / $0.1736 winter",
+          "$0.1710 mild / $0.2189 winter"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NY Real Property Law § 339-ll & NYC Garage Surcharge Reality",
+      "text": "Under **New York Real Property Law § 339-ll**, condo owners hold statutory **Right-to-Charge** protections to install dedicated metered charging in their assigned spaces, whereas **NYC apartment renters** have no statewide tenant mandate and rely on curbside **FLO Level 2 poles** or commercial parking garages. Beware NYC attended-garage contracts that tack `$2–$3/hr` parking surcharges or flat monthly EV fees onto **`$0.35/kWh` electricity**—always verify total effective `$/kWh` before paying to plug in a PHEV."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly 1,000-Mile NYC & Northeast PHEV Budgets (Mild vs. Winter)"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a **1,000-mile/month** commuter running **80% EV / 20% gasoline** against **0% EV (all hybrid gas)** at `$3.55/gal`. Notice how `15°F–25°F` freezing winters (`1.28x` draw plus automatic combustion engine warm-ups below ~14°F on many models) turn marginal charging tiers into clear losses."
+    },
+    {
+      "type": "table",
+      "caption": "New York 1,000-Mile/Month PHEV Budget: 80% EV vs. All-Gas ($3.55/gal Regular Gas)",
+      "headers": [
+        "Charging Scenario (80% EV / 20% Gas)",
+        "Prius Prime (Mild / Winter)",
+        "RAV4 Prime (Mild / Winter)",
+        "Annual Savings vs. Gas (RAV4 Mild)"
+      ],
+      "rows": [
+        [
+          "Upstate NY TOU ($0.12 L2)",
+          "$40.61 / $48.15",
+          "$55.86 / $66.27",
+          "Saves $451/yr vs. gas"
+        ],
+        [
+          "ConEd Off-Peak TOU ($0.16 L2)",
+          "$49.60 / $59.65",
+          "$68.25 / $82.13",
+          "Saves $302/yr vs. gas"
+        ],
+        [
+          "0% EV Hybrid Gas Mode ($3.55/gal)",
+          "$68.27 / $68.27",
+          "$93.42 / $93.42",
+          "Baseline ($0 savings)"
+        ],
+        [
+          "NYC Curbside FLO Member ($0.25 L2)",
+          "$69.83 / $85.56",
+          "$96.17 / $117.87",
+          "Costs $33/yr MORE mild ($293 winter)"
+        ],
+        [
+          "ConEd Standard Res ($0.27 L2)",
+          "$74.32 / $91.32",
+          "$102.37 / $125.81",
+          "Costs $107/yr MORE mild ($389 winter)"
+        ],
+        [
+          "NYC Apartment Garage L2 ($0.35 L2)",
+          "$92.29 / $114.32",
+          "$127.14 / $157.53",
+          "Costs $405/yr MORE mild ($769 winter)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When New York PHEV Drivers Should Plug In vs. Stay on Gas"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Only ConEd $0.16/kWh TOU (or Upstate $0.12/kWh TOU) wins all 12 months:** On a condo or townhouse meter enrolled in ConEd off-peak Time-of-Use (`$0.16/kWh`), charging an 80% EV RAV4 Prime saves **$302/year** in mild months and stays `$11.29/month` cheaper even in `15°F–25°F` January weather.",
+        "**Skip ConEd $0.27/kWh standard residential 120V outlets for regular-gas PHEVs:** At `$0.27/kWh` on 85%-efficient Level 1, electricity costs `$0.0794/mi` (Prius Prime) and `$0.1095/mi` (RAV4 Prime)—both pricier than `$3.55/gal` regular gas! Only `$4.25/gal` premium-fuel PHEVs like the Volvo XC60 Recharge (`$0.1518/mi` gas) still save money on standard ConEd mild-weather rates (`$0.1381/mi` L1).",
+        "**NYC curbside FLO poles ($0.25–$0.28/kWh) help BEVs, not PHEVs:** Curbside FLO stations are lifesavers for full battery-electric street parkers avoiding `$0.59/kWh` NYC DCFC, but for regular-gas PHEVs, `$0.25–$0.28/kWh` sits just above gasoline break-even.",
+        "**Northeast bridge & tunnel garages:** Check our [3.3 kW vs. 6.6 kW onboard charger cost guide](/phev-electric-vs-gas-costs/phev-3-3kw-vs-6-6kw-onboard-charger-cost/) before plugging into hourly Manhattan garages (`$2–$4/hr` yields `$0.61–$1.21/kWh` effective rates!)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Five Steps for New York Apartment & Condo PHEV Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll eligible meters in ConEd or Upstate TOU EV rates",
+          "text": "Condo owners using NY Real Property Law § 339-ll or townhouse renters with dedicated ConEd meters must move off `$0.27/kWh` flat billing to `$0.16/kWh` off-peak TOU."
+        },
+        {
+          "name": "Match cord hardware to NEC 80% limits and cold weather",
+          "text": "For private 120V/240V garages on TOU rates, use an **ETL-listed Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, 28 ft, SAE J1772)** or an **IP65-rated Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)**—never use thin indoor extension cords, as explained in our [apartment extension cord safety guide](/phev-electric-vs-gas-costs/phev-extension-cord-safety-at-apartments/)."
+        },
+        {
+          "name": "Switch to Hybrid Hold mode whenever rates exceed $0.24/kWh mild / $0.19/kWh winter",
+          "text": "In `$0.35/kWh` NYC apartment garages, running 100% hybrid gasoline saves **$405 to $769/year** over plugging in."
+        },
+        {
+          "name": "Hunt free workplace or hotel AC stalls with a UL 2251 adapter",
+          "text": "Carry a **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** to unlock complimentary office and Hudson Valley resort Tesla Wall Connectors."
+        },
+        {
+          "name": "Precondition on wall power only when connected to <= $0.16/kWh TOU",
+          "text": "Warming the cabin before unplugging at `$0.16/kWh` preserves winter EV range, whereas burning `$0.35/kWh` garage electricity to pre-heat costs more than letting the engine warm up on `$3.55/gal` gas."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact ConEd, National Grid, or RG&E rate alongside winter `1.28x` penalties and `$3.55/gal` NY gas in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test condo TOU vs. NYC garage pricing in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it cheaper to charge a PHEV on Con Edison $0.27/kWh electricity or use $3.55/gal NYC gas?",
+      "a": "At $3.55/gal regular gasoline, using gas is cheaper than ConEd's $0.27/kWh standard residential rate. A RAV4 Prime costs $0.1046/mi (Level 2) or $0.1095/mi (120V Level 1) at $0.27/kWh versus $0.0934/mi on gas—and rises to $0.1339/mi in freezing winters. Only ConEd's $0.16/kWh off-peak TOU rate ($0.0620–$0.0793/mi) beats gasoline."
+    },
+    {
+      "q": "Do NYC curbside FLO chargers ($0.25–$0.28/kWh) save money for plug-in hybrids?",
+      "a": "Rarely. Even at the $0.25/kWh FLO member rate, a RAV4 Prime pays $0.0969/mi in mild weather and $0.1240/mi in winter—more than $0.0934/mi on $3.55/gal gasoline. FLO curbside poles are priced to help full BEV renters avoid $0.59/kWh fast charging, not to undercut 38–52 MPG hybrids."
+    },
+    {
+      "q": "Does New York's Right-to-Charge law cover NYC apartment renters?",
+      "a": "New York Real Property Law § 339-ll grants Right-to-Charge protections to condominium unit owners, not rental apartment tenants. Renters in NYC must negotiate garage outlet access with landlords, use free workplace charging, or run hybrid gasoline mode when commercial garages charge $0.35/kWh."
+    },
+    {
+      "q": "How badly do Northeast freezing winters hurt New York PHEV charging math?",
+      "a": "Temperatures between 15°F and 25°F trigger a 28% electric consumption penalty (1.28x factor), compressing a RAV4 Prime's break-even rate at $3.55/gal gas from $0.241/kWh down to $0.188/kWh—pushing even $0.20/kWh Upstate NY standard residential rates above gasoline parity until spring."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/phev-3-3kw-vs-6-6kw-onboard-charger-cost/",
+    "/phev-electric-vs-gas-costs/phev-daily-commute-20-miles-electric-cost/",
+    "/phev-electric-vs-gas-costs/phev-extension-cord-safety-at-apartments/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

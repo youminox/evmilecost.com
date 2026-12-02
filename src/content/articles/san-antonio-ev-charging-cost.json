@@ -1,0 +1,308 @@
+{
+  "slug": "san-antonio-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/san-antonio-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost san antonio tx",
+  "title": "EV Charging Cost in San Antonio, TX: CPS Energy, Apartments & DCFC",
+  "seoTitle": "San Antonio, TX EV Charging Cost: CPS Energy, Apt L2 & DCFC",
+  "metaDescription": "San Antonio, TX EV charging costs $0.025/mi on $0.08/kWh CPS Energy TOU ($24.97/mo) vs $130.02/mo DCFC and $2.95/gal gas. Run our calculator.",
+  "excerpt": "CPS Energy municipal electric rates make San Antonio one of the cheapest US cities for home EV charging at $0.025–$0.037/mi, even against $2.95/gal gas. Compare CPS off-peak TOU, apartment shared Level 2 costs, Texas tenant access rules, and summer A/C load.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in San Antonio, TX costs just **$24.97/mo ($0.025/mi)** on **$0.08/kWh CPS Energy off-peak TOU**, **$37.45/mo ($0.037/mi)** on **$0.12/kWh standard residential**, and **$78.03/mo ($0.078/mi)** on **$0.25/kWh apartment shared Level 2**. Because local gas averages **$2.95/gal ($105.36/mo at 28 MPG)**, relying on **$0.44/kWh peak public DCFC ($130.02/mo)** costs **$24.66/mo more** than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm morning sunlight in San Antonio Texas illuminating a modern limestone and stucco apartment complex courtyard where a metallic gray electric crossover is parked under a shaded carport plugged into a Level 2 charger, live oak trees nearby, realistic architectural photography, no text, no logos, no watermarks.",
+    "alt": "Metallic gray electric crossover charging under a shaded limestone apartment carport in San Antonio Texas"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "CPS Energy Municipal Rates vs. $2.95/gal San Antonio Gas"
+    },
+    {
+      "type": "p",
+      "text": "San Antonio's city-owned utility, **CPS Energy**, delivers some of the lowest residential electricity prices in the United States. Flat residential power averages **$0.12/kWh**, while off-peak **Time-of-Use (TOU)** overnight charging settles around **$0.08/kWh**. However, apartment renters without private meters pay roughly **$0.25/kWh** at shared garage Level 2 pedestals and **$0.44/kWh** at public DC fast-charging hubs—while **$2.95/gal regular gasoline** keeps a 28 MPG ICE car at **$105.36/mo** (**$61.46/mo** for a 48 MPG hybrid)."
+    },
+    {
+      "type": "p",
+      "text": "All fueling math below includes **wall-to-wheel charging losses**: **15% loss (85% efficiency)** on 120V Level 1, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on public DCFC. Driving 1,000 miles per month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA, `277.8` battery kWh) consumes **`312.1 wall kWh/mo`** on Level 2, **`326.8 wall kWh/mo`** on Level 1, and **`295.5 wall kWh/mo`** on DCFC in mild conditions."
+    },
+    {
+      "type": "table",
+      "caption": "San Antonio, TX EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "CPS Energy Off-Peak TOU (L2)",
+          "$0.08/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.025/mi",
+          "$24.97/mo",
+          "$299.63/yr"
+        ],
+        [
+          "CPS Energy Residential Standard (L2)",
+          "$0.12/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.037/mi",
+          "$37.45/mo",
+          "$449.44/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.12/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.039/mi",
+          "$39.22/mo",
+          "$470.59/yr"
+        ],
+        [
+          "San Antonio Apartment Shared L2",
+          "$0.25/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.078/mi",
+          "$78.03/mo",
+          "$936.33/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.30/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.089/mi",
+          "$88.65/mo",
+          "$1,063.83/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.44/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.130/mi",
+          "$130.02/mo",
+          "$1,560.28/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.08/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.028/mi",
+          "$28.21/mo",
+          "$338.58/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.44/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.147/mi",
+          "$146.93/mo",
+          "$1,763.12/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($2.95/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.105/mi",
+          "$105.36/mo",
+          "$1,264.29/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($2.95/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.061/mi",
+          "$61.46/mo",
+          "$737.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "CPS Energy Residential ($37.45/mo) Beats a 48 MPG Hybrid ($61.46/mo)",
+      "text": "Even with San Antonio gasoline at **$2.95/gal**, **CPS Energy $0.08/kWh TOU ($24.97/mo)** and **$0.12/kWh flat residential ($37.45/mo)** both undercut a 48 MPG hybrid (**$61.46/mo**) and save **$67.91 to $80.39/mo** versus a 28 MPG gas car (**$105.36/mo**). Shared **$0.25/kWh apartment L2 ($78.03/mo)** also saves **$27.33/mo** against 28 MPG gas—whereas **$0.44/kWh peak public DCFC ($130.02/mo, or $146.93/mo in summer)** runs **$24.66 to $41.57/mo above** pumping gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "CPS Energy EV Programs vs. Apartment and Public Corridor Charging"
+    },
+    {
+      "type": "p",
+      "text": "Unlike deregulated Texas cities such as Houston or Dallas where residents shop retail providers for Free Nights plans, San Antonio is served by municipal **CPS Energy**. That actually simplifies home EV math: standard residential electricity is already **$0.12/kWh**, and CPS Energy's off-peak TOU and managed EV charger rebates reward overnight charging near **$0.08/kWh** without surprise daytime peak spikes. Renters in Stone Oak, Pearl, or Medical Center apartments without garage outlets should look first for **$0.25/kWh** complex Level 2 stalls or free/low-cost workplace ChargePoint stations. Compare metro benchmarks in our [city EV charging costs guide](/city-ev-charging-costs/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "When driving I-35 toward Austin or I-10 toward Houston, off-peak DC fast charging (`~$0.30/kWh`, **$88.65/mo**) keeps EVs cheaper than $2.95/gal gas, and memberships pay off quickly if you fast-charge regularly. On `45 kWh` sessions, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh discount) breaks even at **`50 kWh/mo`** (**2 sessions/month**), **EVgo PlusMAX** (`$12.99/mo`, removing the $0.99 session fee) breaks even at **2 sessions/month**, and **Tesla Supercharger Membership** (`$12.99/mo`) turns net-positive at **3 sessions/month** (`93 kWh`). Review pass details in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in San Antonio (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Low CPS Energy residential electricity lets every vehicle class—from compact sedans to full-size pickups—run dramatically cheaper on home power than $2.95/gal gasoline. A **Ford F-150 Lightning ER** (`2.2 mi/kWh`) costs just **$40.86/mo** on TOU and **$61.29/mo** on flat **$0.12/kWh** residential rates. For plug-in hybrids, **$2.95/gal** fuel sets a strict Level 2 break-even of **`$0.200/kWh`** (`$0.191/kWh` on Level 1) for a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG`): **$0.08–$0.12/kWh** home charging saves $31–$47/mo over gas (**$77.63/mo**), whereas **$0.25/kWh apartment L2 ($96.87/mo)** costs **$19.24/mo more** than hybrid gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in San Antonio, TX (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "CPS TOU ($0.08)",
+        "Residential ($0.12)",
+        "Apartment L2 ($0.25)",
+        "Public DCFC ($0.44)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$20.90/mo",
+          "$31.36/mo",
+          "$65.33/mo",
+          "$108.86/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$24.97/mo",
+          "$37.45/mo",
+          "$78.03/mo",
+          "$130.02/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo",
+          "$39.66/mo",
+          "$82.62/mo",
+          "$137.67/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo",
+          "$43.49/mo",
+          "$90.61/mo",
+          "$151.00/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo",
+          "$61.29/mo",
+          "$127.68/mo",
+          "$212.77/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$31.00/mo (EV)",
+          "$46.49/mo (EV)",
+          "$96.87/mo (EV)",
+          "$77.63/mo (Gas)",
+          "$0.200/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Texas Tenant Access, CPS Energy Rebates & Garage Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Because Texas has **no statewide tenant Right-to-Charge mandate**, San Antonio apartment residents cannot force landlords to install Level 2 pedestals—making attached-garage units with standard 120V/240V receptacles or existing complex ChargePoint chargers especially valuable. Elsewhere in deregulated Texas markets, retail electric choice lets eligible renters pick Free Nights plans, whereas inside San Antonio homeowners and metered-garage tenants benefit directly from CPS Energy's low **$0.12/kWh** baseline and charger rebates. Check rebate details in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "San Antonio Garages: NEC 80% Continuous Load & UL 2252 Adapters",
+      "text": "For San Antonio townhomes, rental houses, or detached apartment garages with an available receptacle, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** includes swappable NEMA 5-15 and 14-50 plugs, `16A–40A` adjustable output, and `FCC & IP65` protection. Respect the **NEC 80% continuous-load limit**: cap draw at **12A** on a 15A 120V NEMA 5-15 outlet or **40A** on a dedicated 50A 240V NEMA 14-50 circuit. For CCS1 vehicles using Texas I-35/I-10 Tesla V3/V4 Superchargers, pack a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**, and NACS owners using shared apartment J1772 pedestals should carry a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "South-Central Texas Heat Load and How to Maximize EV Savings"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hot summer A/C penalty (95°F+):** Peak June–September afternoon heat in San Antonio adds roughly **10% to 14%** (`1.13x` benchmark) for cabin cooling and battery thermal loops. Model Y Level 2 energy rises from `312.1 kWh` to **`352.7 kWh/mo`**, nudging CPS Energy TOU from **$24.97 to $28.21/mo** and peak $0.44/kWh DCFC from **$130.02 to $146.93/mo**.",
+        "**Mild winters protect year-round range:** San Antonio avoids the 28% winter heating penalty seen in northern metros, keeping October–April efficiency close to EPA ratings.",
+        "**Skip $0.25/kWh apartment L2 for PHEVs:** With regular gas at $2.95/gal, PHEVs only save money below **$0.200/kWh**—use home outlets or workplace L2, and run gas on public pedestals."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in CPS Energy off-peak TOU or EV charger programs",
+          "text": "Schedule charging overnight to push rates from $0.12/kWh down to ~$0.08/kWh and check CPS Energy smart-EVSE rebates."
+        },
+        {
+          "name": "Prioritize rentals with 120V/240V garages or sub-$0.25/kWh L2",
+          "text": "Even a 120V NEMA 5-15 garage outlet on CPS residential power ($39.22/mo) beats $2.95/gal gas by over $66/month."
+        },
+        {
+          "name": "Avoid peak $0.44/kWh DCFC for routine commuting",
+          "text": "Reserve fast charging for I-35/I-10 trips, targeting off-peak sessions (~$0.30/kWh) backed by EA Pass+ or Tesla Membership."
+        },
+        {
+          "name": "Run your exact San Antonio blend online",
+          "text": "Model CPS Energy rates against $2.95/gal gasoline in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare CPS Energy rates against $2.95/gal gas in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), model apartment vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass ROI in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in San Antonio, TX?",
+      "a": "Using a 3.6 mi/kWh Model Y Long Range AWD at 89% Level 2 efficiency, San Antonio charging costs $0.025/mi ($24.97 per 1,000 miles) on $0.08/kWh CPS Energy off-peak TOU, $0.037/mi ($37.45/mo) on $0.12/kWh standard residential, and $0.078/mi ($78.03/mo) on $0.25/kWh apartment shared Level 2. Peak $0.44/kWh DC fast charging jumps to $0.130/mi ($130.02/mo) at 94% efficiency."
+    },
+    {
+      "q": "Why is home or apartment L2 so important in San Antonio?",
+      "a": "Local gasoline averages $2.95/gal, meaning a 28 MPG ICE car costs $105.36/mo per 1,000 miles. CPS Energy home charging ($24.97–$37.45/mo) and apartment Level 2 ($78.03/mo) save $27 to $80/month over gas, whereas $0.44/kWh peak public DCFC ($130.02/mo) costs $24.66/mo more than gasoline."
+    },
+    {
+      "q": "Does Texas have retail electric choice or Right-to-Charge in San Antonio?",
+      "a": "Texas has no statewide tenant Right-to-Charge law, so apartment charger installs depend on landlord approval. Additionally, San Antonio is served by municipal utility CPS Energy rather than deregulated retail electric choice—meaning homeowners and metered renters enjoy a flat $0.12/kWh baseline and CPS TOU programs instead of third-party retail Free Nights plans."
+    },
+    {
+      "q": "At what rate does a PHEV break even against $2.95/gal gas in San Antonio?",
+      "a": "At $2.95/gal gasoline, a Toyota RAV4 Prime PHEV (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.200/kWh on Level 2 (89% efficiency) and $0.191/kWh on Level 1 (85% efficiency). Charging on CPS Energy $0.08–$0.12/kWh residential power saves money, while $0.25/kWh apartment L2 costs more per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/san-jose-ev-charging-cost/",
+    "/city-ev-charging-costs/austin-ev-charging-cost/",
+    "/city-ev-charging-costs/columbus-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

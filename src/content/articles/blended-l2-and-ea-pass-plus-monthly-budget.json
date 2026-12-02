@@ -1,0 +1,240 @@
+{
+  "slug": "blended-l2-and-ea-pass-plus-monthly-budget",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/blended-l2-and-ea-pass-plus-monthly-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "blended level 2 and pass plus monthly cost",
+  "title": "Combining Free/Cheap L2 With EA Pass+ for Optimal Monthly Spend",
+  "seoTitle": "Blended Level 2 + EA Pass+ Budget: Real 1,000-Mile Monthly Cost",
+  "metaDescription": "Combine cheap $0–$0.29/kWh Level 2 with EA Pass+ ($0.42/kWh) to drop 1,000-mile apartment charging from $165 to $44–$108/mo. Model splits in our tool.",
+  "excerpt": "Model exact 1,000-mile monthly EV budgets blending free workplace, $0.25/kWh FLO curbside, or $0.29/kWh apartment Level 2 charging with Electrify America Pass+ ($0.42/kWh). Account for 89% AC vs. 94% DCFC wall-to-wheel losses and see the 17% DCFC threshold where Pass+ stops paying off.",
+  "quickAnswer": "Blending cheap Level 2 charging with Electrify America Pass+ ($7.00/mo, $0.42/kWh) slashes 1,000-mile monthly EV budgets from $165.49/month (100% walk-up DCFC) down to $103.47/month ($0.103/mi) on a 60% FLO curbside ($0.25/kWh) + 40% EA Pass+ split, or $44.23/month ($0.044/mi) when pairing 70% free workplace L2 with 30% EA Pass+. Once your Level 2 share reaches 83%+ on a 1,000-mile month (under 50.0 billed kWh on EA), drop Pass+ entirely and pay $0.56/kWh walk-up for the rare fast charge.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic split-context US urban street and retail charging scene showing a blue electric crossover parked next to a municipal Level 2 curbside pedestal in morning light with clean brick apartments nearby, 35mm medium shot, crisp depth of field, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Blue electric crossover charging at a neighborhood curbside Level 2 pedestal near brick apartments"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a Blended L2 + EA Pass+ Strategy Beats 100% Fast Charging"
+    },
+    {
+      "type": "p",
+      "text": "Relying 100% on DC fast charging without home charging pushes a **3.6 mi/kWh midsize electric SUV** driving **1,000 miles/month** to **$165.49/month ($0.165/mi)** on standard Electrify America rates (**$0.56/kWh**), or **$131.11/month ($0.131/mi)** with **EA Pass+ ($7.00/month + $0.42/kWh)**. That barely trails or matches a **28 MPG regular gas car at $3.45/gallon ($123.21/month, or $0.123/mi)**."
+    },
+    {
+      "type": "p",
+      "text": "The financial breakthrough for apartment and condo renters comes from **blending slow neighborhood Level 2 AC charging with targeted EA Pass+ fast charging**. Even if your apartment building lacks an assigned outlet, grabbing one weekly overnight **FLO curbside session ($0.25/kWh)**, a **shared garage ChargePoint stall ($0.29/kWh)**, or a **free 4-hour workplace/grocery L2 top-up ($0.00/kWh)** shifts 50% to 85% of your kilowatt-hours onto low-cost AC power while keeping EA Pass+ ready for weekend errands and highway runs."
+    },
+    {
+      "type": "h2",
+      "text": "89% Level 2 vs. 94% DCFC Efficiency: Exact Blended Math"
+    },
+    {
+      "type": "p",
+      "text": "Accurate blended budgeting requires applying two distinct **wall-to-wheel conversion efficiencies** before multiplying by $/kWh rates. At **Level 2 AC (208V/240V)**, your vehicle's onboard rectifier loses roughly 11%, yielding **89% efficiency** (billed L2 kWh = battery kWh ÷ 0.89). At **DC fast chargers**, off-board power cabinets achieve **94% efficiency** (billed DCFC kWh = battery kWh ÷ 0.94, 6% loss)."
+    },
+    {
+      "type": "p",
+      "text": "For **1,000 miles/month** in a **3.6 mi/kWh SUV** during mild **65°F–75°F** weather (277.78 net battery kWh), every shift toward Level 2 moves energy from the 94% DCFC column to the 89% L2 column—slightly increasing total kWh billed at the meter while cutting total dollars dramatically:"
+    },
+    {
+      "type": "table",
+      "caption": "Blended Monthly Charging Budgets at 1,000 Miles/Mo (3.6 mi/kWh SUV, 277.78 Battery kWh, Mild 65°F–75°F)",
+      "headers": [
+        "Monthly L2 / EA Pass+ Split",
+        "Billed L2 kWh (89% Eff.)",
+        "Billed EA kWh (94% Eff.)",
+        "L2 Cost + EA Pass+ ($7 + $0.42)",
+        "Total Spend & $/Mile",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "0% L2 / 100% EA PAYG ($0.56)",
+          "0.00 kWh",
+          "295.51 kWh",
+          "$0.00 + $165.49 (no fee)",
+          "$165.49/mo ($0.165/mi)",
+          "Costs $42.28/mo more"
+        ],
+        [
+          "0% L2 / 100% EA Pass+ ($0.42)",
+          "0.00 kWh",
+          "295.51 kWh",
+          "$0.00 + $131.11 ($7 fee)",
+          "$131.11/mo ($0.131/mi)",
+          "Costs $7.90/mo more"
+        ],
+        [
+          "50% Retail L2 ($0.34) / 50% EA Pass+",
+          "156.05 kWh",
+          "147.75 kWh",
+          "$53.06 + $69.06 ($7 fee)",
+          "$122.12/mo ($0.122/mi)",
+          "Saves $1.09/mo (parity)"
+        ],
+        [
+          "70% Apt Shared L2 ($0.29) / 30% EA Pass+",
+          "218.48 kWh",
+          "88.65 kWh",
+          "$63.36 + $44.23 ($7 fee)",
+          "$107.59/mo ($0.108/mi)",
+          "Saves $15.62/mo"
+        ],
+        [
+          "60% FLO Curbside ($0.25) / 40% EA Pass+",
+          "187.27 kWh",
+          "118.20 kWh",
+          "$46.82 + $56.65 ($7 fee)",
+          "$103.47/mo ($0.103/mi)",
+          "Saves $19.74/mo"
+        ],
+        [
+          "70% Free Work L2 ($0.00) / 30% EA Pass+",
+          "218.48 kWh",
+          "88.65 kWh",
+          "$0.00 + $44.23 ($7 fee)",
+          "$44.23/mo ($0.044/mi)",
+          "Saves $78.98/mo (beats hybrid!)"
+        ],
+        [
+          "85% Free Work L2 ($0.00) / 15% EA PAYG (Drop Pass+)",
+          "265.29 kWh",
+          "44.33 kWh",
+          "$0.00 + $24.82 (drop Pass+)",
+          "$24.82/mo ($0.025/mi)",
+          "Saves $98.39/mo (Pass+ loses $0.80)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 17% EA Share Rule: When to Drop Pass+ in a Blended Budget",
+      "text": "EA Pass+ breaks even at **50.0 billed kWh/month** ($7.00 ÷ $0.14/kWh). At 1,000 miles/month in a 3.6 mi/kWh SUV (295.51 full-DCFC kWh equivalent), **50.0 kWh equals 16.9% of your monthly driving**. If free or cheap Level 2 handles **84%+ of your miles** (leaving just 44.33 EA kWh at 15%), paying **$0.56/kWh PAYG ($24.82)** beats paying **$7.00 + $0.42/kWh ($25.62)**."
+    },
+    {
+      "type": "h2",
+      "text": "How Summer +13% & Winter +28% Weather Shifts Your Blend"
+    },
+    {
+      "type": "p",
+      "text": "Seasonal weather changes both your total electricity bill and whether **EA Pass+** stays profitable inside a blended routine. Suppose your workplace Level 2 covers a fixed **200 miles/week (~850 miles/month)** while EA fast chargers cover only **150 leftover miles/month** (44.33 billed kWh in mild 70°F weather—below the 50 kWh break-even)."
+    },
+    {
+      "type": "p",
+      "text": "When **15°F–25°F winter cold (+28% energy penalty)** hits, your fixed 4-hour workplace L2 sessions add fewer miles per hour of cabin preheating, or your leftover weekend miles climb by 28% (44.33 × 1.28 = 56.74 billed kWh)—pushing EA Pass+ back into profit for Dec–Feb! Meanwhile, in **95°F+ summer heat (+13%)**, a 60% FLO / 40% EA Pass+ split lifts total monthly spend from **$103.47** to **$116.01/month**, still beating 28 MPG gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Avoid Hidden Level 2 Traps That Ruin Blended Savings"
+    },
+    {
+      "type": "p",
+      "text": "Not all Level 2 stalls deliver true **$0.25–$0.34/kWh** savings. Watch out for four common blended-budget killers before assuming a neighborhood J1772 post beats EA Pass+:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**$1.50–$3.00 Session Start Fees on Short L2 Top-Ups:** Adding **12 kWh** during a 2-hour grocery stop at $0.29/kWh plus a **$2.00 start fee** equals **$0.457/kWh**—more expensive than **$0.42/kWh EA Pass+**!",
+        "**Hourly Billing on Slow 3.3 kW Onboard Chargers (or Dual-Port Splits):** A ChargePoint pedestal billing **$2.00/hour** charges **$0.303/kWh** at 6.6 kW, but jumps to **$0.606/kWh** if a second EV plugs in and splits the post to 3.3 kW—or for PHEVs capped at 3.3–3.7 kW.",
+        "**Paid Parking Garages & Curbside Meters:** Paying **$2.00/hour** for street parking while drawing 6.6 kW adds **$0.303/kWh** onto FLO's $0.25/kWh rate ($0.553/kWh total). Strictly use overnight meter-free windows (**9 PM–7 AM**).",
+        "**$0.25/Min Level 2 Idle Penalties:** One 30-minute idle delay after finishing a work-shift charge adds **$7.50**, erasing the savings of your entire **EA Pass+** monthly fee."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Why PHEV Drivers Should Skip EA Pass+ and Stick to Cheap L2 or Gas",
+      "text": "Plug-in hybrids with **48 MPG** hybrid modes cost **$0.072/mile** on **$3.45/gallon regular gas**. Even **$0.29/kWh** apartment Level 2 at 89% efficiency equals **$0.102/mile** for a 3.2 mi/kWh PHEV—so PHEV commuters should only plug into **free or <$0.20/kWh Level 2** and burn gasoline instead of **$0.42/kWh** DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Weekly Routine to Lock In a Sub-$105/Month Apartment Budget"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Anchor 60%–70% of miles on one predictable $0–$0.29/kWh L2 routine",
+          "text": "Pick one reliable overnight curbside FLO block (**9 PM–7 AM**, **$0 idle fees**) or two 4-hour workplace ChargePoint sessions per week."
+        },
+        {
+          "name": "Reserve EA Pass+ strictly for 20%–80% weekend/corridor fills",
+          "text": "Rather than stopping at Electrify America for 10 kWh mid-week top-ups, use EA Pass+ when your pack hits 20% so you capture fast **100–230 kW** speeds and clear the **50 kWh** break-even in 1–2 visits."
+        },
+        {
+          "name": "Verify zero session fees in the Level 2 station drawer",
+          "text": "Confirm **$0.00 start fee** and per-kWh (not per-hour) billing in the ChargePoint or FLO app before leaving your car."
+        },
+        {
+          "name": "Protect overnight public L2 plugs with a physical lock ring",
+          "text": "If you drive a native NACS vehicle at curbside J1772 stalls overnight, lock the J1772 handle to your adapter so passersby cannot interrupt your cheap overnight fill."
+        },
+        {
+          "name": "Pause EA Pass+ in months with >83% Level 2 coverage",
+          "text": "Whenever your office or apartment L2 routine leaves fewer than **50 billed kWh/month** for EA, switch Pass+ off until your next high-mileage month."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Adapters That Unlock Both Cheap L2 and Fast DC Backup"
+    },
+    {
+      "type": "p",
+      "text": "A blended Level 2 + DC fast-charging budget works best when connector differences never block you from grabbing whichever cheap L2 pedestal or fast-charge bay sits open:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, J1772 to NACS, UL / IP54) with Public Charger Security Lock Ring:** Connects Tesla and NACS EVs to free workplace, grocery, and **$0.25–$0.29/kWh** FLO/ChargePoint J1772 stalls while mechanically locking the handle against tampering.",
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Compliant):** Equips CCS1 EV drivers using EA Pass+ with instant backup access to Tesla V3/V4 Superchargers when local EA bays are full or under maintenance."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 & Continuous-Duty Level 2 Safety",
+      "text": "Keep **AC and DC adapters strictly separate**: use **UL / IP54-rated 80A AC adapters** on overnight public J1772 pedestals (and follow **80% NEC continuous load caps** if ever charging on portable apartment circuits), and strictly **UL 2252-compliant 500A / 1000V DC** adapters at Superchargers."
+    },
+    {
+      "type": "cta",
+      "text": "Dial in your exact weekly Level 2 share, local $/kWh rates, and EA Pass+ monthly spend inside our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/) or [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the cheapest realistic blended charging budget for an apartment EV driver?",
+      "a": "At 1,000 miles/month in a 3.6 mi/kWh SUV, pairing 70% free workplace or retail Level 2 ($0.00/kWh) with 30% EA Pass+ ($0.42/kWh) drops your total fuel spend to $44.23/month ($0.044/mi). Without free workplace charging, a 60% FLO curbside ($0.25/kWh) + 40% EA Pass+ mix costs $103.47/month ($0.103/mi)—beating $3.45/gal gas ($123.21/mo)."
+    },
+    {
+      "q": "At what Level 2 percentage should I cancel Electrify America Pass+?",
+      "a": "On a 1,000-mile/month driving budget in a 3.6 mi/kWh SUV, once Level 2 handles 84% or more of your driving, your remaining EA demand drops under 50.0 billed kWh/month ($7.00 ÷ $0.14/kWh savings)—making pay-as-you-go ($0.56/kWh) cheaper than maintaining Pass+."
+    },
+    {
+      "q": "Why do I calculate 89% efficiency for Level 2 and 94% for EA Pass+ DCFC?",
+      "a": "Level 2 AC pedestals supply 208V/240V AC power that your car's onboard charger must convert to DC, losing roughly 11% as heat (89% efficiency). Electrify America DC fast chargers convert power inside the station cabinet, delivering roughly 94% wall-to-wheel efficiency (6% loss)."
+    },
+    {
+      "q": "Does a blended L2 + DCFC strategy beat a 48 MPG hybrid on $3.45/gal gas?",
+      "a": "A 48 MPG hybrid costs $71.88 per 1,000 miles ($0.072/mi) at $3.45/gal. To beat $71.88/month in a 3.6 mi/kWh EV, at least 50%–70% of your miles must come from free or ultra-cheap (<$0.15/kWh) Level 2 charging—such as free employer pedestals or overnight residential rates."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/roaming-fees-between-chargepoint-evgo-and-flo/",
+    "/public-charging-networks-and-memberships/ev-charging-membership-break-even-at-20-cents-kwh/",
+    "/public-charging-networks-and-memberships/workplace-chargepoint-waitlist-and-cost-management/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

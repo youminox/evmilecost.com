@@ -1,0 +1,308 @@
+{
+  "slug": "santa-monica-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/santa-monica-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost santa monica ca",
+  "title": "EV Charging Cost in Santa Monica, CA: SCE, CPA, Apartments & Public DCFC",
+  "seoTitle": "Santa Monica, CA EV Charging Cost: SCE TOU, Apt L2 & DCFC",
+  "metaDescription": "Santa Monica, CA EV charging costs $0.066/mi on $0.21/kWh SCE/CPA TOU ($65.54/mo) vs $177.30/mo DCFC and $4.75/gal gas. Run our calculator.",
+  "excerpt": "With regular gasoline at $4.75/gal along the Westside, Santa Monica EV and PHEV drivers save substantially on overnight Time-of-Use and apartment Level 2 power. Compare SoCal Edison and Clean Power Alliance rates, California Right-to-Charge tenant rules, summer cooling loads, and DC fast-charging pass math.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Santa Monica, CA costs **$65.54/mo ($0.066/mi)** on **$0.21/kWh SoCal Edison / Clean Power Alliance off-peak TOU**, **$106.12/mo ($0.106/mi)** on **$0.34/kWh flat residential**, and **$121.72/mo ($0.122/mi)** in **$0.39/kWh apartment garages**. Relying on **$0.60/kWh peak public DC fast charging** jumps to **$177.30/mo ($0.177/mi)**—**$7.66/mo more** than a 28 MPG gas car at **$4.75/gal ($169.64/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Golden late afternoon photograph in Santa Monica California showing a coastal white electric crossover parked in a shaded mid-rise stucco apartment carport lined with palms, plugged into a wall-mounted Level 2 charger with a neat black cable, natural coastal light, realistic editorial photography, no text, no license plate letters, no logos, no watermarks.",
+    "alt": "White electric crossover plugged into a shaded Santa Monica stucco apartment carport Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "SoCal Edison and Clean Power Alliance Rates vs. Santa Monica Gas Prices"
+    },
+    {
+      "type": "p",
+      "text": "Electric vehicle economics in Santa Monica are shaped by coastal **Southern California Edison (SCE)** delivery tariffs paired with **Clean Power Alliance (CPA)** generation supply—and **$4.75/gal regular gasoline**. Standard residential electricity averages **$0.34/kWh**, while switching to an overnight EV **Time-of-Use (TOU)** schedule lowers off-peak charging to **$0.21/kWh**. Renters plugging into shared apartment garage Level 2 networks typically pay **$0.39/kWh**, and peak daytime DC fast-charging hubs near Lincoln Boulevard, Ocean Avenue, or the I-10 corridor average **$0.60/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Real fueling bills must account for **wall-to-wheel charging losses** between the utility meter and the battery pack. Driving 1,000 miles per month in a `3.6 mi/kWh` **Tesla Model Y Long Range AWD** requires `277.8` battery kWh, which translates to **`326.8 wall kWh`** on 120V Level 1 (**85% efficiency**), **`312.1 wall kWh`** on 240V Level 2 (**89% efficiency**), and **`295.5 wall kWh`** on DC fast chargers (**94% efficiency**). Against a 28 MPG gas car burning **$169.64/mo ($0.170/mi)** at $4.75/gal, every home and apartment Level 2 tier in Santa Monica still beats the pump—while un-discounted peak DCFC actually loses money."
+    },
+    {
+      "type": "table",
+      "caption": "Santa Monica, CA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "SCE / CPA Off-Peak TOU (L2)",
+          "$0.21/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.066/mi",
+          "$65.54/mo",
+          "$786.52/yr"
+        ],
+        [
+          "Home Residential Standard (L2)",
+          "$0.34/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.106/mi",
+          "$106.12/mo",
+          "$1,273.41/yr"
+        ],
+        [
+          "Home / Carport 120V Outlet (L1)",
+          "$0.34/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.111/mi",
+          "$111.11/mo",
+          "$1,333.33/yr"
+        ],
+        [
+          "Santa Monica Apartment Shared L2",
+          "$0.39/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.122/mi",
+          "$121.72/mo",
+          "$1,460.67/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.136/mi",
+          "$135.93/mo",
+          "$1,631.21/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.60/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.177/mi",
+          "$177.30/mo",
+          "$2,127.66/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.21/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.074/mi",
+          "$74.06/mo",
+          "$888.76/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.60/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.200/mi",
+          "$200.35/mo",
+          "$2,404.26/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($4.75/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.170/mi",
+          "$169.64/mo",
+          "$2,035.71/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($4.75/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.099/mi",
+          "$98.96/mo",
+          "$1,187.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "TOU vs. 48 MPG Hybrid vs. $4.75/gal Gas in Santa Monica",
+      "text": "At **$4.75/gal**, a 28 MPG gasoline crossover costs **$169.64/mo** and a 48 MPG hybrid runs **$98.96/mo**. Enrolling in **$0.21/kWh SCE / CPA TOU ($65.54/mo)** beats a 48 MPG hybrid by **$33.42/mo** and saves **$104.10/mo ($1,249.19/yr)** over a 28 MPG gas vehicle. Even **$0.39/kWh apartment L2 ($121.72/mo)** undercuts 28 MPG gas by **$47.92/mo**, whereas **$0.60/kWh peak DCFC** climbs to **$177.30/mo** mild and **$200.35/mo** in summer heat."
+    },
+    {
+      "type": "h2",
+      "text": "Time-of-Use Windows, Municipal L2 Stalls & DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Under SCE's residential TOU-D-PRIME schedule and Clean Power Alliance's matching rate tiers, the single biggest savings lever is locking out charging between 4 PM and 9 PM. Shifting your Model Y from **$0.34/kWh flat residential ($106.12/mo)** to **$0.21/kWh overnight TOU ($65.54/mo)** trims **$40.58/mo**—nearly **$487/year**—without changing how far you drive. Santa Monica apartment dwellers without a dedicated outlet can also mix in city parking structure Level 2 chargers and retail ChargePoint stalls, which commonly beat peak DCFC rates by `$0.20–$0.28/kWh`. Explore regional tariff patterns in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging guide](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "If you rely on Westside DC fast chargers along I-10 or Santa Monica Boulevard, never pay the walk-up `$0.60/kWh` rate without checking off-peak hours and monthly passes. For a Model Y drawing `45 kWh` per 20%–80% session, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh discount) breaks even at **`50 kWh/mo`**—profitable on **2 sessions/month**. **EVgo PlusMAX** (`$12.99/mo`, waiving the $0.99 session fee and cutting per-kWh pricing by ~$0.16/kWh) also pays off at **2 sessions/month**, while **Tesla Supercharger Membership** (`$12.99/mo` for non-Tesla EVs) clears break-even at **3 sessions/month** (`93 kWh`). Model your exact monthly visits in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Santa Monica (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Elevated **$4.75/gal** gas keeps Santa Monica plug-in hybrid (PHEV) drivers competitive on home electricity, though high apartment rates require careful math. A **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid) burns **$0.125/mi ($125.00/mo)** on gasoline, yielding an electric break-even ceiling of **`$0.323/kWh`** on Level 2 (**`$0.308/kWh`** on Level 1). On **$0.21/kWh TOU ($81.36/mo)**, electric miles win easily, while **$0.34/kWh residential ($131.73/mo)** and **$0.39/kWh apartment L2 ($151.10/mo)** cost slightly more per mile than running on hybrid gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Santa Monica, CA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "SCE / CPA TOU ($0.21)",
+        "Residential ($0.34)",
+        "Apartment L2 ($0.39)",
+        "Public DCFC ($0.60)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$54.87/mo",
+          "$88.84/mo",
+          "$101.91/mo",
+          "$148.44/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$65.54/mo",
+          "$106.12/mo",
+          "$121.72/mo",
+          "$177.30/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$69.40/mo",
+          "$112.36/mo",
+          "$128.88/mo",
+          "$187.73/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$76.11/mo",
+          "$123.23/mo",
+          "$141.36/mo",
+          "$205.90/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$107.25/mo",
+          "$173.65/mo",
+          "$199.18/mo",
+          "$290.14/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$81.36/mo (EV)",
+          "$131.73/mo (EV)",
+          "$151.10/mo (EV)",
+          "$125.00/mo (Gas)",
+          "$0.323/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Rules & Santa Monica Apartment Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Santa Monica has one of the highest apartment-renter shares in Los Angeles County, making **California Civil Code § 1947.6** (tenants) and **§ 4745** (condo/HOA owners) essential tools. Under these Right-to-Charge statutes, landlords and HOAs in covered multi-unit properties cannot unreasonably refuse a resident-funded EV charger installation in an assigned parking space, provided you cover installation and metered electricity costs, follow electrical codes, and carry standard liability coverage. Pair your request with utility incentives outlined in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Garage Outlet Limits & UL 2252 Adapter Standards",
+      "text": "In Santa Monica tuck-under carports or condo garages, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** provides swappable NEMA 5-15 and 14-50 plugs with `16A–40A Adjustable` current (`110V–240V Dual`, `SAE J1772`, `FCC & IP65`). Always obey the **NEC 80% continuous-load rule**: cap draw at **12A** on a 15A 120V NEMA 5-15 circuit, **16A** on a 20A 120V outlet, and **40A** on a dedicated 50A 240V NEMA 14-50 receptacle. To unlock Tesla V3/V4 Superchargers for compatible CCS1 EVs, use a **UL 2252 Compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC)**. NACS drivers plugging into public ChargePoint or Blink pedestals should carry a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Cooling Loads and Action Plan to Cut Santa Monica Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Summer A/C penalty (95°F+ inland commutes, 1.13x):** While coastal mornings stay mild, afternoon runs east on I-10 toward Downtown LA add **10%–14%** (`1.13x`) for cabin cooling and battery thermal management—lifting Model Y Level 2 wall draw from `312.1` to **`352.7 kWh/mo`** (`$74.06/mo` on TOU, `$200.35/mo` on `$0.60/kWh` peak DCFC).",
+        "**Mild winters protect baseline range:** Santa Monica avoids the 28% winter heating hit seen in cold northern markets, keeping annual efficiency close to EPA ratings.",
+        "**Pre-cool while plugged in:** Running cabin A/C for 10 minutes on carport power before unplugging avoids draining battery energy on the ramp to the freeway."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in SCE TOU-D-PRIME with Clean Power Alliance",
+          "text": "Schedule your charger to start after 9 PM so home Level 2 charging locks in ~$0.21/kWh instead of $0.34/kWh flat rates."
+        },
+        {
+          "name": "Exercise CA Civil Code § 1947.6 in assigned apartment spots",
+          "text": "Submit a clean electrician load note and adjustable 16A–40A portable EVSE specification sheet when requesting a dedicated 120V or 240V outlet."
+        },
+        {
+          "name": "Pair off-peak DCFC hours with a monthly pass",
+          "text": "Avoid $0.60/kWh peak daytime fast chargers; two 45 kWh sessions per month with EA Pass+ or EVgo PlusMAX drop effective DCFC rates near $0.46/kWh."
+        },
+        {
+          "name": "Benchmark your exact commute mix",
+          "text": "Compare SCE TOU, apartment Level 2, and public DCFC blends inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your SCE / CPA tariff, monthly mileage, and vehicle into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), test renter scenarios in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Santa Monica, CA?",
+      "a": "Using a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, charging in Santa Monica costs $0.066/mi ($65.54 per 1,000 miles) on $0.21/kWh SCE/CPA off-peak TOU, $0.106/mi ($106.12/mo) on $0.34/kWh standard residential, and $0.122/mi ($121.72/mo) on $0.39/kWh apartment L2. Peak $0.60/kWh public DCFC rises to $0.177/mi ($177.30/mo) at 94% efficiency."
+    },
+    {
+      "q": "Do Santa Monica apartment renters have a legal Right-to-Charge?",
+      "a": "Yes, for covered properties with assigned parking. California Civil Code § 1947.6 protects residential tenants and § 4745 protects condo/HOA owners from unreasonable charger bans, provided the resident funds the electrical work and metered kWh usage, follows code, and meets liability insurance terms."
+    },
+    {
+      "q": "When does a PHEV save money on electricity vs. $4.75/gal gas in Santa Monica?",
+      "a": "At $4.75/gal gasoline, a Toyota RAV4 Prime PHEV (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.323/kWh on Level 2 (89% efficiency) or $0.308/kWh on Level 1 (85% efficiency). Charging at $0.21/kWh TOU saves money over gas, whereas $0.34/kWh residential and $0.39/kWh apartment L2 exceed hybrid gasoline cost per mile."
+    },
+    {
+      "q": "What breaker and adapter safety rules matter in older Santa Monica garages?",
+      "a": "Under the NEC 80% continuous-load limit, limit draw to 12A on a 15A 120V NEMA 5-15 outlet, 16A on a 20A 120V circuit, and 40A on a 50A 240V NEMA 14-50 receptacle. For Tesla V3/V4 Supercharger access on CCS1 EVs, choose a UL 2252 compliant NACS-to-CCS1 adapter rated for 500A / 1000V DC."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/alexandria-ev-charging-cost/",
+    "/city-ev-charging-costs/plano-richardson-ev-charging-cost/",
+    "/city-ev-charging-costs/los-angeles-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

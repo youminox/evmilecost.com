@@ -1,0 +1,308 @@
+{
+  "slug": "alexandria-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/alexandria-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost alexandria va",
+  "title": "EV Charging Cost in Alexandria, VA: Dominion Energy, Apartments & DCFC",
+  "seoTitle": "Alexandria, VA EV Charging Cost: Dominion TOU, Apt L2 & DCFC",
+  "metaDescription": "Alexandria, VA EV charging costs $0.031/mi on $0.10/kWh Dominion TOU ($31.21/mo) vs $141.84/mo DCFC and $3.18/gal gas. Run our calculator.",
+  "excerpt": "Low Dominion Energy overnight rates make home EV charging in Alexandria over 3.6x cheaper than $3.18/gal Northern Virginia gasoline. Explore apartment Level 2 premiums, Virginia HOA Right-to-Charge protections, summer humidity cooling loads, and I-395 fast-charging pass math.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Alexandria, VA costs just **$31.21/mo ($0.031/mi)** on **$0.10/kWh Dominion Energy off-peak TOU**, **$43.70/mo ($0.044/mi)** on **$0.14/kWh standard residential**, and **$81.15/mo ($0.081/mi)** in **$0.26/kWh apartment Level 2 garages**. By contrast, **$0.48/kWh public DC fast charging** jumps to **$141.84/mo ($0.142/mi)**—**$28.27/mo more** than a 28 MPG gas vehicle at **$3.18/gal ($113.57/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm late morning photograph in Old Town Alexandria Virginia of a silver electric sedan parked inside a brick townhome alleyway beside a neat residential Level 2 wall charger with a coiled cable, brick courtyard wall and green ivy, crisp natural sunlight, realistic editorial photography, no text, no license plate letters, no logos, no watermarks.",
+    "alt": "Silver electric sedan charging beside a brick townhome garage in Alexandria Virginia"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dominion Energy Electricity Rates vs. Alexandria Gas Prices"
+    },
+    {
+      "type": "p",
+      "text": "Northern Virginia commuters enjoy some of the widest spreads between home electricity and public fast charging on the East Coast. Under **Dominion Energy**, standard Alexandria residential power averages **$0.14/kWh**, and enrolling in an overnight EV **Time-of-Use (TOU)** schedule drops off-peak charging to **$0.10/kWh**. However, renters in Potomac Yard, Eisenhower Avenue, or West End apartment garages pay an average **$0.26/kWh** on networked Level 2 pedestals, while peak public DC fast chargers along I-395 and I-495 average **$0.48/kWh** against **$3.18/gal regular gasoline**."
+    },
+    {
+      "type": "p",
+      "text": "To reflect real utility-bill charges, divide battery energy (`1,000 mi / 3.6 mi/kWh = 277.8 battery kWh` for a **Tesla Model Y Long Range AWD**) by **wall-to-wheel charging efficiency**: **85% on 120V Level 1** (`326.8 wall kWh`), **89% on 240V Level 2** (`312.1 wall kWh`), and **94% on DCFC** (`295.5 wall kWh`). Because a 28 MPG gas car spends **$113.57/mo ($0.114/mi)** at $3.18/gal, home and apartment Level 2 charging both deliver major savings—while paying full-price `$0.48/kWh` public DCFC costs more than pumping gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Alexandria, VA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "Dominion Off-Peak TOU (L2)",
+          "$0.10/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.031/mi",
+          "$31.21/mo",
+          "$374.53/yr"
+        ],
+        [
+          "Dominion Residential Standard (L2)",
+          "$0.14/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.044/mi",
+          "$43.70/mo",
+          "$524.34/yr"
+        ],
+        [
+          "Home / Townhome 120V Outlet (L1)",
+          "$0.14/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.046/mi",
+          "$45.75/mo",
+          "$549.02/yr"
+        ],
+        [
+          "Alexandria Apartment Shared L2",
+          "$0.26/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.081/mi",
+          "$81.15/mo",
+          "$973.78/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.34/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.100/mi",
+          "$100.47/mo",
+          "$1,205.67/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.48/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.142/mi",
+          "$141.84/mo",
+          "$1,702.13/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.10/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.035/mi",
+          "$35.27/mo",
+          "$423.22/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.48/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.160/mi",
+          "$160.28/mo",
+          "$1,923.40/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($3.18/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.114/mi",
+          "$113.57/mo",
+          "$1,362.86/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($3.18/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.066/mi",
+          "$66.25/mo",
+          "$795.00/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "TOU vs. 48 MPG Hybrid vs. $3.18/gal Gas in Alexandria",
+      "text": "With regular gasoline at **$3.18/gal**, a 28 MPG gas car costs **$113.57/mo** and a 48 MPG hybrid costs **$66.25/mo**. Enrolling in **$0.10/kWh Dominion TOU ($31.21/mo)** cuts fueling below half of a 48 MPG hybrid and saves **$82.36/mo ($988.33/yr)** versus 28 MPG gas. Even **$0.26/kWh apartment L2 ($81.15/mo)** beats 28 MPG gas by **$32.42/mo**, though **$0.48/kWh peak DCFC** hits **$160.28/mo** in 95°F+ Northern Virginia summer traffic."
+    },
+    {
+      "type": "h2",
+      "text": "Dominion Energy TOU Timing, Workplace L2 & DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Switching from Dominion's **$0.14/kWh** residential rate to **$0.10/kWh** off-peak TOU drops a Model Y's monthly bill from **$43.70/mo to $31.21/mo**—an effortless **29% cut** simply by scheduling sessions overnight. For apartment renters without home outlets, DC-metro workplace ChargePoint stations and Alexandria garage L2 stalls (`$0.24–$0.28/kWh`) beat fast-charging rates by roughly `$0.20/kWh`. Compare utility territories in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging guide](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "When I-395, Route 1, or Beltway trips require public DC fast charging, pairing off-peak hours with a monthly plan protects your savings over $3.18/gal gas. On a `45 kWh` Model Y 20%–80% fill, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh discount) breaks even at **`50 kWh/mo`** (**2 sessions/month**). **EVgo PlusMAX** (`$12.99/mo`, eliminating the $0.99 session fee and reducing rates by ~$0.16/kWh) also clears break-even at **2 sessions/month**, while **Tesla Supercharger Membership** (`$12.99/mo` for non-Tesla EVs) turns net-positive at **3 sessions/month** (`93 kWh`). Test your monthly stops in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Alexandria (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Sub-$0.15/kWh Dominion electricity makes Alexandria ideal for plug-in hybrid (PHEV) homeowners, though **$0.26/kWh** apartment garages cross above the gas line. At **$3.18/gal**, a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid) costs **$0.084/mi ($83.68/mo)** on gasoline, putting its Level 2 break-even at **`$0.216/kWh`** (**`$0.206/kWh`** on Level 1). Plugging in at **$0.10/kWh TOU ($38.74/mo)** or **$0.14/kWh residential ($54.24/mo)** saves substantially, whereas **$0.26/kWh apartment L2 ($100.74/mo)** costs more than driving in hybrid mode."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Alexandria, VA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "Dominion TOU ($0.10)",
+        "Residential ($0.14)",
+        "Apartment L2 ($0.26)",
+        "Public DCFC ($0.48)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$26.13/mo",
+          "$36.58/mo",
+          "$67.94/mo",
+          "$118.75/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$31.21/mo",
+          "$43.70/mo",
+          "$81.15/mo",
+          "$141.84/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo",
+          "$46.27/mo",
+          "$85.92/mo",
+          "$150.19/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$36.25/mo",
+          "$50.74/mo",
+          "$94.24/mo",
+          "$164.72/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo",
+          "$71.50/mo",
+          "$132.79/mo",
+          "$232.11/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$38.74/mo (EV)",
+          "$54.24/mo (EV)",
+          "$100.74/mo (EV)",
+          "$83.68/mo (Gas)",
+          "$0.216/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Virginia Right-to-Charge Rules & Alexandria Garage Hardware"
+    },
+    {
+      "type": "p",
+      "text": "For condo and townhome communities across Alexandria, **Virginia Code § 55.1-1823.1** protects HOA and condo owners from unreasonable bans on installing EV chargers in dedicated spaces, subject to architectural and electrical standards. Apartment renters do not have a parallel statewide tenant statute, making **Dominion Energy's multi-family EV programs** and landlord-approved dedicated outlets the primary path to lower rates. Check regional incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Townhome Outlets, NEC 80% Limits & UL 2252 Adapter Specs",
+      "text": "In Old Town alleys or Potomac Yard garages, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** offers swappable NEMA 5-15 and 14-50 plugs with `16A–40A Adjustable` current (`110V–240V Dual`, `SAE J1772`, `FCC & IP65`). Always obey the **NEC 80% continuous-load rule**: limit continuous draw to **12A** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A 120V circuit, and **40A** on a dedicated 50A 240V NEMA 14-50 receptacle. CCS1 drivers tapping Northern Virginia Tesla V3/V4 Superchargers should carry a **UL 2252 Compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC)**, while NACS drivers using shared ChargePoint or Blink stations need a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Humidity A/C Loads and Action Plan to Cut Alexandria Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Summer A/C cooling penalty (95°F+ afternoons, 1.13x):** Humid Mid-Atlantic summer heat and Beltway congestion add **10%–14%** (`1.13x` benchmark) to battery draw—moving Model Y Level 2 wall consumption from `312.1` to **`352.7 kWh/mo`** (`$35.27/mo` on Dominion TOU, `$160.28/mo` on `$0.48/kWh` peak DCFC).",
+        "**Moderate winters preserve annual savings:** Brief cold snaps aside, Alexandria's mild winter temperatures avoid sustained 28% sub-zero range penalties.",
+        "**Pre-cool on wall power:** Cooling the cabin for 10 minutes while plugged into a townhome or garage outlet keeps startup A/C draw off the traction battery."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Dominion Energy EV Time-of-Use",
+          "text": "Shift charging overnight to hit $0.10/kWh ($31.21/mo), cutting fueling costs by 72% compared to $3.18/gal 28 MPG gas."
+        },
+        {
+          "name": "Leverage VA Code § 55.1-1823.1 or Dominion apartment programs",
+          "text": "Condo owners can cite Virginia HOA protections, while renters can ask property managers about Dominion Energy multi-family charger incentives."
+        },
+        {
+          "name": "Use EA Pass+ or EVgo PlusMAX on Beltway DCFC stops",
+          "text": "At 2+ fast-charge sessions per month, pass pricing drops effective DCFC from $0.48/kWh toward ~$0.34/kWh ($100.47/mo), beating 28 MPG gas."
+        },
+        {
+          "name": "Compare your personal rate tiers",
+          "text": "Plug your exact Dominion schedule and apartment L2 rate into the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your Dominion Energy kWh cost in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare townhome vs. apartment L2 in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass ROI in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Alexandria, VA?",
+      "a": "In a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, Alexandria charging costs $0.031/mi ($31.21 per 1,000 miles) on $0.10/kWh Dominion TOU, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential, and $0.081/mi ($81.15/mo) in $0.26/kWh apartment garages. Peak $0.48/kWh public DCFC costs $0.142/mi ($141.84/mo) at 94% efficiency."
+    },
+    {
+      "q": "Do Virginia laws protect EV charger installations in Alexandria condos and apartments?",
+      "a": "Virginia Code § 55.1-1823.1 protects condo and HOA owners from unreasonable prohibitions on EV charger installations in dedicated spaces. While Virginia has no matching statewide tenant mandate for apartments, Dominion Energy offers multi-family EV programs to help landlords add garage charging."
+    },
+    {
+      "q": "What is the PHEV electricity break-even rate in Alexandria at $3.18/gal gas?",
+      "a": "At $3.18/gal gasoline, a Toyota RAV4 Prime PHEV (2.9 mi/kWh EV, 38 MPG hybrid) breaks even at $0.216/kWh on Level 2 (89% efficiency) and $0.206/kWh on Level 1 (85% efficiency). Charging on $0.10/kWh Dominion TOU or $0.14/kWh residential beats gas, whereas $0.26/kWh apartment L2 costs more than hybrid fuel."
+    },
+    {
+      "q": "What outlet amperage limits apply in Alexandria townhome garages?",
+      "a": "Under the NEC 80% continuous-load rule, keep continuous EVSE draw at or below 12A on a 15A 120V NEMA 5-15 outlet, 16A on a 20A 120V circuit, and 40A on a 50A 240V NEMA 14-50 receptacle. An adjustable 16A–40A portable charger matches existing circuits safely."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/new-york-ev-charging-cost/",
+    "/city-ev-charging-costs/los-angeles-ev-charging-cost/",
+    "/city-ev-charging-costs/phoenix-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "how-many-kwh-to-charge-70-kwh-ev-20-to-80",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-70-kwh-ev-20-to-80/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many kwh to charge 70 kwh ev 20 to 80",
+  "title": "70 kWh EV Battery: Exact Wall kWh & Cost for 20%–80%",
+  "seoTitle": "70 kWh EV Battery 20%–80% Charge: Exact Wall kWh & Cost",
+  "metaDescription": "70 kWh EV 20%–80% charging adds 42.0 net kWh and pulls 44.68–49.41 wall kWh ($5.66–$25.02/session). Calculate monthly spend in our EV Cost Calculator.",
+  "excerpt": "See exact wall-billed kWh and session costs for charging a 70 kWh EV battery from 20% to 80%. Compares 42.0 net kWh vs. 44.68–49.41 metered kWh across Level 1, Level 2, and DC fast charging with full charge-time tables.",
+  "quickAnswer": "Charging a 70 kWh EV battery from 20% to 80% stores 42.0 net kWh in the pack, while wall-to-battery losses force meters to bill 49.41 kWh on 120V Level 1 (85% efficiency), 47.19 kWh on 240V Level 2 (89% efficiency), and 44.68 kWh on DC fast charging (94% efficiency). One 20%–80% session costs $5.66 on $0.12/kWh off-peak home Level 2, $8.02 at the $0.17/kWh US average, $13.69 on $0.29/kWh apartment Level 2, and $25.02 at $0.56/kWh peak DCFC.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide three-quarter photograph of a midsize electric crossover SUV plugged into a residential Level 2 wallbox outside a brick American townhouse garage at dusk, warm porch light glowing softly, clean driveway, photorealistic editorial style, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Midsize electric crossover SUV charging on a townhouse driveway Level 2 wallbox at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 70 kWh Pack Math Jumps From 42.0 Net kWh to 44.68–49.41 Wall kWh"
+    },
+    {
+      "type": "p",
+      "text": "Seventy kilowatt-hours represents the usable capacity of mainstream US midsize electric crossovers and all-wheel-drive sedans. Moving a **70 kWh battery from 20% to 80% (a 60% SoC swing)** stores **42.0 net kWh** inside the cells (`70 × 0.60`)."
+    },
+    {
+      "type": "p",
+      "text": "Because utility meters and commercial charging stations measure energy delivered *before* vehicle conversion and thermal losses, your bill reflects **42.0 kWh divided by charger efficiency**: **49.41 wall kWh on 120V Level 1 (85% efficiency, +7.41 kWh lost)**, **47.19 wall kWh on 240V Level 2 (89% efficiency, +5.19 kWh lost)**, and **44.68 wall kWh on DC fast charging (94% efficiency, +2.68 kWh lost)**."
+    },
+    {
+      "type": "h2",
+      "text": "20%–80% Session Cost Across All 7 US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "In a midsize crossover averaging 3.4 mi/kWh, 42.0 net kWh yields roughly **143 mild-weather miles**. Running four 20%–80% sessions per month covers ~570 miles, while seven to eight sessions covers ~1,000–1,140 miles. The breakdown below maps single-session and 4-session monthly bills across US rate tiers:"
+    },
+    {
+      "type": "table",
+      "caption": "70 kWh EV Battery (20%–80% = 42.0 Net kWh): Wall kWh, Waste & Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Efficiency",
+        "Wall-Billed kWh",
+        "Energy Lost",
+        "1 Session Cost",
+        "4 Sessions / Mo"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU ($0.12/kWh L2)", "89%", "47.19 kWh", "5.19 kWh", "$5.66", "$22.65"],
+        ["US Residential Avg ($0.17/kWh L2)", "89%", "47.19 kWh", "5.19 kWh", "$8.02", "$32.09"],
+        ["US Residential Avg ($0.17/kWh L1)", "85%", "49.41 kWh", "7.41 kWh", "$8.40", "$33.60"],
+        ["Apartment Shared L2 ($0.29/kWh)", "89%", "47.19 kWh", "5.19 kWh", "$13.69", "$54.74"],
+        ["Public Retail L2 ($0.34/kWh)", "89%", "47.19 kWh", "5.19 kWh", "$16.04", "$64.18"],
+        ["Public DCFC Off-Peak ($0.39/kWh)", "94%", "44.68 kWh", "2.68 kWh", "$17.43", "$69.70"],
+        ["Public DCFC Peak ($0.56/kWh)", "94%", "44.68 kWh", "2.68 kWh", "$25.02", "$100.09"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "20%–80% vs. 10%–80% vs. 0%–100%: Wall kWh & Charge Times"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC 80% continuous-load sizing**, a 15A 120V outlet supplies **1.44 kW (12A)**, a 40A 240V breaker supplies **7.68 kW (32A)**, and a 50A 240V NEMA 14-50 circuit supplies **9.60 kW (40A)**. At 70 kWh, a 20%–80% fill-up takes **34.3 hours** on 120V Level 1—firmly past a single weekend day—whereas 40A Level 2 finishes in **4.9 hours** overnight."
+    },
+    {
+      "type": "table",
+      "caption": "70 kWh Pack Windows: Net Stored, Wall-Billed kWh & Charge Times",
+      "headers": [
+        "Charge Window",
+        "Net Stored",
+        "L1 Wall (85%)",
+        "L2 Wall (89%)",
+        "DCFC Wall (94%)",
+        "L1 12A / L2 32A / L2 40A Time"
+      ],
+      "rows": [
+        ["20% to 80% (Standard Window)", "42.0 kWh", "49.41 kWh", "47.19 kWh", "44.68 kWh", "34.3 hr / 6.1 hr / 4.9 hr"],
+        ["10% to 80% (Highway Leg)", "49.0 kWh", "57.65 kWh", "55.06 kWh", "52.13 kWh", "40.0 hr / 7.2 hr / 5.7 hr"],
+        ["0% to 100% (Full Pack)", "70.0 kWh", "82.35 kWh", "78.65 kWh", "74.47 kWh", "57.2 hr / 10.2 hr / 8.2 hr"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Single DCFC Stop Pays for a Monthly Fast-Charging Pass",
+      "text": "At **44.68 billed kWh** per 20%–80% DCFC stop on a 70 kWh EV, a $0.14/kWh member discount ($0.56 down to $0.42/kWh) saves **$6.26 on just one session**—covering nearly all of a $7/month plan in a single plug-in and breaking even on a $12.99/month pass at just **two sessions (89.4 kWh)**."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Renters: 120V Nightly Top-Ups vs. Shared Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Even though 20%–80% takes **34.3 hours** continuously on 120V Level 1, nightly top-ups remain viable for commuters under 40 miles/day. Ten hours overnight at 1.44 kW puts **14.4 wall kWh (12.24 net kWh)** into the 70 kWh pack—about **17.5% SoC (~42 miles)** for **$2.45** at $0.17/kWh."
+    },
+    {
+      "type": "p",
+      "text": "For commuters driving 1,000+ miles/month or living in **15°F–25°F winter climates** (where cabin/pack heating cuts range by 28% and slows cold 120V intake), securing a **240V apartment Level 2 bay**—using state Right-to-Charge protections where available—or off-peak workplace charging prevents slipping into **$25.02 peak DCFC sessions**."
+    },
+    {
+      "type": "h2",
+      "text": "3 Ways to Verify kWh Usage & Cut 70 kWh Charging Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter your 120V garage outlet directly",
+          "text": "Insert a **Heavy-Duty 120V Inline kWh Power Meter (15A / 1875W Max, 120V AC, NEMA 5-15, ETL Listed)** inline with your 12A portable charger so you can verify exact monthly kWh (including the 15% Level 1 loss) when splitting electricity with a landlord or roommate."
+        },
+        {
+          "name": "Monitor live battery state-of-health & preconditioning via OBD-II",
+          "text": "Connect an **OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe)** to A Better Routeplanner (ABRP) to see exact remaining usable kWh, pack temperatures, and fast-charger arrival targets without paying for warm-up delays."
+        },
+        {
+          "name": "Stop DC fast charging right at 80% SoC",
+          "text": "Above 80%, most 70 kWh EVs taper below 25–40 kW, doubling wait times for the last 14 kWh and exposing you to $0.40/minute idle fees if you walk away. Unplugging at 80% keeps sessions quick and cost-effective."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your 70 kWh battery's exact session costs, utility TOU rates, and membership break-even thresholds in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does it take to charge a 70 kWh EV from 20% to 80%?",
+      "a": "Charging from 20% to 80% stores 42.0 net kWh in the pack (60% of 70 kWh). Because of wall-to-battery conversion losses, meters bill 49.41 kWh on 120V Level 1 (85% efficiency), 47.19 kWh on 240V Level 2 (89% efficiency), and 44.68 kWh on DC fast charging (94% efficiency)."
+    },
+    {
+      "q": "How much does a 20%–80% charge cost on a 70 kWh EV?",
+      "a": "On $0.12/kWh off-peak home Level 2 it costs $5.66; at the $0.17/kWh US residential average it costs $8.02 on Level 2 ($8.40 on Level 1); on $0.29/kWh apartment Level 2 it costs $13.69; and at $0.56/kWh peak DC fast charging it reaches $25.02."
+    },
+    {
+      "q": "How long does it take to charge a 70 kWh EV from 20% to 80%?",
+      "a": "On a 120V Level 1 outlet at 12A continuous (1.44 kW under NEC 80% rules), 49.41 wall kWh takes 34.3 hours. On a 32A 240V Level 2 wallbox (7.68 kW) it takes 6.1 hours, on a 40A NEMA 14-50 setup (9.60 kW) it takes 4.9 hours, and on a 150+ kW DC fast charger it typically takes 22 to 30 minutes."
+    },
+    {
+      "q": "Is $0.56/kWh peak DC fast charging on a 70 kWh EV more expensive than gasoline?",
+      "a": "Yes against standard sedans. At 3.4 mi/kWh, 42.0 net kWh provides ~143 miles. Paying $25.02 at $0.56/kWh peak DCFC ($0.175/mi) exceeds a 28 mpg regular-gas car at $3.45/gal ($17.62 for 143 miles, $0.123/mi), whereas $0.17/kWh home Level 2 ($8.02) cuts that trip cost more than in half."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "kill-a-watt-120v-ev-meter"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-85-kwh-ev-20-to-80/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-90-kwh-ev-20-to-80/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-105-kwh-ev-20-to-80/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

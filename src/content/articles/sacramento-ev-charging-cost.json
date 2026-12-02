@@ -1,0 +1,265 @@
+{
+  "slug": "sacramento-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/sacramento-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost sacramento ca",
+  "title": "EV Charging Cost in Sacramento, CA: SMUD Home vs. Apartment & Public",
+  "seoTitle": "Sacramento, CA EV Charging Cost: SMUD TOU vs. Public DCFC",
+  "metaDescription": "Sacramento, CA EV charging costs $0.037/mi ($37.45/mo) on SMUD TOU vs. $0.154/mi on DCFC and $4.75/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "See exact wall-to-wheel EV and PHEV charging costs in Sacramento, CA across SMUD residential tariffs, shared apartment garages, and public fast chargers. Learn how California Right-to-Charge laws and off-peak billing protect renters against $4.75/gal gasoline.",
+  "quickAnswer": "In Sacramento, CA, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.037/mi ($37.45/mo) on SMUD $0.12/kWh overnight off-peak Time-of-Use rates, $0.053/mi ($53.06/mo) on $0.17/kWh standard residential Level 2, and $0.103/mi ($103.00/mo) on $0.33/kWh apartment shared Level 2 pedestals after 11% AC losses. Even $0.52/kWh public DC fast charging ($0.154/mi, or $153.66/mo at 94% efficiency) undercuts a 28 MPG gasoline car burning $4.75/gal regular fuel ($0.170/mi, or $169.64/mo) in mild weather.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Eye-level late-afternoon photograph of a sleek electric crossover parked along a tree-shaded Sacramento neighborhood street beside a residential brick duplex driveway, plugged into a wall-mounted Level 2 EV charger, warm golden Central Valley sunlight filtering through sycamore leaves, natural shadows, crisp photography, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Electric crossover SUV charging beside a tree-lined Sacramento duplex driveway in warm afternoon light"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Sacramento EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Sacramento stands out among major California metros because the Sacramento Municipal Utility District (**SMUD**) is a community-owned municipal utility rather than an investor-owned utility. While coastal California drivers under PG&E or SDG&E routinely pay $0.39 to $0.40/kWh at home, Sacramento residents pay **$0.17/kWh** on standard residential schedules and **$0.12/kWh** during overnight off-peak Time-of-Use (**TOU**) windows. Paired with **$4.75/gal** regional gasoline prices, Sacramento creates one of the widest EV fuel-savings spreads in the United States."
+    },
+    {
+      "type": "p",
+      "text": "Accurate cost-per-mile planning still requires counting **wall-to-wheel conversion losses** between the meter and the battery cells. A standard **120V Level 1 outlet** runs at **85% efficiency** (15% loss from continuous vehicle computer wake loads), **240V Level 2 AC charging** averages **89% efficiency** (11% loss), and **public DC fast charging (DCFC)** delivers **94% efficiency** (6% loss) because conversion happens inside the station cabinet. For a benchmark **3.6 mi/kWh** electric SUV (such as a Tesla Model Y Long Range AWD at 27.78 kWh/100 mi), 1,000 mild-weather miles draw **326.80 kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment, and Public Charging Costs in Sacramento, CA"
+    },
+    {
+      "type": "p",
+      "text": "Whether you charge in an East Sacramento garage, a Midtown apartment deck, or a Natomas retail fast-charging plaza determines how much of SMUD's rate advantage you capture. The table below models **1,000 miles per month** for a 3.6 mi/kWh SUV in both mild spring/fall weather and Central Valley **95°F+ summer afternoon traffic** (`1.13x` air-conditioning cooling multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Sacramento, CA EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Sacramento Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "95°F+ Summer (1.13x)",
+        "vs. 28 MPG Gas ($169.64/mo)"
+      ],
+      "rows": [
+        [
+          "SMUD Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.037/mi",
+          "$37.45",
+          "$42.32",
+          "Saves $132.19/mo mild"
+        ],
+        [
+          "SMUD Residential Standard (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.053/mi",
+          "$53.06",
+          "$59.96",
+          "Saves $116.58/mo mild"
+        ],
+        [
+          "SMUD Residential 120V Outlet (Level 1)",
+          "$0.17",
+          "85%",
+          "$0.056/mi",
+          "$55.56",
+          "$62.78",
+          "Saves $114.08/mo mild"
+        ],
+        [
+          "Apartment Shared Garage Pedestal (L2)",
+          "$0.33",
+          "89%",
+          "$0.103/mi",
+          "$103.00",
+          "$116.39",
+          "Saves $66.64/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.52",
+          "94%",
+          "$0.154/mi",
+          "$153.66",
+          "$173.64",
+          "Saves $15.98/mo mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($4.75/gal)",
+          "N/A",
+          "ICE",
+          "$0.099/mi",
+          "$98.96",
+          "$98.96",
+          "Saves $70.68/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Sacramento $0.544/kWh Gas Break-Even Ceiling",
+      "text": "Because Sacramento regular gasoline averages **$4.75/gal** (**$0.170/mi** or **$169.64/mo** in a 28 MPG car), a 3.6 mi/kWh EV breaks even at **$0.544/kWh** on Level 2 (`$0.481/kWh` in 95°F+ summers) and **$0.574/kWh** on mild DCFC (`$0.508/kWh` in summer). Even **$0.33/kWh** apartment shared Level 2 saves **$66.64/month** ($799.68/year) over a standard 28 MPG sedan, though a 48 MPG hybrid ($98.96/mo) slightly edges out unsubsidized apartment L2."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Sacramento"
+    },
+    {
+      "type": "p",
+      "text": "Vehicle efficiency swings monthly energy bills significantly in Sacramento, especially for plug-in hybrid (**PHEV**) owners weighing shared apartment pedestals against $4.75/gal California fuel. Below is how four representative US models perform across SMUD TOU, apartment Level 2, and public DC fast charging over 1,000 mild miles."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Sacramento (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "SMUD TOU ($0.12 L2)",
+        "Apartment L2 ($0.33 L2)",
+        "Public DCFC ($0.52 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$31.36/mo ($0.031/mi)",
+          "$86.23/mo ($0.086/mi)",
+          "$128.65/mo ($0.129/mi)",
+          "L2 beats $4.75 gas <$0.650/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$37.45/mo ($0.037/mi)",
+          "$103.00/mo ($0.103/mi)",
+          "$153.66/mo ($0.154/mi)",
+          "L2 beats $4.75 gas <$0.544/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$53.93/mo ($0.054/mi)",
+          "$148.31/mo ($0.148/mi)",
+          "$221.28/mo ($0.221/mi)",
+          "Beats 20 MPG gas ($237.50) <$0.528/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$46.49/mo ($0.046/mi)",
+          "$127.86/mo ($0.128/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $125.00/mo; L2 BE = $0.323/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the tight **PHEV break-even threshold**: a Toyota RAV4 Prime running in hybrid mode achieves 38 MPG, costing **$125.00/month** (`$0.125/mi`) at **$4.75/gal**. After 11% Level 2 conversion losses, its mild-weather electricity break-even sits at **$0.323/kWh** (`$0.286/kWh` in 95°F+ Sacramento heat). Plugging into SMUD residential or TOU power ($0.12–$0.17/kWh) saves **$59 to $79/month** over gasoline, whereas paying **$0.33/kWh** at a shared apartment garage pedestal (**$127.86/month**) costs slightly more per mile than running the gas hybrid engine."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Sacramento renters and condo owners hold some of the strongest legal protections in the nation. **California Civil Code § 1947.6** (for apartment tenants) and **§ 4745** (for condo/HOA owners) prohibit landlords and associations from unreasonably blocking EV charger installations in dedicated parking spaces when the resident covers equipment, installation, liability insurance, and electricity costs. Check broader renter templates inside our [city EV charging costs hub](/city-ev-charging-costs/) or [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V NEMA 5-15 Garage Trickle Math:** Under the National Electrical Code (**NEC Article 625**) 80% continuous-load cap, a 15A 120V circuit is limited to **12A (1.44 kW wall, ~1.22 kW net after 15% L1 losses)**—delivering roughly **4.4 miles/hour** (44–53 miles in a 10–12 hour overnight session) at **$55.56/month** on SMUD's $0.17/kWh rate.",
+        "**Dual-Voltage Portable EVSE Flexibility:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** ships with swappable **NEMA 5-15** (120V) and **NEMA 14-50** (240V) plugs, letting renters throttle amperage safely to match older duplex or garage sub-panel circuits.",
+        "**High-Speed NACS-to-CCS1 Supercharger Access:** Non-Tesla CCS1 drivers (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) who depend on Sacramento's dense Tesla V3/V4 Supercharger corridors can use a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)** to capture lower off-peak pricing.",
+        "**Preventing Public L2 Unplugging for NACS Vehicles:** At Midtown or retail J1772 stations, a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** paired with a public charger security lock ring prevents passersby from disconnecting your cable mid-session."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "California Tenant Approval & NEC 80% Breakers",
+      "text": "When submitting a **CA Civil Code § 1947.6** request to a Sacramento landlord, verify that any proposed **NEMA 14-50** 50A outlet is throttled to **40A continuous (9.6 kW)** and any **NEMA 6-20** 20A circuit stays at **16A continuous (3.84 kW)**. Pairing FCC/IP65 or UL-listed EVSE documentation with a flat monthly utility stipend or smart sub-meter accelerates approval."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Cooling Load & How to Cut Your Sacramento Charging Bill"
+    },
+    {
+      "type": "p",
+      "text": "Sacramento's mild winters preserve full EPA driving range year-round, unlike freezing Midwest corridors. However, sustained **95°F–105°F+ Central Valley summer afternoons** add **10% to 14%** (`1.13x` benchmark) to energy consumption for battery thermal management and cabin A/C—pushing public **$0.52/kWh** DCFC from **$153.66/mo** up to **$173.64/mo**, slightly above $4.75/gal 28 MPG gasoline ($169.64/mo). Follow these five steps to keep your Sacramento fueling budget anchored near $37–$53/month:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in SMUD's off-peak Time-of-Use schedule",
+          "text": "Set your vehicle's departure timer to charge strictly during SMUD's **$0.12/kWh** overnight window, cutting residential charging bills by **$15.61/month** ($187/year) compared with $0.17/kWh flat rates."
+        },
+        {
+          "name": "Pre-cool your cabin while plugged into AC power",
+          "text": "During 100°F Sacramento afternoons, cooling the cabin from the wall plug before unplugging keeps initial A/C surge off your traction battery and avoids triggering mid-week DCFC stops."
+        },
+        {
+          "name": "Exercise CA Civil Code § 1947.6 or § 4745 for assigned stalls",
+          "text": "Present your landlord or condo HOA with licensed-electrician quotes for a dedicated 20A or 50A circuit, or negotiate a **$55/month** utility stipend to use an existing 120V garage outlet."
+        },
+        {
+          "name": "Audit DCFC membership break-even before subscribing",
+          "text": "If you rely on public fast chargers, **Electrify America Pass+** ($7.00/mo, saving $0.14/kWh from $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), while a **Tesla Supercharger Membership** ($12.99/mo, saving $0.14/kWh from $0.52 to $0.38/kWh) breaks even at **92.8 kWh/month** (~2.1 sessions)."
+        },
+        {
+          "name": "Model your exact Sacramento commute mix",
+          "text": "Compare SMUD TOU, apartment Level 2, and off-peak DCFC blends inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Sacramento electricity tariff, vehicle efficiency, and monthly mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare SMUD home vs. public DCFC inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per month in Sacramento, CA?",
+      "a": "Driving 1,000 miles per month in a 3.6 mi/kWh SUV costs $37.45/mo ($0.037/mi) on SMUD's $0.12/kWh overnight TOU rate, $53.06/mo ($0.053/mi) on $0.17/kWh standard residential Level 2, $103.00/mo ($0.103/mi) on $0.33/kWh apartment shared Level 2, and $153.66/mo ($0.154/mi) on $0.52/kWh public DC fast chargers after 11% AC or 6% DC conversion losses. Even apartment Level 2 saves $66.64/mo compared with $4.75/gal regular gasoline in a 28 MPG car ($169.64/mo)."
+    },
+    {
+      "q": "Do Sacramento apartment renters have legal Right-to-Charge protections?",
+      "a": "Yes. California Civil Code § 1947.6 covers apartment tenants and § 4745 covers condo/HOA owners, barring landlords or boards from unreasonably denying an EV charger installation in a dedicated parking space when the resident pays equipment, installation, electricity, and liability insurance costs. Keeping continuous load at 80% of breaker capacity (12A on a 15A 120V circuit or 40A on a 50A 240V circuit) ensures NEC compliance."
+    },
+    {
+      "q": "Is it cheaper to charge a PHEV or buy gas at $4.75/gal in Sacramento?",
+      "a": "For a 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime PHEV, $4.75/gal gasoline costs $0.125/mi ($125.00/mo per 1,000 miles). Accounting for 11% Level 2 charging losses, the break-even electricity price is $0.323/kWh in mild weather and $0.286/kWh in 95°F+ summer traffic—meaning SMUD home rates ($0.12–$0.17/kWh) save $59 to $79/mo, while $0.33/kWh apartment shared pedestals ($127.86/mo) slightly exceed hybrid gas costs."
+    },
+    {
+      "q": "When does a fast-charging membership pay off for Sacramento renters without home outlets?",
+      "a": "Electrify America Pass+ ($7.00/mo, cutting rates from $0.56 to $0.42/kWh) breaks even at 50 kWh per month—just over one 20%–80% fast-charge on a 75 kWh SUV. A Tesla Non-Tesla Supercharger Membership ($12.99/mo, cutting $0.52 to $0.38/kWh) breaks even at 92.8 kWh/mo (about two 45 kWh sessions), and CCS1 vehicles can unlock V3/V4 Superchargers using a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/atlanta-ev-charging-cost/",
+    "/city-ev-charging-costs/omaha-ev-charging-cost/",
+    "/city-ev-charging-costs/miami-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

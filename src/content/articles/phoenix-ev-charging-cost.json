@@ -1,0 +1,308 @@
+{
+  "slug": "phoenix-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/phoenix-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost phoenix az",
+  "title": "EV Charging Cost in Phoenix, AZ: APS, SRP, Apartments & Public DCFC",
+  "seoTitle": "Phoenix, AZ EV Charging Cost: APS, SRP TOU, Apt L2 & DCFC",
+  "metaDescription": "Phoenix, AZ EV charging costs $0.028/mi on $0.09/kWh APS/SRP TOU ($28.09/mo) vs $141.84/mo DCFC and $3.45/gal gas. Run our calculator.",
+  "excerpt": "Phoenix drivers on APS or SRP overnight Time-of-Use plans fuel an EV for $0.028/mi—saving nearly $100/month over $3.45/gal gas—while renters face steeper $0.48/kWh DCFC fees. Explore exact apartment Level 2 costs, Arizona HOA limits, summer heat penalties, and PHEV break-even rates.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Phoenix, AZ costs **$28.09/mo ($0.028/mi)** on **$0.09/kWh APS or SRP off-peak EV TOU**, **$46.82/mo ($0.047/mi)** on **$0.15/kWh standard residential**, and **$84.27/mo ($0.084/mi)** on **$0.27/kWh apartment shared Level 2**. Relying solely on **$0.48/kWh peak DC fast charging ($141.84/mo)** costs **$18.63/mo more** than a 28 MPG gas car at **$3.45/gal ($123.21/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Bright early morning desert sunlight in Scottsdale Phoenix Arizona illuminating a white electric crossover parked under a shaded stucco apartment carport with saguaro and palo verde landscaping, plugged into a wall-mounted Level 2 EVSE, crisp architectural photography, no text, no logos, no watermarks.",
+    "alt": "Electric crossover charging under a shaded Phoenix apartment carport surrounded by desert landscaping"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "APS and SRP Electricity Rates vs. Phoenix Apartment and Public Costs"
+    },
+    {
+      "type": "p",
+      "text": "Metro Phoenix is split primarily between two major utilities—**Arizona Public Service (APS)** and **Salt River Project (SRP)**—both of which heavily reward overnight EV charging to keep afternoon solar-plus-A/C demand peaks manageable. Standard residential electricity averages **$0.15/kWh**, while dedicated **APS/SRP off-peak EV Time-of-Use (TOU)** windows drop overnight charging to roughly **$0.09/kWh**. Renters without dedicated meters face **$0.27/kWh** at shared apartment Level 2 pedestals and **$0.48/kWh** at Valley public DC fast chargers."
+    },
+    {
+      "type": "p",
+      "text": "Real-world utility billing must factor in **wall-to-wheel charging losses**: **15% loss (85% efficiency)** on a 120V Level 1 outlet, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on DC fast stations. Driving 1,000 miles per month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA, `277.8` battery kWh) pulls **`312.1 wall kWh/mo`** on Level 2, **`326.8 wall kWh/mo`** on Level 1, and **`295.5 wall kWh/mo`** on DCFC in mild temperatures."
+    },
+    {
+      "type": "table",
+      "caption": "Phoenix, AZ EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "APS / SRP Off-Peak EV TOU (L2)",
+          "$0.09/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.028/mi",
+          "$28.09/mo",
+          "$337.08/yr"
+        ],
+        [
+          "APS / SRP Residential Standard (L2)",
+          "$0.15/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.047/mi",
+          "$46.82/mo",
+          "$561.80/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.15/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.049/mi",
+          "$49.02/mo",
+          "$588.24/yr"
+        ],
+        [
+          "Phoenix Apartment Shared L2",
+          "$0.27/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.084/mi",
+          "$84.27/mo",
+          "$1,011.24/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.34/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.100/mi",
+          "$100.47/mo",
+          "$1,205.67/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.48/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.142/mi",
+          "$141.84/mo",
+          "$1,702.13/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.09/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.032/mi",
+          "$31.74/mo",
+          "$380.90/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.48/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.160/mi",
+          "$160.28/mo",
+          "$1,923.40/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($3.45/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.123/mi",
+          "$123.21/mo",
+          "$1,478.57/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($3.45/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.072/mi",
+          "$71.88/mo",
+          "$862.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "APS/SRP TOU Saves $95.12/mo vs. Gas—While Peak DCFC Loses by $18.63/mo",
+      "text": "With Phoenix regular gas at **$3.45/gal**, a 28 MPG car runs **$123.21/mo** and a 48 MPG hybrid runs **$71.88/mo**. Charging on **$0.09/kWh APS/SRP TOU ($28.09/mo)** saves **$95.12/mo ($1,141.49/yr)** over 28 MPG gas—and even **$0.27/kWh apartment L2 ($84.27/mo)** beats 28 MPG gas by **$38.94/mo**. However, relying on **$0.48/kWh daytime DC fast chargers ($141.84/mo, climbing to $160.28/mo in summer)** flips EVs into a **$18.63 to $37.07/mo penalty** versus gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "APS/SRP Super Off-Peak Windows vs. Public Fast-Charging Passes"
+    },
+    {
+      "type": "p",
+      "text": "Both APS (Saver Choice Plus / EV Rider) and SRP (Electric Vehicle Plan, featuring super off-peak 11 PM–5 AM hours) penalize charging between 3 PM and 8 PM. Setting a scheduled departure timer in your EV ensures 100% of garage kWh flows during **$0.09/kWh** hours—and some APS/SRP plans also offer midday solar super off-peak windows from 10 AM to 3 PM in cooler months, ideal for remote workers. Compare regional utility tariffs in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "For Tempe, Downtown Phoenix, or West Valley apartment renters who rely on DC fast chargers along Loop 101, I-10, or US-60, combining late-night off-peak rates (`~$0.34/kWh`, **$100.47/mo**) with a network subscription prevents paying $0.48/kWh guest rates. On `45 kWh` sessions, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh discount) breaks even at **`50 kWh/mo`** (**2 sessions/month**), **EVgo PlusMAX** (`$12.99/mo`, removing the $0.99 session fee) breaks even at **2 sessions/month**, and **Tesla Supercharger Membership** (`$12.99/mo`) turns net-positive at **3 sessions/month** (`93 kWh`). Review pass thresholds in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Phoenix (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Across the Valley's most popular EVs, low APS/SRP residential pricing keeps even full-size electric trucks far cheaper than gas. A **Ford F-150 Lightning ER** (`2.2 mi/kWh`) runs just **$45.97/mo** on TOU and **$76.61/mo** on flat **$0.15/kWh** residential power. For plug-in hybrids, **$3.45/gal** gasoline puts a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG`) at a Level 2 electric break-even of **`$0.234/kWh`** (`$0.224/kWh` on Level 1)—meaning **$0.09–$0.15/kWh** home charging beats gas handsomely, while **$0.27/kWh apartment L2 ($104.61/mo)** slightly trails hybrid fuel (**$90.79/mo**)."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Phoenix, AZ (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "APS/SRP TOU ($0.09)",
+        "Residential ($0.15)",
+        "Apartment L2 ($0.27)",
+        "Public DCFC ($0.48)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo",
+          "$39.20/mo",
+          "$70.55/mo",
+          "$118.75/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$28.09/mo",
+          "$46.82/mo",
+          "$84.27/mo",
+          "$141.84/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo",
+          "$49.57/mo",
+          "$89.23/mo",
+          "$150.19/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo",
+          "$54.37/mo",
+          "$97.86/mo",
+          "$164.72/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo",
+          "$76.61/mo",
+          "$137.90/mo",
+          "$232.11/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$34.87/mo (EV)",
+          "$58.11/mo (EV)",
+          "$104.61/mo (EV)",
+          "$90.79/mo (Gas)",
+          "$0.234/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Arizona Apartment & HOA Rules Plus Desert-Ready Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Arizona provides **only partial statutory protection** for solar and HOA installations—there is **no statewide apartment tenant Right-to-Charge law**. Phoenix renters without assigned garage outlets depend on complexes with shared ChargePoint or Blink pedestals, employer workplace charging, or off-peak retail DCFC. Homeowners and townhome renters with garage receptacles can still qualify for **APS and SRP smart-charger rebates**—check eligibility in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Phoenix Garage Heat, NEC 80% Load Limits & Adapter Readiness",
+      "text": "Extreme summer garage temperatures (110°F+ inside uninsulated Phoenix garages) stress cheap extension cords, so stick to certified hardware like the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`FCC & IP65` rated, swappable NEMA 5-15 and 14-50 plugs, `16A–40A` adjustable). Follow the **NEC 80% continuous-load rule**: cap draw at **12A** on a 15A 120V NEMA 5-15 circuit or **40A** on a 50A 240V NEMA 14-50 outlet, and dial down amps slightly if a non-dedicated garage outlet feels warm. For CCS1 vehicles accessing Valley V3/V4 Superchargers, carry a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**; NACS owners using apartment J1772 stations should add a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "110°F Summer Cooling Load and How to Cut Phoenix Charging Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hot summer A/C penalty (95°F+):** Running cabin A/C and active liquid battery cooling in Phoenix's June–September heat adds roughly **10% to 14%** (`1.13x` benchmark) to consumption. Level 2 wall draw climbs from `312.1 kWh` to **`352.7 kWh/mo`**, nudging APS/SRP TOU from **$28.09 to $31.74/mo** while pushing peak $0.48/kWh DCFC from **$141.84 to $160.28/mo**.",
+        "**Thermal battery protection at DCFC:** Fast-charging at 105°F+ outdoor ambient forces extra pack cooling watts during the session; charging late at night or early morning trims thermal load and speeds up 20%–80% curves.",
+        "**Mild October–April climate:** Eight months of moderate Valley temperatures keep EVs near or above full EPA efficiency, balancing summer A/C spikes."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in APS EV Rider or SRP Electric Vehicle TOU",
+          "text": "Schedule overnight charging after 11 PM (or during utility off-peak hours) to lock in ~$0.09/kWh electricity and avoid afternoon demand charges."
+        },
+        {
+          "name": "Rent complexes with private garages or sub-$0.27/kWh L2",
+          "text": "Because Arizona lacks a tenant Right-to-Charge mandate, prioritize attached garages with 120V/240V outlets or flat-rate resident Level 2 amenities."
+        },
+        {
+          "name": "Shift DCFC stops out of 3 PM–8 PM heat and peak tariffs",
+          "text": "Use EA Pass+, EVgo PlusMAX, or Tesla Membership during late evening or early morning runs to drop DCFC rates near $0.34–$0.42/kWh."
+        },
+        {
+          "name": "Verify your Phoenix monthly spend",
+          "text": "Compare APS/SRP TOU, apartment L2, and public DCFC blends in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your APS or SRP rate and summer heat penalty in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Phoenix, AZ?",
+      "a": "Using a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, Phoenix charging costs $0.028/mi ($28.09 per 1,000 miles) on $0.09/kWh APS/SRP off-peak TOU, $0.047/mi ($46.82/mo) on $0.15/kWh standard residential, and $0.084/mi ($84.27/mo) at $0.27/kWh apartment garages. Peak $0.48/kWh DCFC jumps to $0.142/mi ($141.84/mo) at 94% efficiency."
+    },
+    {
+      "q": "Does Arizona have a Right-to-Charge law for Phoenix apartments?",
+      "a": "No. Arizona does not have a statewide tenant Right-to-Charge mandate, and HOA protections apply only partially to solar or residential modifications. Renters generally rely on complexes with existing garage outlets, shared apartment Level 2 pedestals, workplace charging, or off-peak public DCFC."
+    },
+    {
+      "q": "How much does Phoenix summer heat raise EV charging bills?",
+      "a": "Sustained 95°F+ summer traffic adds roughly 10%–14% (1.13x) to energy use for cabin A/C and battery thermal management. For 1,000 miles/month in a Model Y Long Range, APS/SRP TOU rises slightly from $28.09 to $31.74/mo, while peak $0.48/kWh DCFC climbs from $141.84 to $160.28/mo."
+    },
+    {
+      "q": "What is the PHEV electricity-vs-gas break-even rate in Phoenix?",
+      "a": "At $3.45/gal regular gasoline, a Toyota RAV4 Prime (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.234/kWh on Level 2 (89% efficiency) and $0.224/kWh on Level 1 (85% efficiency). Charging at $0.09–$0.15/kWh residential rates beats gas easily, while $0.27/kWh apartment L2 costs more per mile than hybrid gas mode."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/san-diego-ev-charging-cost/",
+    "/city-ev-charging-costs/dallas-ev-charging-cost/",
+    "/city-ev-charging-costs/jacksonville-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

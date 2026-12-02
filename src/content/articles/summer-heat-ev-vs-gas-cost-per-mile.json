@@ -1,0 +1,228 @@
+{
+  "slug": "summer-heat-ev-vs-gas-cost-per-mile",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/summer-heat-ev-vs-gas-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "summer ac ev vs gas cost per mile",
+  "title": "100°F Summer Traffic: EV A/C Efficiency vs. Idling Gas Cars",
+  "seoTitle": "100°F Summer Traffic: EV A/C Cost vs. Idling Gas Cars",
+  "metaDescription": "In 95°F–100°F summer A/C traffic (+13% kWh), EV charging runs $0.042–$0.187/mi vs. $0.150/mi for 23 MPG idling gas cars. Test yours in our EV Cost Calculator.",
+  "excerpt": "Compare 95°F–100°F summer air-conditioning fuel costs between an electric crossover and stop-and-go gasoline vehicles across US commuter traffic. Factor in +13% EV cooling loads, gas engine idling burn, 4 PM–9 PM peak utility tariffs, and plugged-in cabin pre-cooling.",
+  "quickAnswer": "In 95°F–100°F summer traffic (+13% cooling penalty), a 3.6 mi/kWh EV stores 313.9 kWh per 1,000 miles—billing 352.7 kWh on Level 2 (89% eff.) or 333.9 kWh on DCFC (94% eff.). Monthly costs run $42.32 ($0.042/mi) on $0.12/kWh Home TOU and $102.28 ($0.102/mi) on $0.29/kWh apartment L2, easily beating both a 28 MPG EPA gas car ($123.21/mo) and a 23 MPG A/C-idling traffic gas car ($150.00/mo, $0.150/mi)—unless you rely on $0.56/kWh peak DCFC ($187.00/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic bright midday summer photograph of a white electric crossover SUV parked under a solar-shaded carport canopy at a Sunbelt US apartment complex with heat haze over distant asphalt, plugged into a Level 2 charger, wide-angle natural sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric SUV charging under a shaded US apartment carport in 100 degree summer heat"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 100°F Stop-and-Go Traffic Hurts Gas Cars More Than EVs"
+    },
+    {
+      "type": "p",
+      "text": "Summer heatwaves test vehicle air conditioning and thermal cooling systems across Phoenix, Dallas, Houston, Atlanta, and Inland Southern California—yet **95°F–100°F+ gridlock penalizes internal combustion engines more sharply than electric drivetrains**. Under our **Hot Summer A/C (95°F+, 1.13x)** climate benchmark, a **3.6 mi/kWh** EV adds **13% energy draw** to run an electric scroll A/C compressor and liquid battery chiller, raising stored consumption from **277.78 kWh** to **313.89 kWh per 1,000 miles**."
+    },
+    {
+      "type": "p",
+      "text": "Conventional gasoline cars pay two simultaneous penalties in 100°F traffic: a belt-driven A/C compressor places extra parasitic load on the engine at low RPM, and sitting stationary at red lights or school pickup lines burns **0.35 to 0.50 gallons per hour** of fuel with zero miles driven (**$1.21–$1.73/hour** at **$3.45/gal**). Even a **28 MPG EPA** gas sedan commonly drops roughly 18% to **~23 MPG** in dense summer urban congestion (**$0.150/mi**, or **$150.00 per 1,000 miles**), while regenerative braking lets EVs reclaim energy between stoplights."
+    },
+    {
+      "type": "table",
+      "caption": "95°F–100°F Summer Traffic Cost Comparison: 1,000 Miles/Month (3.6 mi/kWh EV vs. Gas & Hybrid)",
+      "headers": [
+        "Charging / Fuel Tier",
+        "Rate & Efficiency",
+        "Billed kWh / Gal (100°F)",
+        "Monthly Spend",
+        "Cost / Mile",
+        "vs. 23 MPG Traffic Gas ($150.00)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12/kWh @ 89%",
+          "352.7 kWh",
+          "$42.32/mo",
+          "$0.042/mi",
+          "EV saves $107.68/mo"
+        ],
+        [
+          "Home Residential Avg (Level 2)",
+          "$0.17/kWh @ 89%",
+          "352.7 kWh",
+          "$59.96/mo",
+          "$0.060/mi",
+          "EV saves $90.04/mo"
+        ],
+        [
+          "Home 120V Outlet (Level 1)",
+          "$0.17/kWh @ 85%",
+          "369.3 kWh",
+          "$62.78/mo",
+          "$0.063/mi",
+          "EV saves $87.22/mo"
+        ],
+        [
+          "44 MPG Summer Traffic Hybrid ($3.45/gal)",
+          "44 MPG (from 48 EPA)",
+          "22.7 gal",
+          "$78.41/mo",
+          "$0.078/mi",
+          "Hybrid saves $71.59/mo"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh @ 89%",
+          "352.7 kWh",
+          "$102.28/mo",
+          "$0.102/mi",
+          "EV saves $47.72/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh @ 89%",
+          "352.7 kWh",
+          "$119.91/mo",
+          "$0.120/mi",
+          "EV saves $30.09/mo"
+        ],
+        [
+          "Public DCFC Off-Peak",
+          "$0.39/kWh @ 94%",
+          "333.9 kWh",
+          "$130.23/mo",
+          "$0.130/mi",
+          "EV saves $19.77/mo"
+        ],
+        [
+          "23 MPG 100°F Traffic Gas ($3.45/gal)",
+          "23 MPG Regular",
+          "43.5 gal",
+          "$150.00/mo",
+          "$0.150/mi",
+          "Baseline ($0.00 diff)"
+        ],
+        [
+          "23 MPG Traffic Premium Gas ($4.15/gal)",
+          "23 MPG Premium",
+          "43.5 gal",
+          "$180.43/mo",
+          "$0.180/mi",
+          "+$30.43/mo over regular"
+        ],
+        [
+          "Public DCFC Peak",
+          "$0.56/kWh @ 94%",
+          "333.9 kWh",
+          "$187.00/mo",
+          "$0.187/mi",
+          "EV costs +$37.00/mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Standstill Cabin Cooling Math: 1.2 kW Electric A/C vs. Idling Engines"
+    },
+    {
+      "type": "p",
+      "text": "Wait 20 minutes in a 102°F drive-thru, construction delay, or school pickup line and the physics gap becomes dramatic. Once an EV cabin reaches 70°F, maintaining steady cooling draws roughly **1.0 to 1.5 kW** (about **1.2 kW average**), consuming just **0.40 kWh** over 20 minutes. That costs **$0.05** on **$0.12/kWh** Home TOU, **$0.13** on **$0.29/kWh** apartment L2 (89% eff.), or **$0.24** even on **$0.56/kWh** peak DCFC."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, keeping an idling gasoline engine spinning with A/C compressor engagement over that same 20-minute wait burns roughly **0.14 to 0.17 gallons** of fuel—costing **$0.48 to $0.59** at **$3.45/gallon**, or roughly **3x to 10x more** than running an EV's electric compressor. Over 10 hours of summer idling per month, a gas commuter burns an extra **$14 to $17** purely standing still."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Pre-Cool Your Cabin While Plugged Into Level 2 Before Unplugging",
+      "text": "Dropping a heat-soaked 140°F parked cabin down to 70°F pulls **3 to 5 kW** for the first 10 minutes (**0.6–0.8 kWh** per departure). Triggering remote climate 10 minutes early while still tethered to a **ChargePoint Home Flex** or **Lectron Portable L1/L2** charger shifts that initial thermal spike onto **$0.12–$0.17/kWh** wall power instead of draining battery state of charge needed on **$0.56/kWh** public corridors."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Peak Utility Coincidence: The 4 PM–9 PM DCFC Warning"
+    },
+    {
+      "type": "p",
+      "text": "Notice the lone exception in the summer table above: **$0.56/kWh Peak DCFC ($187.00/mo, $0.187/mi)** still loses to a **23 MPG traffic gas car ($150.00/mo)** by **$37.00/month**—and to a **44 MPG summer hybrid ($78.41/mo)** by **$108.59/month**. Unfortunately, the hottest hours of a summer afternoon (**3 PM–7 PM**) overlap directly with commercial utility demand peaks, triggering top-tier **$0.52–$0.64/kWh** rates at public DC fast chargers."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Sunbelt Thermal Battery Cooling at DCFC:** Fast charging in 105°F ambient air forces the EV's thermal loop to run radiator fans and chiller pumps at full speed, slightly increasing dispenser-to-pack losses unless you charge early in the morning before pavement temperatures peak.",
+        "**Shaded Level 2 Advantage:** Parking in a covered apartment garage or retail structure can shave cabin-soak temperatures by 25°F–35°F, trimming cooling energy by **3%–5%** compared to unshaded blacktop parking.",
+        "**Road-Trip Heat Impact:** Long highway trips in 100°F heat combine **+13% cooling load** with higher aerodynamic drag at 75 mph—check our [2,500-mile cross-country EV cost guide](/home-vs-public-charging-comparisons/cross-country-2500-mile-ev-vs-gas-cost/) and [free hotel L2 savings breakdown](/home-vs-public-charging-comparisons/overnight-hotel-free-l2-savings-on-trips/) before summer travel."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "High-Mileage Summer Commuters & Rideshare Impact"
+    },
+    {
+      "type": "p",
+      "text": "For Sunbelt Uber and Lyft drivers logging 2,000–3,000 miles/month in 100°F heat, avoiding **$0.56/kWh** afternoon fast charging is decisive. At 1,000 miles/month, moving from **$0.56/kWh** peak DCFC (**$187.00**) to **$0.39/kWh** off-peak DCFC (**$130.23**) saves **$56.77/month**—and moving to **$0.29/kWh** apartment L2 (**$102.28**) saves **$84.72/month**, beating 23 MPG traffic gas by **$47.72/month**! See full fleet shift math in our [Uber & Lyft EV charging profit guide](/home-vs-public-charging-comparisons/rideshare-uber-lyft-ev-charging-profit-math/) and [commercial electric van benchmark](/home-vs-public-charging-comparisons/commercial-fleet-van-charging-cost-per-mile/)."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Summer Heat Strategy to Cut EV Charging Spend"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Use ceramic window tint and a windshield sunshade to cut A/C load",
+          "text": "Blocking infrared solar gain lowers steady-state cabin cooling wattage by 20%–30%, keeping real-world consumption closer to **1.06x** instead of **1.13x**."
+        },
+        {
+          "name": "Run cabin pre-cooling while plugged into home or apartment AC",
+          "text": "Draw the initial 3–5 kW cool-down surge from a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** or **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** rather than burning public DCFC energy."
+        },
+        {
+          "name": "Shift public fast charging to 7 AM–10 AM cool mornings",
+          "text": "Morning sessions capture **$0.39/kWh** off-peak DCFC pricing while avoiding 105°F afternoon battery cooling overhead."
+        },
+        {
+          "name": "Park in shade and use seat ventilation instead of over-chilling the cabin",
+          "text": "Setting cabin climate to **72°F–74°F** with ventilated seats (around 40W) saves measurable kWh across long Sunbelt commutes."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Toggle Hot Summer A/C (95°F+) mode against your real city MPG and local electricity rates inside our **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does running air conditioning in 100°F heat raise EV charging cost?",
+      "a": "Under our 95°F+ Hot Summer benchmark (+13% energy multiplier), 1,000 miles/month in a 3.6 mi/kWh EV increases from $37.45 to $42.32/month on $0.12/kWh Home TOU, from $90.51 to $102.28/month on $0.29/kWh apartment L2, and from $165.48 to $187.00/month on $0.56/kWh peak DCFC."
+    },
+    {
+      "q": "Is an EV still cheaper than a gas car in 100°F stop-and-go traffic?",
+      "a": "Yes on home, apartment, curbside L2, and off-peak DCFC. A 28 MPG EPA gas car typically drops to ~23 MPG ($0.150/mi or $150.00/1,000 mi) in heavy summer A/C traffic, whereas an EV pays $0.042/mi at Home TOU, $0.102/mi at apartment L2, and $0.130/mi on off-peak DCFC—only losing on $0.56/kWh peak DCFC ($0.187/mi)."
+    },
+    {
+      "q": "How much battery does running EV A/C while parked in 100°F heat use?",
+      "a": "Once the cabin is cooled down, maintaining 70°F draws roughly 1.0 to 1.5 kW—about 1.5% to 2.0% of a 75 kWh battery per hour, costing roughly $0.15/hour at residential rates or $0.35/hour on apartment Level 2."
+    },
+    {
+      "q": "Does summer heat hurt EV efficiency as much as winter cold?",
+      "a": "No. Hot 95°F+ summer A/C averages roughly a +13% energy penalty (1.13x) versus +28% (1.28x) in 15°F–25°F freezing winter weather, because moving a 70°F cabin down 30°F takes far less energy than heating a 20°F cabin and frozen battery pack up 50°F."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/cross-country-2500-mile-ev-vs-gas-cost/",
+    "/home-vs-public-charging-comparisons/overnight-hotel-free-l2-savings-on-trips/",
+    "/home-vs-public-charging-comparisons/commercial-fleet-van-charging-cost-per-mile/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

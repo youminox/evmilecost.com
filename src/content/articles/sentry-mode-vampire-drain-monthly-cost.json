@@ -1,0 +1,215 @@
+{
+  "slug": "sentry-mode-vampire-drain-monthly-cost",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/sentry-mode-vampire-drain-monthly-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla sentry mode vampire drain monthly cost",
+  "title": "Sentry Mode Vampire Drain Cost for Street-Parked Apartment Teslas",
+  "seoTitle": "Sentry Mode Vampire Drain Monthly Cost for Apartment Teslas",
+  "metaDescription": "Sentry Mode draws 200W–300W (3–5 kWh/day), adding $16 to $72/month for street-parked EVs. Audit kWh losses and cut vampire drain in our calculator.",
+  "excerpt": "Quantify the exact kWh and monthly dollar cost of keeping Sentry Mode or continuous camera security active while street-parked outside an apartment. Compare 8-hour, 12-hour, and 16-hour daily drain across home rates, shared garage tariffs, and peak DC fast charging.",
+  "quickAnswer": "Active Sentry Mode keeps your vehicle's Autopilot computer and exterior cameras awake, drawing roughly 250W (200W–300W) continuously—burning 4.0 battery kWh per day (120.0 kWh/month) if street-parked 16 hours daily. Accounting for 89% Level 2 or 94% DCFC charging efficiency, replenishing those 120 parked kWh costs $16.18/month on $0.12/kWh home off-peak TOU, $22.92/month at the $0.17/kWh US residential average, $39.10/month on $0.29/kWh apartment Level 2, and $71.49/month on $0.56/kWh peak DC fast chargers—equivalent to ~400 miles of unrecovered driving range every month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic nighttime urban street scene photograph of a dark charcoal electric sedan parallel-parked along an apartment building curb under warm amber streetlights, subtle camera housing glint along the front fender, wet asphalt reflections, 35mm editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark electric sedan street-parked overnight outside an urban apartment building under streetlights"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Sentry Mode Burns 200W to 300W While Your Car Never Moves"
+    },
+    {
+      "type": "p",
+      "text": "A modern EV in deep sleep draws less than **10W to 25W**—losing barely **0.2 to 0.5 kWh per day** while parked. The moment **Sentry Mode** (or a similar multi-camera Gear Guard security suite) stays armed, the vehicle cannot power down its high-voltage contactors, primary inference computer, USB/SSD storage bus, and multiple exterior cameras. That keeps continuous standby load anchored around **200W to 300W (0.20 to 0.30 kW)**."
+    },
+    {
+      "type": "p",
+      "text": "Over a single **16-hour** overnight-plus-morning street-parking window outside an apartment, a **250W** average draw consumes **4.0 battery kWh per day**—roughly **5% to 7%** of a 60–75 kWh battery pack, or **13 miles of lost driving range every day**. Across a **30-day month**, that equals **120.0 net battery kWh**—enough electricity to drive a **3.33 mi/kWh** crossover **400 miles** without your tires turning an inch."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Vampire Drain Cost by Parking Hours & Charging Tier"
+    },
+    {
+      "type": "p",
+      "text": "Not every driver runs Sentry Mode the same number of hours per day. An apartment renter who commutes to an office garage and excludes Work may run Sentry only **12 hours/night (90.0 battery kWh/mo)**, while a remote worker street-parking all week averages **16 to 20 hours/day (120.0 to 150.0 battery kWh/mo)**, and a homeowner who excludes Home runs it just **8 hours/day at retail lots (54.0 battery kWh/mo at 225W)**. Remember that every parked kWh still pays **89% Level 2** or **94% DCFC** charging losses when refilled:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Wall-Billed Cost of Sentry Mode Standby Drain (250W Typical Load, Includes 89% L2 / 94% DCFC Losses)",
+      "headers": [
+        "Charging Tier (Eff.)",
+        "Posted Rate",
+        "8 Hrs/Day (54 kWh Net)",
+        "12 Hrs/Day (90 kWh Net)",
+        "16 Hrs/Day (120 kWh Net)",
+        "20 Hrs/Day (150 kWh Net)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU L2 (89%)",
+          "$0.12/kWh",
+          "$7.28/mo",
+          "$12.13/mo",
+          "$16.18/mo (134.8 wall kWh)",
+          "$20.22/mo"
+        ],
+        [
+          "US Residential Avg L2 (89%)",
+          "$0.17/kWh",
+          "$10.31/mo",
+          "$17.19/mo",
+          "$22.92/mo (134.8 wall kWh)",
+          "$28.65/mo"
+        ],
+        [
+          "US Residential Avg L1 120V (85%)",
+          "$0.17/kWh",
+          "$10.80/mo",
+          "$18.00/mo",
+          "$24.00/mo (141.2 wall kWh)",
+          "$30.00/mo"
+        ],
+        [
+          "Apartment Shared L2 (89%)",
+          "$0.29/kWh",
+          "$17.60/mo",
+          "$29.33/mo",
+          "$39.10/mo (134.8 wall kWh)",
+          "$48.88/mo"
+        ],
+        [
+          "Public Curbside L2 (89%)",
+          "$0.34/kWh",
+          "$20.63/mo",
+          "$34.38/mo",
+          "$45.84/mo (134.8 wall kWh)",
+          "$57.30/mo"
+        ],
+        [
+          "Public DCFC Off-Peak (94%)",
+          "$0.39/kWh",
+          "$22.40/mo",
+          "$37.34/mo",
+          "$49.79/mo (127.7 billed kWh)",
+          "$62.23/mo"
+        ],
+        [
+          "Public DCFC Peak (94%)",
+          "$0.56/kWh",
+          "$32.17/mo",
+          "$53.62/mo",
+          "$71.49/mo (127.7 billed kWh)",
+          "$89.36/mo"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at how fast public-charging tariffs turn standby security into a major monthly bill. At **16 hours/day (120 battery kWh/mo)**, a homeowner paying **$0.12/kWh** off-peak pays **$16.18/month ($194/year)**—less than most cloud doorbell subscriptions. An apartment EV renter relying on **$0.56/kWh** peak DC fast charging pays **$71.49/month ($858/year)** just to record empty pavement overnight—adding **$0.071/mi** to a 1,000-mile/month driving budget before paying for actual propulsion!"
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "The Hidden Compounding Trap: 120V Trickle + Sentry Mode + 20% SoC Cutoff",
+      "text": "Two hidden edge cases hit apartment renters hard. First, leaving Sentry Mode running on a **1.44 kW 120V Level 1 outlet** eats **250W (17% of incoming wall power)** before a single watt reaches the battery, stretching charge times and pushing wall losses toward **25%**. Second, Sentry Mode automatically shuts off below **20% battery state-of-charge (SoC)**—meaning street-parked renters who stretch DCFC visits to 15% lose overnight camera coverage right before charging."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Twin Culprits: Accessory Power & Frequent App Wakeups"
+    },
+    {
+      "type": "p",
+      "text": "Even drivers who toggle Sentry Mode off sometimes still see **2% to 4% daily phantom drain** because of two lesser-known awake triggers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Keep Accessory Power On / Camp-Style USB Draw:** Newer software toggles that keep 12V sockets and USB-C ports powered while locked prevent the main computer and low-voltage DC-DC converter from entering deep sleep—drawing **100W–180W** continuously (**2.4–4.3 kWh/day**, **$23–$43/mo** on apartment Level 2) even with Sentry disabled.",
+        "**Third-Party Telemetry & Widget Polling:** Legacy cloud apps or home screen widgets that ping the vehicle's API every 10–15 minutes wake the car for several minutes per ping, adding **0.8 to 1.5 kWh/day (24–45 kWh/mo)** of unscheduled vampire drain.",
+        "**Cold-Weather Battery Re-Warming Cycles:** When a street-parked car stays awake for Sentry in **15°F–25°F** weather, periodic pack monitoring and accessory loads add extra winter draw compared with a deeply sleeping cold-soaked battery."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Slash Vampire Drain Without Losing Real Security"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enable Exclude Home, Exclude Work, and Exclude Favorites",
+          "text": "If your apartment offers a gated garage or you park inside a secured workplace deck, geofenced exclusions cut Sentry runtime from 16–20 hours/day down to **4–8 hours/day**, saving **$21 to $40/month** on public chargers."
+        },
+        {
+          "name": "Switch off Camera-Based Detection in low-foot-traffic lots",
+          "text": "Using sensor-only alarm triggering instead of continuous exterior video processing cuts computer draw roughly in half while still activating cameras if the vehicle detects impact or tilt."
+        },
+        {
+          "name": "Verify Keep Accessory Power On and Summon Standby are disabled",
+          "text": "Disabling constant USB/12V keep-alive and standby pre-warming restores true **<20W** deep sleep overnight."
+        },
+        {
+          "name": "Remove aggressive third-party polling widgets",
+          "text": "Check your vehicle's Energy/Park screen once a week; any unexplained **Standby** bar above 0.5% per 24 hours usually points to an app wake loop or faulty seat/door switch."
+        },
+        {
+          "name": "Top up above 25% SoC before multi-day street parking",
+          "text": "If you intentionally need Sentry Mode along a busy urban curb over a 3-day weekend (**12–15 kWh** drain), leave at least **35%–40% SoC** so the 20% safety floor does not disable recording early."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tools to Audit Pack Standby & Protect Driving Efficiency"
+    },
+    {
+      "type": "p",
+      "text": "Offsetting unavoidable street-parking security drain starts with measuring true pack state-of-charge and eliminating rolling-resistance waste:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe):** Features a low-power sleep mode that will not drain your 12V battery while letting you inspect live battery kWh remaining, cell temperatures, and degradation (SoH) inside diagnostic apps and ABRP.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI, All EVs & PHEVs):** Recovering **4%–8%** lost rolling-resistance efficiency by keeping tires at exact cold PSI easily offsets **$5–$12/month** of occasional public-lot Sentry drain."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "See how 120 kWh/month of street-parked Sentry drain changes your effective $/mile—and whether a lower-cost Level 2 or DCFC membership saves money—in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh per day does Tesla Sentry Mode actually use?",
+      "a": "Sentry Mode draws roughly 200W to 300W (typically ~250W) continuously while armed. Over 12 hours overnight that burns about 3.0 battery kWh (90 kWh/month), and over 16 hours/day street-parked it burns 4.0 kWh/day (120 kWh/month)—equal to roughly 400 miles of range on a 3.33 mi/kWh EV."
+    },
+    {
+      "q": "Does Sentry Mode drain faster on a 120V apartment outlet or in cold weather?",
+      "a": "Yes. On a 1.44 kW 120V outlet, a 250W Sentry load diverts 17% of incoming wall power before reaching the battery, compounding 15% Level 1 charging losses. In freezing winter weather, extra pack wake/warming checks can raise daily parked drain slightly further."
+    },
+    {
+      "q": "Why does my EV still lose 2%–3% overnight with Sentry Mode turned off?",
+      "a": "Common culprits are leaving Keep Accessory Power On enabled (which keeps the MCU and 12V DC-DC converter awake), Summon Standby, Cabin Overheat Protection in hot climates, or third-party phone widgets polling the car's API every few minutes."
+    },
+    {
+      "q": "How much does Sentry Mode cost per month if I only use public DC fast chargers?",
+      "a": "At 16 hours/day (120 net battery kWh/month), replenishing Sentry drain at 94% DCFC efficiency requires 127.66 billed kWh—costing $49.79/month on $0.39/kWh off-peak DCFC or $71.49/month on $0.56/kWh peak DC fast chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/cold-battery-dc-fast-charging-speed-and-cost/",
+    "/ev-charging-efficiency-and-kwh-math/hot-summer-ac-and-battery-cooling-kwh-cost/",
+    "/ev-charging-efficiency-and-kwh-math/roof-rack-and-cargo-box-ev-efficiency-loss/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

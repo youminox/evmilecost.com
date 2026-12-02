@@ -1,0 +1,204 @@
+{
+  "slug": "commercial-fleet-van-charging-cost-per-mile",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/commercial-fleet-van-charging-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "electric delivery van cost per mile",
+  "title": "Light Commercial Electric Van Cost Per Mile: Depot L2 vs. Public DCFC",
+  "seoTitle": "Electric Delivery Van Cost Per Mile: Depot L2 vs. Public DCFC",
+  "metaDescription": "A 2.0 mi/kWh electric delivery van runs $0.067/mi on $0.12/kWh depot L2 vs. $0.298/mi on $0.56/kWh DCFC (beating or losing to 15 MPG gas). Run fleet math.",
+  "excerpt": "Model true energy costs per mile for Class 2b–3 US electric cargo and delivery vans across overnight depot Level 2, commercial tariffs, and public DC fast chargers. Learn how payload drag, winter heat, and utility demand charges flip fleet economics.",
+  "quickAnswer": "A loaded light commercial electric delivery van averaging 2.0 mi/kWh (50.0 kWh/100 mi stored) costs $0.067/mile ($134.83/mo at 2,000 miles) on an overnight $0.12/kWh depot Level 2 circuit at 89% efficiency—crushing a 15 MPG gas cargo van at $0.230/mile ($460.00/mo at $3.45/gal). Relying on peak $0.56/kWh public DC fast charging (94% efficiency), however, spikes van fuel cost to $0.298/mile ($595.74/mo), costing $135.74/month more per van than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic early-morning view of a white high-roof commercial electric cargo delivery van parked inside an industrial US warehouse loading bay plugged into a yellow-protected wall-mounted Level 2 fleet charger, crisp overhead bay lighting, three-quarter front angle, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "White commercial electric delivery van charging on an indoor US warehouse depot Level 2 station"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Commercial Electric Vans Have Completely Different Math Than Passenger EVs"
+    },
+    {
+      "type": "p",
+      "text": "Passenger crossovers average **3.4 to 3.8 mi/kWh**, which gives apartment drivers some margin before public charging exceeds gasoline. High-roof Class 2b and Class 3 commercial electric delivery vans—running urban parcel routes with heavy payloads, high aerodynamic frontal area, and frequent stop-and-go accessory loads—typically average **1.8 to 2.2 mi/kWh** in mild weather. Using a realistic **2.0 mi/kWh** benchmark (**50.0 kWh stored per 100 miles**), every cent per kWh hits your **electric delivery van cost per mile** nearly twice as hard."
+    },
+    {
+      "type": "p",
+      "text": "At the same time, conventional high-roof gasoline cargo vans average roughly **15 MPG** in city delivery duty (**$0.230/mile** at **$3.45/gal** regular gas, or **$460.00/month** per van at 2,000 miles/month). That higher gas baseline creates massive depot savings—and an equally steep penalty if route dispatchers push vans onto daytime public DC fast chargers."
+    },
+    {
+      "type": "h2",
+      "text": "Depot Level 2 vs. Public DCFC Cost Per Mile (2,000 Miles/Month Van)"
+    },
+    {
+      "type": "p",
+      "text": "The table below models a **2.0 mi/kWh** commercial electric van driving **2,000 miles/month** (**1,000.0 kWh stored/month**), applying **89% Level 2 efficiency (1,123.6 billed kWh)** and **94% DCFC efficiency (1,063.8 billed kWh)** across standard US pricing tiers."
+    },
+    {
+      "type": "table",
+      "caption": "2.0 mi/kWh Electric Delivery Van Fuel Cost at 2,000 Miles/Month (Mild 65°F–75°F Weather)",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. & Billed kWh/100 Mi",
+        "Cost Per Mile",
+        "Monthly Spend (2,000 Mi)",
+        "Monthly Delta vs. 15 MPG Gas ($460/Mo)"
+      ],
+      "rows": [
+        [
+          "Depot Off-Peak TOU L2",
+          "$0.12/kWh",
+          "89% (56.18 kWh)",
+          "$0.067/mi",
+          "$134.83/mo",
+          "Saves $325.17/mo"
+        ],
+        [
+          "Commercial / Avg L2",
+          "$0.17/kWh",
+          "89% (56.18 kWh)",
+          "$0.096/mi",
+          "$191.01/mo",
+          "Saves $268.99/mo"
+        ],
+        [
+          "Shared Garage / Submeter L2",
+          "$0.29/kWh",
+          "89% (56.18 kWh)",
+          "$0.163/mi",
+          "$325.84/mo",
+          "Saves $134.16/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh",
+          "89% (56.18 kWh)",
+          "$0.191/mi",
+          "$382.02/mo",
+          "Saves $77.98/mo"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh",
+          "94% (53.19 kWh)",
+          "$0.207/mi",
+          "$414.89/mo",
+          "Saves $45.11/mo"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh",
+          "94% (53.19 kWh)",
+          "$0.298/mi",
+          "$595.74/mo",
+          "Costs $135.74/mo MORE"
+        ],
+        [
+          "15 MPG Gas Van Benchmark",
+          "$3.45/gal",
+          "133.3 gal/mo",
+          "$0.230/mi",
+          "$460.00/mo",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Every van shifted from **$0.56/kWh** peak DCFC to **$0.12/kWh** overnight depot L2 saves **$460.91/month** (**$5,531/year**) in electricity alone—before counting lost driver wages sitting at public fast chargers for 45 minutes midday. Even a small 5-van plumbing or catering fleet cuts **$27,650/year** by charging on scheduled 240V depot circuits rather than retail DCFC stalls."
+    },
+    {
+      "type": "h2",
+      "text": "Summer A/C and Freezing Winter Cargo-Route Penalties"
+    },
+    {
+      "type": "p",
+      "text": "Delivery vans open cargo and cab doors dozens of times per shift, forcing continuous HVAC recovery. Applying our seasonal multipliers shows why winter dispatch discipline matters:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hot Summer A/C (95°F+, 1.13x -> 1.77 mi/kWh):** Depot off-peak L2 (**$0.12/kWh**) rises modestly from **$0.067/mi** to **$0.076/mi** (**$152.36/mo**). Peak public DCFC (**$0.56/kWh**) climbs to **$0.337/mi** (**$673.19/mo**).",
+        "**Freezing Winter Heat (15°F–25°F, 1.28x -> 1.56 mi/kWh):** Depot off-peak L2 stays highly profitable at **$0.086/mi** (**$172.58/mo**), still saving **$287.42/month** against 15 MPG gas. Meanwhile, off-peak DCFC (**$0.39/kWh**) crosses above gas parity at **$0.266/mi** (**$531.06/mo**), and peak DCFC (**$0.56/kWh**) explodes to **$0.381/mi** (**$762.55/mo**).",
+        "**Break-Even Red Line vs. 15 MPG Gas:** At **2.0 mi/kWh** mild efficiency, 94% DCFC breaks even with **$3.45/gal** gas at **$0.432/kWh** (**$0.230 × 2.0 × 0.94**). In freezing winter (`1.28x`), that parity threshold drops to **$0.338/kWh**—see our full analysis of [when public charging costs more than gasoline](/home-vs-public-charging-comparisons/when-public-charging-costs-more-than-gasoline/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Utility Demand Charges: Why Staggered L2 Beats Simultaneous Depot DCFC",
+      "text": "Commercial utility meters often bill **$12 to $25 per peak kW** during the single highest 15-minute demand window each month. Plugging three vans into a shared **150 kW** depot DCFC at 5:30 PM can add **$1,800–$3,750/month** in demand penalties before you buy a single kWh. Staggering **32A–48A (7.7–11.5 kW)** overnight L2 sessions after **10 PM**—or enrolling in a [utility off-peak EV program](/home-vs-public-charging-comparisons/prepaying-utility-off-peak-credit-vs-public-pass/)—keeps peak kW flat and locks in **$0.067/mile**."
+    },
+    {
+      "type": "h2",
+      "text": "Take-Home Vans and Small-Business L2 Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Not every small contractor operates a centralized warehouse with three-phase power. When technicians take vans home overnight or park at a leased industrial suite with 240V/50A outlets, you need clear reimbursement tracking and UL-listed hardware. Installing a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A)** (`16A–50A`, `240V AC`, `SAE J1772`, `UL Listed / ENERGY STAR`) logs exact session kWh for mileage/electricity expense reports and enforces off-peak utility schedules automatically."
+    },
+    {
+      "type": "p",
+      "text": "For mobile backup or temporary jobsite garages where only 120V or 240V receptacles exist, keeping a **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`16A–40A Adjustable`, `110V–240V Dual`, `SAE J1772`, `FCC & IP65`) onboard prevents stranded vans—though remember a 120V 12A plug only recovers ~**2.4 miles of van range per hour** (**1.224 kWh/hr × 2.0 mi/kWh**), making 240V essential for daily commercial turnarounds."
+    },
+    {
+      "type": "h2",
+      "text": "Fleet Blueprint to Keep Van Charging Under $0.10/Mile"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Size Overnight L2 Amperage to Route Miles",
+          "text": "A 100-mile daily route in a **2.0 mi/kWh** van needs **50.0 kWh stored** (**56.18 kWh from the wall**). On a **40A (9.6 kW)** circuit, that finishes in **5.9 hours**—easily fitting inside a standard **11 PM–6 AM** off-peak window."
+        },
+        {
+          "name": "Audit Commercial Utility Tiers and Riders",
+          "text": "Read your commercial electric bill to separate demand charges from marginal $/kWh fees, and watch for [tiered rate escalators](/home-vs-public-charging-comparisons/tiered-utility-rate-trap-for-home-ev-charging/) on small-business meters."
+        },
+        {
+          "name": "Cap Public DCFC to Emergency Top-Ups Only",
+          "text": "Instruct drivers to add only the **15–20 kWh** needed to finish a route at **$0.39–$0.56/kWh**, then complete the bulk **80%–100%** recharge overnight on depot L2."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your van's real loaded mi/kWh, monthly route mileage, and depot vs. public rates into the **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the average cost per mile to charge an electric delivery van?",
+      "a": "At 2.0 mi/kWh loaded efficiency, an electric delivery van costs $0.067/mile on $0.12/kWh overnight depot Level 2 (89% efficiency) and $0.096/mile at $0.17/kWh, compared to $0.230/mile for a 15 MPG gas van at $3.45/gal. Peak $0.56/kWh public DCFC raises cost to $0.298/mile."
+    },
+    {
+      "q": "Can a commercial electric van charge overnight on a 120V Level 1 outlet?",
+      "a": "No, not for daily full routes. At 120V/12A (85% efficiency), a Level 1 cord stores only 1.224 kWh per hour—adding roughly 2.4 miles of range per hour, or 24 miles in a 10-hour shift. Delivery vans require 240V Level 2 (32A–48A) for overnight turnarounds."
+    },
+    {
+      "q": "How do utility demand charges hurt electric van fleets?",
+      "a": "Many US commercial electric tariffs charge $12–$25 per peak kW recorded during any 15-minute window. Charging multiple vans simultaneously on high-power DCFC during daytime warehouse peaks can trigger thousands of dollars in monthly demand fees even if total kWh consumed is modest."
+    },
+    {
+      "q": "At what public DC fast-charging rate does an electric cargo van cost more than gas?",
+      "a": "Against a 15 MPG gas van at $3.45/gal ($0.230/mi), a 2.0 mi/kWh electric van on 94% DCFC breaks even at $0.432/kWh in mild weather—and drops to $0.338/kWh in 15°F–25°F winter weather (1.28x energy penalty)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/tiered-utility-rate-trap-for-home-ev-charging/",
+    "/home-vs-public-charging-comparisons/prepaying-utility-off-peak-credit-vs-public-pass/",
+    "/home-vs-public-charging-comparisons/when-public-charging-costs-more-than-gasoline/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "slug": "evgo-autocharge-plus-setup-and-pricing",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/evgo-autocharge-plus-setup-and-pricing/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "evgo autocharge plus pricing",
+  "title": "EVgo Autocharge+ Setup & How It Applies PlusMAX Member Rates",
+  "seoTitle": "EVgo Autocharge+ Setup & Pricing: Automatic PlusMAX Member Rates",
+  "metaDescription": "EVgo Autocharge+ pairs 10-second plug-in convenience with $0.39/kWh PlusMAX rates and $0 session fees—saving $21.61/mo at 4 charges. Test in our calculator.",
+  "excerpt": "EVgo Autocharge+ lets compatible EVs plug in and start fast charging in seconds without opening an app—and unlike third-party OEM Plug & Charge, it automatically applies your EVgo Plus or PlusMAX member discounts. Check compatible cars, MAC-address caveats, and exact break-even math.",
+  "quickAnswer": "EVgo Autocharge+ is free to enroll and authenticates via your EV's unique hardware MAC address directly inside your personal EVgo account—meaning it automatically applies your active EVgo PlusMAX ($12.99/mo, $0.39/kWh, $0 session fee) or EVgo Plus ($6.99/mo, $0.47/kWh, $0 session fee) plan instead of defaulting to standard rates. Across four 45.0 kWh sessions per month (191.49 billed kWh at 94% DCFC efficiency), Autocharge+ paired with PlusMAX cuts monthly costs from $109.28 (Pay-As-You-Go with four $0.99 session fees) to $87.67—saving $21.61/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US urban grocery store parking lot in bright morning sun, sleek blue electric crossover plugged into a modern dual-cable DC fast charging pedestal with the driver walking away hands-free, crisp asphalt shadows, 35mm wide angle, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Blue electric crossover hands-free fast charging at an urban US retail plaza"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How EVgo Autocharge+ Works (and Why It Beats OEM Plug & Charge on Pricing)"
+    },
+    {
+      "type": "p",
+      "text": "Unlike **ISO 15118 Plug & Charge**, which relies on encrypted automaker PKI certificates that frequently lock your session onto full-price OEM roaming wallets (**$0.55–$0.56/kWh**), **EVgo Autocharge+** uses a simpler hardware identifier: your vehicle's permanent **EVCC (Electric Vehicle Communication Controller) MAC address** transmitted during the initial DC fast-charge handshake."
+    },
+    {
+      "type": "p",
+      "text": "Once you enroll your vehicle once in the EVgo app, plugging the CCS1 (or EVgo native NACS) connector into any active EVgo dispenser triggers automatic account lookup in **10 to 15 seconds**. Best of all, because billing routes straight through **your EVgo membership profile**, Autocharge+ applies your lowest subscribed rate—either **EVgo Plus ($6.99/mo)** or **EVgo PlusMAX ($12.99/mo)**—and immediately waives EVgo's **$0.99 standard session fee**."
+    },
+    {
+      "type": "table",
+      "caption": "EVgo Autocharge+ Monthly Cost Across Plan Tiers (4 × 45.0 kWh Stored = 191.49 Billed DCFC kWh @ 94% Efficiency)",
+      "headers": [
+        "EVgo Plan Paired With Autocharge+",
+        "Monthly Fee",
+        "Benchmark Rate",
+        "Session Fee",
+        "Break-Even Threshold",
+        "4-Session Monthly Total",
+        "Net Savings vs. Pay-As-You-Go"
+      ],
+      "rows": [
+        [
+          "Pay-As-You-Go (Autocharge+ Enrolled)",
+          "$0.00",
+          "$0.55/kWh",
+          "$0.99/session",
+          "N/A (Baseline)",
+          "$109.28/mo ($0.571/kWh eff.)",
+          "Baseline"
+        ],
+        [
+          "EVgo Plus",
+          "$6.99",
+          "$0.47/kWh",
+          "$0.00 (Waived)",
+          "87.4 kWh (1.52 sessions)",
+          "$96.99/mo",
+          "$12.29/mo ($147.48/yr)"
+        ],
+        [
+          "EVgo PlusMAX",
+          "$12.99",
+          "$0.39/kWh",
+          "$0.00 (Waived)",
+          "81.2 kWh (1.59 sessions)",
+          "$87.67/mo",
+          "$21.61/mo ($259.32/yr)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "EVgo Plus vs. EVgo PlusMAX: The Exact 75 kWh Crossover Rule"
+    },
+    {
+      "type": "p",
+      "text": "Notice how quickly **EVgo PlusMAX ($12.99/mo)** overtakes **EVgo Plus ($6.99/mo)**. Even though PlusMAX costs **$6.00 more per month** upfront, it doubles your per-kWh discount from **$0.08/kWh to $0.16/kWh** while offering the exact same $0.99 session fee waiver. Dividing that $6.00 subscription gap by the extra $0.08/kWh savings yields an exact crossover of **75.0 billed kWh/month**."
+    },
+    {
+      "type": "p",
+      "text": "For a 75 kWh crossover pulling 45.0 kWh stored (**47.87 billed kWh**) per 20%–80% stop, **75.0 billed kWh equals just 1.57 fast-charge sessions**. In plain terms: if you use EVgo **once a month**, stay on **$0/mo Pay-As-You-Go** (with Autocharge+ enabled for convenience); if you charge **twice a month or more (80+ billed kWh)**, skip EVgo Plus entirely and go straight to **EVgo PlusMAX**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Stacking Autocharge+ With EVgo Early Bird & Off-Peak Windows",
+      "text": "EVgo applies market-specific time-of-day tiers—typically **Early Bird (12 AM–8 AM)**, **Off-Peak (8 AM–4 PM)**, and **Peak (4 PM–9 PM)**. Pairing Autocharge+ and PlusMAX with Early Bird or midday Off-Peak stops often lowers effective pricing another **$0.06–$0.12/kWh**, bringing a 4-session apartment routine under **$70–$76/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Which Vehicles Support Autocharge+ (and Why Some Are Excluded)"
+    },
+    {
+      "type": "p",
+      "text": "Because Autocharge+ identifies your car by its EVCC hardware MAC address, compatibility depends strictly on whether your automaker broadcasts a **static, permanent MAC address** during CCS1 handshakes:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Broadly Compatible Static-MAC Brands:** Most **Chevrolet, GMC, Cadillac (GM Ultium & Bolt EV/EUV), Ford (Mustang Mach-E & F-150 Lightning), Hyundai, Kia, Genesis, Nissan Ariya, Rivian, Polestar, Volvo, Subaru Solterra, and Toyota bZ4X** models enroll cleanly in under two minutes.",
+        "**Excluded Rotating/Randomized-MAC Models:** **Volkswagen (ID.4 / ID. Buzz), Audi, Porsche, and BMW** vehicles randomize their MAC address on every plug-in for cybersecurity privacy—meaning EVgo cannot recognize the car session-to-session. Those drivers should authenticate via the EVgo app or a physical EVgo RFID card.",
+        "**CHAdeMO & Older Adapter Caveats:** **CHAdeMO** connectors (Nissan Leaf) do not transmit an EVCC MAC address and cannot use Autocharge+. For Tesla vehicles using a **CCS1-to-NACS** adapter or EVgo's native NACS cords, check the EVgo app vehicle selector—Autocharge+ supports native NACS and approved passive adapters where the car passes a consistent identifier.",
+        "**Dual-Driver Rental/Resale Warning:** If you sell, trade in, or return a leased EV, **immediately unenroll it inside the EVgo app** so the next owner cannot plug in at an EVgo stall and charge energy to your payment card!"
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Autocharge+ Still Enforces $0.50/Min Idle Fees & Reservation Surprises",
+      "text": "Enrolling in Autocharge+ does not exempt you from EVgo's **$0.50/minute ($30/hour) idle fee** after the 10-minute grace period, nor does it waive optional stall **reservation fees** unless specified by your plan. Always unplug at **80% SoC** so automatic convenience never turns into an unexpected $12–$15 occupancy penalty."
+    },
+    {
+      "type": "h2",
+      "text": "Cross-Network Backup Hardware for EVgo Subscribers"
+    },
+    {
+      "type": "p",
+      "text": "Even loyal EVgo PlusMAX subscribers hit corridors where EVgo plazas are full or undergoing maintenance. Keeping a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** lets CCS1 drivers jump over to Tesla V3/V4 Superchargers when needed, while a **J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring** unlocks low-cost neighborhood Level 2 stalls for NACS cars."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Guide to Setting Up EVgo Autocharge+ Safely"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Select your active plan before enrolling",
+          "text": "In the EVgo app, pick **Pay-As-You-Go** (if <80 kWh/mo) or **EVgo PlusMAX ($12.99/mo)** (if >=80 kWh/mo) and link a **3%–5% EV-category credit card**."
+        },
+        {
+          "name": "Navigate to Vehicles & Autocharge+ inside the EVgo app",
+          "text": "Add your exact vehicle make, model, and year to verify that your EV uses a static CCS1/NACS MAC address."
+        },
+        {
+          "name": "Drive to an online EVgo DCFC stall and initiate enrollment",
+          "text": "Plug in when prompted by the app's setup wizard so EVgo captures your vehicle's unique MAC handshake during a real 2–3 minute test charge."
+        },
+        {
+          "name": "Test hands-free activation on your next visit",
+          "text": "On your second stop, plug the cable in first and wait 10–15 seconds without touching your phone—confirm the pedestal displays **Authorized** and your PlusMAX rate applies."
+        },
+        {
+          "name": "Unenroll before selling, returning a lease, or switching cars",
+          "text": "Delete the vehicle from **Autocharge+** in your EVgo profile before handing over keys so no future driver bills your account."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test **EVgo PlusMAX ($12.99)** vs. **EVgo Plus ($6.99)**, **EA Pass+ ($7.00)**, and **Tesla Membership ($12.99)** for your exact battery size in our **EV Charging Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does EVgo Autocharge+ cost extra per month or per session?",
+      "a": "No. Enrolling in EVgo Autocharge+ is completely free. If you stay on EVgo's Pay-As-You-Go tier, you still pay the standard $0.55/kWh rate and $0.99 session fee; if you subscribe to EVgo Plus ($6.99/mo) or EVgo PlusMAX ($12.99/mo), Autocharge+ automatically bills your discounted member rate with $0 session fees."
+    },
+    {
+      "q": "Why doesn't EVgo Autocharge+ work on my VW ID.4 or BMW i4?",
+      "a": "Autocharge+ identifies vehicles using their CCS1 hardware MAC address. Automakers such as Volkswagen, Audi, Porsche, and BMW randomize the MAC address on every charging session for privacy, so EVgo's system cannot recognize the car automatically. Use the EVgo app or an EVgo RFID card instead."
+    },
+    {
+      "q": "How many charges per month make EVgo PlusMAX worth it over EVgo Plus?",
+      "a": "EVgo PlusMAX ($12.99/mo, $0.39/kWh) beats EVgo Plus ($6.99/mo, $0.47/kWh) anytime you draw more than 75.0 billed kWh per month—which is less than two 20% to 80% sessions in a 75 kWh SUV (95.7 billed kWh). At four sessions (191.5 billed kWh), PlusMAX saves $9.32/month more than EVgo Plus."
+    },
+    {
+      "q": "Can I use EVgo Autocharge+ with an OEM Plug & Charge wallet enabled at the same time?",
+      "a": "It is safest to disable third-party OEM Plug & Charge if you want EVgo Autocharge+ to handle billing, or always verify on your live session receipt that EVgo PlusMAX ($0.39/kWh) was applied rather than a $0.55/kWh roaming rate."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/target-and-meijer-ev-charging-costs/",
+    "/public-charging-networks-and-memberships/whole-foods-and-trader-joes-ev-charging/",
+    "/public-charging-networks-and-memberships/hotel-ev-charging-fees-for-road-trips/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

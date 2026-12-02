@@ -1,0 +1,171 @@
+{
+  "slug": "ac-onboard-charger-limits-7kw-11kw-19kw",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/ac-onboard-charger-limits-7kw-11kw-19kw/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev onboard ac charger 7.2 kw vs 11.5 kw vs 19.2 kw",
+  "title": "Onboard AC Charger Limits: 7.2 kW vs. 11.5 kW vs. 19.2 kW Explained",
+  "seoTitle": "EV Onboard Charger Limits: 7.2 kW vs. 11.5 kW vs. 19.2 kW Real Speeds",
+  "metaDescription": "Compare 7.2 kW, 11.5 kW & 19.2 kW EV onboard AC chargers at 89% L2 efficiency: overnight miles added, 208V derating & $0.12–$0.29/kWh in our calculator.",
+  "excerpt": "A 48A or 80A wall charger cannot force extra AC speed into an EV whose onboard charger tops out at 30A (7.2 kW) or 48A (11.5 kW). Compare real 89%-efficiency Level 2 speeds, 208V apartment derating, adapter amp ceilings, and when paying for 19.2 kW wiring actually saves money.",
+  "quickAnswer": "Your vehicle's Onboard Charger (OBC)—not the wallbox—sets the maximum speed of AC Level 1 and Level 2 charging, always capping power at the lowest limit among your EVSE, adapter, and car OBC. At 240V and 89% Level 2 efficiency, a 7.2 kW (30A) OBC stores 6.41 kW (~21.4 mi/hr on a 30 kWh/100 mi EV), an 11.5 kW (48A) OBC stores 10.25 kW (~34.2 mi/hr), and a 19.2 kW (80A) dual-OBC truck stores 17.09 kW (~38.0 mi/hr at 45 kWh/100 mi). Home off-peak charging at $0.12/kWh delivers 4.0¢/mile across every OBC size, whereas a 19.2 kW EVSE upgrade rarely pays off unless you drive high-consumption trucks on tight overnight schedules.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Clean horizontal technical photograph of a modern US residential garage wall holding a hardwired 48-amp Level 2 EV wallbox next to a coiled heavy-gauge cable and an open electric pickup truck charge port illuminated by crisp natural morning garage light, realistic concrete floor and painted drywall, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Hardwired Level 2 EV charger mounted on a US garage wall next to an electric truck charge port"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Wallbox Does Not Push Power: How the Onboard Charger Governs AC Speed"
+    },
+    {
+      "type": "p",
+      "text": "When drivers upgrade a garage circuit to 60A or plug into an 80A commercial pedestal, many assume their EV will automatically charge faster. In reality, a Level 2 EVSE is only a smart safety relay that tells the car how much continuous current the wall circuit can safely supply via the Control Pilot duty cycle. Inside the vehicle, the **Onboard Charger (OBC)** rectifies incoming 120V–240V AC into high-voltage DC for the battery pack—and it never pulls more current than its own internal hardware rating."
+    },
+    {
+      "type": "p",
+      "text": "That means actual AC charging speed always equals the **smallest rating in the chain**: circuit continuous 80% limit, EVSE handle rating, any AC adapter rating (for example, a 48A Tesla-to-J1772 adapter caps an 80A vehicle at 48A), and the vehicle's OBC ceiling. Knowing your car's OBC before hiring an electrician prevents spending $800 to $2,500 on a 60A or 100A panel upgrade that your car cannot even use."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing 3.7 kW, 7.2 kW, 11.5 kW & 19.2 kW Onboard Chargers"
+    },
+    {
+      "type": "p",
+      "text": "Across the US EV and plug-in hybrid market, automakers ship four main onboard AC charger tiers. Using the **89% Level 2 efficiency benchmark (11% conversion loss)** shows exact wall draw, stored battery power, and 8-hour overnight range recovery at both 240V residential and 208V commercial apartment voltages."
+    },
+    {
+      "type": "table",
+      "caption": "EV Onboard AC Charger Tiers: Wall Power, 89% Battery Delivery & 8-Hour Overnight Range",
+      "headers": [
+        "OBC Tier & Amps",
+        "Breaker Required (80% Rule)",
+        "240V Wall / Battery kW",
+        "208V Apt Wall / Battery kW",
+        "Added Range (8 hrs @ 240V)",
+        "Common US Vehicles"
+      ],
+      "rows": [
+        [
+          "3.3–3.7 kW (16A)",
+          "20A (NEMA 6-20)",
+          "3.84 kW / 3.42 kW",
+          "3.33 kW / 2.96 kW",
+          "~91 mi (30 kWh/100 mi)",
+          "Older PHEVs (early Prius Prime, Pacifica PHEV, base Leaf)"
+        ],
+        [
+          "6.6–7.2 kW (30A–32A)",
+          "40A Breaker",
+          "7.20 kW / 6.41 kW",
+          "6.24 kW / 5.55 kW",
+          "~171 mi (30 kWh/100 mi)",
+          "RAV4 Prime XSE, older Bolt EV, Chevy Volt, Kia Niro PHEV"
+        ],
+        [
+          "9.6 kW (40A Plug-In)",
+          "50A (NEMA 14-50)",
+          "9.60 kW / 8.54 kW",
+          "8.32 kW / 7.40 kW",
+          "~228 mi (30 kWh/100 mi)",
+          "Plug-in 40A limit on 48A EVs; budget 40A wallboxes"
+        ],
+        [
+          "11.5 kW (48A Hardwired)",
+          "60A Hardwired",
+          "11.52 kW / 10.25 kW",
+          "9.98 kW / 8.89 kW",
+          "~273 mi (30 kWh/100 mi)",
+          "Tesla Model 3/Y/S/X, Equinox EV, Mach-E, Ioniq 5/6, Rivian R1"
+        ],
+        [
+          "19.2 kW (80A Dual-OBC)",
+          "100A Hardwired",
+          "19.20 kW / 17.09 kW",
+          "16.64 kW / 14.81 kW",
+          "~304 mi (45 kWh/100 mi truck)",
+          "F-150 Lightning ER (80A option), Silverado EV, Hummer EV, Lucid Air"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "7.2 kW vs. 11.5 kW Overnight Reality for Commuters",
+      "text": "The average US commuter drives 35 to 45 miles per day (10.5 to 13.5 kWh stored at 30 kWh/100 mi). Even a 7.2 kW OBC finishes a full 13.5 kWh refill in just 2.1 hours, while an 11.5 kW OBC finishes in 1.3 hours. Upgrading from a 40A plug-in (9.6 kW) to a 60A hardwired 11.5 kW circuit saves only ~15 minutes on a daily commute—though it adds 45 extra miles over a full 8-hour off-peak window."
+    },
+    {
+      "type": "h2",
+      "text": "When 19.2 kW (80A) Makes Sense—and Why Adapters Cap It at 48A"
+    },
+    {
+      "type": "p",
+      "text": "Unless you operate a 131–200 kWh electric pickup truck or luxury sedan driving 150+ miles daily on tight time-of-use utility windows, a **19.2 kW (80A) hardwired EVSE on a 100A breaker** is usually overkill. Many residential 200A service panels lack 100A of spare load-calculation capacity without an expensive panel upgrade or smart load-management relay."
+    },
+    {
+      "type": "p",
+      "text": "If you do drive an 80A-capable vehicle and charge at a public or hotel Tesla Destination Charger, pay close attention to adapter amperage limits. Standard **48A Tesla-to-J1772 adapters** (rated 48A continuous / 250V AC / UL 2251 / IP65) safely step down or signal within 48A limits on standard 48A Wall Connectors, whereas an 80A Gen 2 Tesla Wall Connector paired with an 80A truck would require an 80A-rated AC adapter to exceed 11.5 kW. Never run 80A continuous current through any 48A-rated coupler."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile Math: Why kW Speed Rarely Changes Your Utility Rate"
+    },
+    {
+      "type": "p",
+      "text": "Switching from a 7.2 kW charger to an 11.5 kW or 19.2 kW charger changes how quickly you finish—not the total kilowatt-hours consumed, because all three Level 2 tiers average roughly **89% wall-to-wheel efficiency**. However, faster OBC speeds unlock tight off-peak utility windows and prevent overflow into expensive peak DC fast charging."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Home Off-Peak TOU ($0.12/kWh):** Stored energy costs $0.135/kWh, giving **4.0¢/mile** on a 30 kWh/100 mi crossover ($40.45 per 1,000 mi) or **6.1¢/mile** on a 45 kWh/100 mi electric truck. Having at least 9.6–11.5 kW lets even heavy commuters finish inside a 6-hour super-off-peak midnight-to-6 AM window.",
+        "**Home US Average ($0.17/kWh):** Stored energy equals $0.191/kWh, or **5.7¢/mile** at 30 kWh/100 mi ($57.30 per 1,000 mi)—under half the cost of a 28 MPG gas car at $3.45/gallon (**12.3¢/mile**).",
+        "**Apartment Shared Level 2 ($0.29/kWh):** At 89% efficiency, driving costs **9.8¢/mile** ($97.75 per 1,000 mi)—unless the garage bills per hour rather than per kWh, where a slow 3.7 kW or 7.2 kW PHEV OBC paying $2.50/hour suffers steep effective $/kWh penalties."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Per-Hour Billing Trap for 3.7 kW and 7.2 kW PHEVs & Older EVs"
+    },
+    {
+      "type": "p",
+      "text": "On per-hour public or apartment Level 2 stations, your onboard charger limit directly sets your price per mile. If a retail garage charges **$2.00 per hour**, an 11.5 kW EV pulling 11.5 kW pays just **$0.174/kWh** (5.9¢/mile at 89% efficiency). A 7.2 kW EV or PHEV plugged into that exact same stall pays **$0.278/kWh** (9.4¢/mile), and a 3.7 kW PHEV pays **$0.541/kWh** (18.2¢/mile)—more expensive than running on $3.45/gallon gasoline! Always check per-hour pricing before plugging a slower OBC into timed stalls, and pair this insight with our [J1772 vs. NEMA 14-50 extension safety guide](/ev-connector-standards-and-compatibility/j1772-extension-cable-vs-nema-extension-cord/), [GFCI breaker tripping guide](/ev-connector-standards-and-compatibility/gfci-breaker-tripping-with-portable-ev-chargers/), and [Tesla Model S charging compatibility breakdown](/ev-connector-standards-and-compatibility/tesla-model-s-awd-supercharger-and-charger-compatibility/)."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your vehicle's onboard charger kW, daily miles, and local kWh or per-hour rates in our EV Cost-Per-Mile and Home vs. Public Calculators to see if higher-amperage charging saves you money."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a 48A or 60A home charger damage a car with a 7.2 kW onboard charger?",
+      "a": "No. The EVSE only advertises the maximum amperage the wall circuit can handle, while the vehicle's onboard charger regulates current draw. A 7.2 kW EV plugged into a 48A (11.5 kW) station safely pulls only 30A (7.2 kW)."
+    },
+    {
+      "q": "Why does my 11.5 kW EV only charge at 9.6 kW on a NEMA 14-50 outlet?",
+      "a": "Under NEC Article 625, a 50A NEMA 14-50 receptacle is limited to 80% continuous load—40A at 240V, which equals 9.60 kW wall power (8.54 kW stored at 89% efficiency). Reaching the full 11.52 kW (48A) requires hardwiring the EVSE onto a 60A circuit."
+    },
+    {
+      "q": "Does an onboard charger limit affect DC fast charging speeds at Superchargers or Electrify America?",
+      "a": "No. DC fast chargers bypass the onboard AC charger completely and feed direct current straight into the battery pack through high-voltage contactors. A vehicle with a modest 7.2 kW or 11.5 kW AC OBC can still DC fast charge at 100 to 350 kW."
+    },
+    {
+      "q": "How does freezing 15°F–25°F winter weather affect 7.2 kW vs. 11.5 kW charging?",
+      "a": "In freezing weather, driving consumption rises roughly 28% (turning a 30 kWh/100 mi EV into 38.4 kWh/100 mi) and battery warming consumes extra wall power before full charging speed ramps up. An 11.5 kW charger recovers winter commutes comfortably overnight, whereas a 3.7 kW charger may struggle on long winter highway commutes."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/j1772-extension-cable-vs-nema-extension-cord/",
+    "/ev-connector-standards-and-compatibility/gfci-breaker-tripping-with-portable-ev-chargers/",
+    "/ev-connector-standards-and-compatibility/tesla-model-s-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

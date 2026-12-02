@@ -1,0 +1,273 @@
+{
+  "slug": "chevy-equinox-ev-fwd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/chevy-equinox-ev-fwd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chevrolet equinox ev fwd tesla supercharger and nacs compatibility",
+  "title": "Chevrolet Equinox EV FWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Chevy Equinox EV FWD Charging Port, Supercharger & Adapter Guide",
+  "metaDescription": "Chevrolet Equinox EV FWD uses CCS1 (11.5 kW AC, 150 kW DC) with UL 2252 Supercharger adapter, $0.0397/mi home TOU & $20.62 member stops. Run our calculator.",
+  "excerpt": "Match the Chevrolet Equinox EV FWD's native CCS1 port (11.5 kW AC, 150 kW DC) to Tesla V3/V4 Superchargers, apartment J1772 outlets, and Destination Chargers. Calculate wall-to-wheel NEMA speeds, UL 2252 adapter requirements, and $12.99/mo Supercharger membership break-even math.",
+  "quickAnswer": "The Chevrolet Equinox EV FWD uses a native CCS1 (SAE J1772 + DC pins) port on its front-left driver fender supporting 11.5 kW AC (48A) and 150 kW DC fast charging, and gains access to US Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 DC adapter (plus a separate 48A Tesla-to-J1772 adapter for AC Wall Connectors). Rated at 3.4 mi/kWh (29.4 kWh/100 mi), 1,000 mild miles cost $39.66 ($0.0397/mi) on $0.12/kWh home TOU power, $95.84/mo on $0.29/kWh apartment L2, and $20.62–$30.38 per 20%–80% DCFC stop (54.26 wall kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front-left view of a sleek slate blue compact electric crossover SUV parked at a US highway V4 Supercharger dispenser with a compact black NACS-to-CCS1 adapter plugged into the front-left fender port, bright afternoon sun, clean concrete stall markings, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Chevrolet Equinox EV FWD charging via NACS-to-CCS1 adapter at a US V4 Supercharger stall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Equinox EV FWD CCS1 Port Specs & 150 kW DC Architecture"
+    },
+    {
+      "type": "p",
+      "text": "Built on GM's Ultium platform with an **85.0 kWh usable battery pack** and efficient front-wheel drive (**3.4 mi/kWh**, **29.4 kWh/100 mi**), the **Chevrolet Equinox EV FWD** relies on a **native CCS1 / SAE J1772 port** positioned on the front-left driver fender. On AC Level 1 and Level 2 power, its onboard charger accepts up to **11.5 kW (48A @ 240V)**. On DC fast chargers, the Equinox EV peaks at **150 kW** because its 10-module pack operates near ~300V–340V nominal—maxing out 500A liquid-cooled cables right around 150 kW."
+    },
+    {
+      "type": "p",
+      "text": "Crucially, the Equinox EV FWD has **adapter-based Tesla Supercharger access** at V3 and V4 sites (V2 150 kW stalls remain incompatible with non-Tesla signaling). Because the port sits forward of the driver's door rather than at the rear-left corner like a Tesla, short 6-to-7-foot V3 Supercharger cables force you to pull very close to the pedestal—sometimes occupying the space just left of the stall—whereas newer **V4 Superchargers** with ~10-foot cables reach the front fender comfortably from inside standard stall lines."
+    },
+    {
+      "type": "h2",
+      "text": "Two Separate NACS Adapters You Need (AC vs. DC)"
+    },
+    {
+      "type": "p",
+      "text": "A common mistake among new CCS1 drivers is assuming one adapter unlocks every Tesla plug. Because CCS1 separates AC pins (top J1772 ring) from DC pins (bottom high-current barrel), **you need two distinct adapters** for full North American compatibility:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**For V3/V4 Tesla Superchargers (DC only):** Carry the **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC Fast Charging)**, which is **UL 2252 compliant** with dual-latch interlocks to handle sustained 450A–500A DC pull safely.",
+        "**For Apartment & Hotel Tesla Wall Connectors (AC only):** Carry the **Lectron Tesla to J1772 Charging Adapter (48A / 250V AC)** (UL 2251 / IP65), delivering the Equinox EV's full **11.5 kW** AC speed at Destination Chargers and Tesla Mobile Connectors.",
+        "**For Tight Shared Apartment Garages:** Add the **Lectron 20ft J1772 EV Extension Cable (40A Continuous)** (UL Cable / IP66) to bridge blocked Level 2 stalls, plus the **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI cordless) to prevent 4%–8% cold-PSI range loss."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & V3 Stall Alignment Etiquette",
+      "text": "Never use uncertified DC adapters on 400A–500A Superchargers—insist on **UL 2252-compliant** hardware like the Lectron Vortex Plug with thermal safeguards and mechanical interlocks. At short-cable V3 Superchargers, Tesla recommends pulling slightly forward or using end stalls when available so your front-left fender reaches the pedestal without straining the NACS handle."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Charging Speeds & 80% NEC Apartment Limits"
+    },
+    {
+      "type": "p",
+      "text": "For daily home or apartment garage charging, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (16A–40A adjustable, FCC & IP65) swaps cleanly between NEMA 5-15 (120V) and NEMA 14-50 (240V) cords. Applying the **80% NEC continuous load cap** and US **wall-to-wheel conversion efficiency** (**85% L1, 89% L2**), here is exact recovery speed for the **3.4 mi/kWh** Equinox EV FWD—including the **13.3% voltage drop** on commercial **208V** multi-family garages:"
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Equinox EV FWD AC Charging Speeds by NEMA Outlet (NEC 80% Limit)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (51.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.2 mi/hr",
+          "41.7 hours"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A)",
+          "16A",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.5 mi/hr",
+          "31.3 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "11.6 mi/hr",
+          "14.9 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "17.4 mi/hr",
+          "9.9 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "29.0 mi/hr",
+          "6.0 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "25.2 mi/hr",
+          "6.9 hours"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A)",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "34.9 mi/hr",
+          "5.0 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile & Tesla Supercharger Membership Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "Driving 1,000 mild miles in the Equinox EV FWD draws **346.0 wall kWh** on Level 1 (85% eff.), **330.5 wall kWh** on Level 2 (89% eff.), or **312.9 wall kWh** at a DC fast charger (94% eff.). A single **20%–80% DCFC stop (51.0 kWh stored)** bills **54.26 wall kWh**. On Tesla V3/V4 Superchargers, non-Tesla drivers pay an average **$0.52/kWh** walk-up rate—unless they subscribe to the **$12.99/month Tesla Supercharger Membership**, which drops rates to **$0.38/kWh** ($0.14/kWh savings, breaking even at **92.8 wall kWh/month**, or less than two 20%–80% stops). Compare every charging tier against a 28-mpg gas SUV ($3.45/gal = **$0.1232/mi**):"
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Equinox EV FWD Cost Per Mile, 1,000-Mile Monthly Bills & 20%–80% Stops",
+      "headers": [
+        "Charging Tier / Network",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (54.26 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0397/mi** ($39.66/mo)",
+          "$0.0448/mi ($44.81/mo)",
+          "$0.0508/mi ($50.76/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0562/mi** ($56.18/mo)",
+          "$0.0635/mi ($63.48/mo)",
+          "$0.0719/mi ($71.91/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.0958/mi** ($95.84/mo)",
+          "$0.1083/mi ($108.29/mo)",
+          "$0.1227/mi ($122.67/mo)",
+          "—"
+        ],
+        [
+          "Supercharger Member ($0.38/kWh + $12.99)",
+          "94%",
+          "**$0.1319/mi** ($131.89/mo)",
+          "$0.1473/mi ($147.34/mo)",
+          "$0.1652/mi ($165.17/mo)",
+          "$20.62 (+$12.99/mo)"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1220/mi** ($122.03/mo)",
+          "$0.1379/mi ($137.89/mo)",
+          "$0.1562/mi ($156.20/mo)",
+          "$21.16 per stop"
+        ],
+        [
+          "Supercharger Non-Member ($0.52/kWh)",
+          "94%",
+          "**$0.1627/mi** ($162.70/mo)",
+          "$0.1839/mi ($183.85/mo)",
+          "$0.2083/mi ($208.26/mo)",
+          "$28.21 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.1752/mi** ($175.22/mo)",
+          "$0.1980/mi ($198.00/mo)",
+          "$0.2243/mi ($224.28/mo)",
+          "$30.38 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Setup for Equinox EV FWD Supercharger & Apartment Charging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair the Tesla app with your GM profile",
+          "text": "Add your Equinox EV FWD inside the Tesla app (and enable Plug & Charge in myChevrolet where supported) so compatible V3/V4 Superchargers filter automatically."
+        },
+        {
+          "name": "Activate the $12.99/mo pass if using >93 kWh/month",
+          "text": "Two 20%–80% stops (108.5 wall kWh) put you ahead of the $12.99/mo break-even point—cutting single-stop spend from $28.21 to $20.62."
+        },
+        {
+          "name": "Keep AC and DC NACS adapters separated",
+          "text": "Use the 500A/1000V Vortex Plug strictly at DC Superchargers and the 48A Tesla-to-J1772 adapter strictly at AC Wall Connectors."
+        },
+        {
+          "name": "Cap portable L2 amperage to 80% of the outlet",
+          "text": "Dial your portable J1772 cordset to 12A on 120V outlets, 24A on 30A dryer circuits, or 40A on 50A NEMA 14-50 receptacles."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact Equinox EV FWD break-even sessions and monthly utility costs in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/) and [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Chevrolet Equinox EV FWD use Tesla Superchargers?",
+      "a": "Yes. Its native CCS1 port connects to US V3 and V4 Tesla Superchargers using a UL 2252-compliant 500A/1000V NACS-to-CCS1 DC adapter. Older V2 Superchargers do not support non-Tesla EVs."
+    },
+    {
+      "q": "Will a NACS-to-CCS1 adapter work on a Tesla Wall Connector at my apartment?",
+      "a": "No. DC NACS-to-CCS1 adapters bridge only the bottom DC pins and leave the top J1772 AC pins disconnected. You need a separate 48A Tesla-to-J1772 AC adapter for Tesla Wall Connectors and Destination Chargers."
+    },
+    {
+      "q": "Why does the Equinox EV FWD max out at 150 kW on 250–350 kW DC fast chargers?",
+      "a": "The 85.0 kWh 10-module Ultium battery operates near ~300V–340V nominal. Because CCS1 and V3 Supercharger cables cap current around 500 amps, 500A × ~300V limits peak fast-charge power to 150 kW."
+    },
+    {
+      "q": "When does the $12.99/month Tesla Supercharger Membership pay off for an Equinox EV?",
+      "a": "At an average $0.14/kWh discount ($0.38/kWh vs. $0.52/kWh walk-up), break-even occurs at 92.8 billed kWh per month—achieved in fewer than two 20%–80% DC fast-charge stops (54.26 wall kWh each)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-silverado-ev-rst-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/gmc-sierra-ev-denali-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/cadillac-optiq-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

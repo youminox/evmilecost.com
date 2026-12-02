@@ -1,0 +1,280 @@
+{
+  "slug": "toyota-prius-prime-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/toyota-prius-prime-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "toyota prius prime phev charger port and supercharger compatibility",
+  "title": "Toyota Prius Prime PHEV J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Toyota Prius Prime J1772 Port, 3.3 kW Outlet & Tesla L2 Guide",
+  "metaDescription": "Toyota Prius Prime uses an AC-only J1772 port (3.3 kW, 0 kW DC): skips V3/V4 Superchargers, fills 10.9 kWh in 3.71 hrs L2. Test our EV Calculator.",
+  "excerpt": "See why the Toyota Prius Prime's AC-only J1772 port cannot use DC Superchargers, why its 3.3 kW onboard charger makes expensive 240V upgrades unnecessary, and when 52 MPG hybrid gas beats paid Level 2 stations. Includes 80% NEC limits and exact $/kWh math.",
+  "quickAnswer": "The Toyota Prius Prime PHEV uses an AC-only SAE J1772 port (3.3 kW max AC, 0 kW DC), meaning it cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers—even with any adapter. Pairing a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at 3.3 kW, filling its 10.9 kWh usable battery (44 electric miles) in 3.71 hours ($2.08 at $0.17/kWh), while a basic 120V NEMA 5-15 apartment outlet already completes a full 0%–100% recharge in 8.91 hours ($2.18).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-rear three-quarter photograph of a sleek aerodynamic pearl-blue plug-in hybrid hatchback parked next to a brick US townhouse garage wall with a compact Level 1 portable charger plugged into a standard 120V NEMA 5-15 exterior GFCI outlet and running neatly to the rear-right J1772 port, late afternoon golden sunlight on clean driveway concrete, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Toyota Prius Prime plug-in hybrid hatchback charging overnight from a standard 120V NEMA 5-15 wall outlet"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Toyota Prius Prime J1772 Port & Why DC Superchargers Are Off-Limits"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers researching **toyota prius prime phev charger port and supercharger compatibility** should know two fundamental hardware limits before buying adapters or upgrading home wiring. First, the Prius Prime's passenger-side rear port is a 5-pin **SAE J1772 AC-only inlet** with **0 kW DC fast-charging capability**. Second, its onboard AC-to-DC inverter is strictly capped at **3.3 kW AC** (~14A at 240V) across its **10.9 kWh usable battery** (**44 EPA electric miles** at **4.0 mi/kWh**, or **25.0 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Those hardware realities create clear rules across Tesla and public networks:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers supply direct current over NACS or Magic Dock CCS1 handles. Neither plug fits a J1772 socket, and a NACS-to-CCS1 DC adapter will not work because the Prius Prime has no bottom DC pins.",
+        "**Electrify America / EVgo CCS1 Stalls (Incompatible):** Standard DC fast-charging handles cannot physically latch into an AC-only J1772 port.",
+        "**Tesla Wall Connectors & Destination Chargers (Compatible via AC Adapter):** Using a **UL 2251 Tesla-to-J1772 AC adapter**, the Prius Prime charges cleanly at Tesla Destination Chargers and home Wall Connectors at up to **3.3 kW AC**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Mistake a DC NACS-to-CCS1 Adapter for an AC J1772 Adapter",
+      "text": "A DC NACS-to-CCS1 adapter physically cannot enter a J1772 inlet and does not bridge AC pins. To charge a Prius Prime at an apartment or hotel Tesla Wall Connector, you strictly need an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Speeds: Why 3.3 kW Makes 120V Outlets Nearly Ideal"
+    },
+    {
+      "type": "p",
+      "text": "Because the Prius Prime draws a maximum of **3.30 kW AC**, stepping up beyond a 20A 240V circuit adds zero speed. Under **NEC Article 625**, continuous loads are capped at **80% of breaker ampacity**—so a 15A 120V NEMA 5-15 outlet safely supplies **12A (1.44 kW wall)** and a 20A 240V NEMA 6-20 outlet supplies **16A (3.84 kW circuit, capped at 3.30 kW by the car)**. Installing a 30A NEMA 14-30, 50A NEMA 14-50, or 60A hardwired wallbox still runs at **3.30 kW**."
+    },
+    {
+      "type": "table",
+      "caption": "Toyota Prius Prime (10.9 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (10.9 kWh)",
+        "12-Hr Overnight Recovery"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.9 mi/hr",
+          "8.91 hrs",
+          "Full 44 EV miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "6.5 mi/hr",
+          "6.68 hrs",
+          "Full 44 EV miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "11.7 mi/hr",
+          "3.71 hrs",
+          "Full 44 EV miles"
+        ],
+        [
+          "NEMA 14-30 / Apt 208V L2",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "11.7 mi/hr",
+          "3.71 hrs",
+          "Full 44 EV miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "11.7 mi/hr",
+          "3.71 hrs",
+          "Full 44 EV miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "3.30 kW (car cap)",
+          "2.94 kW (89% eff.)",
+          "11.7 mi/hr",
+          "3.71 hrs",
+          "Full 44 EV miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **120V NEMA 5-15** row: at **4.9 miles/hour**, a full 0%–100% refill finishes in just **8.91 hours**—fitting inside a normal night's sleep without spending $800–$1,500 on a 240V circuit. Notice also a subtle silver lining of the **3.3 kW** cap in apartments: because the Prius Prime pulls ~14A–16A rather than 40A, a **208V commercial apartment Level 2 pedestal** still delivers the full **3.30 kW** (**3.71 hrs**) with zero speed loss compared to 240V!"
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 52 MPG Hybrid Gas: The Public L2 & Hourly Billing Trap"
+    },
+    {
+      "type": "p",
+      "text": "Because the Prius Prime achieves **52 MPG** in hybrid mode, **$3.45/gallon regular gasoline costs just $0.0663/mile ($66.35 per 1,000 miles)**—making it one of the toughest benchmarks for paid public chargers to beat. Applying canonical **85% Level 1** and **89% Level 2** conversion losses reveals exactly where plugging in saves money and where gas wins:"
+    },
+    {
+      "type": "table",
+      "caption": "Toyota Prius Prime Cost Per Mile vs. 52 MPG Hybrid Gasoline ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (44 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 52 MPG Gas ($0.0663/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "12.25 kWh",
+          "$1.47",
+          "$0.0337/mi",
+          "Saves $0.0326/mi (49% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "12.82 kWh",
+          "$2.18",
+          "$0.0500/mi",
+          "Saves $0.0163/mi (25% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "12.25 kWh",
+          "$2.08",
+          "$0.0478/mi",
+          "Saves $0.0185/mi (28% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.236/kWh · 89%",
+          "12.25 kWh",
+          "$2.89",
+          "$0.0663/mi",
+          "Tie with $3.45/gal gas"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "12.25 kWh",
+          "$3.55",
+          "$0.0815/mi",
+          "Costs +$0.0152/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "12.25 kWh",
+          "$4.16",
+          "$0.0955/mi",
+          "Costs +$0.0292/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff., 28.09 wall kWh/100 mi)**, electricity undercuts **$3.45/gal gas ($0.0663/mi)** only below **$0.236/kWh** (**$0.226/kWh** on 85% 120V Level 1). Worse still, beware **hourly-billed public Level 2 pedestals**: because the Prius Prime pulls just **3.30 kW**, a station charging **$1.50/hour** equals **$0.45/kWh**, and **$2.00/hour** equals **$0.61/kWh ($0.170/mi)**—more than **2.5× the cost of running on 52 MPG gasoline**!"
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Why Paying for a 240V Outlet Almost Never Pays Back on a Prius Prime",
+      "text": "Moving from 85% Level 1 to 89% Level 2 at $0.17/kWh reduces wall energy from 12.82 kWh to 12.25 kWh—saving just $0.10 per full fill ($2.25 per 1,000 electric miles). Unless you want 3.7-hour daytime turnarounds or off-peak TOU access, stick to a 12A 120V NEMA 5-15 cord and avoid $1,000+ electrical work."
+    },
+    {
+      "type": "h2",
+      "text": "Best Portable Chargers, Adapters & Apartment Gear for Prius Prime"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage PHEV Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** matches the Prius Prime's 3.3 kW ceiling on 240V while offering 28 feet of reach for rear-fender ports.",
+        "**Everyday 120V Apartment Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** delivers reliable overnight 8.91-hour refills from any standard 15A wall outlet.",
+        "**Tesla Destination Charger Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary or sub-$0.23/kWh Tesla Wall Connectors at hotels and offices.",
+        "**20ft J1772 Reach & 12V Backup:** Use a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** when adjacent bays block shared cords, and keep a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** in the hatch in case a cold 12V battery prevents hybrid startup."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Toyota Prius Prime Outlet & Public Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Leave DC Superchargers and CCS1 stalls to full BEVs",
+          "text": "The Prius Prime's J1772 port has 0 kW DC support; refuel with 52 MPG gasoline on highway runs."
+        },
+        {
+          "name": "Use a standard 120V NEMA 5-15 outlet overnight",
+          "text": "At 4.9 miles/hour (8.91 hrs 0%–100%), a regular garage or carport outlet recovers all 44 EV miles every night."
+        },
+        {
+          "name": "Skip paid public Level 2 priced over $0.236/kWh or billed hourly",
+          "text": "At 3.3 kW max intake, hourly rates above $0.78/hr exceed the $0.0663/mi fuel cost of $3.45/gal regular gas."
+        },
+        {
+          "name": "Pack a UL 2251 Tesla-to-J1772 adapter for free Destination L2",
+          "text": "Free hotel, retail, and workplace Tesla Wall Connectors top up the 10.9 kWh pack in 3.71 hours."
+        },
+        {
+          "name": "Respect NEC 80% limits on shared 15A circuits",
+          "text": "Keep continuous current at 12A max (or 8A if sharing a garage circuit with lighting or openers)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Toyota Prius Prime electricity spend against 52 MPG gasoline at your local utility rate in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or evaluate apartment vs. public stations in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Toyota Prius Prime charge at a Tesla Supercharger?",
+      "a": "No. The Prius Prime has an AC-only SAE J1772 port (0 kW DC), so it physically cannot accept DC power from V3/V4 Superchargers, Magic Dock stations, or CCS1 fast chargers—even with an adapter."
+    },
+    {
+      "q": "Can I plug my Toyota Prius Prime into a Tesla Destination Charger or Wall Connector?",
+      "a": "Yes. With an AC Tesla-to-J1772 adapter (48A / 250V AC, UL 2251), the Prius Prime charges cleanly at Tesla Wall Connectors and Destination Chargers at its full 3.3 kW AC speed (3.71 hours 0%–100%)."
+    },
+    {
+      "q": "Is a 240V Level 2 charger worth installing for a Toyota Prius Prime?",
+      "a": "Usually not. A standard 120V NEMA 5-15 outlet (12A continuous) recovers all 44 EV miles in 8.91 hours overnight, and Level 2's 4% efficiency advantage (89% vs. 85%) saves only $2.25 per 1,000 electric miles at $0.17/kWh."
+    },
+    {
+      "q": "Why should Prius Prime drivers avoid hourly-billed public Level 2 chargers?",
+      "a": "Because the Prius Prime caps at 3.3 kW AC, a $2.00/hour Level 2 station costs an effective $0.61/kWh ($0.170/mile)—more than double the $0.0663/mile fuel cost of driving in 52 MPG hybrid mode on $3.45/gal gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/chrysler-pacifica-hybrid-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-sportage-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-tucson-phev-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

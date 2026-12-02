@@ -1,0 +1,324 @@
+{
+  "slug": "how-many-kwh-for-100-miles-in-an-ev",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-100-miles-in-an-ev/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many kwh for 100 miles in an ev",
+  "title": "How Many kWh Does 100 Miles of EV Driving Actually Use?",
+  "seoTitle": "How Many kWh for 100 Miles in an EV? Wall Draw & Cost Math",
+  "metaDescription": "100 miles in an EV bills 34.05–43.58 kWh on Level 2 ($5.79–$7.41 at $0.17/kWh vs. $12.32 gas). Run your exact mi/kWh in our calculator.",
+  "excerpt": "Master the benchmark 100-mile EV energy calculation—directly tied to EPA kWh/100 mi window stickers—after 85%–94% wall-to-battery losses and seasonal weather penalties. Compare home off-peak, apartment Level 2, and DC fast-charging costs against gas and hybrids.",
+  "quickAnswer": "Driving 100 miles in a 3.3 mi/kWh midsize EV crossover consumes 30.30 kWh from the battery in mild 65°F–75°F weather, billing 34.05 kWh on 240V Level 2 (89% efficiency) or 32.24 kWh on DC fast charging (94% efficiency). That costs $4.09 at $0.12/kWh home off-peak rates, $5.79 at the $0.17/kWh US average, $9.87 on a $0.29/kWh apartment charger, or $18.05 at $0.56/kWh peak DCFC—rising in 15°F–25°F winters to 43.58 Level 2 kWh ($7.41 at $0.17/kWh) versus $12.32 for a 28 MPG gas car at $3.45/gal.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide-angle photograph of a white electric crossover SUV charging at a sleek interstate highway 350 kW DC fast-charging station plaza under clear mid-morning US sunlight, clean concrete bay with landscaping, photorealistic editorial automotive photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "White electric crossover parked at a highway DC fast-charging plaza in bright morning sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Benchmark 100-Mile EV Math: EPA Sticker vs. Wall Meter"
+    },
+    {
+      "type": "p",
+      "text": "One hundred miles is the universal yardstick of EV efficiency because US EPA window stickers already quote consumption in **kWh per 100 miles (kWh/100 mi)**. To convert any vehicle's dashboard **mi/kWh** directly into battery energy for 100 miles, divide 100 by mi/kWh: a **4.1 mi/kWh** compact sedan consumes **24.39 kWh/100 mi**, a **3.3 mi/kWh** midsize crossover consumes **30.30 kWh/100 mi**, and a **2.4 mi/kWh** electric pickup consumes **41.67 kWh/100 mi**."
+    },
+    {
+      "type": "p",
+      "text": "However, what you pay for at the electric meter is always higher because of **wall-to-battery charging losses** (**15% on 120V Level 1**, **11% on 240V Level 2**, and **6% on DC fast charging**). Replacing 100 mild-weather miles in a 3.3 mi/kWh crossover (`30.30 kWh` battery) bills **35.65 kWh on Level 1**, **34.05 kWh on Level 2**, or **32.24 kWh on DCFC**. Add freezing 15°F–25°F winters (+28%), and Level 2 billing jumps to **35.08 kWh** for a compact sedan, **43.58 kWh** for a crossover, and **59.93 kWh** for an EV truck."
+    },
+    {
+      "type": "table",
+      "caption": "100-Mile EV Battery Consumption & Wall-Billed kWh by Efficiency Class & Weather",
+      "headers": [
+        "Vehicle Efficiency Class",
+        "Weather Condition",
+        "Battery kWh Used",
+        "Level 1 Billed (85%)",
+        "Level 2 Billed (89%)",
+        "DCFC Billed (94%)"
+      ],
+      "rows": [
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "Mild (65°F–75°F, 1.00x)",
+          "24.39 kWh",
+          "28.69 kWh",
+          "27.40 kWh",
+          "25.95 kWh"
+        ],
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "27.56 kWh",
+          "32.42 kWh",
+          "30.97 kWh",
+          "29.32 kWh"
+        ],
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "Freezing Winter (15°F–25°F, 1.28x)",
+          "31.22 kWh",
+          "36.73 kWh",
+          "35.08 kWh",
+          "33.21 kWh"
+        ],
+        [
+          "Midsize Crossover (3.3 mi/kWh)",
+          "Mild (65°F–75°F, 1.00x)",
+          "30.30 kWh",
+          "35.65 kWh",
+          "34.05 kWh",
+          "32.24 kWh"
+        ],
+        [
+          "Midsize Crossover (3.3 mi/kWh)",
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "34.24 kWh",
+          "40.28 kWh",
+          "38.47 kWh",
+          "36.43 kWh"
+        ],
+        [
+          "Midsize Crossover (3.3 mi/kWh)",
+          "Freezing Winter (15°F–25°F, 1.28x)",
+          "38.79 kWh",
+          "45.63 kWh",
+          "43.58 kWh",
+          "41.26 kWh"
+        ],
+        [
+          "EV Truck / 3-Row SUV (2.4 mi/kWh)",
+          "Mild (65°F–75°F, 1.00x)",
+          "41.67 kWh",
+          "49.02 kWh",
+          "46.82 kWh",
+          "44.33 kWh"
+        ],
+        [
+          "EV Truck / 3-Row SUV (2.4 mi/kWh)",
+          "Hot Summer A/C (95°F+, 1.13x)",
+          "47.08 kWh",
+          "55.39 kWh",
+          "52.90 kWh",
+          "50.09 kWh"
+        ],
+        [
+          "EV Truck / 3-Row SUV (2.4 mi/kWh)",
+          "Freezing Winter (15°F–25°F, 1.28x)",
+          "53.33 kWh",
+          "62.75 kWh",
+          "59.93 kWh",
+          "56.74 kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dollar Cost of 100 Miles Across Every US Charging Tier vs. Gas"
+    },
+    {
+      "type": "p",
+      "text": "Because 100 miles scales directly to cost per mile (divide the 100-mile cost by 100), this table reveals every break-even point in US EV economics. On **$0.12/kWh overnight home power**, 100 miles in a 3.3 mi/kWh crossover costs **$4.09** (`$0.041/mi`)—beating a **48 MPG hybrid ($7.19)** by 43% and a **28 MPG regular-gas car ($12.32)** by 67%. On **$0.56/kWh peak DC fast charging**, however, that same 100 miles jumps to **$18.05 mild ($0.181/mi)** and **$23.11 winter ($0.231/mi)**."
+    },
+    {
+      "type": "table",
+      "caption": "100-Mile Trip Cost & Per-Mile Rate by Charging Tier vs. Gasoline & Hybrid",
+      "headers": [
+        "Charging Tier / Fuel Baseline",
+        "Rate & Efficiency",
+        "4.1 mi/kWh (Mild / Winter)",
+        "3.3 mi/kWh (Mild / Winter)",
+        "2.4 mi/kWh (Mild / Winter)",
+        "Per-Mile Range (3.3 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12/kWh @ 89%",
+          "$3.29 / $4.21",
+          "$4.09 / $5.23",
+          "$5.62 / $7.19",
+          "$0.041 – $0.052/mi"
+        ],
+        [
+          "US Residential Avg (Level 2)",
+          "$0.17/kWh @ 89%",
+          "$4.66 / $5.96",
+          "$5.79 / $7.41",
+          "$7.96 / $10.19",
+          "$0.058 – $0.074/mi"
+        ],
+        [
+          "US Residential Avg (Level 1, 120V)",
+          "$0.17/kWh @ 85%",
+          "$4.88 / $6.24",
+          "$6.06 / $7.76",
+          "$8.33 / $10.67",
+          "$0.061 – $0.078/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh @ 89%",
+          "$7.95 / $10.17",
+          "$9.87 / $12.64",
+          "$13.58 / $17.38",
+          "$0.099 – $0.126/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh @ 89%",
+          "$9.32 / $11.93",
+          "$11.58 / $14.82",
+          "$15.92 / $20.37",
+          "$0.116 – $0.148/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh @ 94%",
+          "$10.12 / $12.95",
+          "$12.57 / $16.09",
+          "$17.29 / $22.13",
+          "$0.126 – $0.161/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh @ 94%",
+          "$14.53 / $18.60",
+          "$18.05 / $23.11",
+          "$24.82 / $31.77",
+          "$0.181 – $0.231/mi"
+        ],
+        [
+          "48 MPG Hybrid ($3.45/gal)",
+          "2.083 gal",
+          "$7.19",
+          "$7.19",
+          "$7.19",
+          "$0.072/mi"
+        ],
+        [
+          "28 MPG Regular Gas ($3.45/gal)",
+          "3.571 gal",
+          "$12.32",
+          "$12.32",
+          "$12.32",
+          "$0.123/mi"
+        ],
+        [
+          "28 MPG Premium Gas ($4.15/gal)",
+          "3.571 gal",
+          "$14.82",
+          "$14.82",
+          "$14.82",
+          "$0.148/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 100-Mile Parity Check: When Public Charging Beats (or Loses to) Gas",
+      "text": "At $3.45/gal, a 28 MPG gas car costs **$12.32 per 100 miles** ($0.123/mi). In mild weather, a 3.3 mi/kWh EV beats regular gas on every Level 2 tier up to **$0.34/kWh ($11.58)**, and ties gas on **$0.39/kWh off-peak DCFC ($12.57)**. Once winter hits, **$0.29/kWh apartment Level 2 ($12.64)** crosses parity—and a **2.4 mi/kWh truck on peak DCFC ($31.77)** costs 2.6x more than a 28 MPG car."
+    },
+    {
+      "type": "h2",
+      "text": "Recharge Hours for 100 Miles: Level 1, Level 2 & NEC 80% Limits"
+    },
+    {
+      "type": "p",
+      "text": "Replacing 100 miles of energy illustrates why electrical service capacity separates casual city drivers from regional commuters:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Level 1 (1.44 kW continuous):** Impossible to recover overnight. Mild-weather recovery takes **19.9 hours** (4.1 mi/kWh), **24.8 hours** (3.3 mi/kWh), or **34.0 hours** (2.4 mi/kWh)—stretching to **25.5 to 43.6 hours** in winter.",
+        "**Apartment Shared Level 2 (7.2 kW, 30A @ 240V):** Recovers 100 miles in **3.81 to 6.50 hours** mild (**4.87 to 8.32 hours** winter), comfortably finishing overnight even for an electric pickup.",
+        "**Home NEMA 14-50 Level 2 (9.6 kW, 40A @ 240V):** Under NEC Article 625 (80% continuous rating on a 50A circuit), 9.6 kW restores 100 mild miles in **2.85 hours** (sedan), **3.55 hours** (crossover), or **4.88 hours** (truck)—fitting inside a standard 6-hour overnight TOU window until deep winter pushes trucks to **6.24 hours**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Charging Membership Break-Even on 100-Mile Highway Legs",
+      "text": "If you rely on public fast charging for regular 100-mile regional drives, paying $0.56/kWh peak vs. $0.39/kWh discounted member rates costs **$5.48 extra per 100 miles** in mild weather ($7.02 in winter) for a 3.3 mi/kWh crossover. Just **two 100-mile DCFC recharges per month** (~65–82 kWh) typically pay back a $7–$13/month fast-charging network membership."
+    },
+    {
+      "type": "h2",
+      "text": "How Summer A/C and Freezing Winters Shift 100-Mile Energy"
+    },
+    {
+      "type": "p",
+      "text": "Every 100 miles in **95°F+ summer heat (+13%)** adds **3.17 to 5.42 battery kWh**, moving a 3.3 mi/kWh crossover's Level 2 wall draw from **34.05 kWh to 38.47 kWh** (`$6.54` at $0.17/kWh, `$11.16` at $0.29/kWh) and DCFC from **32.24 to 36.43 kWh** (`$20.40` peak). Keeping cabin temperature at 72°F–74°F with recirculated air and windshield sunshades minimizes compressor draw."
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F winters (+28%)**, a 3.3 mi/kWh crossover burns **38.79 kWh from the pack** (billing **43.58 kWh on Level 2** or **41.26 kWh on DCFC**), while a 2.4 mi/kWh truck requires **53.33 kWh from the pack** (**59.93 Level 2 kWh**). That winter jump consumes roughly **52% to 71% of a standard 75 kWh pack** over 100 miles—critical for renters who normally charge only to 80%."
+    },
+    {
+      "type": "h2",
+      "text": "Five Tactical Steps to Reduce Your 100-Mile kWh Spend"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Log real-world Wh/mi across 100-mile routes via OBD-II",
+          "text": "Use an **OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe)** with A Better Routeplanner (ABRP) to capture exact live pack consumption and steer around $0.56/kWh peak DCFC stations."
+        },
+        {
+          "name": "Top up cold tire PSI before 100-mile highway runs",
+          "text": "Prevent 4%–8% rolling-resistance range loss—equal to **1.5 to 3.5 kWh per 100 miles**—by setting cold door-jamb PSI with a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI)**."
+        },
+        {
+          "name": "Hold highway speed to 65 mph instead of 75 mph",
+          "text": "Lowering interstate speed by 10 mph cuts aerodynamic power draw roughly 20%, saving **6 to 8 kWh per 100 miles** (`$3.50–$4.75` at peak DCFC)."
+        },
+        {
+          "name": "Pre-cool or preheat while plugged into Level 2",
+          "text": "Drawing 2–3 kWh of thermal energy from wall power before unplugging protects 7–10 miles of winter range on a 100-mile corridor."
+        },
+        {
+          "name": "Time public DCFC sessions before or after peak windows",
+          "text": "Charging during off-peak $0.39/kWh windows instead of $0.56/kWh saves **$5.48 to $7.02 per 100 miles** in a crossover and **$7.53 to $9.64** in an electric truck."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Benchmark your exact vehicle efficiency (mi/kWh or kWh/100 mi), utility tariff, and fast-charging mix inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does an EV use per 100 miles?",
+      "a": "From the battery, 100 miles in mild weather uses 24.39 kWh in a 4.1 mi/kWh sedan, 30.30 kWh in a 3.3 mi/kWh crossover, and 41.67 kWh in a 2.4 mi/kWh EV truck. Accounting for 89% Level 2 efficiency, your electric meter bills 27.40 kWh, 34.05 kWh, or 46.82 kWh."
+    },
+    {
+      "q": "How much does it cost to charge an EV for 100 miles?",
+      "a": "For a 3.3 mi/kWh crossover in mild weather, 100 miles costs $4.09 at $0.12/kWh home off-peak, $5.79 at the $0.17/kWh US average, $9.87 on $0.29/kWh apartment Level 2, $12.57 at $0.39/kWh off-peak DCFC, and $18.05 at $0.56/kWh peak DCFC (rising to $23.11 in winter)."
+    },
+    {
+      "q": "Can I charge 100 miles overnight on a 120V outlet?",
+      "a": "No. At 1.44 kW (12A continuous) and 85% efficiency, 100 miles requires 19.9 to 34.0 hours in mild weather and 25.5 to 43.6 hours in winter. You need 240V Level 2 (2.85 to 4.88 hours at 9.6 kW) or DC fast charging."
+    },
+    {
+      "q": "How do I convert kWh/100 mi to mi/kWh for my own EV?",
+      "a": "Divide 100 by either metric: `100 ÷ kWh/100 mi = mi/kWh`, and `100 ÷ mi/kWh = kWh/100 mi`. Then multiply by your weather multiplier (1.00 mild, 1.13 summer, 1.28 winter) and divide by charging efficiency (0.85 L1, 0.89 L2, 0.94 DCFC) to get exact billed kWh."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-175-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-200-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-275-miles-in-an-ev/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "slug": "milwaukee-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/milwaukee-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost milwaukee wi",
+  "title": "EV Charging Cost in Milwaukee, WI: Home vs. Public",
+  "seoTitle": "Milwaukee, WI EV Charging Cost: We Energies & Winter Impact",
+  "metaDescription": "Milwaukee EV charging costs $0.031/mi ($31.21/mo) mild on We Energies TOU vs. $0.185/mi winter DCFC and $3.25/gal gas. Calculate your EV mile cost.",
+  "excerpt": "Milwaukee EV drivers face one of the sharpest seasonal swings in the Midwest, as freezing Lake Michigan winters add 22%–28% to kWh/100 mi consumption. Compare We Energies overnight TOU rates, apartment Level 2 costs, and winter DCFC math against $3.25/gal gasoline.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Milwaukee costs $31.21/mo ($0.031/mi) mild—or $39.95/mo ($0.040/mi) in 15°F–25°F freezing winters—on We Energies' $0.10/kWh Time-of-Use rate, versus $53.06/mo mild ($67.92/mo winter) on $0.17/kWh residential power and $116.07/mo for $3.25/gal gas (28 MPG). Apartment Level 2 ($0.28/kWh) runs $87.39/mo mild ($111.86/mo winter), while $0.49/kWh public DCFC climbs to $144.80/mo mild and $185.34/mo ($0.185/mi) in freezing weather.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter morning photograph of an electric SUV parked beside a brick apartment garage in Milwaukee, Wisconsin with light snow dusting the curb, plugged into an outdoor weatherproof Level 2 wall charger under overcast pale winter sunlight, realistic documentary photography, no text, no street signs with words, no logos, no watermarks.",
+    "alt": "Electric SUV plugged into a snow-dusted Level 2 garage charger in Milwaukee, Wisconsin"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "We Energies Electricity Rates vs. $3.25/gal Milwaukee Gas"
+    },
+    {
+      "type": "p",
+      "text": "In southeastern Wisconsin, **We Energies** sets standard residential electricity at **$0.17/kWh** (right on the US benchmark), while overnight EV Time-of-Use (TOU) schedules cut charging to **$0.10/kWh**. Against **$3.25/gal regular gasoline**—which costs **$0.116/mi** (**$116.07 per 1,000 miles**) in a 28 MPG gas car and **$0.068/mi** (**$67.71/mo**) in a 48 MPG hybrid—home TOU delivers **$84.86/mo in mild-weather savings**."
+    },
+    {
+      "type": "p",
+      "text": "Accounting for real **wall-to-wheel efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DC fast chargers), a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) pulls **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC. Yet unlike Sunbelt metros, Milwaukee's harsh lakefront winters fundamentally reshape public fast-charging economics."
+    },
+    {
+      "type": "h2",
+      "text": "Milwaukee EV Charging Cost Table: Mild vs. 15°F–25°F Freezing Winter"
+    },
+    {
+      "type": "p",
+      "text": "Sustained **15°F–25°F** Milwaukee winters add **22% to 28%** to EV kWh/100 mi consumption—modeled at our **`1.28x` Freezing Winter Heat** multiplier—because resistive or heat-pump cabin heating, cold battery internal resistance, and dense cold air reduce real-world range by roughly 25%."
+    },
+    {
+      "type": "table",
+      "caption": "Milwaukee 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (We Energies / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "15°F–25°F Winter 1.28x ($/mi | $/mo)",
+        "Mild Savings vs. $3.25/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.17/kWh (85%)",
+          "326.8 kWh",
+          "$0.056/mi | $55.56/mo",
+          "$0.071/mi | $71.11/mo",
+          "Saves $60.52/mo ($44.96 winter)"
+        ],
+        [
+          "Home L2 Off-Peak TOU",
+          "$0.10/kWh (89%)",
+          "312.1 kWh",
+          "$0.031/mi | $31.21/mo",
+          "$0.040/mi | $39.95/mo",
+          "Saves $84.86/mo ($76.12 winter)"
+        ],
+        [
+          "Home L2 Standard Res",
+          "$0.17/kWh (89%)",
+          "312.1 kWh",
+          "$0.053/mi | $53.06/mo",
+          "$0.068/mi | $67.92/mo",
+          "Saves $63.01/mo ($48.15 winter)"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.28/kWh (89%)",
+          "312.1 kWh",
+          "$0.087/mi | $87.39/mo",
+          "$0.112/mi | $111.86/mo",
+          "Saves $28.68/mo ($4.21 winter)"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.49/kWh (94%)",
+          "295.5 kWh",
+          "$0.145/mi | $144.80/mo",
+          "$0.185/mi | $185.34/mo",
+          "Costs $28.73/mo more ($69.27 winter)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Freezing Winters Push Public DCFC to $185.34/Mo vs. $116.07/Mo Gas",
+      "text": "In mild weather, a 3.6 mi/kWh Model Y breaks even with **$3.25/gal** gas ($116.07/mo at 28 MPG) at **$0.37/kWh** on Level 2 and **$0.39/kWh** on DCFC. Under Milwaukee's **`1.28x` freezing winter load**, that break-even ceiling drops to **$0.29/kWh** on Level 2 and **$0.31/kWh** on DCFC—meaning **$0.49/kWh** un-discounted public DCFC hits **$185.34/mo ($0.185/mi)**, costing **$69.27/mo more** than gasoline. Overnight TOU (`$39.95/mo` in winter) stays **$76.12/mo cheaper** than the pump."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Fueling Comparison Across Milwaukee Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "Across We Energies' `$0.10/kWh` TOU rate, even a full-size **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) runs just **$51.07/mo** in mild weather (`$65.37/mo` winter), compared to **$236.94/mo** mild on `$0.49/kWh` public DCFC. For Milwaukee plug-in hybrids, **$3.25/gal** gas sets a mild-weather Level 2 break-even of **$0.22/kWh** (`$0.21/kWh` on Level 1) for both a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = `$0.086/mi` gas) and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.062/mi` gas). Home charging beats gas (`$0.028–$0.066/mi`), whereas `$0.28/kWh` apartment Level 2 costs more per mile than gasoline—and cold mornings often trigger the PHEV gas engine for cabin heat anyway."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Milwaukee (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "We Energies TOU ($0.10)",
+        "Residential ($0.17)",
+        "Apartment L2 ($0.28)",
+        "Public DCFC ($0.49)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$27.40/mo ($0.027/mi)",
+          "$46.59/mo ($0.047/mi)",
+          "$76.73/mo ($0.077/mi)",
+          "$127.14/mo ($0.127/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$31.21/mo ($0.031/mi)",
+          "$53.06/mo ($0.053/mi)",
+          "$87.39/mo ($0.087/mi)",
+          "$144.80/mo ($0.145/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$33.05/mo ($0.033/mi)",
+          "$56.18/mo ($0.056/mi)",
+          "$92.53/mo ($0.093/mi)",
+          "$153.32/mo ($0.153/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$51.07/mo ($0.051/mi)",
+          "$86.82/mo ($0.087/mi)",
+          "$143.00/mo ($0.143/mi)",
+          "$236.94/mo ($0.237/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.086/mi)",
+          "$0.039/mi EV",
+          "$0.066/mi EV",
+          "$0.108/mi EV (gas cheaper)",
+          "Gas ($0.086/mi) cheaper above $0.22/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.062/mi)",
+          "$0.028/mi EV",
+          "$0.048/mi EV",
+          "$0.079/mi EV (gas cheaper)",
+          "Gas ($0.062/mi) cheaper above $0.22/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Winter Preconditioning, NEC 80% Rules & Apartment Gear for Wisconsin"
+    },
+    {
+      "type": "p",
+      "text": "Wisconsin lacks a broad statewide tenant Right-to-Charge mandate, so renters in East Side, Bay View, and Wauwatosa should prioritize indoor or covered garage parking with an accessible **120V NEMA 5-15** or **240V NEMA 14-50** receptacle. Even a 120V outlet slows winter battery soaking—because a cold-soaked pack wastes extra time warming before accepting high-power DCFC—and lets you precondition the cabin on wall power instead of draining range on I-94."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Cold-Weather Hardware Specs & NEC 80% Outlet Safety",
+      "text": "Never exceed **NEC 80% continuous load limits** on shared garage wiring: **12A max** on a 15A 120V circuit, **24A max** on a 30A 240V circuit, and **40A max** on a 50A circuit. Choose a dual-voltage **16A–40A adjustable SAE J1772 portable charger** (**110V–240V**) with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** weather sealing to resist winter slush and salt spray. CCS1 drivers tapping Wisconsin Tesla V3/V4 Superchargers should carry a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers using shared Milwaukee ChargePoint, Blink, or FLO stations should pair an **80A continuous / 250V AC J1772-to-NACS adapter** (**UL / IP54**) with a **security lock ring**. Explore winter renter setups in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Beat Milwaukee's Winter Charging Penalty"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Precondition while plugged in:** Warming the cabin and battery on We Energies $0.10/kWh overnight TOU before leaving saves substantial range compared to cold-starting on battery power.",
+        "**Favor heated seats and steering wheel over 74°F cabin blasts:** Cutting resistive heater draw trims the 22%–28% winter penalty on short suburban errands.",
+        "**Pair public DCFC with a 25%-discount pass:** A **$7/mo** pass cutting **$0.49/kWh** by 25% (near **$0.37/kWh**) breaks even at **57.1 wall kWh/mo** (~**1.2 Model Y 20%–80% sessions** of 47.9 wall kWh), saving roughly $35/mo in winter fast-charge costs.",
+        "**Compare cold-weather peers:** See Chicago and other northern metros in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in We Energies overnight EV TOU if you have a meter",
+          "text": "Dropping from $0.17/kWh to $0.10/kWh saves $21.85/mo mild and $27.97/mo in freezing winter for a 1,000-mile driver."
+        },
+        {
+          "name": "Leave the car plugged into 120V or 240V overnight in January",
+          "text": "Even 12A 120V power keeps the pack warm enough for departure preconditioning without touching fast chargers."
+        },
+        {
+          "name": "Pre-warm your battery via navigation before winter DCFC",
+          "text": "Routing to a Supercharger or CCS1 station triggers battery pre-heating so stalls deliver full speed instead of crawling at 30 kW."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calculate Your Milwaukee Winter & Summer Charging Budget"
+    },
+    {
+      "type": "cta",
+      "text": "Toggle between mild and freezing winter conditions inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh We Energies TOU vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does freezing winter weather raise EV charging costs in Milwaukee?",
+      "a": "Sustained 15°F–25°F Wisconsin temperatures add roughly 22% to 28% (1.28x multiplier) to EV energy consumption for cabin and battery heating. For 1,000 miles in a Model Y Long Range, We Energies $0.10/kWh TOU rises modestly from $31.21/mo to $39.95/mo, whereas $0.49/kWh public DCFC jumps from $144.80/mo to $185.34/mo."
+    },
+    {
+      "q": "Is EV charging still cheaper than $3.25/gal gas during a Milwaukee winter?",
+      "a": "At home, yes by a wide margin: We Energies TOU ($39.95/mo winter) and flat residential ($67.92/mo winter) still beat $3.25/gal gasoline ($116.07/mo at 28 MPG). Apartment L2 ($111.86/mo winter) nearly ties gas, while un-discounted $0.49/kWh public DCFC ($185.34/mo winter) costs $69.27/mo more than gas."
+    },
+    {
+      "q": "Why does Level 1 charging still help Milwaukee apartment renters in winter?",
+      "a": "Even though a 12A 120V NEMA 5-15 outlet has 15% conversion loss (85% efficiency) and charges slowly in sub-freezing air, keeping your EV plugged in overnight lets you precondition the cabin on $0.17/kWh wall power ($71.11/mo winter) and avoid cold-soaked trips to expensive $0.49/kWh DC fast chargers."
+    },
+    {
+      "q": "When should a Milwaukee PHEV driver charge vs. run on gasoline?",
+      "a": "At $3.25/gal local gas, both a 38 MPG RAV4 Prime ($0.086/mi on gas) and a 52 MPG Prius Prime ($0.062/mi on gas) break even at $0.22/kWh on Level 2 in mild weather. Home We Energies TOU ($0.10/kWh) and residential ($0.17/kWh) beat gas, while $0.28/kWh apartment L2 costs more than running on fuel."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/fresno-ev-charging-cost/",
+    "/city-ev-charging-costs/sacramento-ev-charging-cost/",
+    "/city-ev-charging-costs/atlanta-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

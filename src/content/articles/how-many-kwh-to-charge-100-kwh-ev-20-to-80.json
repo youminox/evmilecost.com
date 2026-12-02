@@ -1,0 +1,259 @@
+{
+  "slug": "how-many-kwh-to-charge-100-kwh-ev-20-to-80",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-100-kwh-ev-20-to-80/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many kwh to charge 100 kwh ev 20 to 80",
+  "title": "How Many kWh to Charge a 100 kWh EV From 20% to 80%? Exact Wall kWh & Cost",
+  "seoTitle": "100 kWh EV 20%–80% Charge: Wall kWh, Session Cost & Range",
+  "metaDescription": "A 100 kWh EV stores 60.0 net kWh (67.42 kWh on Level 2, 63.83 kWh on DCFC) from 20% to 80%, costing $8.09–$35.74. Run your exact rate in our calculator.",
+  "excerpt": "Find the exact battery and metered kilowatt-hours needed to charge a 100 kWh EV from 20% to 80% across home, apartment garage, and DC fast chargers. Learn why 100 kWh three-row SUVs and pickups require careful TOU scheduling and winter budgeting.",
+  "quickAnswer": "Charging a 100 kWh EV from 20% to 80% delivers 60.0 net kWh into the battery, but conversion and standby overhead raise metered draw to 70.59 kWh on a 120V Level 1 outlet (85% efficiency), 67.42 kWh on 240V Level 2 (89% efficiency), and 63.83 kWh on a DC fast charger (94% efficiency). Expect to spend $8.09 at $0.12/kWh overnight home rates, $11.46 at the $0.17/kWh US residential average, $19.55 on $0.29/kWh apartment Level 2, or $35.74 at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide three-quarter side view of a pearl-white three-row electric SUV plugged into a 240V wall charger inside a clean US residential apartment garage with concrete columns and warm overhead LED strips, crisp editorial photography, 28mm lens, zero text, zero words, zero logos, zero watermarks",
+    "alt": "White three-row electric SUV charging inside a residential apartment parking garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "60.0 Net kWh vs. Wall-Billed Energy on a 100 kWh Battery"
+    },
+    {
+      "type": "p",
+      "text": "The **100 kWh battery class** anchors America's mainstream three-row family EVs, luxury crossovers, and standard-range work trucks—including the **Kia EV9 (99.8 usable kWh)**, **Cadillac Lyriq AWD (102.0 kWh)**, **Chevrolet Blazer EV RS RWD (102.0 kWh)**, **Acura ZDX AWD (102.0 kWh)**, and **Ford F-150 Lightning Standard Range (98.0 kWh)**. Recharging from **20% to 80% state of charge** puts **60.0 net kWh** (`100.0 × 0.60`) into the pack."
+    },
+    {
+      "type": "p",
+      "text": "Because the meter measures power before onboard conversion and thermal management losses, real billing is always higher. At **85% Level 1 efficiency**, a standard 120V wall outlet draws **70.59 kWh**. At **89% Level 2 efficiency**, a 240V wall unit or apartment pedestal bills **67.42 kWh**. At **94% DCFC efficiency**, a public fast charger dispenses and bills **63.83 kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "100 kWh EV (20%–80% / 60.0 Net kWh): Metered kWh & Session Cost by US Tier",
+      "headers": [
+        "Charging Tier",
+        "Posted Rate ($/kWh)",
+        "Efficiency (Loss)",
+        "Metered / Billed kWh",
+        "20%–80% Session Cost",
+        "True Cost / Stored kWh"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89% (11% loss)",
+          "67.42 kWh",
+          "$8.09",
+          "$0.135"
+        ],
+        [
+          "US Residential Avg (Level 2)",
+          "$0.17",
+          "89% (11% loss)",
+          "67.42 kWh",
+          "$11.46",
+          "$0.191"
+        ],
+        [
+          "US Residential Avg (Level 1, 120V)",
+          "$0.17",
+          "85% (15% loss)",
+          "70.59 kWh",
+          "$12.00",
+          "$0.200"
+        ],
+        [
+          "Apartment Shared Garage Level 2",
+          "$0.29",
+          "89% (11% loss)",
+          "67.42 kWh",
+          "$19.55",
+          "$0.326"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89% (11% loss)",
+          "67.42 kWh",
+          "$22.92",
+          "$0.382"
+        ],
+        [
+          "Public DC Fast Off-Peak (DCFC)",
+          "$0.39",
+          "94% (6% loss)",
+          "63.83 kWh",
+          "$24.89",
+          "$0.415"
+        ],
+        [
+          "Public DC Fast Peak (DCFC)",
+          "$0.56",
+          "94% (6% loss)",
+          "63.83 kWh",
+          "$35.74",
+          "$0.596"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Overnight Time Math: Why 100 kWh Demands 40A–48A Level 2"
+    },
+    {
+      "type": "p",
+      "text": "With **67.42 wall kWh** needed on Level 2, a 100 kWh EV exposes the limits of lower-amperage circuits. On a **120V / 15A outlet (1.44 kW at 12A)**, delivering 70.59 wall kWh requires **49.0 continuous hours**—more than two full days. Even a **32A portable EVSE (7.68 kW)** takes **8.78 hours**, overflowing a typical 8-hour utility off-peak window (11 PM–7 AM) unless you plug in earlier."
+    },
+    {
+      "type": "p",
+      "text": "Upgrading to a **48A hardwired Level 2 charger (11.52 kW on a 60A circuit)** trims 20%–80% time to **5.85 hours**, while a **40A NEMA 14-50 setup (9.60 kW on a 50A breaker)** finishes in **7.02 hours**—both fitting comfortably inside overnight TOU windows. On the road, an 800V **Kia EV9** hits 210 kW and completes 20%–80% in **~24 minutes**, while a 400V **Cadillac Lyriq** or **F-150 Lightning SR** (150–190 kW peak) finishes the same 63.83 billed kWh in **32 to 38 minutes**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rule on Shared 30A & 50A Apartment Outlets",
+      "text": "Under National Electrical Code (NEC) continuous-load standards, EV charging must never exceed **80% of circuit breaker capacity**. A 50A NEMA 14-50 outlet is capped at **40A (9.60 kW)**, a 40A circuit at **32A (7.68 kW)**, and a 30A NEMA 14-30 dryer outlet at **24A (5.76 kW, taking 11.70 hours for 67.42 kWh)**. Always verify breaker amperage before plugging in a high-capacity 100 kWh vehicle."
+    },
+    {
+      "type": "h2",
+      "text": "Range Recovered & Winter Cost Per Mile (2.9 mi/kWh Class)"
+    },
+    {
+      "type": "p",
+      "text": "Using a representative **2.9 mi/kWh (34.5 kWh/100 mi)** rating—matching the Cadillac Lyriq AWD and sitting between a Kia EV9 Light Long Range (2.8 mi/kWh) and Blazer EV RS RWD (3.0 mi/kWh)—adding 60.0 net kWh yields **174 miles** in **65°F–75°F mild weather**. In **95°F+ summer A/C heat (1.13x multiplier)**, range from that 60% refill dips to **154 miles**; in **15°F–25°F freezing winters (1.28x multiplier)**, it tightens to **136 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "100 kWh SUV Benchmark (34.5 kWh/100 mi): Range & Cost Per Mile vs. Gas/Hybrid",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F, 174 mi)",
+        "Hot Summer 95°F+ (154 mi)",
+        "Freezing 15°F–25°F (136 mi)",
+        "vs. 28 mpg Gas ($0.123/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak ($0.12/kWh L2)",
+          "$0.047/mi",
+          "$0.053/mi",
+          "$0.060/mi",
+          "51%–62% cheaper than gas"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2)",
+          "$0.066/mi",
+          "$0.074/mi",
+          "$0.084/mi",
+          "32%–46% cheaper than gas"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "$0.112/mi",
+          "$0.127/mi",
+          "$0.144/mi",
+          "9% cheaper in mild; +17% costlier in winter"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "$0.132/mi",
+          "$0.149/mi",
+          "$0.169/mi",
+          "7%–37% costlier than 28 mpg gas"
+        ],
+        [
+          "DCFC Off-Peak ($0.39/kWh)",
+          "$0.143/mi",
+          "$0.162/mi",
+          "$0.183/mi",
+          "16%–49% costlier than 28 mpg gas"
+        ],
+        [
+          "DCFC Peak ($0.56/kWh)",
+          "$0.206/mi",
+          "$0.232/mi",
+          "$0.263/mi",
+          "67%–114% costlier than 28 mpg gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Because heavier 100 kWh crossovers and trucks consume **34.5 kWh/100 mi** instead of 27.8 kWh/100 mi, public charging crosses gas parity much faster. At **$0.34/kWh public curbside Level 2**, driving costs **$0.132/mi** even in mild 70°F weather—beating a 20 mpg three-row gas SUV ($0.173/mi at $3.45/gal) but costing more than a 28 mpg sedan ($0.123/mi) and nearly double a 48 mpg hybrid ($0.072/mi). At **$0.56/kWh peak DCFC in winter**, per-mile energy reaches **$0.263/mi ($35.74 for 136 miles)**."
+    },
+    {
+      "type": "h2",
+      "text": "Instant DCFC Membership Savings on 63.83 Billed kWh"
+    },
+    {
+      "type": "p",
+      "text": "At **63.83 billed kWh per 20%–80% fast charge**, every major US subscription pays back rapidly:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Electrify America Pass+ ($7.00/month):** Drops $0.56 to $0.42/kWh, saving **$8.94 on a single 20%–80% stop** ($35.74 down to $26.81)—leaving you **$1.94 ahead** after just one charge.",
+        "**EVgo PlusMAX ($12.99/month):** Eliminates the $0.99 session fee and cuts $0.55 to $0.39/kWh, saving **$11.20 on your first stop** and turning net positive before your second charge finishes.",
+        "**Tesla Non-Tesla Supercharger Plan ($12.99/month):** Cuts ~$0.52 to ~$0.38/kWh ($8.94 saved per stop), breaking even solidly on **2 sessions per month** ($17.87 saved vs. $12.99 fee)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Apartment & Truck Drivers Can Audit and Trim 100 kWh Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Meter 120V trickle top-ups accurately",
+          "text": "When topping up a 100 kWh EV on a shared 120V apartment outlet, place an ETL-listed **Heavy-Duty 120V Inline kWh Power Meter (15A / 1875W Max, NEMA 5-15)** inline with a 12A cord to document true wall kWh and the 15% Level 1 conversion overhead."
+        },
+        {
+          "name": "Log real Wh/mi and pack temperatures via OBD-II",
+          "text": "Plug an **OBDLink CX Bluetooth 5.1 OBD2 Adapter** (BLE 5.1, overvoltage-safe across CCS1, J1772, and NACS EVs) into your OBD-II port so A Better Routeplanner (ABRP) tracks live SoC, pack temperature, and highway drag—crucial for boxy 100 kWh SUVs above 70 mph."
+        },
+        {
+          "name": "Cut highway speed from 75 mph to 65 mph",
+          "text": "Three-row 100 kWh SUVs suffer steep aerodynamic penalties at 75+ mph; easing cruise speed to 65 mph cuts highway kWh/100 mi by roughly 18%–22%, stretching a 20%–80% charge by 30+ miles."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your 100 kWh SUV or pickup costs against a 20 mpg three-row gas SUV or 28 mpg car in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), or run multi-session DCFC math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does it take to charge a 100 kWh EV from 20% to 80%?",
+      "a": "Sixty percent of a 100 kWh battery equals 60.0 net kWh stored. Due to conversion and thermal losses, your meter or charger bills 63.83 kWh on a DC fast charger (94% efficiency), 67.42 kWh on 240V Level 2 (89% efficiency), or 70.59 kWh on 120V Level 1 (85% efficiency)."
+    },
+    {
+      "q": "How much does a 20%–80% charge cost on a 100 kWh EV?",
+      "a": "At 67.42 wall kWh on Level 2, it costs $8.09 at $0.12/kWh overnight TOU, $11.46 at the $0.17/kWh US residential average, and $19.55 at $0.29/kWh apartment shared Level 2. At public DC fast chargers (63.83 billed kWh), it costs $24.89 off-peak ($0.39/kWh) or $35.74 peak ($0.56/kWh)."
+    },
+    {
+      "q": "Is a single 20%–80% charge on a 100 kWh EV enough to justify EA Pass+?",
+      "a": "Yes. Because 63.83 billed kWh saves $8.94 at the $0.14/kWh EA Pass+ discount ($0.56 down to $0.42/kWh), a single 20%–80% session already beats the $7.00/month membership fee by $1.94."
+    },
+    {
+      "q": "How long does 20%–80% take on a 100 kWh EV at home vs. an apartment 120V outlet?",
+      "a": "On a 120V / 12A Level 1 outlet (1.44 kW), 70.59 wall kWh takes 49.0 continuous hours. On 240V Level 2 (67.42 wall kWh), a 32A charger (7.68 kW) takes 8.78 hours, a 40A NEMA 14-50 charger (9.60 kW) takes 7.02 hours, and a 48A hardwired unit (11.52 kW) finishes in 5.85 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "kill-a-watt-120v-ev-meter"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-115-kwh-ev-20-to-80/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-120-kwh-ev-20-to-80/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-75-miles-in-an-ev/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

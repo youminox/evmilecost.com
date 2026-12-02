@@ -1,0 +1,308 @@
+{
+  "slug": "berkeley-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/berkeley-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost berkeley ca",
+  "title": "EV Charging Cost in Berkeley, CA: PG&E, EBCE, Apartments & Public DCFC",
+  "seoTitle": "Berkeley, CA EV Charging Cost: PG&E TOU, Apt L2 & DCFC",
+  "metaDescription": "Berkeley, CA EV charging costs $0.072/mi on $0.23/kWh PG&E/EBCE TOU ($71.79/mo) vs $174.35/mo DCFC and $4.75/gal gas. Run our calculator.",
+  "excerpt": "Berkeley's steep PG&E and EBCE standard electricity tiers make overnight Time-of-Use enrollment essential to beating $4.75/gal Bay Area gasoline. Break down apartment Level 2 rates, California Right-to-Charge protections, summer inland A/C penalties, and DCFC membership math.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Berkeley, CA costs **$71.79/mo ($0.072/mi)** on **$0.23/kWh PG&E / EBCE off-peak TOU**, **$118.60/mo ($0.119/mi)** on **$0.38/kWh standard residential**, and **$124.84/mo ($0.125/mi)** in **$0.40/kWh apartment garages**. Paying **$0.59/kWh at peak public DC fast chargers** hits **$174.35/mo ($0.174/mi)**—more than **$4.75/gal regular gas at 28 MPG ($169.64/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Clear morning photograph in Berkeley California of an electric hatchback parked in a Craftsman duplex driveway under mature street trees, connected to an outdoor-rated Level 2 wall charger beside cedar shingles, crisp East Bay sunlight, realistic editorial photography, no text, no license plate letters, no logos, no watermarks.",
+    "alt": "Electric hatchback charging in a Berkeley California Craftsman duplex driveway under morning sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PG&E and EBCE Electricity Rates vs. Berkeley Gasoline Prices"
+    },
+    {
+      "type": "p",
+      "text": "In Berkeley, electric vehicle fueling costs are driven by **PG&E** transmission and distribution rates paired with **EBCE** (East Bay Community Energy) generation supply—and offset by **$4.75/gal Bay Area gasoline**. Standard residential electricity averages **$0.38/kWh**, one of the highest baseline tariffs in the continental US, whereas overnight EV **Time-of-Use (TOU)** pricing brings off-peak charging down to **$0.23/kWh**. Shared apartment Level 2 garages typically bill **$0.40/kWh**, and peak East Bay DC fast chargers average **$0.59/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Accurate per-mile budgeting requires dividing EPA battery consumption (`1,000 mi / 3.6 mi/kWh = 277.8 battery kWh` for a **Tesla Model Y Long Range AWD**) by **wall-to-wheel charging efficiency**: **85% on 120V Level 1** (`326.8 wall kWh`), **89% on 240V Level 2** (`312.1 wall kWh`), and **94% on DCFC** (`295.5 wall kWh`). Because a 28 MPG gasoline vehicle burns **$169.64/mo ($0.170/mi)** at $4.75/gal, Berkeley drivers on home TOU or apartment L2 stay comfortably ahead of gas—yet un-discounted `$0.59/kWh` DCFC exceeds 28 MPG fuel costs by `$4.71/mo`."
+    },
+    {
+      "type": "table",
+      "caption": "Berkeley, CA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "PG&E / EBCE Off-Peak TOU (L2)",
+          "$0.23/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.072/mi",
+          "$71.79/mo",
+          "$861.42/yr"
+        ],
+        [
+          "Home Residential Standard (L2)",
+          "$0.38/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.119/mi",
+          "$118.60/mo",
+          "$1,423.22/yr"
+        ],
+        [
+          "Home / Driveway 120V Outlet (L1)",
+          "$0.38/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.124/mi",
+          "$124.18/mo",
+          "$1,490.20/yr"
+        ],
+        [
+          "Berkeley Apartment Shared L2",
+          "$0.40/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.125/mi",
+          "$124.84/mo",
+          "$1,498.13/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.45/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.133/mi",
+          "$132.98/mo",
+          "$1,595.74/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.59/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.174/mi",
+          "$174.35/mo",
+          "$2,092.20/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.23/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.081/mi",
+          "$81.12/mo",
+          "$973.41/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.59/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.197/mi",
+          "$197.02/mo",
+          "$2,364.18/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($4.75/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.170/mi",
+          "$169.64/mo",
+          "$2,035.71/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($4.75/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.099/mi",
+          "$98.96/mo",
+          "$1,187.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "TOU vs. 48 MPG Hybrid vs. $4.75/gal Gas in Berkeley",
+      "text": "At **$4.75/gal**, a 28 MPG gas car spends **$169.64/mo** and a 48 MPG hybrid spends **$98.96/mo**. Notice the sharp split in Berkeley: **$0.23/kWh PG&E/EBCE TOU ($71.79/mo)** beats a 48 MPG hybrid by **$27.17/mo** and saves **$97.85/mo ($1,174.29/yr)** over 28 MPG gas. However, **$0.38/kWh flat residential ($118.60/mo)** and **$0.40/kWh apartment L2 ($124.84/mo)** cost *more* than a 48 MPG hybrid, and **$0.59/kWh peak DCFC** hits **$197.02/mo** in 95°F+ summer runs."
+    },
+    {
+      "type": "h2",
+      "text": "PG&E Time-of-Use Windows, Curbside L2 & DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Moving off PG&E's flat tiered plan onto an EV schedule (such as EV2-A) and programming your vehicle to charge overnight cuts monthly Model Y electricity costs by **39%**, dropping **$118.60/mo** down to **$71.79/mo**. For renters near Telegraph, Shattuck, or University Avenue without off-street parking, public ChargePoint and municipal garage Level 2 stations typically price lower than daytime fast chargers, preserving a buffer against $4.75/gal fuel. Compare tariff structures in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging guide](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "Drivers using fast chargers along the I-80 / I-580 corridors should pair late-evening sessions with a membership plan. On a Model Y drawing `45 kWh` per 20%–80% stop, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh savings) breaks even at **`50 kWh/mo`** (**2 sessions/month**). **EVgo PlusMAX** (`$12.99/mo`, waiving the $0.99 session fee and cutting rates by ~$0.16/kWh) also turns net-positive at **2 sessions/month**, while **Tesla Supercharger Membership** (`$12.99/mo` for non-Tesla vehicles) breaks even at **3 sessions/month** (`93 kWh`). Test your monthly fast-charging volume in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Berkeley (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Because Berkeley residential electricity starts at **$0.38/kWh**, plug-in hybrid (PHEV) drivers cannot assume every plug beats the pump—even with gasoline at **$4.75/gal**. A **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid) costs **$0.125/mi ($125.00/mo)** on gas, placing its electric break-even rate at **`$0.323/kWh`** on Level 2 (**`$0.308/kWh`** on Level 1). Only **$0.23/kWh PG&E/EBCE TOU ($89.11/mo)** beats hybrid gasoline; **$0.38/kWh residential ($147.23/mo)** and **$0.40/kWh apartment L2 ($154.98/mo)** actually cost more than burning gas."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Berkeley, CA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "PG&E / EBCE TOU ($0.23)",
+        "Residential ($0.38)",
+        "Apartment L2 ($0.40)",
+        "Public DCFC ($0.59)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$60.10/mo",
+          "$99.29/mo",
+          "$104.52/mo",
+          "$145.97/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$71.79/mo",
+          "$118.60/mo",
+          "$124.84/mo",
+          "$174.35/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$76.01/mo",
+          "$125.58/mo",
+          "$132.19/mo",
+          "$184.61/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$83.36/mo",
+          "$137.73/mo",
+          "$144.98/mo",
+          "$202.47/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$117.47/mo",
+          "$194.08/mo",
+          "$204.29/mo",
+          "$285.30/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$89.11/mo (EV)",
+          "$147.23/mo (EV)",
+          "$154.98/mo (EV)",
+          "$125.00/mo (Gas)",
+          "$0.323/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Rights & East Bay Apartment Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Berkeley's mix of duplexes, fourplexes, and larger apartment buildings falls under **California Civil Code § 1947.6** (tenants) and **§ 4745** (condo/HOA owners), which grant clear Right-to-Charge protections for assigned parking spots. Property owners cannot arbitrarily deny a tenant-paid Level 1 or Level 2 installation when electrical capacity exists and the resident meets code, metering, and insurance conditions. Review state and utility incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Berkeley Duplex Wiring, NEC 80% Limits & UL 2252 Adapter Specs",
+      "text": "For older Berkeley bungalow driveways or assigned carport outlets, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** includes swappable NEMA 5-15 and 14-50 plugs with `16A–40A Adjustable` output (`110V–240V Dual`, `SAE J1772`, `FCC & IP65`). Follow the **NEC 80% continuous-load limit**: **12A max** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A 120V circuit, and **40A** on a dedicated 50A 240V NEMA 14-50 receptacle. CCS1 drivers tapping East Bay Tesla V3/V4 Superchargers need a **UL 2252 Compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC)**, while NACS drivers using shared ChargePoint or Blink stations benefit from a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Cooling Loads and Action Plan to Cut Berkeley Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Warm summer A/C load (95°F+ inland trips, 1.13x):** Driving east through the Caldecott Tunnel or across I-80 on hot summer afternoons adds **10%–14%** (`1.13x`) for cabin and pack cooling—raising Model Y Level 2 draw from `312.1` to **`352.7 kWh/mo`** (`$81.12/mo` on TOU, `$197.02/mo` on `$0.59/kWh` peak DCFC).",
+        "**Mild Bay Area winters protect range:** Freezing temperatures are rare in Berkeley, sparing drivers the 28% winter heating penalty seen in cold-climate states.",
+        "**Stay off 4 PM–9 PM tariffs:** Scheduling vehicle charging exclusively after midnight (or after 9 PM depending on your PG&E/EBCE plan) prevents paying peak kWh surcharges that rival $4.75/gal gas."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch PG&E / EBCE accounts to an EV TOU schedule",
+          "text": "Moving off $0.38/kWh standard tiers onto $0.23/kWh off-peak TOU saves $46.81/mo ($561.80/yr) on a Model Y Long Range."
+        },
+        {
+          "name": "Use CA Civil Code § 1947.6 for dedicated tenant outlets",
+          "text": "Pair a licensed electrician's panel check with an adjustable 16A–40A portable EVSE when proposing a 120V or 240V receptacle."
+        },
+        {
+          "name": "Offset East Bay DCFC peaks with pass pricing",
+          "text": "Charge off-peak with EA Pass+ or EVgo PlusMAX once you clear 2 fast-charge stops per month to move from $0.59/kWh toward ~$0.45/kWh."
+        },
+        {
+          "name": "Verify your vehicle's personal break-even",
+          "text": "Test TOU, apartment L2, and public DCFC mixes in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your PG&E / EBCE rate and annual miles in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. home TOU in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass ROI in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Berkeley, CA?",
+      "a": "At 89% Level 2 efficiency in a 3.6 mi/kWh Tesla Model Y Long Range AWD, Berkeley charging costs $0.072/mi ($71.79 per 1,000 miles) on $0.23/kWh PG&E/EBCE off-peak TOU, $0.119/mi ($118.60/mo) on $0.38/kWh standard residential, and $0.125/mi ($124.84/mo) in $0.40/kWh apartment garages. Peak $0.59/kWh DC fast charging rises to $0.174/mi ($174.35/mo) at 94% efficiency."
+    },
+    {
+      "q": "Can Berkeley renters and condo owners install an EV charger at home?",
+      "a": "Yes, in covered buildings with assigned spaces. California Civil Code § 1947.6 gives apartment tenants Right-to-Charge protections and § 4745 covers condo/HOA owners, provided the resident covers installation and metered electricity, complies with electrical codes, and maintains required liability insurance."
+    },
+    {
+      "q": "What is the PHEV break-even electricity rate in Berkeley at $4.75/gal gas?",
+      "a": "A Toyota RAV4 Prime PHEV (2.9 mi/kWh EV, 38 MPG hybrid) breaks even at $0.323/kWh on Level 2 (89% efficiency) and $0.308/kWh on Level 1 (85% efficiency) at $4.75/gal. In Berkeley, $0.23/kWh TOU beats gas, whereas $0.38/kWh standard residential and $0.40/kWh apartment L2 cost more than hybrid gasoline."
+    },
+    {
+      "q": "How do NEC 80% limits apply to older Berkeley driveway or garage outlets?",
+      "a": "The NEC 80% continuous-load rule caps continuous EVSE draw at 12A on a 15A 120V NEMA 5-15 outlet, 16A on a 20A 120V circuit, and 40A on a 50A 240V NEMA 14-50 receptacle. Adjustable 16A–40A portable chargers let you match older residential wiring safely."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/plano-richardson-ev-charging-cost/",
+    "/city-ev-charging-costs/overland-park-ev-charging-cost/",
+    "/city-ev-charging-costs/chicago-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

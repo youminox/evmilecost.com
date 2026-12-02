@@ -1,0 +1,294 @@
+{
+  "slug": "pasadena-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/pasadena-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost pasadena ca",
+  "title": "EV Charging Cost in Pasadena, CA: PWP Rates & Apt L2 Math",
+  "seoTitle": "Pasadena, CA EV Charging Cost: PWP Rates & Apt L2 Math",
+  "metaDescription": "Pasadena, CA EV charging costs $0.17/kWh PWP TOU ($53/mo) to $0.57/kWh DCFC vs. $4.75/gal gas. Compare home, apt L2 & try our calculator.",
+  "excerpt": "Pasadena Water & Power's municipal rates ($0.17/kWh off-peak TOU and $0.26/kWh residential) undercut investor-owned SoCal utilities while delivering massive savings against $4.75/gal Los Angeles gasoline. Compare PWP tiers, $0.36/kWh apartment Level 2, San Gabriel Valley summer heat, and Civil Code Right-to-Charge laws.",
+  "quickAnswer": "In Pasadena, CA, driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $53.06/mo ($0.0531/mi) on Pasadena Water & Power's $0.17/kWh off-peak Time-of-Use schedule or $81.15/mo ($0.0811/mi) at the $0.26/kWh residential average—saving $88.49 to $116.58/mo over $4.75/gal Los Angeles gasoline ($169.64/mo at 28 MPG). Apartment shared Level 2 garages at $0.36/kWh cost $112.36/mo ($126.97/mo in 95°F+ summer traffic), whereas $0.57/kWh public DC fast charging climbs to $168.44/mo mild and $190.34/mo in summer—erasing pump savings.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial morning photograph of an electric sedan charging beside a California Craftsman bungalow driveway Level 2 wall station in Pasadena California, mature camphor trees and San Gabriel Mountains hazy on the horizon in crisp Southern California sunlight, realistic photography, zero text, zero street numbers, zero logos, zero watermarks.",
+    "alt": "Electric sedan charging beside a Craftsman bungalow under camphor trees in Pasadena, California"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pasadena Water & Power Municipal Rates vs. $4.75/gal SoCal Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Because **Pasadena Water & Power (PWP)** is a city-owned municipal utility, Pasadena drivers pay substantially less per kilowatt-hour than neighboring Southern California Edison or PG&E households—averaging **$0.26/kWh** residential and **$0.17/kWh** on off-peak Time-of-Use (TOU) windows. Paired with **$4.75/gal regular gasoline** across the San Gabriel Valley (**$169.64/mo** or **$0.1696/mi** at 28 MPG, and **$98.96/mo** at 48 MPG), PWP overnight charging unlocks over $1,000 in annual fuel savings."
+    },
+    {
+      "type": "p",
+      "text": "True per-mile math reflects wall-to-pack conversion losses: **85% efficiency (15% loss)** on 120V Level 1 outlets, **89% efficiency (11% loss)** on 240V Level 2 chargers, and **94% efficiency (6% loss)** on DC fast chargers. Covering 1,000 mild-weather miles in a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `27.8 kWh/100 mi`) pulls **326.8 wall kWh** on L1, **312.1 wall kWh** on L2, and **295.5 wall kWh** on DCFC—keeping every AC tier well below gas."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Pasadena EV Charging Cost Breakdown (Mild vs. 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Warm **95°F+ San Gabriel Valley summers** along the I-210 and SR-110 corridors add a **10%–14% cooling load** (`1.13x`, pushing L2 wall demand to `352.7 kWh/mo`), while mild Southern California winters preserve EPA efficiency. Compare all seven Pasadena charging tiers across mild and summer conditions:"
+    },
+    {
+      "type": "table",
+      "caption": "Pasadena, CA Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $4.75/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "PWP Off-Peak EV TOU ($0.17/kWh)",
+          "89% (L2)",
+          "$0.0531/mi",
+          "$53.06/mo",
+          "$59.96/mo",
+          "Saves $116.58/mo (mild)"
+        ],
+        [
+          "PWP Residential Average L2 ($0.26/kWh)",
+          "89% (L2)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$91.70/mo",
+          "Saves $88.49/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.26/kWh)",
+          "85% (L1)",
+          "$0.0850/mi",
+          "$84.97/mo",
+          "$96.01/mo",
+          "Saves $84.68/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.91/mo",
+          "Saves $63.53/mo (mild)"
+        ],
+        [
+          "Pasadena Apartment Shared L2 ($0.36/kWh)",
+          "89% (L2)",
+          "$0.1124/mi",
+          "$112.36/mo",
+          "$126.97/mo",
+          "Saves $57.28/mo (mild)"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh)",
+          "94% (DCFC)",
+          "$0.1152/mi",
+          "$115.25/mo",
+          "$130.23/mo",
+          "Saves $54.39/mo (mild)"
+        ],
+        [
+          "Pasadena Local Peak DCFC ($0.57/kWh)",
+          "94% (DCFC)",
+          "$0.1684/mi",
+          "$168.44/mo",
+          "$190.34/mo",
+          "Saves $1.20/mo mild (+$20.70/mo summer)"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $4.75/gal)",
+          "Pump",
+          "$0.1696/mi",
+          "$169.64/mo",
+          "$169.64/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Pasadena Gas-Parity Limit: $0.544/kWh L2 / $0.574/kWh DCFC",
+      "text": "Because regular gas averages **$4.75/gal**, a `3.6 mi/kWh` crossover hits 28 MPG cost parity at **$0.544/kWh on Level 2** and **$0.574/kWh on DCFC**. Notice that **$0.17/kWh PWP TOU ($53.06/mo)** saves **$116.58/mo** (`$1,399/year`) and beats a 48 MPG hybrid (`$98.96/mo`) by **$45.90/mo**, whereas **$0.57/kWh peak DCFC ($168.44/mo mild)** flips **$20.70/mo pricier than gas ($190.34/mo)** in 95°F+ summer traffic. Compare California cities in our [US city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Fueling Matrix Across Popular EVs and PHEVs in Pasadena"
+    },
+    {
+      "type": "p",
+      "text": "Across commuters heading toward Downtown LA, Burbank, or Old Pasadena, vehicle efficiency separates bargain home miles from expensive **$0.36/kWh** apartment garages:"
+    },
+    {
+      "type": "table",
+      "caption": "Pasadena 1,000-Mile Monthly Cost by Vehicle & Powertrain (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "PWP TOU ($0.17/kWh)",
+        "PWP Res ($0.26/kWh)",
+        "Apt L2 ($0.36/kWh)",
+        "Local DCFC ($0.57/kWh)",
+        "PHEV Gas Mode ($4.75/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$44.42/mo ($0.0444/mi)",
+          "$67.94/mo ($0.0679/mi)",
+          "$94.07/mo ($0.0941/mi)",
+          "$141.02/mo ($0.1410/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Tesla Model Y Long Range AWD (3.6 mi/kWh)",
+          "$53.06/mo ($0.0531/mi)",
+          "$81.15/mo ($0.0811/mi)",
+          "$112.36/mo ($0.1124/mi)",
+          "$168.44/mo ($0.1684/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$56.18/mo ($0.0562/mi)",
+          "$85.92/mo ($0.0859/mi)",
+          "$118.97/mo ($0.1190/mi)",
+          "$178.35/mo ($0.1783/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$61.62/mo ($0.0616/mi)",
+          "$94.24/mo ($0.0942/mi)",
+          "$130.48/mo ($0.1305/mi)",
+          "$195.61/mo ($0.1956/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$86.82/mo ($0.0868/mi)",
+          "$132.79/mo ($0.1328/mi)",
+          "$183.86/mo ($0.1839/mi)",
+          "$275.63/mo ($0.2756/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$65.87/mo ($0.0659/mi)",
+          "$100.74/mo ($0.1007/mi)",
+          "$139.48/mo ($0.1395/mi)",
+          "No DCFC port",
+          "$0.1250/mi ($125.00/mo, $0.323/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$47.75/mo ($0.0478/mi)",
+          "$73.03/mo ($0.0730/mi)",
+          "$101.12/mo ($0.1011/mi)",
+          "No DCFC port",
+          "$0.0913/mi ($91.35/mo, $0.325/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That PHEV row exposes an important local split: on **$0.17/kWh** PWP TOU (`$0.0659/mi`) or **$0.26/kWh** residential power (`$0.1007/mi`), a Toyota RAV4 Prime undercuts **$0.1250/mi** hybrid gasoline cleanly. Yet in a **$0.36/kWh** Pasadena apartment garage (`$0.1395/mi`), electricity exceeds the `$0.323/kWh` RAV4 Prime break-even (`$0.325/kWh` on a Prius Prime), making hybrid gas cheaper per mile than marked-up shared stalls."
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Law, PWP Programs & Garage Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Pasadena renters and condo owners have strong statutory leverage to escape **$0.36/kWh** apartment markups and **$0.57/kWh** plaza DCFC:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**California Civil Code § 1947.6 & § 4745:** Apartment tenants and condo unit owners hold enforceable Right-to-Charge rights to install an EV charger in an assigned space at their own expense, subject to reasonable insurance and electrical rules. Read tenant step-by-step templates in our [California Right-to-Charge guide](/apartment-ev-charging-guides/california-right-to-charge-law/) and state incentives in our [California EV rebates overview](/ev-charging-rebates-and-incentives/california-ev-registration-fee-and-charging-rebates/).",
+        "**PWP Municipal Level 2 & Time-of-Use:** Pasadena Water & Power's **$0.17/kWh** TOU tier trims **$28.09/mo** off flat **$0.26/kWh** residential billing and **$59.30/mo** off **$0.36/kWh** shared garages.",
+        "**NEC 80% Continuous-Load Rule:** In older Pasadena bungalow garages and covered carports, always cap continuous draw at 80% of breaker capacity—**12A (1.44 kW)** on 15A 120V circuits (`$84.97/mo` at `$0.26/kWh`) or **32A–40A** on 40A–50A NEMA 14-50 outlets.",
+        "**Public DCFC Pass Break-Even:** For commuters relying on **$0.57/kWh** plaza fast chargers, **EA Pass+ ($7.00/mo)** or **Tesla Supercharger Membership ($12.99/mo)** breaks even around **50 to 93 kWh/month**—pulling road-trip fast charging safely below `$0.574/kWh` gas parity."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Gear for Pasadena Bungalows, Condos & Public Garages",
+      "text": "Property managers reviewing Civil Code § 1947.6 requests expect weatherproof, amp-adjustable hardware. A **dual-voltage portable EV charger (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and NEMA 14-50 plugs, SAE J1772, FCC & IP65)** safely adapts to older 15A bungalow outlets or modern 50A garage receptacles under NEC 80% limits. CCS1 owners traveling I-210 or I-10 can unlock Tesla V3/V4 Superchargers via a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers using Old Pasadena municipal or retail ChargePoint J1772 decks benefit from an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a public charger security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lower Your Pasadena EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in PWP's $0.17/kWh off-peak EV TOU tier",
+          "text": "Scheduling charging overnight trims 1,000-mile Model Y fuel spend from $81.15/mo residential down to $53.06/mo."
+        },
+        {
+          "name": "Use Civil Code § 1947.6 or § 4745 to avoid $0.57/kWh DCFC",
+          "text": "Even an 85%-efficient 120V Level 1 outlet on residential power ($84.97/mo) saves $83/mo over peak public fast chargers."
+        },
+        {
+          "name": "Pre-cool while plugged in during 95°F+ San Gabriel Valley afternoons",
+          "text": "Running cabin A/C on PWP wall power before departing cuts battery draw and offsets the 13% summer cooling penalty."
+        },
+        {
+          "name": "Keep PHEVs on gas above $0.323/kWh",
+          "text": "At $4.75/gal gas, a 38 MPG RAV4 Prime saves money at $0.17–$0.26/kWh home rates but costs less in hybrid mode than $0.36/kWh shared L2."
+        },
+        {
+          "name": "Run your exact PWP blend in our calculators",
+          "text": "Model your vehicle efficiency, TOU share, and highway DCFC mix inside the EV Cost-Per-Mile Calculator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your Pasadena Water & Power rate and summer A/C load in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check fast-charging subscription break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does home EV charging cost in Pasadena, CA?",
+      "a": "On Pasadena Water & Power's $0.17/kWh off-peak Time-of-Use schedule, 1,000 miles per month in a 3.6 mi/kWh Model Y Long Range AWD costs $53.06/mo ($0.0531/mi) on 89%-efficient Level 2. At the $0.26/kWh residential rate, it runs $81.15/mo on L2 or $84.97/mo on 85%-efficient 120V Level 1—saving $84 to $117/mo over $4.75/gal gasoline."
+    },
+    {
+      "q": "Can Pasadena apartment renters and condo owners install an EV charger?",
+      "a": "Yes. California Civil Code § 1947.6 (tenants) and § 4745 (condo unit owners) grant strong Right-to-Charge protections to install a compliant EV charger in an assigned parking spot at the resident's expense when NEC 80% limits and safety standards are satisfied."
+    },
+    {
+      "q": "Is $0.57/kWh public DC fast charging cheaper than $4.75/gal gas in Pasadena?",
+      "a": "Barely in mild weather, and no in summer heat. At $4.75/gal gas ($169.64/mo at 28 MPG), Model Y DCFC parity is $0.574/kWh. Walk-up $0.57/kWh DCFC costs $168.44/mo in mild weather but jumps to $190.34/mo in 95°F+ summer traffic unless discounted with a monthly membership."
+    },
+    {
+      "q": "Should Pasadena PHEV drivers plug in at $0.36/kWh apartment garages?",
+      "a": "Not for pure fuel savings. Against $4.75/gal gas, a 38 MPG RAV4 Prime breaks even at $0.323/kWh on Level 2 ($0.325/kWh for a 52 MPG Prius Prime). Home PWP power ($0.17–$0.26/kWh) beats gas cleanly, while $0.36/kWh apartment L2 costs more per mile than hybrid mode."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/cambridge-ev-charging-cost/",
+    "/city-ev-charging-costs/alexandria-ev-charging-cost/",
+    "/city-ev-charging-costs/new-york-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

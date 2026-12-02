@@ -1,0 +1,308 @@
+{
+  "slug": "los-angeles-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/los-angeles-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost los angeles ca",
+  "title": "EV Charging Cost in Los Angeles, CA: LADWP, SCE, Apartments & Public DCFC",
+  "seoTitle": "Los Angeles, CA EV Charging Cost: LADWP, SCE, Apt L2 & DCFC",
+  "metaDescription": "Los Angeles, CA EV charging costs $0.059/mi on $0.19/kWh LADWP/SCE TOU ($59.30/mo) vs $165.48/mo DCFC and $4.75/gal gas. Run our calculator.",
+  "excerpt": "High California gas prices at $4.75/gal keep Los Angeles EV and PHEV drivers ahead of gasoline even on $0.38/kWh apartment Level 2 garages. Compare LADWP and SoCal Edison rates, California Right-to-Charge tenant rights, summer A/C penalties, and public DCFC membership math.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Los Angeles, CA costs **$59.30/mo ($0.059/mi)** on **$0.19/kWh LADWP or SoCal Edison off-peak TOU**, **$93.63/mo ($0.094/mi)** on **$0.30/kWh standard residential**, and **$118.60/mo ($0.119/mi)** on **$0.38/kWh apartment Level 2**. Even **$0.56/kWh peak public DC fast charging ($165.48/mo)** edges out **$4.75/gal regular gas ($169.64/mo at 28 MPG)**, though home TOU saves **$110.34/mo**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Late afternoon golden hour photograph in Los Angeles California of a white electric SUV parked under a shaded stucco apartment carport beside palm trees, plugged into a wall-mounted Level 2 EV charger with a coiled black cable, crisp architectural shadows, realistic editorial photography, no text, no license plate letters, no logos, no watermarks.",
+    "alt": "Electric SUV charging under a shaded Los Angeles stucco apartment carport in golden afternoon light"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "LADWP and SoCal Edison Electricity Rates vs. Los Angeles Gas Prices"
+    },
+    {
+      "type": "p",
+      "text": "Los Angeles EV economics are defined by two opposing forces: elevated Southern California electricity tiers and **$4.75/gal gasoline**. Across **LADWP** and **Southern California Edison (SCE)** service territories, standard residential electricity averages **$0.30/kWh**, whereas enrolling in an overnight EV **Time-of-Use (TOU)** schedule drops off-peak charging to **$0.19/kWh**. Apartment renters using shared garage Level 2 networks typically pay **$0.38/kWh**, and urban DC fast-charging hubs average **$0.56/kWh** during daytime peak periods."
+    },
+    {
+      "type": "p",
+      "text": "To measure true monthly spending, we divide EPA vehicle energy (`1,000 mi / 3.6 mi/kWh = 277.8 battery kWh`) by **wall-to-wheel charging efficiency**: **85% on 120V Level 1** (`326.8 wall kWh`), **89% on 240V Level 2** (`312.1 wall kWh`), and **94% on DC fast chargers** (`295.5 wall kWh`). Because an average 28 MPG gasoline vehicle burns **$169.64/mo ($0.170/mi)** at $4.75/gal, Los Angeles drivers retain meaningful fuel savings across almost every charging tier except heavy summer afternoon DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Los Angeles, CA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "LADWP / SCE Off-Peak TOU (L2)",
+          "$0.19/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.059/mi",
+          "$59.30/mo",
+          "$711.61/yr"
+        ],
+        [
+          "Home Residential Standard (L2)",
+          "$0.30/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.094/mi",
+          "$93.63/mo",
+          "$1,123.60/yr"
+        ],
+        [
+          "Home / Carport 120V Outlet (L1)",
+          "$0.30/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.098/mi",
+          "$98.04/mo",
+          "$1,176.47/yr"
+        ],
+        [
+          "LA Apartment Shared Garage (L2)",
+          "$0.38/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.119/mi",
+          "$118.60/mo",
+          "$1,423.22/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.42/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.124/mi",
+          "$124.11/mo",
+          "$1,489.36/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.165/mi",
+          "$165.48/mo",
+          "$1,985.82/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.19/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.067/mi",
+          "$67.01/mo",
+          "$804.12/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.56/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.187/mi",
+          "$187.00/mo",
+          "$2,243.97/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($4.75/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.170/mi",
+          "$169.64/mo",
+          "$2,035.71/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($4.75/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.099/mi",
+          "$98.96/mo",
+          "$1,187.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "TOU vs. 48 MPG Hybrid vs. $4.75/gal Gas in Los Angeles",
+      "text": "Because regular gasoline sits at **$4.75/gal**, a 28 MPG gas crossover costs **$169.64/mo** and even a 48 MPG hybrid runs **$98.96/mo**. Switching from **$0.30/kWh flat residential ($93.63/mo)** to **$0.19/kWh LADWP/SCE TOU ($59.30/mo)** undercuts a 48 MPG hybrid by **$39.66/mo** and saves **$110.34/mo ($1,324/yr)** versus a 28 MPG gas car. Even **$0.38/kWh apartment L2 ($118.60/mo)** beats 28 MPG gas by **$51.04/mo**, though **$0.56/kWh peak DCFC** erases those savings completely during 95°F+ summer traffic (**$187.00/mo**)."
+    },
+    {
+      "type": "h2",
+      "text": "Time-of-Use Timing, Apartment L2, and Public DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "In both LADWP and SoCal Edison territories, avoiding the 4 PM–9 PM peak window is non-negotiable. On **LADWP's EV discount** or **SCE's TOU-D-PRIME**, programming your vehicle or portable charger to start after 9 PM cuts fueling costs by **37%** compared to flat residential tariffs. For renters without private meters, LA's expanding streetlamp-mounted **FLO curbside Level 2 stations** and grocery ChargePoint stalls typically land between **$0.28 and $0.38/kWh**—far cheaper than daytime fast charging. Compare regional rate structures in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging guide](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "Angelenos who depend on public DC fast charging along the I-10, I-405, or US-101 corridors should pair off-peak sessions (after 9 PM or 10 PM) with a monthly pass. For a Model Y drawing `45 kWh` per 20%–80% stop, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh savings) breaks even at **`50 kWh/mo`**—profitable on **2 sessions/month**. **EVgo PlusMAX** (`$12.99/mo`, waiving the $0.99 session fee and reducing rates by ~$0.16/kWh) also turns net-positive at **2 sessions/month**, while **Tesla Supercharger Membership** (`$12.99/mo`) breaks even at **3 sessions/month** (`93 kWh`). Test your session count in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Los Angeles (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "High **$4.75/gal** California gas prices give Los Angeles plug-in hybrid (PHEV) drivers an unusually generous electricity ceiling compared with the rest of the country. A **Toyota RAV4 Prime** (`2.9 mi/kWh` electric, `38 MPG` hybrid) costs **$0.125/mi ($125.00/mo)** on gasoline, putting its Level 2 electric break-even rate at **`$0.323/kWh`** (`$0.308/kWh` on Level 1). That means residential **$0.30/kWh** and TOU **$0.19/kWh** charging both beat gas comfortably, whereas **$0.38/kWh apartment L2 ($147.24/mo equivalent)** costs slightly more per mile than $4.75/gal hybrid fuel."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Los Angeles, CA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "LADWP/SCE TOU ($0.19)",
+        "Residential ($0.30)",
+        "Apartment L2 ($0.38)",
+        "Public DCFC ($0.56)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$49.65/mo",
+          "$78.39/mo",
+          "$99.29/mo",
+          "$138.55/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$59.30/mo",
+          "$93.63/mo",
+          "$118.60/mo",
+          "$165.48/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$62.79/mo",
+          "$99.14/mo",
+          "$125.58/mo",
+          "$175.22/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$68.87/mo",
+          "$108.74/mo",
+          "$137.73/mo",
+          "$192.18/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$97.04/mo",
+          "$153.22/mo",
+          "$194.08/mo",
+          "$270.79/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$73.62/mo (EV)",
+          "$116.23/mo (EV)",
+          "$147.23/mo (EV)",
+          "$125.00/mo (Gas)",
+          "$0.323/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Tenant Rights and Condo Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Unlike most US states, **California Civil Code § 1947.6** (apartment tenants) and **§ 4745** (condo/HOA owners) grant explicit statutory **Right-to-Charge** protections across Los Angeles. Landlords in covered buildings with dedicated parking spaces cannot arbitrarily deny a tenant-funded Level 1 or Level 2 charger installation, provided the tenant pays installation and electricity costs, meets building electrical codes, and carries required liability insurance. Check local utility rebates in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "LA Carport Wiring, NEC 80% Limits & UL 2252 Adapter Specs",
+      "text": "For duplexes, dingbat carports, or tenant-approved NEMA outlets, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** includes swappable NEMA 5-15 and 14-50 plugs with `16A–40A` adjustable amperage and `FCC & IP65` protection. Respect the **NEC 80% continuous-load limit**: dial down to **12A** on a 15A 120V NEMA 5-15 outlet or **40A** on a dedicated 50A 240V NEMA 14-50 receptacle. To tap LA's dense Tesla V3/V4 Supercharger network in CCS1 vehicles, carry a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**. NACS drivers using shared apartment ChargePoint or FLO poles should keep a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "LA Summer Heat A/C Penalties and Action Plan to Cut Charging Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Peak summer A/C load (95°F+):** San Fernando Valley, Downtown, and Inland Empire afternoon commutes add roughly **10% to 14%** (`1.13x` benchmark) for cabin cooling and pack thermal management. In a Model Y Long Range, Level 2 wall consumption moves from `312.1 kWh` to **`352.7 kWh/mo`**—raising TOU from **$59.30 to $67.01/mo** and peak $0.56/kWh DCFC from **$165.48 to $187.00/mo**.",
+        "**Mild winters protect annual averages:** Because LA rarely sees freezing temperatures, drivers avoid the 28% winter heater penalty common in northern cities.",
+        "**Shade parking & pre-cooling:** Pre-cooling your cabin while plugged into a carport outlet shifts A/C startup load off the battery pack before hitting stop-and-go freeway traffic."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch your LADWP or SCE account to EV Time-of-Use",
+          "text": "Program your car or EVSE to charge exclusively overnight (after 9 PM) to drop from $0.30/kWh to ~$0.19/kWh and save over $400/year."
+        },
+        {
+          "name": "Use CA Civil Code § 1947.6 if you rent an assigned spot",
+          "text": "Present a licensed electrician's load check and an adjustable 16A–40A portable EVSE spec sheet to request a dedicated 120V or 240V garage receptacle."
+        },
+        {
+          "name": "Target curbside FLO poles or off-peak Superchargers",
+          "text": "When relying on public stations, avoid 4 PM–9 PM peak DCFC pricing ($0.56/kWh) and charge late at night with an active membership pass."
+        },
+        {
+          "name": "Calculate your personal LA break-even",
+          "text": "Compare LADWP/SCE TOU, apartment L2, and public DCFC blends inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your LADWP or SCE rate, monthly mileage, and EV model in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare home vs. apartment L2 in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check DCFC pass ROI in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Los Angeles, CA?",
+      "a": "For a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, Los Angeles charging costs $0.059/mi ($59.30 per 1,000 miles) on $0.19/kWh LADWP/SCE off-peak TOU, $0.094/mi ($93.63/mo) on $0.30/kWh flat residential, and $0.119/mi ($118.60/mo) in $0.38/kWh apartment garages. Peak $0.56/kWh DC fast charging costs $0.165/mi ($165.48/mo) at 94% efficiency."
+    },
+    {
+      "q": "Can Los Angeles apartment renters legally install an EV charger?",
+      "a": "Yes, in many buildings. California Civil Code § 1947.6 gives apartment tenants with assigned parking a statutory Right-to-Charge, and § 4745 protects condo and HOA owners. Tenants must cover installation and metered electricity costs, follow electrical codes, and meet insurance requirements."
+    },
+    {
+      "q": "What is the break-even electricity rate for a PHEV in Los Angeles at $4.75/gal gas?",
+      "a": "At $4.75/gal gasoline, a Toyota RAV4 Prime (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.323/kWh on Level 2 (89% efficiency) or $0.308/kWh on Level 1 (85% efficiency). Charging at $0.19/kWh TOU or $0.30/kWh residential beats gas, whereas $0.38/kWh apartment L2 costs more per mile than hybrid gasoline."
+    },
+    {
+      "q": "What amperage rules apply when plugging a portable EV charger into an LA apartment outlet?",
+      "a": "Under the NEC 80% continuous-load rule, a continuous EV load cannot exceed 80% of the circuit breaker rating: 12A maximum on a standard 15A 120V NEMA 5-15 outlet, 16A on a 20A 120V circuit, and 40A on a 50A 240V NEMA 14-50 outlet. Using an adjustable 16A–40A dual-voltage EVSE prevents tripped breakers in older Los Angeles garages."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/phoenix-ev-charging-cost/",
+    "/city-ev-charging-costs/philadelphia-ev-charging-cost/",
+    "/city-ev-charging-costs/dallas-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

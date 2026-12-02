@@ -1,0 +1,190 @@
+{
+  "slug": "hyundai-ioniq-5-awd-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/hyundai-ioniq-5-awd-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hyundai ioniq 5 awd fast charging cost",
+  "title": "Hyundai Ioniq 5 AWD 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Hyundai Ioniq 5 AWD Fast Charging Cost: 20%–80% Public DCFC Guide",
+  "metaDescription": "Hyundai Ioniq 5 AWD 20%–80% fast charging adds 46.4 kWh (~49.4 kWh drawn) for $18.76–$27.64 across Supercharger, EA, and EVgo. Check winter range cost.",
+  "excerpt": "Break down exact 20%–80% DC fast charging costs for the 77.4 kWh CCS1 Hyundai Ioniq 5 AWD across Tesla Supercharger, Electrify America, and EVgo plans. Compare native 235 kW 800V speed vs. 400V V3 Supercharger adapters, winter range impacts, and membership break-even math.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Hyundai Ioniq 5 AWD adds 46.4 kWh to the battery (drawing 49.36 kWh from the dispenser at 94% DCFC efficiency) and restores 143.8 miles of mild-weather range. Expect to pay $18.76 on a Tesla Supercharger membership ($0.38/kWh), $20.73 on Electrify America Pass+ ($0.42/kWh), $25.67 as a non-member Supercharger user ($0.52/kWh), or $27.64 at $0.56/kWh peak CCS1 stalls.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic rear three-quarter angle of a matte shooting star gray electric crossover SUV parked at a modern US highway 350 kW DC fast charging plaza in crisp morning light, liquid-cooled CCS1 charging cable connected to the rear passenger fender port, clean paved stall, zero text or logos",
+    "alt": "Matte gray electric crossover SUV connected to a 350 kW public DC fast charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20%–80% Session Math for the 77.4 kWh CCS1 Ioniq 5 AWD"
+    },
+    {
+      "type": "p",
+      "text": "With a **77.4 kWh** usable pack and **3.1 mi/kWh** EPA economy, the **Hyundai Ioniq 5 AWD** hits an ideal road-trip sweet spot: a 20%–80% top-off adds **46.4 kWh** to the cells in roughly **18 minutes** on an 800V **235+ kW** CCS1 cabinet. Under our **94% DCFC efficiency benchmark** (accounting for 6% thermal and cable conversion loss), delivering 46.4 kWh draws **49.36 kWh** at the dispenser."
+    },
+    {
+      "type": "p",
+      "text": "In mild **65°F–75°F** driving, that 46.4 kWh fill restores **143.8 miles** of range. Because the 77.4 kWh pack pulls slightly less volume per stop than the 84 kWh RWD model while delivering 12.9% fewer miles per kWh, picking the right public network rate makes an outsized difference on per-mile highway costs."
+    },
+    {
+      "type": "table",
+      "caption": "Ioniq 5 AWD 20%–80% Fast Charging Cost Across US Networks (46.4 kWh Added / 49.36 kWh Drawn)",
+      "headers": [
+        "US Network / Plan",
+        "Rate ($/kWh)",
+        "Session Cost (94% Eff.)",
+        "Pack-Only Cost",
+        "Mild $/mi (143.8 mi)",
+        "Winter $/mi (112.4 mi)"
+      ],
+      "rows": [
+        ["Tesla Supercharger (Member)", "$0.38", "$18.76", "$17.63", "$0.130/mi", "$0.167/mi"],
+        ["Public DCFC Off-Peak", "$0.39", "$19.25", "$18.10", "$0.134/mi", "$0.171/mi"],
+        ["EVgo PlusMAX", "$0.39", "$19.25", "$18.10", "$0.134/mi", "$0.171/mi"],
+        ["Electrify America Pass+", "$0.42", "$20.73", "$19.49", "$0.144/mi", "$0.184/mi"],
+        ["Tesla Supercharger (Non-Member)", "$0.52", "$25.67", "$24.13", "$0.178/mi", "$0.228/mi"],
+        ["EVgo Standard (+$0.99 fee)", "$0.55 + $0.99", "$28.14", "$26.51", "$0.196/mi", "$0.250/mi"],
+        ["Electrify America / Peak DCFC", "$0.56", "$27.64", "$25.98", "$0.192/mi", "$0.246/mi"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Off-Peak DCFC vs. Gasoline Benchmark ($3.45/gal)",
+      "text": "A **28 MPG** gas car at **$3.45/gal** costs **$0.123/mi**. On discounted off-peak DCFC (**$0.38–$0.39/kWh**), the Ioniq 5 AWD lands right near parity at **$0.130–$0.134/mi**, whereas paying un-discounted **$0.56/kWh** peak DCFC pushes mild-weather costs to **$0.192/mi** (**56% higher than 28 MPG gas**)."
+    },
+    {
+      "type": "h2",
+      "text": "Native 235 kW CCS1 Speed vs. Tesla Supercharger Adapter Physics"
+    },
+    {
+      "type": "p",
+      "text": "This **77.4 kWh** Ioniq 5 AWD configuration features a **CCS1** native port—giving it plug-and-play **235 kW** 800V fast charging on **Electrify America 350 kW**, **EVgo 350 kW**, and **IONNA** dispensers without an adapter. To unlock **Tesla V3/V4 Superchargers**, you need a **UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1000V DC)**."
+    },
+    {
+      "type": "p",
+      "text": "When using a NACS-to-CCS1 adapter at a **400V V3 Tesla Supercharger**, remember that the Ioniq 5's 800V-class pack relies on its rear inverter to boost dispenser voltage—capping charging power around **~100–135 kW** depending on model-year hardware. That stretches a 20%–80% fill from ~18 minutes (on a 350 kW 800V CCS1 stall) to roughly **30–35 minutes**, even though Tesla's **$0.38/kWh** member rate remains the cheapest per-kWh option."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even Math: When Paid Subscriptions Win"
+    },
+    {
+      "type": "p",
+      "text": "Because a 20%–80% fill adds **46.4 kWh** (49.36 kWh meter-drawn), **Electrify America Pass+** virtually breaks even on your very first full session, while **Tesla Supercharger** and **EVgo PlusMAX** plans turn profitable starting on your **second session** each month."
+    },
+    {
+      "type": "table",
+      "caption": "DCFC Membership Break-Even Thresholds (Hyundai Ioniq 5 AWD, 77.4 kWh)",
+      "headers": [
+        "Network Plan",
+        "Monthly Fee",
+        "Savings vs. Standard",
+        "Break-Even kWh / mo",
+        "20%–80% Sessions to Break Even"
+      ],
+      "rows": [
+        ["Electrify America Pass+", "$7.00/mo", "$0.14/kWh ($0.56 → $0.42)", "50.0 kWh", "1.01–1.08 sessions (2 stops/mo)"],
+        ["EVgo Plus", "$6.99/mo", "$0.08/kWh + $0.99/sess", "87.4 kWh (less w/ fee)", "1.42–1.49 sessions (2 stops/mo)"],
+        ["EVgo PlusMAX", "$12.99/mo", "$0.16/kWh + $0.99/sess", "81.2 kWh (less w/ fee)", "1.46–1.54 sessions (2 stops/mo)"],
+        ["Tesla Supercharger (Non-Tesla)", "$12.99/mo", "$0.14/kWh ($0.52 → $0.38)", "92.8 kWh", "1.88–2.00 sessions (2 stops/mo)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For an apartment renter completing 4 fast charges per month (~575 mild-weather miles), **EA Pass+** drops monthly spending from **$110.56** to **$89.92** (including the $7 fee), saving **$20.64/month**. Over 4 Supercharger stops, **Tesla's $12.99 plan** cuts **$102.68** down to **$88.03**, saving **$14.65/month**. Run custom splits with our [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Cold (15°F–25°F) & Summer Heat (95°F+) Range Penalties"
+    },
+    {
+      "type": "p",
+      "text": "In **95°F+ summer A/C** (**13% penalty**, 2.74 mi/kWh), a 46.4 kWh 20%–80% stop yields **127.3 miles** instead of 143.8 miles, raising an EA Pass+ fill from **$0.144/mi** to **$0.163/mi**. In **15°F–25°F freezing winter** (**28% penalty**, 2.42 mi/kWh), that same 46.4 kWh delivers just **112.4 miles**—pushing peak $0.56/kWh DCFC to **$0.246/mi**."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cold-pack preconditioning is mandatory for 235 kW speed:** Select your CCS1 fast charger in Hyundai's onboard navigation 20–30 minutes ahead so battery heating activates before arrival.",
+        "**Dual NACS adapter readiness:** Keep a **UL 2252 NACS-to-CCS1 DC adapter (500A / 1000V)** for V3/V4 Superchargers and a **48A / 250V AC (UL 2251) Tesla-to-J1772 adapter** for hotel/apartment Destination Chargers.",
+        "**20-ft J1772 extension & portable L1/L2 backup:** Apartment renters can bridge blocked shared L2 bays with a **40A 20-ft J1772 extension cable** and use a **16A–40A dual-voltage portable EVSE** at 120V/240V garages.",
+        "**Cold tire PSI discipline:** Check tire pressure before winter trips using a **150 PSI digital cordless inflator** to avoid 4%–8% rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Idle Fee Alert on High-Speed 350 kW Stalls",
+      "text": "Because the Ioniq 5 AWD finishes 20%–80% in ~18 minutes on 350 kW 800V dispensers, wandering inside a rest plaza often triggers **$0.40/min idle fees at Electrify America**, **$0.50/min at EVgo**, or **$1.00/min at Tesla Superchargers**. Always set an app alert for 78% SOC and unplug at 80%."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step DCFC Playbook to Minimize Per-Mile Cost"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match station voltage to your schedule",
+          "text": "Pick 350 kW 800V CCS1 stalls (EA Pass+ $0.42/kWh or IONNA) when speed matters most, and use Superchargers ($0.38/kWh member) with a UL 2252 NACS-to-CCS1 adapter when lowest price wins."
+        },
+        {
+          "name": "Enable a monthly membership at 2+ sessions",
+          "text": "Subscribe to EA Pass+ ($7.00/mo), EVgo PlusMAX ($12.99/mo), or Tesla ($12.99/mo) whenever you pull at least two 20%–80% sessions in a billing cycle."
+        },
+        {
+          "name": "Precondition via Hyundai navigation in freezing weather",
+          "text": "Route to the DCFC site in native navigation in winter so cell temperatures reach optimal acceptance before plugging in."
+        },
+        {
+          "name": "Target off-peak urban windows",
+          "text": "Shifting apartment DCFC stops to early-bird or overnight off-peak windows drops rates from $0.56/kWh to $0.38–$0.39/kWh—saving ~$8.39–$8.88 per fill."
+        },
+        {
+          "name": "Stop at 80% SOC and finish daily miles on AC",
+          "text": "Avoid paying peak DCFC tariffs during the slower 80%–100% taper; shift routine top-offs onto $0.12–$0.29/kWh Level 2 AC."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare network memberships and calculate your exact break-even session count using our **EV Charging Membership Break-Even Calculator** today."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20%–80% fast charge cost on a Hyundai Ioniq 5 AWD?",
+      "a": "Adding 46.4 kWh to the 77.4 kWh pack (drawing 49.36 kWh at 94% DCFC efficiency) costs $18.76 at a $0.38/kWh Tesla member rate, $19.25 at $0.39/kWh off-peak DCFC, $20.73 on EA Pass+ ($0.42/kWh), $25.67 for non-member Supercharging ($0.52/kWh), and $27.64 at $0.56/kWh peak stations."
+    },
+    {
+      "q": "Why does the CCS1 Hyundai Ioniq 5 AWD charge faster at Electrify America than at a Tesla V3 Supercharger?",
+      "a": "The 77.4 kWh Ioniq 5 AWD runs an 800V-class architecture that accepts up to 235 kW natively on 350 kW 800V CCS1 dispensers. Older 400V Tesla V3 Superchargers force the car's rear inverter to boost voltage, capping charge speed around 100–135 kW even with a 500A NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "How many sessions does it take to break even on EA Pass+ or Tesla membership for the Ioniq 5 AWD?",
+      "a": "EA Pass+ ($7.00/mo, saving $0.14/kWh) breaks even at 50.0 kWh—just over one 46.4 kWh 20%–80% fill—so two sessions per month guarantee net savings. Tesla Supercharger Membership ($12.99/mo) breaks even at 92.8 kWh, or two 20%–80% fills per month."
+    },
+    {
+      "q": "How far does a 20%–80% charge take a Hyundai Ioniq 5 AWD in winter?",
+      "a": "At 3.1 mi/kWh EPA in mild 65°F–75°F weather, 46.4 kWh restores about 143.8 miles. In freezing 15°F–25°F winter conditions (28% efficiency penalty), that same 46.4 kWh delivers roughly 112.4 miles."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/hyundai-kona-electric-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/hyundai-kona-electric-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/kia-ev6-awd-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

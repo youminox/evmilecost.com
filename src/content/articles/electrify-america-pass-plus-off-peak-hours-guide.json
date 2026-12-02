@@ -1,0 +1,215 @@
+{
+  "slug": "electrify-america-pass-plus-off-peak-hours-guide",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/electrify-america-pass-plus-off-peak-hours-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ea pass+ off peak charging hours",
+  "title": "EA Pass+ Off-Peak Hours & Overnight Discount Strategy",
+  "seoTitle": "EA Pass+ Off-Peak Hours: Overnight Charging Windows & Savings",
+  "metaDescription": "EA Pass+ off-peak hours (12 AM–6 AM or 9 PM–6 AM) lower DCFC costs to ~$0.10–$0.12/mi. Check station TOU math in our Membership Break-Even Calculator.",
+  "excerpt": "See how Electrify America's station-level Time-of-Use windows (typically 12 AM–6 AM or 9 PM–6 AM) interact with Pass+ discounts to slash per-mile fast-charging spend. Includes cold-battery preconditioning math, urban safety checks, and cross-network overnight comparisons.",
+  "quickAnswer": "Select Electrify America stations offer Time-of-Use (TOU) off-peak windows—typically 12 AM–6 AM or 9 PM–6 AM—that drop base energy pricing before stacking the ~25% Pass+ discount. Shifting 1,000 miles/month in a 3.6 mi/kWh SUV from peak $0.56/kWh ($165.49/mo) to $0.39/kWh off-peak DCFC with Pass+ ($122.25/mo total including the $7.00 fee) saves $43.24/month and beats a 28 MPG gas car ($123.21/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-evening twilight photograph of a dark green electric crossover plugged into a lit US public DC fast charger dispenser beside a 24-hour supermarket parking lot, warm overhead canopy LED glow reflecting off clean asphalt, three-quarter front angle, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Dark green electric crossover fast charging under warm canopy lights during an evening off-peak session"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Electrify America Time-of-Use (TOU) Off-Peak Hours Work"
+    },
+    {
+      "type": "p",
+      "text": "Unlike Tesla Superchargers—which publish dynamic multi-tier TOU schedules at most dense metro stations—**Electrify America** applies Time-of-Use pricing selectively based on local electric utility tariffs. At participating EA sites in utility territories such as PG&E, SCE, SDG&E, Con Edison, and Pacific Northwest metros, off-peak hours typically run **12:00 AM–6:00 AM** or **9:00 PM–6:00 AM**, while flat-rate EA stations bill the same **$0.56/kWh standard / $0.42/kWh Pass+** rate 24 hours a day."
+    },
+    {
+      "type": "p",
+      "text": "For apartment renters, that distinction is crucial: you cannot assume every EA station automatically drops in price after 9:00 PM. Instead, you verify TOU tiers inside the station detail card in the Electrify America app—and where TOU is active, combining an overnight off-peak rate with **EA Pass+ ($7.00/month)** creates one of the cheapest rapid-charging costs in the US."
+    },
+    {
+      "type": "table",
+      "caption": "EA Peak vs. Off-Peak & Pass+ Monthly Cost Comparison (3.6 mi/kWh SUV, 1,000 Mi/Mo, 94% DCFC Eff.)",
+      "headers": [
+        "Timing & Plan Tier",
+        "Station Rate / kWh",
+        "Monthly Subscription",
+        "Energy Cost (295.51 kWh)",
+        "Total Monthly Spend",
+        "Cost / Mile vs. Gas ($0.123/mi)"
+      ],
+      "rows": [
+        [
+          "Peak Walk-Up (Pass / Guest)",
+          "$0.56/kWh",
+          "$0.00",
+          "$165.49",
+          "$165.49/mo",
+          "$0.165/mi (+$42.28 vs. gas)"
+        ],
+        [
+          "Flat-Rate EA Pass+ (Any Hour)",
+          "$0.42/kWh",
+          "$7.00",
+          "$124.11",
+          "$131.11/mo",
+          "$0.131/mi (+$7.90 vs. gas)"
+        ],
+        [
+          "Off-Peak DCFC Benchmark (No Plan)",
+          "$0.39/kWh",
+          "$0.00",
+          "$115.25",
+          "$115.25/mo",
+          "$0.115/mi (Saves $7.96)"
+        ],
+        [
+          "EA TOU Off-Peak + Pass+ (Illustrative 25% Off $0.44)",
+          "$0.33/kWh",
+          "$7.00",
+          "$97.52",
+          "$104.52/mo",
+          "$0.105/mi (Saves $18.69)"
+        ],
+        [
+          "EA Off-Peak + Pass+ in Summer 95°F+ (+13% kWh)",
+          "$0.33/kWh",
+          "$7.00",
+          "$110.19",
+          "$117.19/mo",
+          "$0.117/mi (Saves $6.02)"
+        ],
+        [
+          "EA Off-Peak + Pass+ in Winter 15°F–25°F (+28% kWh)",
+          "$0.33/kWh",
+          "$7.00",
+          "$124.82",
+          "$131.82/mo",
+          "$0.132/mi (+$8.61 vs. gas)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Midnight Cutoff Trap: Billing Based on Session Start vs. Interval"
+    },
+    {
+      "type": "p",
+      "text": "One subtle detail separates overnight winners from frustrated drivers: verify whether the station locks your **session start time** or splits kWh across **clock boundaries**. If an EA TOU window opens at **12:00 AM** and you plug in at **11:52 PM**, starting eight minutes early can bill the initial high-amperage bulk of your session—when a 200 kW EV pulls 25+ kWh in the first 10 minutes—at the expensive evening rate."
+    },
+    {
+      "type": "p",
+      "text": "Wait until **12:02 AM** (or **9:02 PM** on 9 PM–6 AM sites) before authorizing the dispenser in the EA app. Conversely, if an off-peak window ends at **6:00 AM**, start by **5:20 AM** so your 20%–80% session finishes cleanly before commuter rates kick in."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Pair Early-Morning 5:30 AM Sessions With Warm Batteries & Empty Stalls",
+      "text": "For apartment renters, **5:30 AM–6:00 AM** often beats 1:00 AM for both personal safety and station uptime. Retail grocery plazas are brightly lit as morning delivery crews arrive, stalls are empty (zero 4 PM–8 PM queues), and you dodge **12 AM–6 AM** late-night fatigue while still capturing overnight TOU rates."
+    },
+    {
+      "type": "h2",
+      "text": "Cold Overnight Battery Preconditioning & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Late-night charging comes with one hidden energy trade-off: ambient temperatures drop **15°F–25°F** lower at midnight than at 3:00 PM. A cold lithium-ion pack cannot accept 150 kW–250 kW safely, so your car either throttles charging to **45 kW–70 kW** (doubling your parking lot stay) or fires a **4 kW–6 kW battery heater** to warm the cells."
+    },
+    {
+      "type": "p",
+      "text": "Always trigger **navigation-based battery preconditioning** 20 to 30 minutes before arriving at an overnight EA dispenser, or plug in immediately at the end of your evening drive home while the battery pack is still warm from highway driving. Heating a cold pack while already plugged in draws extra kilowatt-hours straight through the EA meter—erasing 4–6 kWh ($1.50–$2.50) of your off-peak savings."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Overlook Local Flat-Rate Alternatives When Your Nearest EA Has No TOU",
+      "text": "If every Electrify America station within 10 miles of your apartment charges a flat **$0.42/kWh** Pass+ rate 24/7, compare nearby **Tesla Superchargers ($0.38/kWh member, 10 PM–8 AM off-peak)** and **EVgo PlusMAX ($0.39/kWh member, 12 AM–8 AM Early Bird)** before locking into EA Pass+."
+    },
+    {
+      "type": "h2",
+      "text": "Cross-Shopping Overnight Windows With Bi-Directional DC Adapters"
+    },
+    {
+      "type": "p",
+      "text": "Apartment drivers get the biggest off-peak savings when they are not trapped inside a single connector ecosystem. If your local Electrify America station lacks TOU discounts while a Tesla V3/V4 Supercharger two exits away drops overnight rates—or vice versa if you drive a native NACS vehicle near a discounted EA canopy—a certified DC adapter pays for itself in months:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Built for CCS1 EVs using Tesla V3/V4 Superchargers during **10 PM–8 AM** off-peak windows; includes dual internal thermal cutoff sensors and a single-button release latch for gloved winter unplugging.",
+        "**Lectron CCS1 to Tesla/NACS Adapter (500A Max / 1000V DC, 250 kW Rated, CE / FCC / IP55):** Lets Tesla and newer NACS owners tap **Electrify America Pass+**, **EVgo**, and **IONNA** CCS1 stations whenever an EA TOU window or empty 350 kW bay beats a crowded Supercharger."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step EA Pass+ Off-Peak Routine for Apartment Renters"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit every EA site within 5 miles for TOU pricing",
+          "text": "Open the Electrify America app, tap each nearby station, and expand the pricing table to see whether rates stay flat all day or step down during **9 PM–6 AM** or **12 AM–6 AM**."
+        },
+        {
+          "name": "Plug in right after commuting rather than after a cold overnight soak",
+          "text": "If your local EA offers a **9 PM–6 AM** window, charge at **9:05 PM** right after dinner or an evening errand so the pack arrives warm without burning paid kWh on pack heating."
+        },
+        {
+          "name": "Set an 80% SoC cap and walk-back timer",
+          "text": "Avoid EA's **$0.40/minute idle fee** by setting an alarm 5 minutes before 80% SoC, especially at late-night automated retail lots where security gates or lighting timers may operate."
+        },
+        {
+          "name": "Keep a backup Level 2 anchor in your weekly schedule",
+          "text": "One 90-minute grocery or gym session on **$0.28–$0.34/kWh** Level 2 trims your monthly EA kWh demand by 20%–30% without waking up at 5:30 AM."
+        },
+        {
+          "name": "Track seasonal winter kWh jumps",
+          "text": "In **15°F–25°F winter cold (+28% kWh)**, budget an extra 83 billed kWh per 1,000 miles and verify whether off-peak EA Pass+ still beats your nearest garage Level 2 rate."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Overnight Safety & UL 2252 Thermal Cutoff Standards",
+      "text": "If you use a **CCS1-to-NACS** or **NACS-to-CCS1** adapter for rapid overnight charging at 150 kW–250 kW, inspect pins for debris before inserting and rely strictly on adapters featuring **internal thermal cutoff protection** (such as **UL 2252-tested** hardware) that safely derates current if contact temperatures rise."
+    },
+    {
+      "type": "cta",
+      "text": "Compare overnight EA Pass+ rates against Tesla Non-Tesla and EVgo PlusMAX in our [Membership Break-Even Calculator](/ev-charging-membership-calculator/) or model home vs. public splits in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What hours are off-peak for Electrify America Pass+?",
+      "a": "Electrify America off-peak windows vary by local utility territory and station, most commonly running 12:00 AM–6:00 AM or 9:00 PM–6:00 AM at participating TOU locations. Many EA stations still use flat 24-hour pricing ($0.56/kWh standard, $0.42/kWh Pass+), so always check the specific station screen in the EA app."
+    },
+    {
+      "q": "Does the EA Pass+ 25% discount stack on top of off-peak rates?",
+      "a": "Yes. At EA stations that publish Time-of-Use pricing windows, Pass+ applies its member rate tier (~25% below the standard walk-up rate for that time block), cutting both daytime and overnight kWh costs."
+    },
+    {
+      "q": "Why does my car charge slower at an Electrify America station at 1:00 AM?",
+      "a": "Cooler overnight air chills the EV battery pack below its optimal 70°F–95°F fast-charging window, triggering BMS current limits or consuming 4–6 kW of power to warm the cells. Preconditioning via in-car navigation 20 minutes beforehand—or charging at 9:05 PM right after driving—restores peak kW speed."
+    },
+    {
+      "q": "Can I use Electrify America off-peak hours without paying for Pass+?",
+      "a": "Yes, free Pass accounts receive off-peak TOU pricing where offered, but paying $7.00/month for Pass+ breaks even at just 50.0 billed kWh/month (two 20%–80% sessions for most EVs), making the subscription worthwhile even for exclusively overnight chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "a2z-typhoon-pro-nacs-to-ccs1",
+    "tesla-ccs1-to-nacs-adapter"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/tesla-supercharger-membership-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/evgo-plusmax-cost-per-kwh-and-fees/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

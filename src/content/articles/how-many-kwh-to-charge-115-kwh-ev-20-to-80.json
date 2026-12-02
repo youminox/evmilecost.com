@@ -1,0 +1,242 @@
+{
+  "slug": "how-many-kwh-to-charge-115-kwh-ev-20-to-80",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/how-many-kwh-to-charge-115-kwh-ev-20-to-80/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how many kwh to charge 115 kwh ev 20 to 80",
+  "title": "How Many kWh to Charge a 115 kWh EV From 20% to 80%? Exact Wall kWh & Cost",
+  "seoTitle": "115 kWh EV 20%–80% Charge: Wall kWh, Session Cost & Time",
+  "metaDescription": "A 115 kWh EV stores 69.0 net kWh (77.53 kWh on Level 2, 73.40 kWh on DCFC) from 20% to 80%, costing $9.30–$41.11. Compare your rates in our calculator.",
+  "excerpt": "Break down the exact battery and metered kilowatt-hours needed to charge a 115 kWh EV from 20% to 80% across US home, apartment garage, and fast-charging rates. See why 115 kWh packs cross $41 at peak DCFC and break 10 hours on 32A Level 2.",
+  "quickAnswer": "Refilling a 115 kWh EV from 20% to 80% adds 69.0 net kWh to the battery, requiring 81.18 kWh from a 120V Level 1 outlet (85% efficiency), 77.53 kWh from a 240V Level 2 station (89% efficiency), and 73.40 kWh from a DC fast charger (94% efficiency). That 60% charge costs $9.30 on $0.12/kWh overnight home power, $13.18 at the $0.17/kWh US residential average, $22.48 on $0.29/kWh apartment Level 2, and $41.11 at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter rear editorial photograph of an obsidian-black flagship full-size electric SUV parked in a clean US suburban residential driveway connected to a hardwired 48A Level 2 wall charger at crisp dawn light, manicured lawn and modern garage backdrop, 35mm lens, photorealistic photography, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Black flagship full-size electric SUV charging on a 48A home Level 2 unit at dawn"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "69.0 Net kWh vs. Wall-Metered kWh on a 115 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "A **115 kWh usable pack** sits in the heavyweight flagship SUV and luxury tourer segment—bridging vehicles between the 109.4 kWh Rivian R1S/R1T Large, 118 kWh luxury three-row SUVs like the Mercedes EQS SUV, and 123 kWh electric pickups. Charging across the everyday **20% to 80% state-of-charge window** puts **69.0 net kWh** (`115.0 × 0.60`) into the battery cells."
+    },
+    {
+      "type": "p",
+      "text": "Upstream meter readings are always higher because AC-to-DC power electronics, cable heating, and battery thermal management consume power throughout the session. At **85% Level 1 efficiency**, a 120V wall outlet draws **81.18 kWh**. At **89% Level 2 efficiency**, a 240V home or apartment station bills **77.53 kWh**. At **94% DCFC efficiency**, a public fast charger bills **73.40 kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "115 kWh EV (20%–80% / 69.0 Net kWh): Wall kWh & Session Cost by US Tier",
+      "headers": [
+        "Charging Tier",
+        "Posted Rate ($/kWh)",
+        "Efficiency (Loss)",
+        "Metered / Billed kWh",
+        "20%–80% Session Cost",
+        "Effective Cost / Net kWh"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89% (11% loss)",
+          "77.53 kWh",
+          "$9.30",
+          "$0.135"
+        ],
+        [
+          "US Residential Avg (Level 2)",
+          "$0.17",
+          "89% (11% loss)",
+          "77.53 kWh",
+          "$13.18",
+          "$0.191"
+        ],
+        [
+          "US Residential Avg (Level 1, 120V)",
+          "$0.17",
+          "85% (15% loss)",
+          "81.18 kWh",
+          "$13.80",
+          "$0.200"
+        ],
+        [
+          "Apartment Shared Garage Level 2",
+          "$0.29",
+          "89% (11% loss)",
+          "77.53 kWh",
+          "$22.48",
+          "$0.326"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89% (11% loss)",
+          "77.53 kWh",
+          "$26.36",
+          "$0.382"
+        ],
+        [
+          "Public DC Fast Off-Peak (DCFC)",
+          "$0.39",
+          "94% (6% loss)",
+          "73.40 kWh",
+          "$28.63",
+          "$0.415"
+        ],
+        [
+          "Public DC Fast Peak (DCFC)",
+          "$0.56",
+          "94% (6% loss)",
+          "73.40 kWh",
+          "$41.11",
+          "$0.596"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 10-Hour 32A Barrier and $41 Peak DCFC Reality"
+    },
+    {
+      "type": "p",
+      "text": "At **115 kWh**, two critical cost and time thresholds flip simultaneously. First, **77.53 wall kWh** requires **10.09 hours** on a standard **32A (7.68 kW) Level 2 charger**—exceeding typical 8-hour and 9-hour overnight off-peak TOU windows unless you upgrade to a **48A (11.52 kW) hardwired station (6.73 hours)**. On a **120V / 15A apartment outlet (1.44 kW max)**, 81.18 wall kWh stretches to **56.4 continuous hours**."
+    },
+    {
+      "type": "p",
+      "text": "Second, **73.40 billed kWh** pushes a single **20%–80% peak DC fast-charge session past $40 ($41.11 at $0.56/kWh)**. Filling up weekly on peak public DCFC costs **$164.44/month**—more than **$127/month higher** than charging the exact same miles on **$0.12/kWh overnight TOU power ($37.20/month)**."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "73.40 Billed kWh Makes Almost Every Fast-Charge Plan Self-Funding",
+      "text": "On **73.40 billed kWh**, **EA Pass+ ($7.00/mo)** saves **$10.28 in a single 20%–80% stop** ($41.11 down to $30.83), returning **+$3.28 net profit** on session #1. **EVgo PlusMAX ($12.99/mo)** saves **$12.73 on session #1** ($0.99 fee + $0.16/kWh × 73.40 kWh), missing full single-stop break-even by just **$0.26** and banking $12.73 net on every stop after."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Range Added & Cost Per Mile (2.5 mi/kWh Flagship Class)"
+    },
+    {
+      "type": "p",
+      "text": "Using a representative **2.5 mi/kWh (40.0 kWh/100 mi)** heavyweight SUV efficiency rating, 69.0 net kWh provides **173 miles** (172.5 exact) in **65°F–75°F mild weather**. Hot **95°F+ summer A/C operation (1.13x multiplier)** lowers that to **153 miles**, and **15°F–25°F freezing winters (1.28x multiplier)** compress usable distance from 20%–80% to **135 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "115 kWh Heavyweight SUV (40.0 kWh/100 mi): Range & Cost Per Mile vs. Gas",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F, 173 mi)",
+        "Hot Summer 95°F+ (153 mi)",
+        "Freezing 15°F–25°F (135 mi)",
+        "vs. 28 mpg Car ($0.123) / 20 mpg SUV ($0.173)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak ($0.12/kWh L2)",
+          "$0.054/mi",
+          "$0.061/mi",
+          "$0.069/mi",
+          "60%–69% cheaper than 20 mpg SUV"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2)",
+          "$0.076/mi",
+          "$0.086/mi",
+          "$0.098/mi",
+          "43%–56% cheaper than 20 mpg SUV"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "$0.130/mi",
+          "$0.147/mi",
+          "$0.167/mi",
+          "Beats 20 mpg SUV; costlier than 28 mpg car"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "$0.153/mi",
+          "$0.173/mi",
+          "$0.196/mi",
+          "Beats 20 mpg SUV in mild; ties in summer"
+        ],
+        [
+          "DCFC Off-Peak ($0.39/kWh)",
+          "$0.166/mi",
+          "$0.188/mi",
+          "$0.212/mi",
+          "Costlier than 20 mpg SUV in summer/winter"
+        ],
+        [
+          "DCFC Peak ($0.56/kWh)",
+          "$0.238/mi",
+          "$0.269/mi",
+          "$0.305/mi",
+          "38%–76% costlier than 20 mpg SUV"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Comparing against **$3.45/gal regular gasoline**—where a 20 mpg three-row gas SUV spends **$0.173/mi** and a 28 mpg sedan spends **$0.123/mi**—shows why charging tier matters far more than battery size on big EVs. On **$0.12–$0.17/kWh home Level 2**, a 115 kWh SUV runs **$0.054–$0.098/mi**, crushing every gas SUV on the road. On **$0.56/kWh peak DCFC in freezing winters ($0.305/mi)**, energy spend hits nearly double a 20 mpg gas SUV."
+    },
+    {
+      "type": "h2",
+      "text": "Why PHEV Cross-Comparison Favors Dedicated BEV Charging"
+    },
+    {
+      "type": "p",
+      "text": "Households pairing a 115 kWh pure EV with a plug-in hybrid (such as a 45 mpg PHEV getting 3.0 mi/kWh in EV mode) should prioritize home or apartment Level 2 power for the large BEV when rates sit between **$0.21 and $0.29/kWh**. Above **$0.205/kWh**, a 45 mpg PHEV runs cheaper per mile on $3.45/gal gasoline ($0.077/mi) than on public electricity, whereas a 115 kWh BEV relies entirely on the grid and still beats a 20 mpg gas SUV at $0.29/kWh ($0.130–$0.167/mi)."
+    },
+    {
+      "type": "h2",
+      "text": "Audit Hardware for Apartment & Highway 115 kWh Drivers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Log 120V wall draw objectively:** When supplementing daily miles on a shared 120V apartment garage outlet, insert an ETL-listed **Heavy-Duty 120V Inline kWh Power Meter (15A / 1875W Max, NEMA 5-15)** at 12A continuous to measure actual wall kWh including the 15% Level 1 loss.",
+        "**Track live Wh/mi and cell temperatures:** Plug an **OBDLink CX Bluetooth 5.1 OBD2 Adapter** (BLE 5.1, overvoltage-safe for CCS1, J1772, and NACS EVs) into your OBD-II port so A Better Routeplanner (ABRP) optimizes highway speed and skips congested peak DCFC hubs.",
+        "**Respect 80% NEC circuit limits on portable EVSEs:** On a 50A NEMA 14-50 outlet, cap continuous draw at 40A (9.60 kW, finishing 77.53 kWh in 8.08 hours); on a 30A NEMA 14-30 dryer outlet, cap at 24A (5.76 kW, 13.46 hours)."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your 115 kWh SUV's exact mi/kWh, utility TOU schedule, and cold-weather multiplier in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), or compare network passes in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a 115 kWh EV need from 20% to 80%?",
+      "a": "Inside the battery, 60% of 115 kWh equals 69.0 net kWh. Counting wall-to-battery losses, billed energy is 73.40 kWh on DC fast charging (94% efficiency), 77.53 kWh on 240V Level 2 (89% efficiency), and 81.18 kWh on 120V Level 1 (85% efficiency)."
+    },
+    {
+      "q": "How long does it take to charge a 115 kWh EV from 20% to 80% at home?",
+      "a": "At 77.53 wall kWh, a 48A hardwired Level 2 unit (11.52 kW) finishes in 6.73 hours, a 40A NEMA 14-50 charger (9.60 kW) takes 8.08 hours, and a 32A unit (7.68 kW) takes 10.09 hours. On a 120V / 12A outlet (1.44 kW), 81.18 wall kWh requires 56.4 hours."
+    },
+    {
+      "q": "Why does peak DC fast charging cost over $41 for a 20%–80% fill on a 115 kWh EV?",
+      "a": "Because 69.0 net kWh requires 73.40 billed kWh at 94% DCFC efficiency, multiplying 73.40 kWh by $0.56/kWh equals $41.11. Joining EA Pass+ ($7/month, $0.42/kWh) drops that single session to $30.83—saving $10.28 immediately."
+    },
+    {
+      "q": "How many miles does a 20%–80% charge add to a 115 kWh EV in winter?",
+      "a": "At 2.5 mi/kWh (40.0 kWh/100 mi), 69.0 net kWh adds 173 miles in mild 65°F–75°F weather, 153 miles in 95°F+ summer heat (13% A/C hit), and roughly 135 miles in 15°F–25°F freezing winters (28% heating and drag hit)."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "kill-a-watt-120v-ev-meter"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-50-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-75-miles-in-an-ev/",
+    "/ev-charging-efficiency-and-kwh-math/how-many-kwh-for-150-miles-in-an-ev/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

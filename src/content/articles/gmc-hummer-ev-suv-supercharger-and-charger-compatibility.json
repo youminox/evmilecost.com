@@ -1,0 +1,296 @@
+{
+  "slug": "gmc-hummer-ev-suv-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/gmc-hummer-ev-suv-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "gmc hummer ev suv tesla supercharger and nacs compatibility",
+  "title": "GMC Hummer EV SUV Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "GMC Hummer EV SUV Supercharger, NACS & 19.2 kW Charger Guide",
+  "metaDescription": "GMC Hummer EV SUV (CCS1, 170 kWh) Supercharger adapter, 19.2 kW AC & 300 kW DC guide: $0.084/mi home TOU vs. $0.372/mi DCFC. Run our cost calculator.",
+  "excerpt": "See exact CCS1 port specs, Tesla V3 and V4 Supercharger adapter rules, and 19.2 kW AC versus 300 kW DC charging speeds for the 170.0 kWh GMC Hummer EV SUV. Compare 120V apartment outlets, 208V shared garage pedestals, and public fast charging costs per mile.",
+  "quickAnswer": "The GMC Hummer EV SUV uses a native CCS1 port (J1772 AC top, DC pins below), accepts up to 19.2 kW AC (80A at 240V) and 300 kW DC fast charging, and accesses Tesla V3/V4 Superchargers via a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1000V DC). On Level 2 (89% efficiency), its 1.6 mi/kWh rating (62.5 kWh/100 mi) costs $0.084/mile on $0.12/kWh home off-peak TOU, $0.204/mile on $0.29/kWh apartment Level 2, and $0.372/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear angle of a matte granite GMC Hummer EV SUV parked beside a modern Tesla V4 Supercharger dispenser with a compact NACS-to-CCS1 adapter attached to its open CCS1 charge port, clean asphalt plaza in late afternoon natural sunlight, crisp reflections, zero text, zero words, zero logos, zero watermarks",
+    "alt": "GMC Hummer EV SUV connected to a public DC fast charger using a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 19.2 kW AC Ceiling & 300 kW DC Architecture"
+    },
+    {
+      "type": "p",
+      "text": "Every GMC Hummer EV SUV ships from the factory with a North American **CCS1 (Combined Charging System)** receptacle mounted on the driver-side rear quarter panel. The upper **SAE J1772** section handles 120V Level 1 and 240V Level 2 alternating current up to **19.2 kW (80 amps continuous on a 100-amp dedicated circuit)**—an unusually high onboard AC ceiling tailored to its **170.0 kWh usable battery pack**."
+    },
+    {
+      "type": "p",
+      "text": "Beneath the J1772 upper socket sit two heavy-gauge DC pins rated for high-amperage direct current up to **300 kW**. Because the Hummer EV SUV utilizes an **800V-class split-pack Ultium battery architecture**, it switches its modules into parallel 400V mode on legacy 400V dispensers or runs natively at 800V on modern 350 kW CCS1 cabinets. That dual-voltage switching lets the massive pack absorb **102.0 kWh (20% to 80%)** rapidly on 800V 350 kW stations while remaining compatible with 400V hardware across the US."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access, V3 vs. V4 Stall Geometry & Adapter Rules"
+    },
+    {
+      "type": "p",
+      "text": "GM vehicles with CCS1 ports have authorized access to open **Tesla V3 and V4 Superchargers** across North America, provided you carry a **NACS-to-CCS1 DC adapter rated for 500A and 1,000V DC**. Older V2 Superchargers (150 kW maximum, identifiable by silver collars on the cable base) use legacy Tesla signaling protocols and will not communicate with any non-Tesla CCS1 vehicle, even with an adapter plugged in."
+    },
+    {
+      "type": "p",
+      "text": "Physical stall positioning matters enormously for a full-size SUV measuring over 86 inches wide. At **V3 Supercharger sites**, short liquid-cooled cables are positioned for rear-left or front-right corners; pulling nose-in or backing slightly off-center can force you to straddle a parking line or target the far-right end stall so the driver-side rear port reaches without straining the latch. **V4 Supercharger posts** solve that headache with longer dispenser cables centered on the pedestal, plus built-in Magic Dock units at select corridors."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Certification & Why AC vs. DC Adapters Never Interchange",
+      "text": "Only use a **UL 2252-compliant NACS-to-CCS1 DC adapter** (such as a 500A / 1,000V DC rated unit with thermal sensors and dual mechanical latches) at Tesla Superchargers. Never plug a NACS-to-CCS1 DC adapter into an AC Tesla Wall Connector or apartment Destination Charger—the DC adapter leaves the top J1772 AC pins disconnected. For Tesla AC Level 2 stations, carry a separate **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Charging Speed Matrix (NEC 80% Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, EV chargers are continuous loads capped at **80% of the breaker's ampacity**. Because the Hummer EV SUV averages **1.6 mi/kWh (62.5 kWh/100 mi)** in mild 65°F–75°F weather, outlet voltage and amperage dictate whether overnight charging actually replaces your daily commute. Remember that commercial multi-family apartment garages normally supply **208V three-phase power** rather than residential 240V split-phase—cutting Level 2 wattage by **13.3%** (`208V ÷ 240V = 0.867`)."
+    },
+    {
+      "type": "table",
+      "caption": "GMC Hummer EV SUV Charging Speeds Across US Outlets & DC Networks (1.6 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (102.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "2.0 mi/hr",
+          "83.3 hrs (~19.6 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "2.6 mi/hr",
+          "62.5 hrs (~26.1 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "5.5 mi/hr",
+          "29.8 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "8.2 mi/hr",
+          "19.9 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "11.8 mi/hr",
+          "13.8 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "13.7 mi/hr",
+          "11.9 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 80A (100A breaker)",
+          "19.20 kW",
+          "17.09 kW",
+          "27.3 mi/hr",
+          "6.0 hrs"
+        ],
+        [
+          "350 kW CCS1 / Tesla V3–V4 Supercharger (94% eff.)",
+          "Up to 800V DC / 300 kW peak",
+          "Up to 300 kW",
+          "Up to 282 kW",
+          "~240–320 mi/hr avg",
+          "~38–48 min (curve-dependent)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 120V Level 1 Struggles With a 170 kWh Pack",
+      "text": "Plugging a Hummer EV SUV into a standard 120V / 15A apartment outlet (1.22 kW net after 15% Level 1 conversion loss) recovers only **2.0 miles per hour**, or **19.6 miles over a 10-hour overnight plug-in**. That barely covers short local errands and drops below 16 miles per night in freezing winter. Apartment drivers should prioritize **208V/240V Level 2** pedestals or use a **20ft 40A J1772 extension cable** when adjacent bays are occupied."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Breakdown Across US Rates"
+    },
+    {
+      "type": "p",
+      "text": "At **62.5 kWh/100 mi**, wall-to-wheel conversion losses translate to **73.5 wall kWh per 100 miles on Level 1 (85%)**, **70.2 wall kWh on Level 2 (89%)**, and **66.5 wall kWh on DC fast charging (94%)**. In **95°F+ summer A/C heat (+13% penalty)**, consumption climbs to **70.6 kWh/100 mi**; in **15°F–25°F freezing winter (+28% penalty)**, it rises to **80.0 kWh/100 mi**. A single 20%–80% DCFC fill (**102.0 kWh stored**, **108.51 kWh billed at the dispenser**) adds **163.2 mild miles** for **$41.23** on a Tesla Membership ($0.38/kWh), **$42.32** off-peak ($0.39/kWh), **$45.57** on Electrify America Pass+ ($0.42/kWh), **$56.43** at non-member Superchargers ($0.52/kWh), or **$60.77** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "GMC Hummer EV SUV Cost Per Mile & 1,000-Mile Monthly Spend by Weather",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.084/mi",
+          "$0.095/mi",
+          "$0.108/mi",
+          "$84.27"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.119/mi",
+          "$0.135/mi",
+          "$0.153/mi",
+          "$119.38"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.204/mi",
+          "$0.230/mi",
+          "$0.261/mi",
+          "$203.65"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.239/mi",
+          "$0.270/mi",
+          "$0.306/mi",
+          "$238.76"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.259/mi",
+          "$0.293/mi",
+          "$0.332/mi",
+          "$259.31"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.372/mi",
+          "$0.421/mi",
+          "$0.477/mi",
+          "$372.34"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compared against our US **28 MPG regular-gas benchmark ($3.45/gal = $0.123/mi)**, only $0.12/kWh home TOU ($0.084/mi) and $0.17/kWh residential Level 2 ($0.119/mi) beat a compact sedan. Compared against a realistic **18 MPG body-on-frame gas SUV burning $4.15/gal premium fuel ($0.231/mi)**, however, even **$0.29/kWh apartment Level 2 ($0.204/mi)** wins in mild weather. On public fast chargers, because a single 20%–80% fill pulls **108.51 wall kWh**, **Electrify America Pass+ ($7.00/mo)** saves $15.19 and **Tesla Membership ($12.99/mo)** saves $15.19—paying for themselves on your very first road-trip stop."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Hardware & Step-by-Step Charging Setup"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Required to unlock Tesla V3 and V4 Superchargers without risking terminal overheating during sustained 300+ amp sessions.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Opens Tesla Wall Connectors and apartment or hotel Destination Chargers up to 11.5 kW AC.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Includes swappable NEMA 5-15 and NEMA 14-50 plugs so you can dial amperage down to safe NEC 80% breaker limits at rentals.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Bridges wide Hummer EV parking bays when an apartment Level 2 cord cannot reach the driver-side rear quarter port.",
+        "**Cordless 150 PSI Digital Tire Inflator (Auto Shutoff ±1 PSI):** Keeps heavy off-road tires at exact cold PSI to avoid 4%–8% rolling-resistance range penalties."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Breaker Ampacity Before Plugging In",
+          "text": "Read the garage circuit breaker and cap portable EVSE output to 80%—12A on a 15A NEMA 5-15, 24A on a 30A NEMA 14-30, or 40A on a 50A NEMA 14-50."
+        },
+        {
+          "name": "Activate Network Memberships Inside the App First",
+          "text": "Before plugging into a Tesla Supercharger or Electrify America cabinet, start the session in the Tesla or EA app so you lock in $0.38–$0.42/kWh member rates instead of $0.52–$0.56/kWh default Plug & Charge billing."
+        },
+        {
+          "name": "Precondition the 170 kWh Pack En Route",
+          "text": "Set the fast charger as your destination in vehicle navigation 25–30 minutes out in winter so the pack warms up and accepts peak amperage immediately."
+        },
+        {
+          "name": "Disconnect at 80% to Dodge Taper & Idle Fees",
+          "text": "Above 80% state of charge, DC power drops sharply; unplugging at 80% saves time and prevents $0.40–$1.00/minute idle fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your local utility rate, apartment 208V Level 2 speed, and gas SUV fuel costs in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the GMC Hummer EV SUV charge at Tesla Superchargers without an adapter?",
+      "a": "No. The GMC Hummer EV SUV comes with a native CCS1 port, so you must use a UL 2252-compliant NACS-to-CCS1 DC adapter (rated 500A / 1,000V DC) to connect at compatible Tesla V3 and V4 Superchargers. Older V2 Superchargers do not support non-Tesla CCS1 vehicles."
+    },
+    {
+      "q": "Can I use my NACS-to-CCS1 Supercharger adapter on a Tesla Destination Charger?",
+      "a": "No. A DC NACS-to-CCS1 adapter bridges only the two bottom DC fast-charging pins and leaves the top AC J1772 pins unconnected. For AC Tesla Wall Connectors or apartment Destination Chargers, you need a dedicated AC Tesla-to-J1772 adapter rated up to 48A / 250V AC."
+    },
+    {
+      "q": "How long does a 50A NEMA 14-50 outlet take to charge the Hummer EV SUV overnight?",
+      "a": "Under the NEC 80% continuous-load rule, a 50A NEMA 14-50 outlet is capped at 40A (9.60 kW wall power at 240V, or ~8.54 kW into the battery at 89% efficiency). That adds 13.7 miles per hour—or roughly 109 to 137 miles in an 8- to 10-hour overnight plug-in—while an apartment 208V pedestal adds 11.8 miles per hour."
+    },
+    {
+      "q": "Do fast-charging memberships pay off for the GMC Hummer EV SUV?",
+      "a": "Yes, on your very first road-trip stop. A 20%–80% session stores 102.0 kWh and draws 108.51 kWh at the dispenser (94% efficiency), so Electrify America Pass+ ($7.00/mo, saving $0.14/kWh) saves $15.19 per fill and Tesla Membership ($12.99/mo, saving $0.14/kWh) also saves $15.19 per fill."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/ford-mustang-mach-e-ext-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/ford-f150-lightning-er-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-kona-electric-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

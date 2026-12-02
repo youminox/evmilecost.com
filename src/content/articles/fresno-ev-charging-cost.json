@@ -1,0 +1,247 @@
+{
+  "slug": "fresno-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/fresno-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost fresno ca",
+  "title": "EV Charging Cost in Fresno, CA: Home vs. Public",
+  "seoTitle": "Fresno, CA EV Charging Cost: PG&E Rates, Right-to-Charge & DCFC",
+  "metaDescription": "Fresno EV charging ranges from $0.069/mi ($68.66/mo) on PG&E TOU to $0.168/mi DCFC vs. $4.75/gal California gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Fresno pairs steep PG&E electricity tiers with $4.75/gal California gasoline, making Time-of-Use enrollment the difference between beating a 48 MPG hybrid or losing to it. Explore PG&E rate math, Central Valley summer A/C loads, and California's strong Right-to-Charge laws.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Fresno costs $68.66/mo ($0.069/mi) on PG&E's $0.22/kWh EV Time-of-Use schedule versus $112.36/mo ($0.112/mi) on $0.36/kWh flat residential power—saving $57.28 to $100.98/mo compared to $4.75/gal gas ($169.64/mo at 28 MPG). Apartment shared Level 2 ($0.40/kWh) runs $124.84/mo ($0.125/mi), while $0.57/kWh public DCFC hits $168.44/mo mild and $190.34/mo in 95°F+ summer heat—costing $20.70/mo more than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Golden late-afternoon photograph of an electric crossover parked at a residential stucco apartment garage in Fresno, California with a wall-mounted Level 2 charger plugged in, Central Valley olive trees and warm dry sunlight in the background, crisp realistic photography, no text, no street signs with words, no logos, no watermarks.",
+    "alt": "Electric crossover charging outside a stucco apartment garage in Fresno, California"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PG&E Electricity Tariffs vs. $4.75/gal Fresno Gas Prices"
+    },
+    {
+      "type": "p",
+      "text": "In the San Joaquin Valley, **PG&E** residential electricity sits among the highest in the US at **$0.36/kWh standard residential**, making an EV Time-of-Use (TOU) plan (**$0.22/kWh off-peak**) mandatory for serious fuel savings. Fortunately for electric drivers, **$4.75/gal California gasoline** pushes an average 28 MPG gas vehicle to **$0.170/mi** (**$169.64 per 1,000 miles**) and a 48 MPG hybrid to **$0.099/mi** (**$98.96/mo**), keeping off-peak and apartment Level 2 firmly ahead of the pump."
+    },
+    {
+      "type": "p",
+      "text": "Once real **wall-to-wheel conversion losses** (**15% L1** at `85%`, **11% L2** at `89%`, and **6% DCFC** at `94%`) are included, a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC. Switching from PG&E flat `$0.36/kWh` (`$112.36/mo`) to `$0.22/kWh` TOU (`$68.66/mo`) saves **$43.70/mo** instantly—and undercuts a 48 MPG hybrid by **$30.30/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Fresno EV Charging Cost by Tier and 95°F+ Central Valley Heat"
+    },
+    {
+      "type": "p",
+      "text": "Because Fresno summers routinely climb past **95°F–105°F+**, afternoon cabin air conditioning and battery cooling add **10% to 14%** (`1.13x` Hot Summer A/C benchmark) to energy draw, while mild valley winters preserve EPA range."
+    },
+    {
+      "type": "table",
+      "caption": "Fresno 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (PG&E / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild Savings vs. $4.75/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.36/kWh (85%)",
+          "326.8 kWh",
+          "$0.118/mi | $117.65/mo",
+          "$0.133/mi | $132.94/mo",
+          "Saves $52.00/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (PG&E)",
+          "$0.22/kWh (89%)",
+          "312.1 kWh",
+          "$0.069/mi | $68.66/mo",
+          "$0.078/mi | $77.59/mo",
+          "Saves $100.98/mo"
+        ],
+        [
+          "Home L2 Standard Res",
+          "$0.36/kWh (89%)",
+          "312.1 kWh",
+          "$0.112/mi | $112.36/mo",
+          "$0.127/mi | $126.97/mo",
+          "Saves $57.28/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.40/kWh (89%)",
+          "312.1 kWh",
+          "$0.125/mi | $124.84/mo",
+          "$0.141/mi | $141.07/mo",
+          "Saves $44.80/mo"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.57/kWh (94%)",
+          "295.5 kWh",
+          "$0.168/mi | $168.44/mo",
+          "$0.190/mi | $190.34/mo",
+          "Saves $1.20/mo (-$20.70 summer)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Flat PG&E Rates Lose to a 48 MPG Hybrid—and DCFC Hits Gas Parity",
+      "text": "With **$4.75/gal** gas putting a 28 MPG vehicle at **$169.64/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.54/kWh** on Level 2 and **$0.57/kWh** on DCFC. That means **$0.57/kWh** public DCFC (`$168.44/mo` mild) ties gasoline and costs **$20.70/mo more** (`$190.34/mo`) during 95°F+ Central Valley summers. Even worse, flat **$0.36/kWh** residential power (`$112.36/mo`) costs **$13.40/mo more** than a **48 MPG hybrid** (`$98.96/mo`)—making PG&E's **$0.22/kWh TOU** (`$68.66/mo`) essential."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Fueling Comparison Across Fresno Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "Efficiency makes an outsized difference on PG&E tariffs. A **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) stays at **$60.29/mo** on TOU and **$147.90/mo** on `$0.57/kWh` DCFC, whereas a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) hits **$183.86/mo** on flat residential power and **$275.63/mo** on public DCFC. For Fresno PHEV owners, `$4.75/gal` gas sets a Level 2 break-even of **$0.32/kWh** (`$0.31/kWh` on Level 1) for a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = `$0.125/mi` gas) and **$0.33/kWh** for a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.091/mi` gas). On PG&E `$0.22/kWh` TOU, electric driving wins (`$0.062–$0.085/mi`); on `$0.36/kWh` flat residential or `$0.40/kWh` apartment L2, gasoline is cheaper."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Fresno (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "PG&E TOU ($0.22)",
+        "Residential ($0.36)",
+        "Apartment L2 ($0.40)",
+        "Public DCFC ($0.57)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$60.29/mo ($0.060/mi)",
+          "$98.66/mo ($0.099/mi)",
+          "$109.62/mo ($0.110/mi)",
+          "$147.90/mo ($0.148/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$68.66/mo ($0.069/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$124.84/mo ($0.125/mi)",
+          "$168.44/mo ($0.168/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$72.70/mo ($0.073/mi)",
+          "$118.97/mo ($0.119/mi)",
+          "$132.19/mo ($0.132/mi)",
+          "$178.35/mo ($0.178/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$112.36/mo ($0.112/mi)",
+          "$183.86/mo ($0.184/mi)",
+          "$204.29/mo ($0.204/mi)",
+          "$275.63/mo ($0.276/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.125/mi)",
+          "$0.085/mi EV",
+          "$0.139/mi EV (gas cheaper)",
+          "$0.155/mi EV (gas cheaper)",
+          "Gas ($0.125/mi) cheaper above $0.32/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.091/mi)",
+          "$0.062/mi EV",
+          "$0.101/mi EV (gas cheaper)",
+          "$0.112/mi EV (gas cheaper)",
+          "Gas ($0.091/mi) cheaper above $0.33/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge (§ 1947.6 & § 4745) & Certified Gear"
+    },
+    {
+      "type": "p",
+      "text": "Unlike most US metros, Fresno residents enjoy powerful statutory leverage: **California Civil Code § 1947.6** protects apartment renters and **§ 4745** protects condo and HOA homeowners, prohibiting landlords and boards from unreasonably blocking EV charger installations when the resident pays installation and metered electricity costs. Moving off `$0.57/kWh` public DCFC onto an apartment TOU or `$0.40/kWh` Level 2 stall saves **$43.60 to $99.78/mo**. Review incentive programs in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Load Limits & California Renter Hardware Specs",
+      "text": "When submitting a **California Civil Code § 1947.6** installation or outlet request, specify **NEC 80% continuous load compliance**: **12A max** on a 15A 120V circuit, **24A max** on a 30A 240V dryer outlet, and **40A max** on a 50A circuit. A **portable SAE J1772 Level 1 & Level 2 charger** rated **16A–40A adjustable across 110V–240V** with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** sealing adapts cleanly to rental garages. CCS1 EVs traveling Highway 99 and I-5 Tesla V3/V4 Superchargers should carry a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers using shared Fresno ChargePoint, Blink, or FLO stalls benefit from an **80A continuous / 250V AC J1772-to-NACS adapter** (**UL / IP54**) with a **security lock ring**. See full setup checklists in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Your Fresno EV Charging Bill by $44 to $100/Month"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Switch to PG&E EV Time-of-Use immediately:** Moving off flat $0.36/kWh residential power onto **$0.22/kWh TOU** saves **$43.70/mo** ($68.66/mo vs. $112.36/mo)—even more than switching from apartment L2 to home.",
+        "**Pair public DCFC with a 25%-discount pass:** On $0.57/kWh stations, a **$7/mo** pass drops pricing near **$0.43/kWh**, breaking even at just **49.1 wall kWh/mo**—virtually **1.0 Model Y 20%–80% session** (47.9 wall kWh) and saving ~$41/mo at 1,000 miles.",
+        "**Use delayed charging timers strictly outside 4 PM–9 PM peak windows:** Avoid peak PG&E tiers during 100°F+ Central Valley afternoons.",
+        "**Compare California metros:** Check Sacramento and coastal PG&E benchmarks in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in PG&E EV TOU or request an apartment Right-to-Charge stall",
+          "text": "Apartment renters can invoke California Civil Code § 1947.6; condo owners can cite § 4745 to install a metered Level 2 connection."
+        },
+        {
+          "name": "Set charging timers to start after midnight",
+          "text": "Locking sessions into PG&E's $0.22/kWh off-peak window saves $100.98/mo versus $4.75/gal gasoline."
+        },
+        {
+          "name": "Activate a DCFC membership before any multi-session month",
+          "text": "Breaking even at just 49.1 wall kWh/month makes a 25%-off pass profitable on your very first full road-trip stop."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Fresno PG&E & Commute Numbers"
+    },
+    {
+      "type": "cta",
+      "text": "Enter your PG&E TOU or flat rate and vehicle efficiency into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test fast-charge pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does PG&E EV charging cost in Fresno, CA?",
+      "a": "For 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range (89% Level 2 efficiency), PG&E's $0.22/kWh off-peak TOU rate costs $68.66/mo ($0.069/mi), flat $0.36/kWh residential power costs $112.36/mo ($0.112/mi), and $0.40/kWh apartment L2 costs $124.84/mo ($0.125/mi)."
+    },
+    {
+      "q": "Do Fresno apartment renters have a legal Right-to-Charge?",
+      "a": "Yes. California Civil Code § 1947.6 grants apartment tenants—and § 4745 grants condo owners—strong Right-to-Charge protections, preventing landlords or HOAs from unreasonably blocking EV charger installations when the resident covers installation and metered electricity costs."
+    },
+    {
+      "q": "Why is PG&E Time-of-Use critical for PHEV drivers in Fresno?",
+      "a": "At $4.75/gal California gas, a 38 MPG RAV4 Prime ($0.125/mi on gas) breaks even at $0.32/kWh on Level 2, and a 52 MPG Prius Prime ($0.091/mi on gas) breaks even at $0.33/kWh. On PG&E TOU ($0.22/kWh), electricity beats gas; on flat $0.36/kWh residential or $0.40/kWh apartment L2, hybrid gas mode is cheaper."
+    },
+    {
+      "q": "When does a public DC fast-charging pass pay off in Fresno?",
+      "a": "At $0.57/kWh local DCFC, a $7/mo 25%-discount membership saves roughly $0.14/kWh (dropping rates near $0.43/kWh) and breaks even at 49.1 wall kWh per month—essentially a single 20%–80% fast-charge session in a 75 kWh crossover."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/kansas-city-ev-charging-cost/",
+    "/city-ev-charging-costs/atlanta-ev-charging-cost/",
+    "/city-ev-charging-costs/raleigh-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

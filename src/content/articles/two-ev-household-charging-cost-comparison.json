@@ -1,0 +1,196 @@
+{
+  "slug": "two-ev-household-charging-cost-comparison",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/two-ev-household-charging-cost-comparison/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "two ev household monthly electric bill",
+  "title": "Two-EV Household Charging Cost: Staggered L2 vs. Public Mix",
+  "seoTitle": "Two-EV Household Charging Bill: Staggered L2 vs. Public Mix",
+  "metaDescription": "Two-EV household charging at 2,000 mi/mo runs $70/mo on staggered Home TOU L2 vs. $245/mo mixed public DCFC ($0.035–$0.122/mi). Test yours in our Comparator.",
+  "excerpt": "Model the true monthly electric bill increase for a two-EV household driving 2,000 combined miles per month. Compare alternating nights on a single smart Level 2 wallbox against 120V overflow, public DC fast charging, and 200A panel upgrade costs.",
+  "quickAnswer": "A two-EV household driving 2,000 combined miles/month (one 4.1 mi/kWh sedan + one 3.6 mi/kWh SUV) stores 521.7 kWh—billing 586.2 kWh on Level 2 (89% eff.). Staggering both cars onto one $0.12/kWh Home Off-Peak TOU Level 2 charger costs just $70.34/month ($0.035/mi), whereas the $0.17/kWh US average runs $99.65/month. Forcing the second EV onto public DCFC pushes combined monthly spend to $161.84–$244.95/month—erasing most savings over two 28 MPG gas cars ($246.43/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic dusk photograph of a modern US two-car suburban driveway with a compact electric sedan and an electric crossover SUV parked side by side outside an open garage equipped with a wall-mounted Level 2 charger, warm interior garage light, eye-level wide shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Two electric vehicles parked in a US residential driveway sharing a single garage Level 2 charger at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "2,000 Combined Miles/Month: What Two EVs Actually Add to Your Electric Bill"
+    },
+    {
+      "type": "p",
+      "text": "Adding a second EV rarely requires doubling your charging hardware—and it does not have to blow up your utility bill if you keep both cars off daytime peak tiers and public fast chargers. Consider a realistic US two-car household logging **2,000 combined miles per month**: **Vehicle 1** is a **4.1 mi/kWh electric sedan** driven **1,000 miles/month** (**243.90 kWh stored**), and **Vehicle 2** is a **3.6 mi/kWh electric crossover SUV** driven **1,000 miles/month** (**277.78 kWh stored**)."
+    },
+    {
+      "type": "p",
+      "text": "Together, both vehicles store **521.68 kWh/month** inside their battery packs. Accounting for **89% Level 2 conversion efficiency** (11% AC-to-DC and thermal loss), a single smart wallbox meters **586.16 billed kWh/month**—comparable to running central air conditioning during a warm spring month. Where households lose money is letting the second car spill onto **120V overflow**, **tiered residential blocks**, or **public DCFC**."
+    },
+    {
+      "type": "table",
+      "caption": "Two-EV Household Monthly Fuel Cost (2,000 Combined Miles/Mo, Mild 65°F–75°F)",
+      "headers": [
+        "Charging Setup",
+        "Car 1 (Sedan 4.1 mi/kWh)",
+        "Car 2 (SUV 3.6 mi/kWh)",
+        "Total Monthly Bill",
+        "Blended $/Mi",
+        "vs. Two 28 MPG Gas Cars ($246.43)"
+      ],
+      "rows": [
+        [
+          "Staggered 1 Smart L2 ($0.12 TOU)",
+          "$32.89 (274.0 kWh)",
+          "$37.45 (312.1 kWh)",
+          "$70.34/mo",
+          "$0.035/mi",
+          "Saves $176.09/mo"
+        ],
+        [
+          "Home TOU SUV ($0.12) + 120V L1 Sedan ($0.17, 85%)",
+          "$48.78 (286.9 kWh)",
+          "$37.45 (312.1 kWh)",
+          "$86.23/mo",
+          "$0.043/mi",
+          "Saves $160.20/mo"
+        ],
+        [
+          "Staggered 1 L2 (US Avg $0.17 Flat)",
+          "$46.59 (274.0 kWh)",
+          "$53.06 (312.1 kWh)",
+          "$99.65/mo",
+          "$0.050/mi",
+          "Saves $146.78/mo"
+        ],
+        [
+          "Two 48 MPG Hybrids ($3.45/gal)",
+          "$71.88 (1,000 mi)",
+          "$71.88 (1,000 mi)",
+          "$143.75/mo",
+          "$0.072/mi",
+          "Saves $102.68/mo"
+        ],
+        [
+          "Home Avg L2 Sedan ($0.17) + Off-Peak DCFC SUV ($0.39)",
+          "$46.59 (274.0 kWh)",
+          "$115.25 (295.5 kWh)",
+          "$161.84/mo",
+          "$0.081/mi",
+          "Saves $84.59/mo"
+        ],
+        [
+          "Apt Shared L2 Sedan ($0.29) + Peak DCFC SUV ($0.56)",
+          "$79.47 (274.0 kWh)",
+          "$165.48 (295.5 kWh)",
+          "$244.95/mo",
+          "$0.122/mi",
+          "Saves $1.48/mo (Tie)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why One 40A–50A Level 2 Charger Easily Serves Two Daily Commuters"
+    },
+    {
+      "type": "p",
+      "text": "Many households assume two EVs require two dedicated 50A garage circuits, triggering a **$2,500 to $4,500 main service panel upgrade** on older 100A or 150A US homes. Look at the daily kWh math instead: **1,000 miles/month** equals **~33 miles/day** per vehicle—just **8.1 kWh stored/day** for the sedan and **9.3 kWh stored/day** for the SUV (**~9.1 to 10.4 billed kWh**)."
+    },
+    {
+      "type": "p",
+      "text": "A **40A continuous (9.6 kW) Level 2** unit on a standard **50A NEMA 14-50** breaker delivers roughly **8.5 kWh stored per hour** (after 11% loss). That means each EV finishes an entire day's drive in **70 minutes**—or a 3-day commute batch (**30 kWh**) in **3.5 hours**. Simply alternating plug-in nights (Mon/Wed/Fri for Car 1, Tue/Thu/Sat for Car 2, Sunday flex) lets **both EVs charge 100% inside a 6-hour overnight TOU window** for **$70.34/month**, saving **$2,113/year** versus two 28 MPG gasoline cars."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC Article 625 Load Limits & Avoiding a 200A Panel Upgrade",
+      "text": "Under **NEC Article 625**, continuous EV charging cannot exceed **80% of circuit breaker ampacity**—meaning **40A (9.6 kW)** max on a **50A NEMA 14-50** circuit or **32A (7.7 kW)** on a 40A breaker. If you insist on simultaneous charging without a panel upgrade, use an adjustable smart unit like the **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** or pair a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** throttled to 16A on a separate 20A/240V circuit."
+    },
+    {
+      "type": "h2",
+      "text": "The Tiered Utility Rate Trap and Winter Two-EV Budget"
+    },
+    {
+      "type": "p",
+      "text": "Before assuming **$0.17/kWh**, check whether your utility bills on **inclining block tiers**. Adding **586 billed kWh/month** on top of an 800 kWh/month home baseline pushes total household consumption to **1,386 kWh/month**—shoving all second-EV charging into upper summer/winter tiers (**$0.28–$0.44/kWh** in California, New England, or parts of the Midwest) unless you enroll in an EV Time-of-Use tariff."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Freezing Winter (+28% Energy Multiplier):** At **15°F–25°F**, combined billed Level 2 energy rises from **586.2 kWh** to **750.3 kWh/month**. Staggered Home TOU ($0.12/kWh) stays remarkably low at **$90.03/month ($0.045/mi)**, Home Avg ($0.17/kWh) reaches **$127.55/month**, and Apartment L2 + Peak DCFC jumps to **$313.54/month**—costing **$67/month more** than two 28 MPG gas cars.",
+        "**Hot Summer A/C (+13% Energy Multiplier):** At **95°F+**, billed Level 2 energy climbs to **662.4 kWh/month**, bringing staggered Home TOU to **$79.48/month** and Home Avg to **$112.60/month**.",
+        "**Apartment & Condo Two-EV Renters:** If your complex limits you to one reserved L2 bay (**$0.29/kWh**), keeping both cars off **$0.56/kWh** peak DCFC saves **$86.01/month** per SUV—explore [summer A/C traffic comparisons](/home-vs-public-charging-comparisons/summer-heat-ev-vs-gas-cost-per-mile/) and [rideshare EV profit math](/home-vs-public-charging-comparisons/rideshare-uber-lyft-ev-charging-profit-math/) if one car runs high mileage."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Does a Second Level 2 Circuit or Dual-Cord Setup Actually Pay?"
+    },
+    {
+      "type": "p",
+      "text": "Only two scenarios justify paying for a second 240V receptacle or power-sharing dual EVSE: **(1)** both drivers commute **65+ miles daily** (**4,000+ combined miles/month**) and cannot finish within a 6-hour TOU window on alternating nights, or **(2)** extreme **15°F winter** conditions require keeping both packs plugged in simultaneously for morning grid preconditioning. Even then, plugging the lower-mileage sedan into a **120V Level 1** outlet (**$86.23/month** combined at Home TOU + L1) eliminates panel upgrades while preserving **$160/month** in savings over gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Two-EV Household Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Park the higher-efficiency or shorter-commute EV on 120V if needed",
+          "text": "A **4.1 mi/kWh** sedan driven 30 miles/day recovers cleanly overnight on a dedicated 120V circuit (**$48.78/mo** at $0.17/kWh), freeing your 240V Level 2 cord for the SUV."
+        },
+        {
+          "name": "Lock both vehicles into the overnight utility off-peak schedule",
+          "text": "Program charge-start timers inside both vehicle apps and your smart EVSE so neither car draws power during **4 PM–9 PM** peak windows."
+        },
+        {
+          "name": "Reach both garage bays without reparking using cable placement",
+          "text": "Mounting a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** on the center garage wall—or keeping a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** for a second outlet—reaches both ports easily."
+        },
+        {
+          "name": "Reserve hotel L2 and off-peak DCFC for family road trips",
+          "text": "When taking one EV on weekend travel, target [free overnight hotel Level 2 charging](/home-vs-public-charging-comparisons/overnight-hotel-free-l2-savings-on-trips/) to keep annual two-car energy bills under $950/year."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact two-EV mileage split, home TOU rate, and public overflow share in our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does charging two EVs at home add to a US monthly electric bill?",
+      "a": "At 2,000 combined miles/month (1,000 miles each for a 4.1 mi/kWh sedan and a 3.6 mi/kWh SUV), two EVs bill 586.2 kWh/month on Level 2—adding $70.34/month on $0.12/kWh Home Off-Peak TOU or $99.65/month at the $0.17/kWh US residential average."
+    },
+    {
+      "q": "Do I need two Level 2 chargers or a 200A panel upgrade for two EVs?",
+      "a": "Usually no. Most two-EV households driving 30–40 miles per car daily can alternate nights on one 40A–48A smart Level 2 unit—replenishing 3 days of driving in 3.5 hours overnight without touching the main electrical panel."
+    },
+    {
+      "q": "Is it cheaper to use a 120V outlet for the second EV or public fast charging?",
+      "a": "A 120V outlet is dramatically cheaper. Charging a 4.1 mi/kWh sedan 1,000 miles/month on a $0.17/kWh 120V outlet (85% eff.) costs $48.78/month, versus $101.19–$145.30/month at $0.39–$0.56/kWh public DC fast chargers."
+    },
+    {
+      "q": "Why should two-EV households watch out for tiered electric rates?",
+      "a": "Adding ~586 kWh/month of EV load can push total household consumption above utility baseline allowances into high upper-tier pricing ($0.28–$0.44/kWh) unless you switch to an EV Time-of-Use tariff or dedicated EV submeter."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/summer-heat-ev-vs-gas-cost-per-mile/",
+    "/home-vs-public-charging-comparisons/rideshare-uber-lyft-ev-charging-profit-math/",
+    "/home-vs-public-charging-comparisons/overnight-hotel-free-l2-savings-on-trips/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

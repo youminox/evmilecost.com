@@ -1,0 +1,232 @@
+{
+  "slug": "ford-escape-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/ford-escape-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ford escape plug-in hybrid level 1 vs level 2 charge time",
+  "title": "Ford Escape Plug-In Hybrid Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Ford Escape PHEV Level 1 vs. Level 2 Charge Time & Cost (11.2 kWh)",
+  "metaDescription": "Ford Escape PHEV takes 9.15 hrs on 120V Level 1 ($2.24) vs. 3.81 hrs on 3.3 kW Level 2 ($2.14)—only $2.72/mo apart. Compare losses in our EV Calculator.",
+  "excerpt": "Compare 120V wall outlet charging times and 15% conversion losses against 3.3 kW Level 2 speed and 11% losses for the Ford Escape Plug-In Hybrid. Discover why skipping a $1,200 240V electrical upgrade saves money for most overnight commuters.",
+  "quickAnswer": "A Ford Escape Plug-In Hybrid (11.2 kWh usable battery) charges from 0% to 100% in 9.15 hours on a standard 120V 12A Level 1 outlet (13.18 kWh wall energy at 85% efficiency) versus 3.81 hours at its 3.3 kW Level 2 AC limit (12.58 kWh wall energy at 89% efficiency). At the $0.17/kWh US residential average, a full 37-mile refill costs $2.24 on Level 1 versus $2.14 on Level 2—a spread of just $2.72 per 1,000 electric miles.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US suburban garage scene showing a metallic blue Ford Escape size compact plug-in hybrid SUV parked beside a standard 120V duplex wall outlet with a portable J1772 cord plugged into the front fender port next to a 240V garage subpanel, warm overhead LED shop light, clean concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Ford Escape Plug-In Hybrid charging inside a US residential garage comparing 120V and 240V outlets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Ford Escape PHEV Onboard Charger Limits and Wall-to-Wheel Efficiency"
+    },
+    {
+      "type": "p",
+      "text": "Before calling an electrician to wire a dedicated 240V garage circuit, check the hardware bottleneck built into the **Ford Escape Plug-In Hybrid**. The compact SUV carries an **11.2 kWh usable battery pack** (**37 miles** of EPA all-electric range at **3.3 mi/kWh**, or **30.3 kWh/100 mi**) paired with an onboard AC-to-DC inverter capped at **3.3 kW maximum AC acceptance** (roughly **14A at 240V**) and **zero DC fast-charging hardware**. Installing a 32A (7.7 kW), 48A (11.5 kW), or 80A (19.2 kW) wallbox will never deliver a single watt faster than 3.3 kW into an Escape PHEV."
+    },
+    {
+      "type": "p",
+      "text": "Voltage still affects how much electricity vanishes as heat and onboard cooling pump overhead before reaching the lithium cells. Under US charging benchmarks, **120V Level 1 runs at 85% efficiency** (15% loss, wasting **1.98 kWh** per full 11.2 kWh recharge), whereas **240V Level 2 averages 89% efficiency** (11% loss, wasting **1.38 kWh**). Refilling from 0% to 100% pulls **13.18 kWh from a 120V wall outlet** compared with **12.58 kWh from a 240V Level 2 circuit**."
+    },
+    {
+      "type": "h2",
+      "text": "0%–100% Charge Time & Hourly Range Recovery Across Circuit Sizes"
+    },
+    {
+      "type": "p",
+      "text": "Under National Electrical Code (**NEC Article 625**), continuous EV charging loads are restricted to **80% of a circuit breaker's rated amperage**. That means a standard **15A / 120V NEMA 5-15** garage or carport receptacle caps continuous draw at **12A** (**1.44 kW** from the wall, **1.224 kW** net into the battery at 85% efficiency). Stepping up to a 20A / 120V NEMA 5-20 receptacle or a 16A / 240V NEMA 6-20 circuit already hits or exceeds the Escape PHEV's 3.3 kW ceiling."
+    },
+    {
+      "type": "table",
+      "caption": "Ford Escape PHEV (11.2 kWh Usable) 0%–100% Charge Time, Wall Energy & Cost Comparison",
+      "headers": [
+        "Circuit & Charger Amperage",
+        "Wall Power / Net Battery kW",
+        "Eff. & Wall kWh",
+        "0%–100% Time",
+        "Miles Added / Hr",
+        "Full Fill ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "120V Level 1 · 12A Continuous (15A NEMA 5-15)",
+          "1.44 kW / 1.22 kW",
+          "85% · 13.18 kWh",
+          "9.15 hrs (~9h 09m)",
+          "4.0 mi/hr",
+          "$2.24"
+        ],
+        [
+          "120V Level 1 · 16A Continuous (20A NEMA 5-20)",
+          "1.92 kW / 1.63 kW",
+          "85% · 13.18 kWh",
+          "6.86 hrs (~6h 52m)",
+          "5.4 mi/hr",
+          "$2.24"
+        ],
+        [
+          "240V Level 2 · 16A Continuous (20A NEMA 6-20)",
+          "3.30 kW / 2.94 kW",
+          "89% · 12.58 kWh",
+          "3.81 hrs (~3h 49m)",
+          "9.7 mi/hr",
+          "$2.14"
+        ],
+        [
+          "240V Level 2 · 32A Wallbox (40A Breaker, Capped)",
+          "3.30 kW / 2.94 kW",
+          "89% · 12.58 kWh",
+          "3.81 hrs (~3h 49m)",
+          "9.7 mi/hr",
+          "$2.14"
+        ],
+        [
+          "240V Level 2 · 48A Wallbox (60A Breaker, Capped)",
+          "3.30 kW / 2.94 kW",
+          "89% · 12.58 kWh",
+          "3.81 hrs (~3h 49m)",
+          "9.7 mi/hr",
+          "$2.14"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Real-world cell balancing during the final 10% of state of charge tapers amperage slightly, adding roughly 15 to 25 minutes to bulk-rate estimates (about **9.5 to 9.8 hours** on a 12A 120V cord and **4.0 to 4.2 hours** on 3.3 kW Level 2). For any commuter who plugs in at 8:00 PM and leaves at 6:30 AM (**10.5 hours** overnight), **a standard 120V outlet delivers all 37 electric miles every morning with zero electrical remodeling**."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Electricity Cost: Level 1 vs. Level 2 Across 1,000 Electric Miles"
+    },
+    {
+      "type": "p",
+      "text": "Even though 240V Level 2 avoids 4 percentage points of conversion loss compared to 120V Level 1, the Escape PHEV's frugal **3.3 mi/kWh** electric efficiency keeps monthly kWh volume modest. Driving **1,000 electric miles per month** consumes **303.03 kWh** at the battery, pulling **356.51 kWh** from a 120V wall outlet versus **340.48 kWh** from a 240V Level 2 unit—a difference of just **16.03 kWh per month**."
+    },
+    {
+      "type": "table",
+      "caption": "Ford Escape PHEV Monthly Spend: Level 1 (85%) vs. Level 2 (89%) at 1,000 EV Miles",
+      "headers": [
+        "Electricity Rate Tier",
+        "Level 1 Monthly (356.5 kWh)",
+        "Level 2 Monthly (340.5 kWh)",
+        "L2 Monthly Savings",
+        "L2 Annual Savings"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh)",
+          "$42.78/mo ($0.043/mi)",
+          "$40.86/mo ($0.041/mi)",
+          "$1.92/mo",
+          "$23.07/yr"
+        ],
+        [
+          "US Residential Average ($0.17/kWh)",
+          "$60.61/mo ($0.061/mi)",
+          "$57.88/mo ($0.058/mi)",
+          "$2.72/mo",
+          "$32.69/yr"
+        ],
+        [
+          "Higher-Rate Residential ($0.24/kWh)",
+          "$85.56/mo ($0.086/mi)",
+          "$81.72/mo ($0.082/mi)",
+          "$3.85/mo",
+          "$46.15/yr"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "N/A (Usually 120V metered)",
+          "$98.74/mo ($0.099/mi)",
+          "Loses vs. $86.25 gas",
+          "Use 40 MPG gas"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The 37-Year 240V Upgrade Payback Reality",
+      "text": "At the $0.17/kWh US residential average, switching from a free existing 120V garage outlet to a dedicated 240V Level 2 wallbox saves only **$2.72 per month** ($32.69 per year) in efficiency losses. If an electrician quotes **$1,200** for a new 240V circuit and EVSE, efficiency savings alone would take **nearly 37 years** to break even—so keep your money in your pocket unless speed or Time-of-Use billing windows demand 3.8-hour fills."
+    },
+    {
+      "type": "h2",
+      "text": "When 240V Level 2 Still Makes Financial Sense for Escape PHEV Drivers"
+    },
+    {
+      "type": "p",
+      "text": "While pure efficiency gains never justify wiring 240V for a 3.3 kW plug-in hybrid, three practical US ownership situations make Level 2 worthwhile—especially if your garage already has an unused 20A/240V or dryer outlet:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tight 4- to 6-hour utility super-off-peak TOU windows:** Many utilities drop electricity to $0.08–$0.12/kWh only between midnight and 6:00 AM, then jump to $0.32–$0.45/kWh during morning hours. A 9.15-hour Level 1 session spills over three hours into expensive billing, whereas a 3.81-hour Level 2 fill finishes cleanly inside the cheap window.",
+        "**Midday turnaround commuters:** Drivers who return home at noon after exhausting all 37 electric miles can restore 100% range by 4:00 PM on 3.3 kW Level 2—displacing $3.19 afternoon gasoline loops with $1.51–$2.14 electric runs.",
+        "**Freezing winter cabin preheating (15°F–25°F):** Preconditioning the cabin on a 1.44 kW 120V outlet pulls more wattage for the resistive heater than the wall delivers, slowly dipping battery charge before departure. A 3.3 kW Level 2 cord supplies heating power from the grid while keeping the pack topped off.",
+        "**Dual-voltage portable flexibility without hardwiring:** Pairing an **ETL-listed 16A Max 120V / 240V portable SAE J1772 cord with a 28-foot reach** handles standard 120V apartment or driveway outlets today and scales straight to the Escape's full 3.3 kW speed on a 240V NEMA 6-20 outlet later. Add a compact **12A–15A 120V AC NEMA 5-15 cord (FCC / IP65)** for everyday trunk backup, a **UL 2251 48A NACS-to-J1772 AC adapter** for hotel Tesla Destination Chargers, and a **40A 20ft J1772 extension cable (UL Cable / IP66)** when shared apartment pedestals sit two stalls away."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four-Step Charging Plan for Ford Escape Plug-In Hybrid Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Run two weeks on your existing 120V NEMA 5-15 garage outlet",
+          "text": "Verify the outlet sits on a dedicated 15A or 20A circuit without heavy garage freezers or sump pumps, and confirm 9.5 hours overnight reaches 100% by morning."
+        },
+        {
+          "name": "Audit your electric utility's off-peak TOU schedule",
+          "text": "If overnight discounted electricity lasts at least 9 hours, stick with 120V; if the cheap window is 4 to 6 hours long, a 20A/240V NEMA 6-20 circuit captures full savings in 3.81 hours."
+        },
+        {
+          "name": "Skip oversized 48A wallboxes unless planning a future BEV",
+          "text": "Because the Escape PHEV caps AC input at 3.3 kW, a 16A/240V portable cord matches the charge time of an expensive 48A hardwired station."
+        },
+        {
+          "name": "Skip paid $0.29–$0.34/kWh public or apartment Level 2 pedestals",
+          "text": "Because the Escape delivers 40 MPG on $3.45/gal regular gas ($0.0863/mi), any Level 2 rate above $0.2533/kWh costs more per mile than filling the gas tank."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 120V Level 1 vs. 240V Level 2 monthly costs, utility TOU windows, and winter penalties for your Ford Escape Plug-In Hybrid inside our **EV Cost-Per-Mile Calculator** or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Ford Escape Plug-In Hybrid on a regular 120V outlet?",
+      "a": "On a standard 120V NEMA 5-15 outlet limited by NEC Article 625 to 12A continuous (1.44 kW at the wall, or 1.224 kW net into the battery at 85% efficiency), the Ford Escape PHEV's 11.2 kWh usable pack charges from 0% to 100% in 9.15 hours mathematically, or roughly 9.5 hours real-world including end-of-charge cell balancing."
+    },
+    {
+      "q": "How fast does a Ford Escape Plug-In Hybrid charge on Level 2 (240V)?",
+      "a": "At its 3.3 kW maximum AC onboard charger rate (2.937 kW net into the battery at 89% efficiency), the Escape PHEV pulls 12.58 kWh from the wall and finishes a 0% to 100% charge in 3.81 hours (about 3 hours 49 minutes to 4 hours 10 minutes real-world), adding 9.7 miles of range per hour."
+    },
+    {
+      "q": "Does a 32A or 48A Level 2 charger charge the Escape PHEV faster than a 16A 240V cord?",
+      "a": "No. The Escape Plug-In Hybrid caps AC charging at 3.3 kW (~14A at 240V). A 16A/240V NEMA 6-20 portable cord delivers up to 3.84 kW—already exceeding the vehicle's onboard inverter limit—so a 32A or 48A wallbox finishes in the exact same 3.81 hours."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 on a Ford Escape Plug-In Hybrid?",
+      "a": "Because 240V Level 2 runs at 89% efficiency versus 85% for 120V Level 1, Level 2 saves 0.60 kWh per full fill (12.58 kWh vs. 13.18 kWh). At $0.17/kWh US residential electricity, that equals $0.10 per full charge—or just $2.72 per 1,000 electric miles ($32.69 per year)."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/mazda-cx90-phev-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/mazda-cx90-phev-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/volvo-xc60-recharge-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

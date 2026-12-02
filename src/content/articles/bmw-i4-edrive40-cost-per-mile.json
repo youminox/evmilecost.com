@@ -1,0 +1,200 @@
+{
+  "slug": "bmw-i4-edrive40-cost-per-mile",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/bmw-i4-edrive40-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "bmw i4 edrive40 cost per mile",
+  "title": "BMW i4 eDrive40 Cost Per Mile & Monthly Charging Spend",
+  "seoTitle": "BMW i4 eDrive40 Cost Per Mile & Monthly Charging Spend",
+  "metaDescription": "BMW i4 eDrive40 costs $0.039/mi ($38.52/mo) on off-peak TOU vs $0.170/mi on peak DC fast charging. Compare rates, losses, and use our EV calculator.",
+  "excerpt": "Calculate exact wall-to-wheel cost per mile and monthly charging bills for the 81.5 kWh BMW i4 eDrive40 across home TOU, apartment Level 2, and public DC fast chargers. Learn where electricity undercuts $4.15/gal premium gasoline and how renters avoid peak public markups.",
+  "quickAnswer": "At its 3.5 mi/kWh EPA rating (28.6 kWh/100 mi), the BMW i4 eDrive40 costs $0.039 per mile ($38.52/month for 1,000 miles) on $0.12/kWh overnight home TOU Level 2 power, $0.093 per mile ($93.10/month) on $0.29/kWh apartment garage Level 2, and $0.170 per mile ($170.21/month) on $0.56/kWh peak public DC fast charging after accounting for 11% AC or 6% DC charging losses. Against a 28 MPG sport sedan running on $4.15/gal premium gasoline ($0.148/mi), the i4 eDrive40 stays cheaper up to $0.462/kWh on mild-weather Level 2.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front view of a sleek metallic gray electric luxury sport sedan parked in a clean sunlit American townhouse carport plugged into a compact wall-mounted Level 2 EV charger, warm afternoon shadows on concrete driveway, crisp photography, zero text or logos",
+    "alt": "BMW i4 eDrive40 electric sport sedan charging at a residential Level 2 station"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "BMW i4 eDrive40 Efficiency and Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "The rear-wheel-drive **BMW i4 eDrive40** combines an **81.5 kWh** usable lithium-ion battery pack with an EPA efficiency rating of **3.5 mi/kWh** (**28.6 kWh/100 mi**, or 28.57 kWh/100 mi exact). Because US utility meters and public charging pedestals bill you for alternating or direct current drawn from the grid rather than net energy stored in the battery, accurate budgeting must include wall-to-wheel conversion and thermal losses."
+    },
+    {
+      "type": "p",
+      "text": "On a standard 120V Level 1 household outlet (85% efficiency, 15% loss), storing 28.57 kWh per 100 miles pulls **33.61 kWh** from the wall. Stepping up to a 240V Level 2 charger (89% efficiency, 11% loss) cuts wall draw to **32.10 kWh/100 mi**, while DC fast charging (94% efficiency, 6% loss) requires **30.40 kWh/100 mi**. At residential TOU rates, that 11% AC overhead adds barely four dollars a month, but on $0.34/kWh retail pedestals or $0.56/kWh fast chargers, conversion losses widen the gap significantly."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "1,000-Mile Monthly Baseline",
+      "text": "Covering 1,000 miles per month in mild 65°F–75°F weather draws **321.0 kWh** from a Level 2 charger or **304.0 kWh** at a DC fast charger. On $0.12/kWh overnight utility TOU, your monthly fuel spend is just **$38.52**—whereas relying on $0.56/kWh peak DC fast charging raises the exact same 1,000 miles to **$170.21**."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile Across 7 US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Whether the BMW i4 eDrive40 delivers steep operating savings over a turbocharged 4 Series Gran Coupe depends almost entirely on where you plug in. The table below maps wall-to-wheel math for 1,000 miles per month (12,000 miles annually) across all seven US benchmark charging tiers in mild temperatures."
+    },
+    {
+      "type": "table",
+      "caption": "BMW i4 eDrive40 Cost Per Mile & Monthly Spend (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "Monthly Bill",
+        "Annual Bill"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU (L2)", "$0.12", "89%", "32.10 kWh", "$0.039/mi", "$38.52", "$462.28"],
+        ["US Residential Avg (L2)", "$0.17", "89%", "32.10 kWh", "$0.055/mi", "$54.57", "$654.90"],
+        ["Home 120V Outlet (L1)", "$0.17", "85%", "33.61 kWh", "$0.057/mi", "$57.14", "$685.71"],
+        ["Apartment Shared Garage (L2)", "$0.29", "89%", "32.10 kWh", "$0.093/mi", "$93.10", "$1,117.17"],
+        ["Public Curbside / Retail L2", "$0.34", "89%", "32.10 kWh", "$0.109/mi", "$109.15", "$1,309.79"],
+        ["Public DC Fast Off-Peak", "$0.39", "94%", "30.40 kWh", "$0.119/mi", "$118.54", "$1,422.49"],
+        ["Public DC Fast Peak", "$0.56", "94%", "30.40 kWh", "$0.170/mi", "$170.21", "$2,042.55"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the narrow spread between $0.34/kWh curbside Level 2 (**$109.15/month**) and $0.39/kWh off-peak DC fast charging (**$118.54/month**). Because DCFC bypasses the i4's onboard AC-to-DC rectifier to achieve 94% efficiency, off-peak fast charging adds only **$9.39 per month** over retail Level 2. Apartment renters who mix free workplace Level 2 with occasional off-peak DCFC can easily hold monthly energy bills under $75—model your exact split in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Hot Summer A/C and Freezing Winter Cost Impact"
+    },
+    {
+      "type": "p",
+      "text": "Aerodynamic liftback styling helps the i4 eDrive40 slice through highway air, yet extreme temperatures still force extra energy into cabin HVAC and battery thermal management. In scorching 95°F+ summer traffic (1.13x energy multiplier, 13% penalty), efficiency slips from **3.50 mi/kWh** to **3.10 mi/kWh**. During freezing 15°F–25°F winter commutes (1.28x multiplier, 28% penalty), efficiency drops to **2.73 mi/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Climate Impact on 1,000 Miles/Month",
+      "headers": [
+        "Climate Band",
+        "Real Efficiency",
+        "Home TOU ($0.12 L2)",
+        "Apartment L2 ($0.29 L2)",
+        "Peak DCFC ($0.56 DC)"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F)", "3.50 mi/kWh", "$0.039/mi ($38.52/mo)", "$0.093/mi ($93.10/mo)", "$0.170/mi ($170.21/mo)"],
+        ["Hot Summer A/C (95°F+)", "3.10 mi/kWh", "$0.044/mi ($43.53/mo)", "$0.105/mi ($105.20/mo)", "$0.192/mi ($192.34/mo)"],
+        ["Freezing Winter (15°F–25°F)", "2.73 mi/kWh", "$0.049/mi ($49.31/mo)", "$0.119/mi ($119.17/mo)", "$0.218/mi ($217.87/mo)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Winter Peak DCFC Surge",
+      "text": "On overnight home TOU, freezing 15°F–25°F weather adds only **$10.79/month** ($49.31 vs. $38.52). On $0.56/kWh peak fast chargers, however, that same 28% winter penalty adds **$47.66/month**—pushing monthly fuel spend to **$217.87** ($0.218/mi)."
+    },
+    {
+      "type": "h2",
+      "text": "Gasoline Break-Even vs. Premium Sedans and Hybrids"
+    },
+    {
+      "type": "p",
+      "text": "A comparable 28 MPG luxury sport sedan burning **$4.15/gal premium gasoline** costs **$0.148/mi** (**$148.21/month**, or **$1,778.57/year**). Even a mainstream **28 MPG** sedan on **$3.45/gal regular gas** runs **$0.123/mi** (**$123.21/month**), while a **48 MPG** hybrid averages **$0.072/mi** (**$71.88/month**, or **$862.50/year**)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Break-even vs. 28 MPG Premium Gas ($4.15/gal):** Thanks to its 3.5 mi/kWh rating, the i4 eDrive40 beats premium gas anywhere Level 2 power costs less than **$0.462/kWh** in mild weather, or less than **$0.488/kWh** on mild-weather DCFC (**$0.381/kWh** in freezing winter).",
+        "**Break-even vs. 28 MPG Regular Gas ($3.45/gal):** The i4 eDrive40 stays cheaper than regular-grade gas up to **$0.384/kWh** on Level 2 and **$0.405/kWh** on mild DCFC.",
+        "**Home TOU Annual Savings:** At $0.12/kWh off-peak TOU ($462.28/yr) versus 28 MPG premium gas ($1,778.57/yr), you pocket **$109.69/month** (**$1,316.29/year**).",
+        "**Apartment L2 vs. Hybrid Reality:** At $0.29/kWh apartment garage rates ($1,117.17/yr), the i4 undercuts premium gas by **$55.11/month** ($661.40/yr), though a 48 MPG hybrid ($862.50/yr) costs $21.22/month less unless you access utility residential rates."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment & Garage Charging Playbook for the 81.5 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "The BMW i4 eDrive40 accepts up to **11.0 kW AC** through its **CCS1 / J1772** port and can access Tesla V3/V4 Superchargers via an approved NACS-to-CCS1 adapter. Because 3.5 mi/kWh stretches every kilowatt-hour further than heavier electric SUVs, apartment renters and townhouse drivers have multiple practical ways to lock in low per-mile costs."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match Charger Amperage to NEC 80% Circuit Limits",
+          "text": "Under National Electrical Code (NEC) continuous-load rules, a standard 15A/120V NEMA 5-15 outlet is capped at 12A continuous (1.44 kW wall, ~1.22 kW net after 15% L1 loss), restoring **51.4 miles** in a 12-hour overnight window—plenty for average US commutes, though a full 0%–100% fill takes ~66.6 hours. On a 50A/240V NEMA 14-50 outlet, 40A continuous (9.6 kW wall, ~8.54 kW net) adds ~30 miles per hour."
+        },
+        {
+          "name": "Use Right-to-Charge Laws for Assigned Parking",
+          "text": "If you rent in states with Right-to-Charge statutes—including California, Colorado, Florida, Maryland, New York, Oregon, and Washington—you may have the legal right to install a sub-metered Level 2 pedestal or dedicated NEMA 14-50 receptacle at your expense, trading $0.34/kWh retail rates for residential tariffs."
+        },
+        {
+          "name": "Pack Dual-Voltage and Adapter Hardware",
+          "text": "A portable dual-voltage charger like the Lectron Portable Level 1 & Level 2 EV Charger (16A–40A adjustable, swappable NEMA 5-15/14-50 plugs) handles rented garage outlets safely. Add a 48A/250V UL 2251 Tesla-to-J1772 adapter for apartment Tesla Wall Connectors, a 40A 20-foot J1772 extension cable when adjacent bays are blocked, and a 500A/1000V UL 2252 NACS-to-CCS1 adapter for Supercharger road trips."
+        },
+        {
+          "name": "Schedule Departure & Monitor Cold Tire PSI",
+          "text": "Set BMW's departure timer to finish charging during off-peak TOU windows while preconditioning the cabin from wall power, and keep tires inflated to door-jamb specs with a cordless 150 PSI digital inflator to avoid a 4%–8% rolling-resistance range hit."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Never Exceed 80% Continuous Breaker Load",
+      "text": "When using an adjustable 16A–40A portable EVSE in a rented garage, set output to **32A max on a 40A breaker** and **40A max on a 50A NEMA 14-50 breaker** per NEC Article 625 continuous-load rules. Running 40A on an undersized 40A circuit risks nuisance trips and receptacle overheating."
+    },
+    {
+      "type": "h2",
+      "text": "Compare the i4 Against Other Luxury EVs"
+    },
+    {
+      "type": "p",
+      "text": "Stepping up to the larger [BMW i5 eDrive40](/ev-cost-per-mile-by-model/bmw-i5-edrive40-cost-per-mile/) drops EPA efficiency slightly to 3.3 mi/kWh, adding $2.34–$10.32 per month depending on your rate tier, while switching to the flagship [BMW iX xDrive50](/ev-cost-per-mile-by-model/bmw-ix-xdrive50-cost-per-mile/) (2.8 mi/kWh) raises monthly spend by 25%. For highway trip planning, review our [BMW i5 eDrive40 fast charging cost breakdown](/ev-cost-per-mile-by-model/bmw-i5-edrive40-fast-charging-cost/) and [Mercedes-Benz EQB 300 4MATIC fast charging guide](/ev-cost-per-mile-by-model/mercedes-eqb-300-fast-charging-cost/)."
+    },
+    {
+      "type": "cta",
+      "text": "Enter your local electric utility tariff, monthly miles, and winter climate band into our EV Cost-Per-Mile Calculator to pinpoint your exact BMW i4 eDrive40 operating budget."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a full 0%–100% home charge cost on a BMW i4 eDrive40?",
+      "a": "Filling the entire 81.5 kWh usable pack on a 240V Level 2 charger (89% efficiency) draws 91.57 kWh from the utility meter. That costs $10.99 at $0.12/kWh overnight off-peak TOU, $15.57 at the $0.17/kWh US residential average, or $26.56 at a $0.29/kWh apartment shared Level 2 rate."
+    },
+    {
+      "q": "Can I commute with a BMW i4 eDrive40 using only a 120V apartment outlet?",
+      "a": "Yes, if you drive under 45–50 miles per day. At 12A continuous on a 120V/15A circuit (85% efficiency, ~1.22 kW net), a 12-hour overnight plug-in restores 14.69 kWh—about 51.4 miles of mild-weather range. High-mileage drivers should upgrade to a 240V NEMA 14-50 outlet or supplement with shared Level 2."
+    },
+    {
+      "q": "Why does the utility meter record more kWh than the BMW i4's 81.5 kWh battery size?",
+      "a": "Onboard AC-to-DC rectification, battery cooling pumps, and active vehicle electronics consume electricity before energy enters the cells. Real-world benchmarks show ~15% wall-to-battery loss on 120V Level 1 (85% efficiency), ~11% on 240V Level 2 (89% efficiency), and ~6% on DC fast charging (94% efficiency)."
+    },
+    {
+      "q": "Which adapter lets a BMW i4 eDrive40 charge at Tesla stations?",
+      "a": "The i4 uses a CCS1/J1772 port. For DC fast charging at V3/V4 Tesla Superchargers, use a UL 2252 compliant NACS-to-CCS1 adapter rated up to 500A/1000V DC. For AC Tesla Wall Connectors at apartments or hotels, you must use a separate UL 2251 48A/250V Tesla-to-J1772 AC adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/bmw-i5-edrive40-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/bmw-ix-xdrive50-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/mercedes-eqb-300-fast-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

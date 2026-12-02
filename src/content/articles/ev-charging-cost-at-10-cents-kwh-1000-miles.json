@@ -1,0 +1,284 @@
+{
+  "slug": "ev-charging-cost-at-10-cents-kwh-1000-miles",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1000-miles/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost at 10 cents per kwh 1000 miles",
+  "title": "EV Charging Cost at $0.10/kWh & 1,000 Miles/Month vs. Gas & Hybrid",
+  "seoTitle": "EV Charging Cost at $0.10/kWh & 1,000 Mi/Mo vs. Gas & Hybrid",
+  "metaDescription": "At $0.10/kWh and 1,000 mi/mo, a 3.6 mi/kWh EV costs $31.21/mo ($0.031/mi) vs. $123.21 gas & $71.88 hybrid. Check SUV, truck & L1 math in our EV Calculator.",
+  "excerpt": "Break down the exact monthly and annual cost of driving the US average of 1,000 miles per month on a $0.10/kWh electricity tariff after real charging losses. Compare sedans, SUVs, trucks, and apartment charging setups against gasoline and hybrid baselines.",
+  "quickAnswer": "Driving 1,000 miles/month (~33 miles/day) at $0.10/kWh in a 3.6 mi/kWh EV crossover stores 277.8 kWh and bills 312.1 kWh on Level 2 (89% efficiency)—costing $31.21/month ($0.031/mi, or $374.53/year). On a 120V Level 1 outlet (85% efficiency), billed energy reaches 326.8 kWh ($32.68/month), still saving $92.00/month ($1,104.04/year) versus a 28 MPG gas car ($123.21/mo) and $40.67/month versus a 48 MPG hybrid ($71.88/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic evening photograph of a white midsize electric crossover SUV charging inside an attached US suburban two-car garage with a glowing smart Level 2 wall connector on painted drywall, warm interior lighting, 28mm eye-level shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric crossover SUV plugged into a smart Level 2 home charger inside a suburban US garage at night"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Math Behind $0.10/kWh at 1,000 Miles/Month"
+    },
+    {
+      "type": "p",
+      "text": "**1,000 miles per month** (~231 miles/week, or 33 miles/day) represents the US average passenger vehicle mileage—and pairing it with a **$0.10/kWh** residential or off-peak Time-of-Use (TOU) electricity tariff delivers some of the lowest per-mile driving costs in North America. Utilities offering ~$0.10/kWh off-peak EV rates include **JEA (Jacksonville, FL)**, **AEP Ohio (Columbus)**, **AES Indiana (Indianapolis)**, **Nashville Electric Service**, and **Portland General Electric**, while public-power districts like **Memphis (MLGW)**, **Lincoln (LES)**, **Boise (Idaho Power)**, and **Tacoma/Spokane, WA** hover around $0.11/kWh flat."
+    },
+    {
+      "type": "p",
+      "text": "To get an accurate utility-bill forecast, divide battery energy by **wall-to-wheel charging efficiency**: **89% for Level 2 (240V)** and **85% for Level 1 (120V)**. In a **3.6 mi/kWh** benchmark SUV (such as a Tesla Model Y Long Range AWD or Kia Niro EV), driving 1,000 miles consumes **277.8 kWh stored**. At 89% L2 efficiency, your electric meter records **312.1 billed kWh ($31.21/month, $0.031/mi)**—roughly a quarter of the **$123.21/month** fuel bill for a 28 MPG gas car at $3.45/gallon."
+    },
+    {
+      "type": "h2",
+      "text": "1,000 Miles/Month Cost at $0.10/kWh by Vehicle Class & Climate"
+    },
+    {
+      "type": "p",
+      "text": "Aerodynamic sedans stretch $0.10/kWh electricity down below 3 cents per mile, while full-size electric trucks absorb higher kWh/100 mi consumption. Seasonal HVAC loads also shift your bill by **+13% in 95°F+ summer heat** and **+28% in 15°F–25°F freezing winters**:"
+    },
+    {
+      "type": "table",
+      "caption": "1,000 Miles/Month Cost at $0.10/kWh Across Vehicle Classes & Seasons (vs. $3.45/gal Gas)",
+      "headers": [
+        "Vehicle Class / Baseline",
+        "Stored / L2 Billed kWh",
+        "Mild L2 (89% Eff.)",
+        "Mild L1 (85% Eff.)",
+        "Summer (+13% L2)",
+        "Winter (+28% L2)",
+        "Annual Savings vs. 28 MPG"
+      ],
+      "rows": [
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "243.9 / 274.0 kWh",
+          "$27.40/mo ($0.027/mi)",
+          "$28.69/mo ($0.029/mi)",
+          "$30.97/mo",
+          "$35.08/mo ($0.035/mi)",
+          "$1,149.71/yr"
+        ],
+        [
+          "Crossover EV SUV (3.6 mi/kWh)",
+          "277.8 / 312.1 kWh",
+          "$31.21/mo ($0.031/mi)",
+          "$32.68/mo ($0.033/mi)",
+          "$35.27/mo",
+          "$39.95/mo ($0.040/mi)",
+          "$1,104.04/yr"
+        ],
+        [
+          "Midsize AWD EV SUV (3.0 mi/kWh)",
+          "333.3 / 374.5 kWh",
+          "$37.45/mo ($0.037/mi)",
+          "$39.22/mo ($0.039/mi)",
+          "$42.32/mo",
+          "$47.94/mo ($0.048/mi)",
+          "$1,029.13/yr"
+        ],
+        [
+          "Full-Size EV Truck (2.5 mi/kWh)",
+          "400.0 / 449.4 kWh",
+          "$44.94/mo ($0.045/mi)",
+          "$47.06/mo ($0.047/mi)",
+          "$50.79/mo",
+          "$57.53/mo ($0.058/mi)",
+          "$939.25/yr"
+        ],
+        [
+          "48 MPG Hybrid ($3.45/gal)",
+          "20.8 gal/mo",
+          "$71.88/mo ($0.072/mi)",
+          "N/A",
+          "~$71.88/mo",
+          "~$80.50/mo",
+          "$616.07/yr"
+        ],
+        [
+          "28 MPG Gas Car ($3.45/gal)",
+          "35.7 gal/mo",
+          "$123.21/mo ($0.123/mi)",
+          "N/A",
+          "~$123.21/mo",
+          "~$130.00/mo",
+          "Baseline"
+        ],
+        [
+          "28 MPG Premium Gas ($4.15/gal)",
+          "35.7 gal/mo",
+          "$148.21/mo ($0.148/mi)",
+          "N/A",
+          "~$148.21/mo",
+          "~$156.00/mo",
+          "-$300.00/yr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Over 12,000 annual miles, a **$0.10/kWh** Level 2 driver in a compact sedan spends just **$328.86/year**—saving **$1,149.71/year** against a 28 MPG regular-gas car and **$533.64/year** against a 48 MPG hybrid. Even in freezing winter conditions (+28%), a 3.6 mi/kWh crossover spends only **$39.95/month ($0.040/mi)**."
+    },
+    {
+      "type": "h2",
+      "text": "$0.10/kWh Home Charging vs. Apartment & Public Fast-Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At 1,000 miles/month, the cost penalty for losing access to $0.10/kWh home power and relying on commercial public networks grows to over **$1,600 per year**:"
+    },
+    {
+      "type": "table",
+      "caption": "1,000 Miles/Month Cost: $0.10/kWh Home Tier vs. US Apartment & Public Rates (3.6 mi/kWh SUV)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Billed kWh / Mo",
+        "Monthly Cost",
+        "Cost / Mile",
+        "Annual Cost (12,000 mi)"
+      ],
+      "rows": [
+        [
+          "Target Rate ($0.10/kWh Level 2)",
+          "$0.10/kWh @ 89%",
+          "312.1 kWh",
+          "$31.21/mo",
+          "$0.031/mi",
+          "$374.53/yr"
+        ],
+        [
+          "Target Rate ($0.10/kWh 120V L1)",
+          "$0.10/kWh @ 85%",
+          "326.8 kWh",
+          "$32.68/mo",
+          "$0.033/mi",
+          "$392.16/yr"
+        ],
+        [
+          "US Residential Avg (Level 2)",
+          "$0.17/kWh @ 89%",
+          "312.1 kWh",
+          "$53.06/mo",
+          "$0.053/mi",
+          "$636.70/yr"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh @ 89%",
+          "312.1 kWh",
+          "$90.51/mo",
+          "$0.091/mi",
+          "$1,086.14/yr"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh @ 89%",
+          "312.1 kWh",
+          "$106.12/mo",
+          "$0.106/mi",
+          "$1,273.41/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh @ 94%",
+          "295.5 kWh",
+          "$115.25/mo",
+          "$0.115/mi",
+          "$1,382.98/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh @ 94%",
+          "295.5 kWh",
+          "$165.48/mo",
+          "$0.165/mi",
+          "$1,985.82/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 1,000 Miles/Month Hits the 120V Level 1 Overnight Ceiling",
+      "text": "At 1,000 miles/month (~33 miles/day), a 3.6 mi/kWh SUV requires **10.4 billed kWh/day** on Level 2 or **10.9 billed kWh/day** on Level 1. A standard **120V/15A outlet (1.44 kW)** delivers roughly **11.5 billed kWh over an 8-hour night**—meaning zero margin for tight 6-hour utility TOU windows or **15°F winter driving** (+28% = 13.9 billed kWh/day). Stepping up to **240V Level 2** recovers 33 miles in ~70–90 minutes inside any $0.10/kWh overnight window."
+    },
+    {
+      "type": "h2",
+      "text": "PHEV Break-Even Math & Apartment Submetering Reality"
+    },
+    {
+      "type": "p",
+      "text": "For plug-in hybrid drivers commuting ~33 miles/day, **$0.10/kWh** electricity unlocks huge per-mile savings as long as you plug in nightly. A **Toyota RAV4 Prime** (2.9 mi/kWh electric, 38 MPG hybrid) runs **$0.039/mile** on Level 2 at $0.10/kWh versus **$0.091/mile** on $3.45/gal regular gas—cutting fuel spend by **$52.00/month** if most daily miles stay electric. Even a **Toyota Prius Prime** (4.0 mi/kWh, 52 MPG) beats gas at **$0.028/mile** vs. **$0.066/mile**."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Apartment Submetering vs. Flat EV Spot Fees:** If your complex offers submetered $0.10–$0.12/kWh power plus a **$35/month EV spot surcharge**, your total (**$66.21/mo**) still beats **$0.29/kWh** shared L2 pedestals (**$90.51/mo**) and **$0.56/kWh** peak DCFC (**$165.48/mo**) by nearly **$100/month**.",
+        "**Right-to-Charge Utility Rate Pass-Through:** In states with Right-to-Charge protections (CA, NY, CO, MD, VA, FL, NJ), HOA and condo boards generally cannot mark up submetered residential electricity above local utility tariffs.",
+        "**DCFC Membership Break-Even:** If an apartment renter only accesses $0.10/kWh charging at a friend's or family member's garage half the time and relies on DCFC for the other 500 miles (~148 kWh), paid memberships like Electrify America Pass+ ($7/mo) or EVgo PlusMAX ($12.99/mo) typically break even around 120–150 DCFC kWh/month."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC Article 625 80% Rule & Utility TOU Hardware Eligibility",
+      "text": "Under **NEC Article 625**, EV chargers are continuous loads capped at **80% of circuit capacity**: a plug-in **NEMA 14-50** outlet on a 50A breaker supports a maximum **40A (9.6 kW)** output, whereas 48A–50A charging requires **hardwiring on a 60A–70A breaker**. Many utilities offering **$0.10/kWh** off-peak EV rates or $250–$500 EVSE rebates also require **UL Listed and ENERGY STAR certified** smart chargers to verify overnight charging telemetry."
+    },
+    {
+      "type": "h2",
+      "text": "How to Capture 100% of Your 1,000 Miles at $0.10/kWh"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install or Plug Into a Smart TOU-Capable Level 2 Charger",
+          "text": "At 312.1 billed kWh/month, a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** pulls your utility's exact off-peak schedule automatically and recovers daily commutes in under 90 minutes. Renters with access to dryer or garage outlets can deploy a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)**."
+        },
+        {
+          "name": "Eliminate Daytime Peak Leakage",
+          "text": "Utilities with $0.10/kWh overnight EV plans often charge **$0.28–$0.45/kWh** between **4:00 PM and 9:00 PM**. Shifting just 100 monthly kWh into peak hours adds **$18–$35/month** to your electric bill for zero extra miles."
+        },
+        {
+          "name": "Audit Your Seasonal Buffer Before Winter",
+          "text": "Set a **$40/month** electricity reserve for freezing winter months on a 3.6 mi/kWh SUV (or **$58/month** for a 2.5 mi/kWh EV truck) and trigger cabin preheating while plugged in 15 minutes before departure."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly mileage, utility TOU schedule, and public-charging split through our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is the electric bill for 1,000 miles per month at $0.10/kWh?",
+      "a": "For a 3.6 mi/kWh EV crossover, 1,000 miles requires 277.8 kWh stored in the pack. Factoring in 11% Level 2 conversion losses (89% efficiency), your utility bills 312.1 kWh—totaling $31.21/month ($0.031/mile, or $374.53/year). A 4.1 mi/kWh compact sedan drops to $27.40/month, while a 2.5 mi/kWh EV truck bills $44.94/month."
+    },
+    {
+      "q": "Can I charge 1,000 miles/month on a standard 120V outlet at $0.10/kWh?",
+      "a": "Barely in mild weather, and poorly in winter or on TOU plans. On 120V Level 1 (85% efficiency), 1,000 miles bills 326.8 kWh ($32.68/month), or ~10.9 kWh/day—requiring nearly 8 full hours every night at 1.44 kW. A 240V Level 2 unit ensures 100% of charging fits inside short 6-hour $0.10/kWh off-peak windows and covers +28% winter cold demand."
+    },
+    {
+      "q": "How much money does $0.10/kWh save vs. gas and public DC fast charging at 1,000 miles/month?",
+      "a": "A 3.6 mi/kWh EV at $0.10/kWh ($31.21/mo) saves $92.00/month ($1,104.04/year) compared to a 28 MPG regular-gas car at $3.45/gal ($123.21/mo), $40.67/month compared to a 48 MPG hybrid ($71.88/mo), and $134.27/month ($1,611.29/year) compared to $0.56/kWh peak public DC fast charging ($165.48/mo)."
+    },
+    {
+      "q": "Is a $0.10/kWh home rate worth paying a monthly apartment EV spot fee for 1,000 miles?",
+      "a": "Yes, if the fee stays reasonable. Paying $31.21/month in $0.10/kWh electricity plus a $35/month dedicated parking premium equals $66.21/month—still $24.30/month cheaper than a $0.29/kWh shared apartment pedestal ($90.51/mo) and $99.27/month cheaper than peak DC fast charging ($165.48/mo)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-12-cents-kwh-1000-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-12-cents-kwh-1500-miles/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-15-cents-kwh-1500-miles/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

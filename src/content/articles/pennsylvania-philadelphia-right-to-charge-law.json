@@ -1,0 +1,213 @@
+{
+  "slug": "pennsylvania-philadelphia-right-to-charge-law",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/pennsylvania-philadelphia-right-to-charge-law/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "pennsylvania & philadelphia right to charge law ev",
+  "title": "Pennsylvania & Philadelphia: Right-to-Charge Law for Apartment Renters & Condos",
+  "seoTitle": "Pennsylvania & Philadelphia Right-to-Charge Law: Condo & Renter Guide",
+  "metaDescription": "Pennsylvania & Philadelphia Right-to-Charge guide: 68 Pa.C.S. condo rules, PPA curbside permits & $0.059/mi PECO math. Run our Charging Comparator.",
+  "excerpt": "Learn why Pennsylvania has no statewide Right-to-Charge law yet, how condo boards govern chargers under 68 Pa.C.S. Chapter 31, and where Philadelphia's PPA curbside rules apply. Compare PECO Energy residential and TOU charging costs against $0.53/kWh local public fast charging.",
+  "quickAnswer": "Pennsylvania has no statewide Right-to-Charge statute forcing condo boards or apartment landlords to approve EV charger installations, so approvals rely on condominium Declarations under 68 Pa.C.S. Chapter 31 and written landlord agreements. In Philadelphia, securing a resident-metered Level 2 circuit on PECO Energy's $0.19/kWh residential rate ($59.30/mo mild, $75.91/mo winter) or $0.12/kWh TOU ($37.45/mo) saves $97.32 to $119.17/month versus $0.53/kWh local DCFC ($156.62/mo mild), paying back a $1,200 NEMA 6-20 install in 10.1 to 12.3 months.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime photograph of a Philadelphia brick-and-concrete condominium courtyard parking garage showing an electric crossover parked in a deeded space beside painted steel conduit and a wall-mounted Level 2 charger box, crisp Mid-Atlantic autumn sunlight, 35mm architectural framing, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric crossover plugged into a wall-mounted Level 2 charger inside a Philadelphia condominium parking garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Pennsylvania Right-to-Charge Law: What 68 Pa.C.S. & Philadelphia Rules Say"
+    },
+    {
+      "type": "p",
+      "text": "Unlike neighboring New Jersey or New York, **Pennsylvania does not currently have an enacted statewide Right-to-Charge law** guaranteeing apartment renters or condominium owners a statutory right to install EV charging stations. While General Assembly proposals have sought to amend Pennsylvania's **Uniform Condominium Act (68 Pa.C.S. Chapter 31, such as proposed § 3224)** to bar unreasonable association denials, those bills have not become enforceable law."
+    },
+    {
+      "type": "p",
+      "text": "As a result, governance falls squarely on your community's recorded Declaration, Bylaws, and rules under **68 Pa.C.S. Chapter 31** (or the Uniform Planned Community Act for townhome HOAs). Because shared parking garages, exterior walls, and main electrical rooms are **common elements** or **limited common elements**, condo boards can legally block unapproved wiring—and private Philadelphia apartment landlords hold complete lease discretion. Locally, Philadelphia enforces municipal maintenance rules requiring multi-family and commercial parking lots with **10 or more spaces** to keep existing EV chargers operational, and the **Philadelphia Parking Authority (PPA) and Department of Streets** offer a **right-of-way curbside charger permit** strictly for eligible rowhome street frontages (not private condo or apartment garages)."
+    },
+    {
+      "type": "h2",
+      "text": "Philadelphia & PECO Energy Cost Math vs. $0.53/kWh Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Even without statutory leverage, Philadelphia's high public fast-charging prices give residents powerful financial motivation to negotiate stall access. Under **PECO Energy** residential tariffs in Philadelphia and southeastern Pennsylvania, standard electricity averages **$0.19/kWh**, overnight off-peak Time-of-Use (**TOU**) rates average **$0.12/kWh**, shared apartment Level 2 pedestals average **$0.29/kWh**, and Philadelphia public DC fast charging (**DCFC**) averages **$0.53/kWh** (reaching **$0.56/kWh** at peak stations)."
+    },
+    {
+      "type": "p",
+      "text": "Applying standard **wall-to-wheel losses** (**85% Level 1**, **89% Level 2**, **94% DCFC**), driving **1,000 mild-weather miles/month** in a **3.6 mi/kWh** EV requires **326.80 wall kWh** on Level 1, **312.11 wall kWh** on Level 2, and **295.51 wall kWh** on DCFC. During **15°F–25°F Mid-Atlantic winter cold snaps**, the **1.28x (+28%) consumption penalty** raises wall demand to **418.30 kWh** (L1), **399.50 kWh** (L2), and **378.25 kWh** (DCFC)."
+    },
+    {
+      "type": "table",
+      "caption": "Philadelphia & PECO Energy EV Charging Cost Matrix (3.6 mi/kWh EV, 1,000 Miles/Month)",
+      "headers": [
+        "Philadelphia Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "15°F–25°F Winter (1.28x)",
+        "Savings vs. $0.53 Philly DCFC"
+      ],
+      "rows": [
+        [
+          "PECO Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.037/mi",
+          "$37.45/mo",
+          "$47.94/mo ($0.048/mi)",
+          "Saves $119.17/mo mild"
+        ],
+        [
+          "PECO Standard Residential (Level 2)",
+          "$0.19",
+          "89%",
+          "$0.059/mi",
+          "$59.30/mo",
+          "$75.91/mo ($0.076/mi)",
+          "Saves $97.32/mo mild"
+        ],
+        [
+          "PECO Standard 120V Outlet (Level 1)",
+          "$0.19",
+          "85%",
+          "$0.062/mi",
+          "$62.09/mo",
+          "$79.48/mo ($0.079/mi)",
+          "Saves $94.53/mo mild"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29",
+          "89%",
+          "$0.091/mi",
+          "$90.51/mo",
+          "$115.86/mo ($0.116/mi)",
+          "Saves $66.11/mo mild"
+        ],
+        [
+          "Public Curbside / Garage Level 2",
+          "$0.34",
+          "89%",
+          "$0.106/mi",
+          "$106.12/mo",
+          "$135.83/mo ($0.136/mi)",
+          "Saves $50.50/mo mild"
+        ],
+        [
+          "Philadelphia Public DCFC ($0.53/kWh)",
+          "$0.53",
+          "94%",
+          "$0.157/mi",
+          "$156.62/mo",
+          "$200.47/mo ($0.200/mi)",
+          "Baseline ($0 savings)"
+        ],
+        [
+          "28 MPG Gas Benchmark ($3.58/gal)",
+          "N/A",
+          "ICE",
+          "$0.128/mi",
+          "$127.86/mo",
+          "$127.86/mo",
+          "Beats $0.53 DCFC by $28.76/mo"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Philadelphia $0.410/kWh Gas Break-Even & Condo Payback Math",
+      "text": "With local regular gasoline at **$3.58/gal** (**$127.86/month** at 28 MPG; **$74.58/month** in a 48 MPG hybrid), a 3.6 mi/kWh EV breaks even with 28 MPG gas at **$0.410/kWh** on Level 2 mild (**$0.320/kWh** in 15°F–25°F winters) and **$0.433/kWh** on DCFC (**$0.338/kWh** winter). Relying on **$0.53/kWh** Philadelphia DCFC costs **$28.76/month more** than gasoline in mild weather and **$72.61/month more** in winter. Meanwhile, a **$1,200 NEMA 6-20** home install pays back in **12.3 months** at **$0.19/kWh** (**10.1 months** on **$0.12/kWh** PECO TOU), and a **$2,800** sub-meter pull pays back in **28.8 months** (standard) or **23.5 months** (TOU)."
+    },
+    {
+      "type": "h2",
+      "text": "Insurance, L&I Permits & PECO EVsmart Multi-Unit Incentives"
+    },
+    {
+      "type": "p",
+      "text": "Because Pennsylvania condo boards can enforce strict common-element rules under **68 Pa.C.S. Chapter 31**, your architectural application must eliminate every liability excuse before the board votes. Boards typically mandate: (1) a Philadelphia-licensed electrical contractor pulling **Department of Licenses and Inspections (L&I)** electrical permits, (2) compliance with **NEC Article 625** (**80% continuous load limits** and **NEC 625.54 GFCI protection** on garage receptacles), (3) an HO-6 liability umbrella endorsement (commonly **$1,000,000**) naming the condo association as additional insured, and (4) a recorded covenant stating the owner pays all installation, sub-metering, and maintenance costs."
+    },
+    {
+      "type": "p",
+      "text": "If your condo association or apartment landlord wants to serve multiple stalls instead of one deeded space, point them to **PECO's EVsmart Charging Rebate** programs (administered with the Center for Sustainable Energy), which offer commercial Level 2 and Public Benefit incentives—including enhanced funding inside designated **Environmental Justice Areas (EJAs)**—provided pre-approval is secured before purchasing hardware."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Approval Strategy for Philadelphia Condos & Renters"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Review your 68 Pa.C.S. Declaration & identify meter proximity",
+          "text": "Check how your deeded stall or assigned carport connects to either your unit meter room or the condo's house panel, and verify whether your block sits in a PECO EVsmart EJA zone."
+        },
+        {
+          "name": "Pitch a 16A NEMA 6-20 or NEC 625.42 load-sharing controller",
+          "text": "Older Philadelphia brick walk-ups and concrete garages rarely have spare **50A** capacity; proposing a **16A continuous NEMA 6-20 (3.84 kW)** circuit or **NEC 625.42 EMS** load sharing avoids **$5,000+** service upgrades."
+        },
+        {
+          "name": "Assemble a complete COI + L&I permit + sub-meter packet",
+          "text": "Follow our [HOA Right-to-Charge request packet](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/) with an **ANSI C12.20** revenue sub-meter or Wi-Fi kWh billing plan so neighbors never subsidize your electricity."
+        },
+        {
+          "name": "For renters, offer a $65–$75/mo 120V addendum or check PPA curbside eligibility",
+          "text": "Apartment tenants can pitch **$62.09–$79.48/mo** cost-recovery math using our [landlord outlet proposal guide](/apartment-ev-charging-guides/how-to-ask-apartment-landlord-for-ev-outlet/), while rowhome owners without off-street parking can explore **PPA / Streets Dept.** curbside permits."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware for Shared Philadelphia Garages & Courtyards"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable **NEMA 5-15** and **NEMA 14-50** plugs with **16A–40A** current limiting let you comply with tight Philadelphia sub-panel limits on either 120V or 240V outlets.",
+        "**Weatherproof Steel EV Charger Lockbox (Universal Fit, NEMA 3R Cold-Rolled Steel / IP65, J1772 / NACS):** Protects plug-in EVSE hardware inside shared Center City or University City courtyard stalls with a combination key lock.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (11,000 lb Load, ADA Slope / Rubber, Universal Cord):** Prevents trip hazards across narrow shared walkways in private apartment courtyards without interfering with vehicle tires."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Philadelphia PECO rate tier, winter cold penalty, and condo install payback in our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Pennsylvania or Philadelphia have a Right-to-Charge law for condos or apartments?",
+      "a": "No. Pennsylvania has not enacted a statewide Right-to-Charge statute, and bills amending Title 68 (68 Pa.C.S. Chapter 31) remain un-enacted. Condo installations depend on association board approval under your Declaration and Bylaws, while apartment renters need written landlord consent."
+    },
+    {
+      "q": "Can Philadelphia apartment renters use the PPA curbside EV charger permit?",
+      "a": "Philadelphia's Department of Streets and PPA right-of-way curbside permit applies to eligible residential rowhome property owners installing approved curbside hardware in front of their own home—not private apartment complex parking lots or multi-family condo garages."
+    },
+    {
+      "q": "How much does home Level 2 charging on PECO Energy save vs. Philadelphia public DCFC?",
+      "a": "Driving 1,000 mild miles/month in a 3.6 mi/kWh EV costs $59.30/month on PECO's $0.19/kWh standard rate (or $37.45/month on $0.12/kWh TOU) versus $156.62/month on $0.53/kWh Philadelphia DCFC—saving $97.32 to $119.17/month ($1,168 to $1,430/year)."
+    },
+    {
+      "q": "What does Philadelphia's EV parking enforcement rule cover for multi-family lots?",
+      "a": "Philadelphia enforces maintenance standards on commercial and multi-family parking facilities with 10 or more spaces that already operate EV charging stations, penalizing operators who allow installed chargers to remain broken or non-functional—though it does not force existing buildings to install new stations."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/north-carolina-charlotte-right-to-charge-law/",
+    "/apartment-ev-charging-guides/north-carolina-charlotte-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/tennessee-nashville-high-rise-condo-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

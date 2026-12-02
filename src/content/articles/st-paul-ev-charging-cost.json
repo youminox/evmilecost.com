@@ -1,0 +1,265 @@
+{
+  "slug": "st-paul-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/st-paul-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost st. paul mn",
+  "title": "EV Charging Cost in St. Paul, MN: Home vs. Public",
+  "seoTitle": "St. Paul, MN EV Charging Cost: Xcel Energy TOU vs. Winter",
+  "metaDescription": "St. Paul EV charging drops to $0.025/mi ($24.97/mo) on Xcel Energy TOU vs. $0.145/mi DCFC and $3.28/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Xcel Energy's $0.08/kWh off-peak EV program makes St. Paul home charging nearly 80% cheaper than $3.28/gal Minnesota gas, even before winter adjustments. Compare Xcel TOU, apartment Level 2 garages, and 15°F–25°F cold-weather kWh penalties.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in St. Paul, MN costs just $24.97/mo ($0.0250/mi) on Xcel Energy's $0.08/kWh off-peak EV TOU rate or $46.82/mo ($0.0468/mi) on $0.15/kWh standard residential power—saving $70.33 to $92.17/mo against $3.28/gal gas ($117.14/mo at 28 MPG). Apartment shared Level 2 ($0.27/kWh) runs $84.27/mo mild ($107.87/mo in freezing winter), while $0.49/kWh public DC fast charging hits $144.80/mo mild and $185.34/mo in winter.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp late-afternoon winter photograph of a dark gray electric crossover parked in a clean residential driveway beside a snow-lined brick home in St. Paul, Minnesota, connected to a frost-resistant Level 2 wall charger with bare oak trees in soft sunlight, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark gray electric crossover charging in a snow-lined residential driveway in St. Paul, Minnesota"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Xcel Energy Electricity Rates vs. $3.28/gal St. Paul Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "St. Paul EV drivers enjoy one of the best overnight utility programs in the Midwest: **Xcel Energy** standard residential electricity averages **$0.15/kWh**, while off-peak EV Time-of-Use (**TOU**) schedules drop overnight charging to **$0.08/kWh**. Against **$3.28/gal** Twin Cities regular gasoline—which puts a **28 MPG** ICE sedan at **$0.1171/mi ($117.14 per 1,000 miles)** and a **48 MPG** hybrid at **$0.0683/mi ($68.33/mo)**—Xcel overnight power saves more than **$92/month**."
+    },
+    {
+      "type": "p",
+      "text": "Because AC and DC chargers always incur conversion losses, our calculations apply **85% wall-to-wheel efficiency** for 120V Level 1, **89%** for 240V Level 2, and **94%** for public DC fast charging. A benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "St. Paul EV Charging Cost by Tier and Minnesota Winter Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Extended **15°F–25°F** Ramsey County winters add **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to real-world kWh consumption for cabin resistance or heat-pump heating and battery thermal conditioning, while occasional **95°F+** July heatwaves add **13%** (`1.13x`). Even with the full `+28%` winter penalty applied, Xcel TOU stays at **$31.96/mo**—still **$85.18/mo cheaper** than winter gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "St. Paul, MN 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Xcel Energy / Local)",
+        "Rate & Efficiency",
+        "Mild $/mi (Mo)",
+        "95°F+ Summer 1.13x",
+        "15°F–25°F Winter 1.28x",
+        "Mild vs. $3.28/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.15/kWh (85%)",
+          "$0.0490/mi ($49.02)",
+          "$0.0554/mi ($55.39)",
+          "$0.0627/mi ($62.75)",
+          "Saves $68.12/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Xcel)",
+          "$0.08/kWh (89%)",
+          "$0.0250/mi ($24.97)",
+          "$0.0282/mi ($28.21)",
+          "$0.0320/mi ($31.96)",
+          "Saves $92.17/mo"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.15/kWh (89%)",
+          "$0.0468/mi ($46.82)",
+          "$0.0529/mi ($52.90)",
+          "$0.0599/mi ($59.93)",
+          "Saves $70.33/mo"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.27/kWh (89%)",
+          "$0.0843/mi ($84.27)",
+          "$0.0952/mi ($95.22)",
+          "$0.1079/mi ($107.87)",
+          "Saves $32.87/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $11.03/mo"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.49/kWh (94%)",
+          "$0.1448/mi ($144.80)",
+          "$0.1636/mi ($163.62)",
+          "$0.1853/mi ($185.34)",
+          "Costs $27.66/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "St. Paul Break-Even: $0.375/kWh on L2 and $0.396/kWh on DCFC",
+      "text": "At **$3.28/gal** gas (`$117.14/mo` for 28 MPG), a 3.6 mi/kWh Model Y breaks even at **$0.375/kWh** on Level 2 and **$0.396/kWh** on DCFC. Walk-up **$0.49/kWh** Twin Cities DC fast charging (`$144.80/mo` mild, **$185.34/mo** in freezing winter) costs **$27.66 to $68.20/mo more** than gas. By contrast, Xcel `$0.08/kWh` TOU (`$24.97/mo` mild, `$31.96/mo` winter) beats even a 48 MPG hybrid (`$68.33/mo`) all year long."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Monthly Fueling Math in St. Paul"
+    },
+    {
+      "type": "p",
+      "text": "Every EV powertrain shines on Xcel Energy's `$0.08/kWh` TOU tariff: a **Tesla Model 3 RWD** (`4.3 mi/kWh`) runs **$20.90/mo**, a **Chevy Equinox EV FWD** (`3.4 mi/kWh`) costs **$26.44/mo**, and a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) costs **$40.86/mo**—versus **$236.94/mo** on `$0.49/kWh` public DCFC. Look closely at **PHEV** break-even math too: with `$3.28/gal` gas, a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.0863/mi**) breaks even at **$0.223/kWh** on Level 2, and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0631/mi**) breaks even at **$0.225/kWh**. Both save substantially on Xcel home rates (`$0.08–$0.15/kWh`), whereas **$0.27/kWh** apartment L2 (`$0.1046/mi` RAV4 Prime, `$0.0758/mi` Prius Prime) costs more per mile than gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "1,000-Mile Monthly Fueling Cost Across Popular EVs & PHEVs in St. Paul, MN (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Xcel TOU ($0.08)",
+        "Xcel Res ($0.15)",
+        "Apt L2 ($0.27)",
+        "Public DCFC ($0.49)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$20.90/mo ($0.021/mi)",
+          "$39.20/mo ($0.039/mi)",
+          "$70.55/mo ($0.071/mi)",
+          "$121.23/mo ($0.121/mi)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$21.92/mo ($0.022/mi)",
+          "$41.11/mo ($0.041/mi)",
+          "$73.99/mo ($0.074/mi)",
+          "$127.14/mo ($0.127/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$24.97/mo ($0.025/mi)",
+          "$46.82/mo ($0.047/mi)",
+          "$84.27/mo ($0.084/mi)",
+          "$144.80/mo ($0.145/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo ($0.026/mi)",
+          "$49.57/mo ($0.050/mi)",
+          "$89.23/mo ($0.089/mi)",
+          "$153.32/mo ($0.153/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo ($0.029/mi)",
+          "$54.37/mo ($0.054/mi)",
+          "$97.86/mo ($0.098/mi)",
+          "$168.15/mo ($0.168/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo ($0.041/mi)",
+          "$76.61/mo ($0.077/mi)",
+          "$137.90/mo ($0.138/mi)",
+          "$236.94/mo ($0.237/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.0863/mi)",
+          "$0.0310/mi EV",
+          "$0.0581/mi EV",
+          "$0.1046/mi EV (gas cheaper)",
+          "Gas cheaper above $0.223/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0631/mi)",
+          "$0.0225/mi EV",
+          "$0.0421/mi EV",
+          "$0.0758/mi EV (gas cheaper)",
+          "Gas cheaper above $0.225/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "St. Paul Renters, Xcel Off-Peak Programs & Winter Hardware Limits"
+    },
+    {
+      "type": "p",
+      "text": "In Highland Park, Summit Hill, and Lowertown multifamily buildings, accessing a dedicated 120V garage outlet or `$0.27/kWh` shared Level 2 stall slashes fueling costs by **$60 to $96/mo** compared to `$0.49/kWh` public DCFC. Even an overnight 120V trickle outlet on Xcel's `$0.15/kWh` residential tier runs just **$49.02/mo** (`$62.75/mo` in winter). Review utility incentives and condo guidance in our [Xcel Energy EV Accelerate at Home guide](/ev-charging-rebates-and-incentives/xcel-energy-ev-accelerate-at-home-colorado-mn/), [Minnesota EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/minnesota-ev-registration-fee-and-charging-rebates/), and [Twin Cities Right-to-Charge guide](/apartment-ev-charging-guides/minnesota-twin-cities-right-to-charge-law/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rules & Twin Cities Winter Hardware",
+      "text": "Always size portable EV charging to **NEC 80% continuous-load limits**: **12A max** on a 15A 120V garage outlet, **24A max** on a 30A 240V circuit, and **40A max** on a 50A **NEMA 14-50** plug. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** handles Minnesota snow and slush while swapping seamlessly between **NEMA 5-15** and **14-50** outlets. For I-94 and I-35 trips, CCS1 drivers should carry a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)** to use Tesla V3/V4 Superchargers, while NACS drivers using ChargePoint, Blink, or FLO stalls need an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "Strategies to Keep St. Paul EV Costs Near $25–$32/Month"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in Xcel Energy's off-peak EV TOU:** Dropping from `$0.15/kWh` residential to `$0.08/kWh` TOU cuts Model Y charging from **$46.82/mo to $24.97/mo** (`$31.96/mo` in winter)—saving **$21.85 to $27.97/mo**.",
+        "**Precondition battery & cabin while plugged in:** Drawing winter heat from your Xcel circuit prevents heavy battery draw during cold mornings along I-94.",
+        "**Use a 25% DCFC membership pass for corridor travel:** On `$0.49/kWh` stations, a **$7/mo** pass drops rates by **$0.1225/kWh** down to **$0.3675/kWh**—clearing the `$0.396/kWh` gas threshold and breaking even at **57.1 wall kWh/mo** (~**1.19 Model Y 20%–80% sessions**).",
+        "**Switch PHEVs to gas at $0.27/kWh apartment stalls:** With `$3.28/gal` gas, running hybrid mode beats `$0.27/kWh` apartment Level 2 once your PHEV's overnight home charge is depleted."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Activate Xcel Energy off-peak EV charging on your meter",
+          "text": "Overnight $0.08/kWh pricing drops 1,000-mile fueling to $24.97/mo mild and $31.96/mo even in 15°F–25°F winters."
+        },
+        {
+          "name": "Secure covered garage 120V or Level 2 access before January",
+          "text": "Moving off $0.49/kWh winter DCFC ($185.34/mo) onto apartment L2 ($107.87/mo) or 120V ($62.75/mo) saves $77 to $123/mo."
+        },
+        {
+          "name": "Subscribe to a $7/mo DCFC pass only when fast-charging 58+ wall kWh/mo",
+          "text": "Roughly 1.2 Model Y 20%–80% highway stops at $0.49/kWh cover the pass and pull rates under gas parity."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model Xcel Energy TOU, winter cold penalties, and public DCFC mixes in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. home setups in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass payback in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in St. Paul, MN?",
+      "a": "On Xcel Energy's $0.08/kWh off-peak EV TOU rate at 89% Level 2 efficiency, 1,000 miles/month in a 3.6 mi/kWh Model Y costs $24.97/mo ($0.0250/mi) in mild weather and $31.96/mo in 15°F–25°F winters. Standard $0.15/kWh residential power runs $46.82/mo mild ($59.93/mo winter)."
+    },
+    {
+      "q": "Why does St. Paul public DC fast charging cost more than gas?",
+      "a": "At $3.28/gal gasoline ($117.14/mo for 28 MPG), a Model Y breaks even at $0.396/kWh on DCFC (94% efficiency). Walk-up $0.49/kWh public DCFC costs $144.80/mo mild and $185.34/mo in freezing winter—$27.66 to $68.20/mo more than gasoline unless discounted with a pass."
+    },
+    {
+      "q": "How much does a St. Paul winter raise monthly EV charging bills?",
+      "a": "Freezing 15°F–25°F Minnesota winters add roughly 22% to 28% (1.28x benchmark) to kWh/100 mi consumption. That moves Xcel TOU from $24.97/mo to $31.96/mo, residential L2 from $46.82/mo to $59.93/mo, and apartment L2 from $84.27/mo to $107.87/mo."
+    },
+    {
+      "q": "Should St. Paul PHEV drivers pay $0.27/kWh at apartment Level 2 stalls?",
+      "a": "Not once your home charge runs out. At $3.28/gal gas, a 38 MPG RAV4 Prime ($0.0863/mi) breaks even at $0.223/kWh on Level 2 and a 52 MPG Prius Prime ($0.0631/mi) breaks even at $0.225/kWh. Home Xcel rates ($0.08–$0.15/kWh) beat gas easily, while $0.27/kWh apartment L2 costs more per mile."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/buffalo-ev-charging-cost/",
+    "/city-ev-charging-costs/plano-ev-charging-cost/",
+    "/city-ev-charging-costs/irvine-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

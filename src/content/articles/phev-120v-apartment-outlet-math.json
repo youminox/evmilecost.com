@@ -1,0 +1,215 @@
+{
+  "slug": "phev-120v-apartment-outlet-math",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/phev-120v-apartment-outlet-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "phev 120v apartment outlet charging math",
+  "title": "Can a 120V Outlet Keep a 40-Mile PHEV 100% Electric?",
+  "seoTitle": "PHEV 120V Apartment Outlet Math: Can 12A Cover 40 EV Miles?",
+  "metaDescription": "PHEV 120V apartment outlet math: 12A delivers 1.22 kW net (85% eff.), restoring 28–44 EV miles in 10–13.5 hrs overnight. Model costs in our EV calculator.",
+  "excerpt": "Apartment renters often assume a standard 120V wall outlet is too slow for daily plug-in driving. Run the exact 12A continuous math (85% efficiency) across 8 US PHEVs to see how 8 to 12 hours overnight restores 28 to 44 electric miles without 240V wiring.",
+  "quickAnswer": "Yes—for most US plug-in hybrids, a standard 120V/15A apartment outlet running at 12A continuous (1.44 kW wall draw, 1.22 kW net at 85% efficiency) restores 28 to 44 electric miles overnight. Compact packs like the Prius Prime (10.9 kWh / 44 mi) and Sportage PHEV (11.6 kWh / 34 mi) reach 100% in 8.91 to 9.48 hours, while larger 14.5–16.5 kWh SUVs (RAV4 Prime, Outlander PHEV) recover 28 to 36 miles in 10 hours and fill completely in 11.85 to 13.48 hours.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic ground-level photograph of a modern plug-in hybrid crossover parked in a US apartment garage bay plugged into a standard duplex 120V NEMA 5-15 wall receptacle with a coiled portable J1772 cord, warm overhead garage lighting mixed with morning daylight from the exit ramp, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Plug-in hybrid crossover charging from a standard 120V apartment outlet"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact 120V Outlet Physics: 12A vs. 8A Continuous Power"
+    },
+    {
+      "type": "p",
+      "text": "Apartment renters who reject plug-in vehicles because their parking bay lacks a 240V wallbox usually apply **full-BEV math** to **PHEV battery sizes**. On a 75 kWh electric SUV, a standard 120V NEMA 5-15 outlet takes over 60 hours to fill. On a plug-in hybrid carrying **9.6 to 16.5 kWh of usable capacity**, that same ordinary wall receptacle delivers a complete daily fuel replacement overnight."
+    },
+    {
+      "type": "p",
+      "text": "Under **National Electrical Code (NEC) continuous-load standards**, EV charging circuits are capped at **80% of breaker rating**. On a standard **15A / 120V residential circuit**, maximum continuous draw is **12A** (`120V × 12A = 1.44 kW` from the wall). Accounting for **85% Level 1 AC-to-DC efficiency** (15% loss running onboard pumps and electronics), **1.224 kW net** reaches the battery every hour. If shared breezeway lights force an **8A safety setting** (`0.96 kW` wall), net delivery drops to **0.816 kW**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "120V Speed Rule of Thumb: 2.8 to 4.9 Electric Miles Per Hour",
+      "text": "Multiply **1.224 kW net** by your PHEV's `mi/kWh` efficiency to get overnight recovery speed: a **4.0 mi/kWh Prius Prime** recovers **4.90 EV miles/hour** (all **44 miles** in `8.91 hours`), a **2.9 mi/kWh RAV4 Prime** adds **3.55 EV miles/hour** (`35.5 miles` in 10 hours), and a **2.3 mi/kWh Outlander PHEV** adds **2.82 EV miles/hour** (`28.2 miles` in 10 hours)."
+    },
+    {
+      "type": "h2",
+      "text": "Overnight 120V Fill Times & Miles Recovered Across 8 US PHEVs"
+    },
+    {
+      "type": "p",
+      "text": "The table below models empty-to-full wall kWh (`usableKwh ÷ 0.85`), 12A vs. 8A full-charge hours, electric miles recovered during a realistic **10-hour apartment overnight park** (9:00 PM to 7:00 AM), and full-fill dollar cost at the **$0.17/kWh US residential average**."
+    },
+    {
+      "type": "table",
+      "caption": "120V Apartment Outlet Charge Math Across 8 US PHEVs (85% Efficiency, $0.17/kWh Residential)",
+      "headers": [
+        "US PHEV Model (Usable / Range)",
+        "Wall kWh (85% Eff.)",
+        "12A Full Time (1.22 kW Net)",
+        "8A Full Time (0.82 kW Net)",
+        "10-Hr 12A Recovery",
+        "Full Fill Cost ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "Kia Niro PHEV (9.6 kWh / 33 mi)",
+          "11.29 kWh",
+          "**7.84 hrs** (4.21 mi/hr)",
+          "11.76 hrs",
+          "**33.0 mi (100%)**",
+          "$1.92"
+        ],
+        [
+          "Toyota Prius Prime (10.9 kWh / 44 mi)",
+          "12.82 kWh",
+          "**8.91 hrs** (4.94 mi/hr)",
+          "13.36 hrs",
+          "**44.0 mi (100%)**",
+          "$2.18"
+        ],
+        [
+          "Ford Escape PHEV (11.2 kWh / 37 mi)",
+          "13.18 kWh",
+          "**9.15 hrs** (4.04 mi/hr)",
+          "13.73 hrs",
+          "**37.0 mi (100%)**",
+          "$2.24"
+        ],
+        [
+          "Kia Sportage PHEV (11.6 kWh / 34 mi)",
+          "13.65 kWh",
+          "**9.48 hrs** (3.59 mi/hr)",
+          "14.22 hrs",
+          "**34.0 mi (100%)**",
+          "$2.32"
+        ],
+        [
+          "Chrysler Pacifica Hybrid (13.8 kWh / 32 mi)",
+          "16.24 kWh",
+          "**11.27 hrs** (2.84 mi/hr)",
+          "16.91 hrs",
+          "**28.4 mi (89%)**",
+          "$2.76"
+        ],
+        [
+          "Toyota RAV4 Prime (14.5 kWh / 42 mi)",
+          "17.06 kWh",
+          "**11.85 hrs** (3.54 mi/hr)",
+          "17.77 hrs",
+          "**35.5 mi (85%)**",
+          "$2.90"
+        ],
+        [
+          "Mitsubishi Outlander PHEV (16.5 kWh / 38 mi)",
+          "19.41 kWh",
+          "**13.48 hrs** (2.82 mi/hr)",
+          "20.22 hrs",
+          "**28.2 mi (74%)**",
+          "$3.30"
+        ],
+        [
+          "BMW X5 xDrive50e (25.7 kWh / 39 mi)",
+          "30.24 kWh",
+          "**21.00 hrs** (1.86 mi/hr)",
+          "31.50 hrs",
+          "**18.6 mi (48%)**",
+          "$5.14"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 120V Flat-Fee Carports Beat $0.29/kWh Shared Apartment L2"
+    },
+    {
+      "type": "p",
+      "text": "In many multifamily communities, third-party networked Level 2 pedestals charge **$0.29/kWh** (`$0.096–$0.142/mi` across mainstream PHEVs)—exceeding `$3.45/gal` gasoline cost per mile (`$0.066–$0.133/mi`). By contrast, a standard 120V outlet wired to your apartment meter (`$0.17/kWh`) or negotiated as a flat monthly carport fee delivers massive savings:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Metered $0.17/kWh 120V vs. $0.29/kWh L2:** Even accounting for 15% Level 1 conversion loss, a **RAV4 Prime** pays **$0.0690/mi** on 120V (`$0.17/kWh`) versus **$0.1124/mi** on `$0.29/kWh` shared L2—saving **$32.55/month** across 750 electric miles.",
+        "**Flat $25–$40/month landlord outlet fee:** Because 25 full monthly charges on an Escape PHEV or Prius Prime draw only **320–330 wall kWh** (`~$54–$56` at `$0.17/kWh`), offering property management `$30–$40/month` for an assigned 120V receptacle puts your electric driving cost at **$0.035–$0.050/mi**.",
+        "**Weekend catch-up effect:** Even if a RAV4 Prime or Outlander PHEV recovers 28–36 miles during 10-hour weeknights, staying plugged in 14–16 hours on Saturday mornings brings the battery right back to 100%."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Electrical Safety, Right-to-Charge & Cord Selection"
+    },
+    {
+      "type": "p",
+      "text": "Older apartment garage circuits often show worn outlet grips that heat up under continuous 12A current. Always inspect the receptacle face for loose plug tension, verify whether garage lights share the breaker (drop to **8A** if they do), and never stretch a thin indoor household extension cord across a parking lane."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Right-to-Charge Laws & Safe 120V Hardware",
+      "text": "In **Right-to-Charge states** (**CA, NY, CO, OR, VA, MD, NJ, and FL**), renters and condo owners can formally request access to dedicated or metered parking power. Choose an **ETL-listed 16A dual-voltage (120V/240V) portable J1772 charger with a 28-foot cord** to reach distant carport outlets without an extension cord, or keep a **12A–15A 120V NEMA 5-15 portable cord (FCC / IP65)** in the cargo well. Adding a **UL 2251 48A / 250V AC NACS-to-J1772 adapter** covers Tesla Destination stalls when traveling."
+    },
+    {
+      "type": "h2",
+      "text": "Four-Step Apartment 120V Readiness Check"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure distance from bumper charge port to outlet",
+          "text": "Pick a 21-to-28-foot portable J1772 EVSE so the cord reaches cleanly without tripping hazards or household extension cords."
+        },
+        {
+          "name": "Confirm breaker amperage and shared loads",
+          "text": "Use 12A only on verified dedicated 15A/20A outlets; select 8A if lights or gate openers share the circuit."
+        },
+        {
+          "name": "Compare landlord fee against 120V kWh cost",
+          "text": "Check how many miles per week you drive electric and ensure any flat monthly parking addendum beats your local gas $/mile."
+        },
+        {
+          "name": "Schedule charging during off-peak utility hours if sub-metered",
+          "text": "Use your PHEV's departure timer so the 8–12 hour 120V fill avoids peak evening utility tiers."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact daily commute distance, overnight plug-in hours, and utility rate inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare 120V vs. shared apartment L2 in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a standard 120V apartment outlet fully charge a 40-mile PHEV overnight?",
+      "a": "Yes for 10.9–11.6 kWh models like the Prius Prime (44 mi in 8.91 hours) and Ford Escape PHEV (37 mi in 9.15 hours) at 12A (1.22 kW net, 85% efficiency). Larger 14.5–16.5 kWh packs like the RAV4 Prime and Outlander PHEV recover 28–36 miles in 10 hours and finish 100% in 11.85–13.48 hours."
+    },
+    {
+      "q": "How much electricity does 120V Level 1 charging lose compared to Level 2?",
+      "a": "US benchmarks show 120V Level 1 operates at 85% efficiency (15% loss) versus 89% on 240V Level 2 (11% loss). On an 11–16.5 kWh PHEV at $0.17/kWh, that 4-point difference adds just $0.10–$0.15 per full charge."
+    },
+    {
+      "q": "What happens if my apartment carport outlet shares a 15A breaker with lights?",
+      "a": "Lower your portable EVSE setting from 12A to 8A (0.96 kW wall draw, 0.82 kW net) to avoid tripping the breaker under NEC 80% continuous-load limits. Full fill times lengthen to 11.8–14.2 hours for compact PHEVs or 17.8–20.2 hours for larger SUVs."
+    },
+    {
+      "q": "Is a $35/month flat apartment fee for a 120V outlet a good deal for a PHEV?",
+      "a": "Yes if you drive at least 400–750 electric miles per month. At 750 EV miles/month on a RAV4 Prime or Pacifica Hybrid, $35/month works out to $0.047/mi—nearly half the cost of $3.45/gal gas and far cheaper than $0.29/kWh shared Level 2 pedestals."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/phev-never-plugged-in-mpg-cost/",
+    "/phev-electric-vs-gas-costs/phev-free-workplace-charging-savings/",
+    "/phev-electric-vs-gas-costs/phev-new-york-apartment-charging-math/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

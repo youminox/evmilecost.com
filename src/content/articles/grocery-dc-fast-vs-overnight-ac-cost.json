@@ -1,0 +1,216 @@
+{
+  "slug": "grocery-dc-fast-vs-overnight-ac-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/grocery-dc-fast-vs-overnight-ac-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "20 minute fast charge vs overnight ac cost",
+  "title": "20-Minute Grocery Fast Charge vs. Overnight 120V/240V AC Math",
+  "seoTitle": "20-Minute Grocery Fast Charge vs. Overnight AC Cost Per Mile",
+  "metaDescription": "A 20-minute grocery DC fast charge delivers 15–40 kWh for $6.22–$23.83 ($0.115–$0.165/mi) vs. $5.39–$13.03 overnight AC. Compare rates in our calculator.",
+  "excerpt": "Compare what a 20-minute grocery store DC fast-charging stop actually costs per mile against an 8-to-10-hour overnight Level 1 or Level 2 AC session. See exact wall-to-wheel losses, kWh delivered, idle fee risks, and apartment break-even math.",
+  "quickAnswer": "In a 3.6 mi/kWh electric SUV, a 20-minute grocery stop on a high-power DC fast charger (averaging 120 kW) stores 40.0 kWh (144 mild miles) and bills 42.55 kWh at 94% efficiency—costing $23.83 at peak $0.56/kWh ($0.165/mi) or $16.60 off-peak at $0.39/kWh ($0.115/mi). Delivering that same 40.0 kWh overnight on 240V Level 2 (44.94 billed kWh at 89% efficiency) drops your bill to $5.39 at $0.12/kWh home off-peak, $7.64 at the $0.17/kWh US average, or $13.03 at a $0.29/kWh apartment garage pedestal.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon photograph of a dark blue electric crossover SUV plugged into a sleek public DC fast charger kiosk in a suburban US supermarket parking lot with shopping carts and warm sunlight across asphalt, wide three-quarter angle, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Dark blue electric crossover plugged into a US grocery store DC fast charger in late-afternoon sunlight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What 20 Minutes on a Grocery DC Fast Charger Actually Delivers"
+    },
+    {
+      "type": "p",
+      "text": "Supermarket plazas across the US increasingly pair **50 kW** legacy DC fast chargers or **150 kW–350 kW** high-power stalls with retail errands. On paper, plugging in while grabbing produce looks effortless—you skip a separate charging detour and add range during a routine errand. Yet the true cost of a **20 minute fast charge vs overnight ac cost** depends on two numbers most drivers overlook: **average charging power over the 20-minute curve** and **wall-to-wheel conversion efficiency**."
+    },
+    {
+      "type": "p",
+      "text": "A **150 kW+ DC fast charger** rarely sustains peak output for the entire stop; once battery state of charge climbs past 50%–65%, thermal tapering pulls the 20-minute average down to roughly **120 kW** on modern 400V/800V crossovers. Over 20 minutes (one-third of an hour), 120 kW stores **40.0 kWh** inside your pack—enough for **144 miles** in a **3.6 mi/kWh** SUV in mild **65°F–75°F** weather. By contrast, an older **50 kW** grocery unit averaging **45 kW** stores only **15.0 kWh** (**54 miles**) in those same 20 minutes. Because DCFC bypasses your vehicle's onboard AC-to-DC rectifier, conversion efficiency runs **94%** (**6% loss**), meaning you pay for **42.55 billed kWh** on the 40.0 kWh session or **15.96 billed kWh** on the 15.0 kWh stop."
+    },
+    {
+      "type": "h2",
+      "text": "20-Minute Grocery DCFC vs. Overnight 120V/240V AC Cost Table"
+    },
+    {
+      "type": "p",
+      "text": "To compare grocery fast charging fairly against overnight AC charging, the table below prices the exact **40.0 kWh stored** benchmark (144 mild-weather miles in a 3.6 mi/kWh EV) alongside a smaller **12.24 kWh overnight 120V baseline** (10 hours at 12 amps) and a **28 MPG gas benchmark ($3.45/gal = $0.123/mi)**."
+    },
+    {
+      "type": "table",
+      "caption": "Cost to Store 40.0 kWh (144 Mild Miles in a 3.6 mi/kWh EV) by Charging Method",
+      "headers": [
+        "Charging Scenario",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Billed kWh for 40.0 Stored",
+        "Session / Equivalent Cost",
+        "Cost Per Mile",
+        "Time Required"
+      ],
+      "rows": [
+        [
+          "Overnight Home Off-Peak TOU L2",
+          "$0.12/kWh",
+          "89% (11% loss)",
+          "44.94 kWh",
+          "$5.39",
+          "$0.037/mi",
+          "~5.9 hrs @ 7.6 kW"
+        ],
+        [
+          "Overnight US Avg Residential L2",
+          "$0.17/kWh",
+          "89% (11% loss)",
+          "44.94 kWh",
+          "$7.64",
+          "$0.053/mi",
+          "~5.9 hrs @ 7.6 kW"
+        ],
+        [
+          "Overnight 120V L1 Outlet (12A, 3.3 nights)",
+          "$0.17/kWh",
+          "85% (15% loss)",
+          "47.06 kWh",
+          "$8.00 ($2.45/10-hr night)",
+          "$0.056/mi",
+          "~32.7 hrs total (10 hrs = 12.24 kWh)"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh",
+          "89% (11% loss)",
+          "44.94 kWh",
+          "$13.03",
+          "$0.091/mi",
+          "~6.8 hrs @ 6.6 kW"
+        ],
+        [
+          "Grocery / Retail Curbside L2",
+          "$0.34/kWh",
+          "89% (11% loss)",
+          "44.94 kWh",
+          "$15.28",
+          "$0.106/mi",
+          "~6.8 hrs (1 hr = 5.87 kWh stored)"
+        ],
+        [
+          "Grocery DCFC Off-Peak (120 kW avg)",
+          "$0.39/kWh",
+          "94% (6% loss)",
+          "42.55 kWh",
+          "$16.60",
+          "$0.115/mi",
+          "20 minutes"
+        ],
+        [
+          "Grocery DCFC Peak (120 kW avg)",
+          "$0.56/kWh",
+          "94% (6% loss)",
+          "42.55 kWh",
+          "$23.83",
+          "$0.165/mi",
+          "20 minutes"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the spread: even though DC fast charging suffers lower electrical conversion loss (**6% vs. 11% on L2 and 15% on L1**), utility demand-charge pass-throughs and commercial hardware recovery push peak grocery DCFC to **$0.56/kWh**. Storing 40.0 kWh costs **$23.83** during peak supermarket hours—**4.4x more expensive** than **$5.39** on overnight home TOU Level 2 and **$6.09 more** than burning **$3.45/gal** gasoline in a 28 MPG crossover (**$17.74** for 144 miles)."
+    },
+    {
+      "type": "h2",
+      "text": "The 120V Level 1 Overnight Catch-Up vs. Grocery DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Many apartment renters assume a standard **120V/15A garage outlet** is too slow to compete with a grocery fast charger. In reality, running a portable charger at the **NEC 80% continuous load limit of 12 amps** draws **1.44 kW** from the wall and stores **1.224 kWh per hour** after **85% Level 1 efficiency**. Across a **10-hour overnight plug-in**, you recover **12.24 kWh** (**44.1 miles** of range) for **$2.45** at **$0.17/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Over a typical five-night workweek, that humble 120V outlet delivers **61.2 kWh stored** (**220 miles**) for **$12.24**—nearly matching a full 40 kWh grocery DCFC top-up plus half of another, while saving **$24.22/week** compared to **$0.56/kWh** peak DCFC. If you only have access to a 120V outlet on nights or weekends, pairing it with a **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`16A–40A Adjustable`, `110V–240V Dual`, `SAE J1772`, `FCC & IP65`) lets you draw steady overnight power on standard outlets while retaining 240V capability whenever a NEMA 14-50 socket is available."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Grocery Traps: Checkout Idle Fees and Cold-Pack Penalties"
+    },
+    {
+      "type": "p",
+      "text": "Unlike an overnight residential plug-in, grocery store fast chargers penalize both **lingering** and **cold starts**:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Checkout Line Idle Fees ($0.40–$1.00/min):** High-power urban networks commonly start billing **$0.40 to $1.00 per minute** 5–10 minutes after your vehicle hits its charge target or 80%–100% completion. A 15-minute wait at the deli or pharmacy counter easily adds **$6.00 to $15.00** onto a 20-minute session—pushing your effective rate on a 15.0 kWh stop past **$1.10/kWh**.",
+        "**Cold-Soaked Battery Heating (15°F–25°F):** Pulling into a grocery DCFC with a cold lithium pack forces the vehicle to burn **2–4 kWh** heating battery coolant before accepting high kW speeds. Under our **1.28x freezing winter multiplier**, 144 miles of driving requires **51.2 kWh stored** (**54.47 billed kWh** on DCFC), raising a peak grocery stop from **$23.83** to **$30.50**—or **$21.24** even during off-peak hours.",
+        "**Hot Summer Cabin Cooling (95°F+):** In **1.13x** summer heat, DCFC thermal cooling fans and cabin A/C stretch that 144-mile energy bill to **48.09 billed kWh** (**$26.93** peak vs. **$6.10** on **$0.12/kWh** overnight L2)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out: Grocery Level 2 Pedestals With Hourly Parking Surcharges",
+      "text": "Some urban supermarket garages advertise **free or $0.25/kWh Level 2 stalls**, but enforce **$3.00–$5.00/hour** parking fees once a 60-minute or 90-minute grocery validation expires. Because a **6.6 kW–7.2 kW** L2 pedestal only stores **5.87–6.41 kWh per hour** (89% efficiency), a **$4.00/hour** parking penalty instantly turns electricity into **$0.62–$0.68/kWh**—worse than peak DC fast charging."
+    },
+    {
+      "type": "h2",
+      "text": "When a 20-Minute Grocery DCFC Beats Overnight AC—and How to Optimize"
+    },
+    {
+      "type": "p",
+      "text": "For homeowners or renters with dedicated 240V access using a scheduled wallbox like a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A)** (`16A–50A`, `240V AC`, `SAE J1772`, `UL Listed / ENERGY STAR`), overnight off-peak charging beats grocery DCFC by **$11 to $18+ per 40 kWh session**. However, apartment dwellers without home plugs can keep grocery DCFC below gas parity by following three tactical rules:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Precondition En Route and Target Off-Peak Windows",
+          "text": "Navigate to the grocery charger via your EV's native route planner 15 minutes ahead so battery heating finishes before plugging in, and shop before **9 AM** or after **9 PM** to capture **$0.39/kWh** off-peak rates (**$0.115/mi**) instead of **$0.56/kWh** peak rates (**$0.165/mi**)."
+        },
+        {
+          "name": "Apply a Network Pass Above 50–93 kWh/Month",
+          "text": "If you rely on grocery DCFC for more than ~150 miles per week, an **EA Pass+ ($7.00/mo for $0.42/kWh)** breaks even at just **50.0 kWh/month** (**$7.00 ÷ $0.14/kWh**), trimming a 40.0 kWh session from **$23.83** down to **$17.87** plus amortized fee—or read our [breakdown of when public charging costs more than gas](/home-vs-public-charging-comparisons/when-public-charging-costs-more-than-gasoline/)."
+        },
+        {
+          "name": "Set a 75% Charge Limit Timer on Your Phone",
+          "text": "Unplug or raise your charge limit only if you are actively walking back to the car. Avoiding a single 10-minute **$0.50–$1.00/min** idle penalty saves more money than switching between charging networks."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your grocery DCFC rate, apartment L2 rate, and overnight outlet schedule into the **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator** to see your exact weekly break-even."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many miles does a 20-minute grocery DC fast charge add?",
+      "a": "On a 150 kW+ DC fast charger averaging 120 kW over 20 minutes, your EV stores 40.0 kWh—good for roughly 144 miles in a 3.6 mi/kWh SUV in mild weather. On an older 50 kW grocery unit averaging 45 kW, 20 minutes stores 15.0 kWh, or about 54 miles."
+    },
+    {
+      "q": "Why does overnight AC charging have higher electrical loss than DC fast charging?",
+      "a": "AC charging passes electricity through your EV's onboard rectifier to convert wall AC into battery DC, yielding roughly 85% efficiency on 120V Level 1 (15% loss) and 89% on 240V Level 2 (11% loss). DC fast chargers perform that conversion inside the cabinet, leaving ~94% vehicle-side efficiency (6% loss)—but their higher per-kWh utility rates still make them far pricier overall."
+    },
+    {
+      "q": "Is a 120V apartment outlet worth using instead of grocery DC fast charging?",
+      "a": "Yes. Drawing 12 amps at 120V (1.44 kW wall draw) stores 12.24 kWh over 10 overnight hours at 85% efficiency (~44 miles in a 3.6 mi/kWh EV) for $2.45 at $0.17/kWh. Even five nights a week recovers 220 miles for $12.24, saving roughly $24/week over $0.56/kWh peak grocery fast charging."
+    },
+    {
+      "q": "How do utility delivery fees affect the true cost of overnight home charging?",
+      "a": "Never multiply your kWh by the utility's supply-only generation rate. Include per-kWh distribution, transmission, fuel-cost riders, and state utility taxes to find your true marginal rate—often $0.17/kWh national average or $0.25–$0.34/kWh in coastal states—before dividing by 0.89 (L2) or 0.85 (L1)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/motorcycle-and-phev-level-1-apartment-cost/",
+    "/home-vs-public-charging-comparisons/how-electricity-taxes-and-delivery-fees-raise-kwh-cost/",
+    "/home-vs-public-charging-comparisons/renting-an-ev-for-a-week-charging-cost-guide/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

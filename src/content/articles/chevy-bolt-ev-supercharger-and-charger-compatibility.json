@@ -1,0 +1,281 @@
+{
+  "slug": "chevy-bolt-ev-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/chevy-bolt-ev-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chevrolet bolt ev tesla supercharger and nacs compatibility",
+  "title": "Chevrolet Bolt EV Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Chevy Bolt EV Charging Port, Supercharger & Adapter Guide",
+  "metaDescription": "Chevrolet Bolt EV uses CCS1 (11.5 kW AC, 55 kW DC) with UL 2252 Supercharger adapter at $0.0355/mi home TOU and $15.77–$23.23 DC stops. Run our calculator.",
+  "excerpt": "Navigate native CCS1 specs (11.5 kW AC, 55 kW DC), Tesla V3/V4 Supercharger adapter access, and app-billing rules for the 65.0 kWh Chevrolet Bolt EV. Calculate NEMA outlet recovery speeds and exact per-mile costs for apartment commuters.",
+  "quickAnswer": "The Chevrolet Bolt EV uses a native CCS1 port on its front-left fender supporting up to 11.5 kW AC (48A on 2022–2023 models; 7.2 kW on earlier years) and 55 kW DC fast charging, and accesses US Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 DC adapter started through the Tesla or myChevrolet app. Rated at 3.8 mi/kWh (26.3 kWh/100 mi), 1,000 mild miles cost $35.48 ($0.0355/mi) on $0.12/kWh home TOU power, $85.75/mo on $0.29/kWh apartment L2, and $15.77–$23.23 per 20%–80% DCFC stop (41.49 wall kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic street-side photograph of a bright white compact electric hatchback parked at a US apartment complex outdoor Level 2 J1772 charging pedestal with a compact adapter neatly attached in crisp morning sunlight, clean asphalt parking lot, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Chevrolet Bolt EV electric hatchback charging at a US apartment Level 2 station"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Bolt EV CCS1 Port Specs, 55 kW DC Ceiling & Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "As one of America's highest-efficiency budget EVs (**3.8 mi/kWh**, **26.3 kWh/100 mi**), the **Chevrolet Bolt EV** packs a **65.0 kWh usable battery** behind a **native CCS1 / SAE J1772 port** on the front-left fender. Newer 2022–2023 builds feature an **11.5 kW (48A)** onboard AC charger (earlier 2017–2021 Bolt EVs cap at 7.2 kW / 32A AC), while every model year maxes out at **55 kW DC fast charging** (~150A at ~360V)."
+    },
+    {
+      "type": "p",
+      "text": "With **adapter-based Tesla Supercharger access**, the Bolt EV unlocks thousands of US V3 and V4 Superchargers (V2 stalls remain Tesla-only). Because the Bolt EV predates GM's Ultium Plug & Charge hardware, sessions at Superchargers must be initiated manually inside the **Tesla app** or **myChevrolet app** rather than simply plugging in. At **55 kW peak DC**, a 20%–80% refill (**39.0 kWh stored**, **41.49 wall kWh**) takes roughly **50 to 60 minutes**—meaning a 500A-rated UL 2252 adapter runs cool with massive thermal headroom, and avoiding Tesla's **$1.00/minute idle fees** after charge completion is critical."
+    },
+    {
+      "type": "h2",
+      "text": "Required AC & DC Adapters Plus Apartment Extension Gear"
+    },
+    {
+      "type": "p",
+      "text": "Because the Bolt EV's 55 kW fast-charge curve makes daily DC fast charging slow, apartment renters get maximum convenience by combining a home/workplace Level 2 setup with road-trip NACS adapters:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**V3/V4 Supercharger Unlock (DC only):** The **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC Fast Charging)** is **UL 2252 compliant** with dual-latch interlocks—easily handling the Bolt EV's ~150A DC peak without overheating.",
+        "**Apartment & Hotel Tesla Wall Connectors (AC only):** The **Lectron Tesla to J1772 Charging Adapter (48A / 250V AC)** (UL 2251 / IP65) delivers up to 11.5 kW at Tesla Destination Chargers (and never functions on DC Superchargers).",
+        "**Shared Garage Reach & Dual-Voltage Cord:** Pair the **Lectron 20ft J1772 EV Extension Cable (40A Continuous)** (UL Cable / IP66) for blocked complex stalls with the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (FCC & IP65) and **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "120V Apartment Viability & Pre-2022 7.2 kW AC Note",
+      "text": "Thanks to **3.8 mi/kWh** efficiency, a standard 120V/12A NEMA 5-15 outlet (**1.22 kW stored** after 15% Level 1 loss) adds **4.7 miles per hour** (**47–56 miles** in a 10–12 hour overnight park)—making 120V charging genuinely workable for urban Bolt EV commuters. Remember that **2017–2021 Bolt EVs** top out at **32A (7.2 kW)** on AC Level 2, while **2022–2023 models** accept up to **48A (11.5 kW)** on a 60A hardwired circuit. Always honor the **NEC 80% continuous load limit** (**12A** on 15A, **24A** on 30A, **40A** on 50A)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Charging Speeds & 208V Apartment Drop"
+    },
+    {
+      "type": "p",
+      "text": "Using US **wall-to-wheel conversion efficiency** (85% L1, 89% L2) and the **NEC 80% continuous rule**, the table below maps exact miles added per hour and 20%–80% (39.0 kWh) fill times for a **2022–2023 Bolt EV (11.5 kW AC cap)**:"
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Bolt EV AC Charging Speeds by NEMA Receptacle (NEC 80% Limit)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (39.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.7 mi/hr",
+          "31.9 hours"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A)",
+          "16A",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "6.2 mi/hr",
+          "23.9 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "13.0 mi/hr",
+          "11.4 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "19.5 mi/hr",
+          "7.6 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "32.5 mi/hr",
+          "4.6 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "28.1 mi/hr",
+          "5.3 hours"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A)*",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "39.0 mi/hr",
+          "3.8 hours"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bolt EV Cost Per Mile & Supercharger Membership Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "With **3.8 mi/kWh** efficiency, 1,000 mild miles draw **309.6 wall kWh** on Level 1, **295.7 wall kWh** on Level 2, and **280.0 wall kWh** on DCFC. A 20%–80% fast-charging stop (39.0 kWh stored) bills **41.49 wall kWh**. At Tesla V3/V4 Superchargers, the **$12.99/month membership** drops average non-Tesla pricing from **$0.52/kWh** ($21.57/stop) to **$0.38/kWh** ($15.77/stop), breaking even at **92.8 wall kWh/month** (about 2.24 stops of 20%–80%). Compare every tier against a 28-mpg gas hatchback ($3.45/gal = **$0.1232/mi**) and 48-mpg hybrid ($0.0719/mi):"
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Bolt EV Cost Per Mile, 1,000-Mile Monthly Bills & 20%–80% Stops",
+      "headers": [
+        "Charging Tier / Network",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (41.49 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0355/mi** ($35.48/mo)",
+          "$0.0401/mi ($40.09/mo)",
+          "$0.0454/mi ($45.41/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0503/mi** ($50.27/mo)",
+          "$0.0568/mi ($56.80/mo)",
+          "$0.0643/mi ($64.34/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.0857/mi** ($85.75/mo)",
+          "$0.0969/mi ($96.90/mo)",
+          "$0.1098/mi ($109.76/mo)",
+          "—"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1005/mi** ($100.53/mo)",
+          "$0.1136/mi ($113.60/mo)",
+          "$0.1287/mi ($128.68/mo)",
+          "—"
+        ],
+        [
+          "Supercharger Member ($0.38/kWh + $12.99)",
+          "94%",
+          "**$0.1194/mi** ($119.37/mo)",
+          "$0.1332/mi ($133.20/mo)",
+          "$0.1492/mi ($149.16/mo)",
+          "$15.77 (+$12.99/mo)"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1092/mi** ($109.18/mo)",
+          "$0.1234/mi ($123.38/mo)",
+          "$0.1398/mi ($139.75/mo)",
+          "$16.18 per stop"
+        ],
+        [
+          "Supercharger Non-Member ($0.52/kWh)",
+          "94%",
+          "**$0.1456/mi** ($145.58/mo)",
+          "$0.1645/mi ($164.50/mo)",
+          "$0.1863/mi ($186.34/mo)",
+          "$21.57 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.1568/mi** ($156.77/mo)",
+          "$0.1772/mi ($177.15/mo)",
+          "$0.2007/mi ($200.67/mo)",
+          "$23.23 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Charging Setup for Bolt EV Commuters"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check 120V overnight access before paying for DCFC",
+          "text": "Recovering 4.7 mi/hr on a standard 120V/12A outlet covers 47+ miles overnight—saving $70–$120/month over public fast charging."
+        },
+        {
+          "name": "Use the Tesla app to start V3/V4 Superchargers",
+          "text": "Select your stall number in the Tesla app before plugging in your UL 2252 NACS-to-CCS1 adapter, since Bolt EV lacks Ultium Plug & Charge."
+        },
+        {
+          "name": "Subscribe only in months with 3+ DC stops",
+          "text": "At 41.49 wall kWh per 20%–80% stop, three stops (124.5 kWh) clearly beat the 92.8 kWh membership break-even threshold."
+        },
+        {
+          "name": "Unplug promptly to avoid $1.00/min idle fees",
+          "text": "Set a phone alert around minute 50 during 55 kW fast charges so tapering doesn't leave you paying $60/hour idle fines."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate exact Bolt EV monthly charging costs and Tesla membership break-even sessions in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Chevrolet Bolt EV use Tesla Superchargers?",
+      "a": "Yes. Bolt EVs with a CCS1 port can fast charge at US Tesla V3 and V4 Superchargers using a UL 2252-compliant NACS-to-CCS1 DC adapter. Sessions must be started in the Tesla or myChevrolet app, and older V2 Superchargers are not supported."
+    },
+    {
+      "q": "Why does my Bolt EV only pull 55 kW at a 250 kW Supercharger?",
+      "a": "The Bolt EV battery and thermal architecture are hardware-capped at 55 kW DC fast charging regardless of whether the dispenser is rated for 150 kW, 250 kW, or 350 kW."
+    },
+    {
+      "q": "Does every Bolt EV charge at 11.5 kW on Level 2?",
+      "a": "No. Only 2022–2023 Bolt EV models include an 11.5 kW (48A) onboard AC charger; 2017–2021 Bolt EVs are capped at 7.2 kW (32A) on 240V Level 2 stations."
+    },
+    {
+      "q": "Can I use a NACS-to-CCS1 adapter on an apartment Tesla Wall Connector?",
+      "a": "No. A DC NACS-to-CCS1 adapter cannot carry AC Level 2 power. To charge a Bolt EV at an apartment or hotel Tesla Wall Connector, you must use a 48A Tesla-to-J1772 AC adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/gmc-hummer-ev-suv-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/cadillac-lyriq-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/ford-f150-lightning-er-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

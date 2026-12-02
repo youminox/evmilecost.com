@@ -1,0 +1,206 @@
+{
+  "slug": "mpge-explained-why-it-hides-charging-cost",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/mpge-explained-why-it-hides-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mpge explained vs cost per mile",
+  "title": "Why EPA MPGe Hides Your Real Charging Bill (And What to Track Instead)",
+  "seoTitle": "Why EPA MPGe Hides Your EV Charging Cost (Track $/mi Instead)",
+  "metaDescription": "Two 112 MPGe EVs can cost $0.04/mi at home or $0.23/mi at peak DCFC in winter. Learn why MPGe hides charging cost and calculate your real $/mi.",
+  "excerpt": "See why a 112 MPGe window sticker tells you nothing about what you will actually pay per mile in an apartment garage, on public fast chargers, or during freezing winters. Learn the exact $/mile and kWh/100 mi benchmarks that replace MPGe.",
+  "quickAnswer": "EPA MPGe converts electricity consumption into gallons of gasoline using a fixed thermal constant (33.705 kWh = 1 gallon of gas), so a 30.0 kWh/100 mi crossover earns 112 MPGe regardless of what you pay for power. In reality, US electricity varies 4.7x across charging tiers ($0.12/kWh home off-peak TOU vs. $0.56/kWh peak DCFC): that single 112 MPGe EV costs $0.040/mi ($40.45/mo) on overnight home Level 2—equivalent to a 28 mpg car burning $1.13/gal gas—or $0.229/mi ($228.77/mo) on freezing 15°F–25°F peak DCFC, equivalent to $6.41/gal gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic editorial photo of a modern white electric crossover parked beside a sleek public retail Level 2 charging station and a distant suburban gas station canopy out of focus in the background under bright overcast daylight, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric crossover at a public Level 2 charging station with an out-of-focus fuel station in the background"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "What 112 MPGe Actually Measures on a US Window Sticker"
+    },
+    {
+      "type": "p",
+      "text": "When the Environmental Protection Agency (EPA) needed a single headline metric for EV and plug-in hybrid (PHEV) Monroney window stickers, regulators equated **1 US gallon of gasoline** to its thermal energy content: **33.705 kilowatt-hours (kWh)** of electricity. Dividing **3,370.5** by an EV's wall-to-wheel consumption in **kWh/100 mi** produces **Miles Per Gallon of Gasoline-Equivalent (MPGe)**. Thus, an EV consuming **30.0 kWh/100 mi** earns **112 MPGe**, while an ultra-efficient **25.0 kWh/100 mi** sedan scores **135 MPGe**."
+    },
+    {
+      "type": "p",
+      "text": "Thermodynamically, MPGe highlights how astonishingly efficient electric drivetrains are compared with internal combustion engines that waste 70%–75% of fuel energy as exhaust and radiator heat. Financially, however, MPGe creates massive confusion for apartment renters and road-trippers because **gasoline and electricity are not priced per unit of thermal energy**."
+    },
+    {
+      "type": "h2",
+      "text": "Three Reasons MPGe Breaks Completely as a Cost Predictor"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**4.7x Electricity Price Spread vs. 20% Gas Spread:** Regular gasoline around **$3.45/gal** rarely swings more than 20%–35% across a metro area. Electricity swings **4.7×** between **$0.12/kWh** off-peak overnight home charging, **$0.29/kWh** apartment shared Level 2, and **$0.56/kWh** peak public DC fast charging.",
+        "**Charging Efficiency Varies by Plug (85% vs. 89% vs. 94%):** EPA MPGe assumes one standardized AC laboratory charging cycle, yet real-world drivers experience **15% loss on 120V outlets**, **11% on 240V Level 2**, and **6% on DC fast chargers**—plus extra standby drain from Sentry Mode or app wakeups.",
+        "**Weather & Speed Swings Hit EVs Harder Than EPA Lab Loops:** Freezing **15°F–25°F winters (1.28x)** and **95°F+ summer A/C (1.13x)** shift real consumption from **30.0 kWh/100 mi** to **33.9–38.4 kWh/100 mi**, while 75–80 mph interstate speeds push consumption over **34–38 kWh/100 mi**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Same 112 MPGe Badge, $1.13/Gal to $6.41/Gal Equivalent Wallet Cost"
+    },
+    {
+      "type": "p",
+      "text": "To expose how thoroughly MPGe hides your real charging bill, take one identical **112 MPGe (30.0 kWh/100 mi, 3.33 mi/kWh)** electric crossover driving **1,000 miles per month** and translate its wall-to-wheel cost per mile into the **equivalent gasoline price** a **28 mpg** regular gas car would need to pay to match it:"
+    },
+    {
+      "type": "table",
+      "caption": "How One 112 MPGe EV Behaves Like a $1.13/Gal to $6.41/Gal Gas Car Across Charging Tiers",
+      "headers": [
+        "Charging Tier & Climate",
+        "Wall-to-Wheel $/mi",
+        "Monthly Bill (1,000 mi)",
+        "28 MPG Equivalent Gas Price",
+        "Savings vs. $3.45/Gal Gas"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2, Mild)",
+          "$0.040/mi",
+          "$40.45/mo",
+          "$1.13/gal",
+          "Saves $82.76/mo"
+        ],
+        [
+          "US Residential Avg ($0.17 L2, Mild)",
+          "$0.057/mi",
+          "$57.30/mo",
+          "$1.60/gal",
+          "Saves $65.91/mo"
+        ],
+        [
+          "US Residential Avg ($0.17 L1 120V, Mild)",
+          "$0.060/mi",
+          "$60.00/mo",
+          "$1.68/gal",
+          "Saves $63.21/mo"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2, Mild)",
+          "$0.098/mi",
+          "$97.75/mo",
+          "$2.74/gal",
+          "Saves $25.46/mo"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2, 15°F–25°F)",
+          "$0.125/mi",
+          "$125.12/mo",
+          "$3.50/gal",
+          "Costs $1.91/mo MORE"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39, Mild)",
+          "$0.124/mi",
+          "$124.47/mo",
+          "$3.49/gal",
+          "Costs $1.26/mo MORE"
+        ],
+        [
+          "Public DCFC Peak ($0.56, Mild)",
+          "$0.179/mi",
+          "$178.72/mo",
+          "$5.00/gal",
+          "Costs $55.51/mo MORE"
+        ],
+        [
+          "Public DCFC Peak ($0.56, 15°F–25°F)",
+          "$0.229/mi",
+          "$228.77/mo",
+          "$6.41/gal",
+          "Costs $105.56/mo MORE"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The spread is staggering: the exact same **112 MPGe** vehicle feels like fueling at **$1.13/gal** when plugged into an overnight **$0.12/kWh** residential TOU plan, yet feels like buying **$6.41/gal** gasoline if an apartment driver relies exclusively on **$0.56/kWh** peak DC fast charging through a freezing Midwest or Northeast winter."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The PHEV Dual-Sticker Trap (95 MPGe vs. 42 MPG)",
+      "text": "Plug-in hybrid window stickers pair an electric **MPGe** rating (say **95 MPGe**, roughly **35.5 kWh/100 mi**) with a hybrid **MPG** rating (say **42 MPG**). At **$3.45/gal** gas (**$0.082/mi**), plugging that PHEV into a **$0.29/kWh** apartment Level 2 charger costs **$0.116/mi**—meaning burning regular gasoline is **29% cheaper** per mile despite the glamorous 95 MPGe label!"
+    },
+    {
+      "type": "h2",
+      "text": "What to Track Instead of MPGe: kWh/100 mi and True $/Mile"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Read the small kWh/100 mi number on the window sticker",
+          "text": "Skip the giant MPGe badge and look directly beneath it on the EPA label for **kWh per 100 miles**—the real consumption figure that multiplies cleanly by your local electric rate."
+        },
+        {
+          "name": "Divide your local $/kWh tariff by your charging tier efficiency",
+          "text": "Use **0.85** (120V), **0.89** (240V Level 2), or **0.94** (DCFC) to find your true stored-kWh cost before comparing vehicles or charging memberships."
+        },
+        {
+          "name": "Compare EV $/mi directly against a 48 mpg hybrid ($0.072/mi) and 28 mpg ICE ($0.123/mi)",
+          "text": "This instantly shows whether an apartment L2 fee or DCFC pass (such as $0.42/kWh vs. $0.56/kWh) saves enough per mile to justify a monthly network subscription."
+        },
+        {
+          "name": "Audit seasonal highway Wh/mi instead of assuming flat year-round MPGe",
+          "text": "Expect **+13%** consumption in **95°F+** summer A/C and **+28%** in **15°F–25°F** winters—plus aerodynamic drag spikes above **70 mph**."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tools to Replace Guesswork With Real Road Telemetry"
+    },
+    {
+      "type": "p",
+      "text": "Two lightweight accessories help verify your true kWh/100 mi and stop rolling-resistance losses from skewing your budget:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1, OBD-II Port, CCS1/J1772/NACS EVs, Overvoltage Safe):** Streams live Wh/mi, state-of-charge, and pack temperature into A Better Routeplanner (ABRP) so you track real energy per mile rather than static EPA MPGe.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI, All EVs & PHEVs):** Keeps cold tire PSI at factory spec, preventing **4%–8%** efficiency drops that push real-world consumption above sticker figures."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Skip misleading MPGe averages and calculate your exact dollars per mile—and break-even rate against a 28 mpg gas car or 48 mpg hybrid—in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does 112 MPGe equal 30 kWh per 100 miles?",
+      "a": "The EPA defines 1 gallon of gasoline as containing 33.705 kWh of energy. Dividing 3,370.5 kWh/100 mi equivalent by 30.0 kWh/100 mi yields 112.35 MPGe (rounded to 112 MPGe on window stickers)."
+    },
+    {
+      "q": "If two EVs are both rated 112 MPGe, can one cost twice as much per mile to run?",
+      "a": "Yes—even the exact same vehicle costs $0.040/mi on $0.12/kWh home off-peak Level 2 in mild weather versus $0.179/mi on $0.56/kWh peak DC fast charging (4.4x higher), or $0.229/mi in freezing 15°F–25°F winters."
+    },
+    {
+      "q": "Does EPA MPGe already include wall-to-wheel charging efficiency losses?",
+      "a": "Yes, EPA laboratory MPGe and kWh/100 mi window-sticker numbers are measured at the wall outlet during standardized test cycles. However, your vehicle dashboard mi/kWh measures battery-to-wheel output only, so you must divide by 0.85, 0.89, or 0.94 when budgeting from dash data."
+    },
+    {
+      "q": "How do I know if a public charging membership beats paying standard MPGe-era rates?",
+      "a": "Calculate how many billed kWh/month you pull on public fast chargers (for instance, 1,000 mi at 30 kWh/100 mi ÷ 0.94 = 319.15 billed kWh). Dropping your tariff from $0.56/kWh to $0.42/kWh saves $0.14/kWh—breaking even on a $12/month plan in just 86 kWh (roughly two 20%–80% stops)."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/cold-weather-ev-efficiency-loss-by-temperature/",
+    "/ev-charging-efficiency-and-kwh-math/cold-battery-dc-fast-charging-speed-and-cost/",
+    "/ev-charging-efficiency-and-kwh-math/tire-pressure-psi-impact-on-ev-mi-per-kwh/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

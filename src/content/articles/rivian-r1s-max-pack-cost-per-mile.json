@@ -1,0 +1,213 @@
+{
+  "slug": "rivian-r1s-max-pack-cost-per-mile",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/rivian-r1s-max-pack-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "rivian r1s dual max pack cost per mile",
+  "title": "Rivian R1S Dual Max Pack Cost Per Mile & Monthly Charging Spend",
+  "seoTitle": "Rivian R1S Dual Max Pack Cost Per Mile & 141.5 kWh Math",
+  "metaDescription": "Rivian R1S Dual Max Pack costs $0.054-$0.238/mi across 141.5 kWh usable capacity. Compare apartment L2 vs home TOU spend in our EV calculator.",
+  "excerpt": "Explore wall-to-wheel cost per mile and 141.5 kWh charging timelines for the Rivian R1S Dual Max Pack across home TOU, apartment Level 2, and public fast chargers. See how 354 miles of EPA range lets renters skip peak DCFC tariffs and manage seasonal consumption.",
+  "quickAnswer": "With an EPA efficiency of 2.5 mi/kWh (40.0 kWh/100 mi) and a massive 141.5 kWh usable battery, the Rivian R1S Dual Max Pack costs $0.0539 per mile ($53.93/month for 1,000 miles) on $0.12/kWh overnight home TOU power after 11% Level 2 conversion losses. US residential average power ($0.17/kWh) costs $0.0764/mi ($76.40/month), apartment shared Level 2 ($0.29/kWh) runs $0.1303/mi ($130.34/month), and $0.56/kWh peak DCFC hits $0.2383/mi ($238.30/month)—making the Max Pack's 353.8-mile range a strategic buffer against peak rates.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Glacier white Rivian R1S Dual Max Pack electric three-row SUV parked inside a modern urban concrete apartment parking deck next to a Level 2 pedestal charger, warm overhead LED and dusk ambient light, clean photorealistic automotive editorial shot, zero text, no words, no logos, no watermarks",
+    "alt": "Rivian R1S Dual Max Pack parked at an apartment garage Level 2 charging pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Max Pack Paradox: Same Cost Per Mile, Smarter Rate Timing"
+    },
+    {
+      "type": "p",
+      "text": "On paper, the **Rivian R1S Dual Max Pack** posts the exact same **2.5 mi/kWh** (**40.0 kWh/100 mi**) EPA efficiency rating as the smaller Dual Large Pack. That means every mile you drive requires the same **44.94 kWh/100 mi** from a **89%-efficient Level 2 charger**, **47.06 kWh/100 mi** from an **85%-efficient 120V Level 1 outlet**, or **42.55 kWh/100 mi** from a **94%-efficient DC fast charger**."
+    },
+    {
+      "type": "p",
+      "text": "Where the **141.5 kWh** usable Max Pack changes your actual monthly bill is **rate arbitrage**. Delivering roughly **353.8 miles** of EPA range lets apartment renters and commuters bridge an entire Monday-to-Friday workweek on a single weekend off-peak or free workplace charge instead of scrambling for **$0.56/kWh** peak DC fast power mid-week."
+    },
+    {
+      "type": "table",
+      "caption": "Rivian R1S Dual Max Pack Cost Per Mile & Monthly Spend (1,000 Miles/Month, Mild 65°F–75°F)",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "1,000 mi / Month"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU (L2)", "$0.12", "89%", "44.94 kWh", "$0.0539/mi", "$53.93"],
+        ["US Residential Average (L2)", "$0.17", "89%", "44.94 kWh", "$0.0764/mi", "$76.40"],
+        ["Home 120V Outlet (L1)", "$0.17", "85%", "47.06 kWh", "$0.0800/mi", "$80.00"],
+        ["Apartment Shared Garage (L2)", "$0.29", "89%", "44.94 kWh", "$0.1303/mi", "$130.34"],
+        ["Public Curbside / Retail (L2)", "$0.34", "89%", "44.94 kWh", "$0.1528/mi", "$152.81"],
+        ["Public DC Fast Off-Peak", "$0.39", "94%", "42.55 kWh", "$0.1660/mi", "$165.96"],
+        ["Public DC Fast Peak", "$0.56", "94%", "42.55 kWh", "$0.2383/mi", "$238.30"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 354 Miles of Range Cuts Real Apartment Bills",
+      "text": "An apartment renter driving 250 miles a week can run a single Sunday off-peak session or Saturday retail L2 top-up rather than emergency **$0.56/kWh** weekday DCFC (**$238.30/month**). Shifting just 70% of your miles from peak DCFC to **$0.29/kWh** apartment L2 saves **$75.57 every month** (**$906.87/year**), even before counting free workplace L2."
+    },
+    {
+      "type": "h2",
+      "text": "141.5 kWh Charge Times: Why Level 1 (120V) Takes Days"
+    },
+    {
+      "type": "p",
+      "text": "While the Max Pack holds massive range, its **141.5 kWh** usable capacity exposes the limits of **120V Level 1** outlets. A standard 15A household circuit limited to **12A continuous** pulls **1.44 kW** from the wall and puts **~1.22 kW** into the pack after 15% Level 1 conversion losses. Rebuilding **20% to 80% (84.9 kWh into the battery / 99.88 kWh at the wall)** takes roughly **69 hours**—nearly three straight days plugged in."
+    },
+    {
+      "type": "p",
+      "text": "Even a full **0%–100%** recovery on a **48A / 11.5 kW** hardwired Level 2 charger (which pulls **~159.0 kWh** from the wall at 89% efficiency) takes roughly **13.8 hours**, while a **20%–80%** top-off (**84.9 kWh** pack / **95.39 kWh** wall) finishes comfortably in **~8.3 hours** overnight. On a **40A (9.6 kW)** portable NEMA 14-50 EVSE, that same 20%–80% recovery wraps up in roughly **10 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Rivian R1S Dual Max Pack AC Recovery Time & Wall Draw (20%–80% = 84.9 kWh Added)",
+      "headers": [
+        "AC Power Level",
+        "Breaker Size (NEC 80%)",
+        "Efficiency",
+        "Wall Energy Pulled",
+        "Est. 20%–80% Time",
+        "Miles Added / Hour"
+      ],
+      "rows": [
+        ["120V 12A (Level 1 Outlet)", "15A Circuit", "85%", "99.88 kWh", "~69.4 hours", "~3.1 mi/hr"],
+        ["240V 32A (7.68 kW L2)", "40A Circuit", "89%", "95.39 kWh", "~12.4 hours", "~17.1 mi/hr"],
+        ["240V 40A (9.6 kW Portable L2)", "50A Circuit (14-50)", "89%", "95.39 kWh", "~9.9 hours", "~21.4 mi/hr"],
+        ["240V 48A (11.5 kW Hardwired)", "60A Circuit", "89%", "95.39 kWh", "~8.3 hours", "~25.6 mi/hr"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Range & Cost Swings: 95°F Summer vs. 15°F–25°F Winter"
+    },
+    {
+      "type": "p",
+      "text": "In **95°F+ summer** driving (**1.13x** consumption), real efficiency drops from **2.50 mi/kWh** to **2.21 mi/kWh**, trimming full-pack range from **353.8 miles** to roughly **313.1 miles** while lifting **$0.17/kWh** home power to **$0.0863/mi** (**$86.34/month**). In **15°F–25°F freezing winter** conditions (**1.28x** factor), efficiency drops to **1.95 mi/kWh** (**276.4 miles** full-pack range), pushing Level 2 wall consumption to **57.5 kWh/100 mi**."
+    },
+    {
+      "type": "p",
+      "text": "Even in freezing winter, that **276-mile** full-pack envelope means Max Pack owners rarely need emergency mid-commute fast stops. Preheating the cabin while plugged into a **240V Level 2** circuit ensures cabin warmth comes from grid electricity—ideally at **$0.12–$0.17/kWh**—rather than draining battery range."
+    },
+    {
+      "type": "table",
+      "caption": "Rivian R1S Dual Max Pack Seasonal Cost Per Mile & Monthly Bill (1,000 Miles/Month)",
+      "headers": [
+        "Climate Scenario",
+        "Real mi/kWh",
+        "Max Range (100%)",
+        "Home Avg ($0.17)",
+        "Apt L2 ($0.29)",
+        "DCFC Off-Peak ($0.39)",
+        "DCFC Peak ($0.56)"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F)", "2.50 mi/kWh", "~353.8 mi", "$0.0764/mi ($76.40)", "$0.1303/mi ($130.34)", "$0.1660/mi ($165.96)", "$0.2383/mi ($238.30)"],
+        ["Hot Summer (95°F+)", "2.21 mi/kWh", "~313.1 mi", "$0.0863/mi ($86.34)", "$0.1473/mi ($147.28)", "$0.1875/mi ($187.53)", "$0.2693/mi ($269.28)"],
+        ["Freezing Winter (15°F–25°F)", "1.95 mi/kWh", "~276.4 mi", "$0.0978/mi ($97.80)", "$0.1668/mi ($166.83)", "$0.2124/mi ($212.43)", "$0.3050/mi ($305.02)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge & Essential Gear for a 141.5 kWh SUV"
+    },
+    {
+      "type": "p",
+      "text": "Because the Max Pack shines when paired with overnight **240V Level 2** charging, apartment and condo residents in Right-to-Charge states (California, New York, New Jersey, Colorado, Florida, Maryland, Oregon, Virginia) should document **NEC 80% continuous-load** specs when submitting an electrical install request to property management: a **40A portable EVSE** on a **50A NEMA 14-50** circuit delivers **9.6 kW** without exceeding safe thermal margins."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Adjustable 240V/120V portable charger:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets you dial current down to 16A–32A on older shared apartment panels or step up to 40A on a 50A garage receptacle.",
+        "**Extra cable length for shared pedestals:** Add 20 feet of reach around crowded garage columns with the **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)**.",
+        "**AC Tesla Destination compatibility:** Unlock condo and hotel Tesla Wall Connectors at full **11.5 kW** using the **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65)**.",
+        "**Supercharger and tire efficiency protection:** Pack the **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)** for highway stops and maintain exact cold tire PSI with the **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI)** to avoid **4%–8%** rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous-Load Margin for Long Overnight Sessions",
+      "text": "Filling 80–95 kWh overnight keeps garage wiring at peak continuous draw for 8 to 12 hours straight. Under NEC Article 625, EV supply equipment is a continuous load: cap charging amperage at **32A** on a 40A breaker and **40A** on a 50A NEMA 14-50 receptacle—never run 40A on a 40A circuit."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Charging Routine to Maximize Max Pack Savings"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cap daily AC charge limit at 70%–80%",
+          "text": "Keeping daily limits near 70%–80% preserves battery health while still leaving 245–280 miles on tap for unexpected errands."
+        },
+        {
+          "name": "Batch charging into off-peak TOU windows",
+          "text": "If you drive 200 miles per week, schedule one or two overnight $0.12/kWh TOU sessions instead of topping off during afternoon peak rates."
+        },
+        {
+          "name": "Check workplace and municipal L2 options",
+          "text": "Replacing even 35% of your charging with free office L2 drops effective monthly spend on a $0.29/kWh apartment baseline from $130.34 down toward $84.72."
+        },
+        {
+          "name": "Plan road-trip DCFC memberships carefully",
+          "text": "Because a single 20%–80% Max Pack DCFC stop pulls 84.9 kWh, read our [Rivian R1S Dual Max Pack fast charging cost](/ev-cost-per-mile-by-model/rivian-r1s-max-pack-fast-charging-cost/) guide or compare the [Rivian R1T Dual Large fast charging cost](/ev-cost-per-mile-by-model/rivian-r1t-dual-large-fast-charging-cost/) analysis before long trips."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Max Pack vs. Gas Luxury SUVs & Lighter EV Crossovers"
+    },
+    {
+      "type": "p",
+      "text": "At **$0.0539–$0.0764/mi** home charging (**$53.93–$76.40/month**), the R1S Dual Max Pack undercuts both a **28 mpg regular-gas baseline** at $3.45/gallon (**$123.21/month**) and a **$4.15/gallon** premium-fuel luxury SUV (**$148.21/month**) by **$46.81 to $94.28 monthly**. Even against lighter two-row crossovers like the [Honda Prologue AWD](/ev-cost-per-mile-by-model/honda-prologue-awd-cost-per-mile/) or the [Genesis Electrified GV70](/ev-cost-per-mile-by-model/genesis-electrified-gv70-cost-per-mile/), the Max Pack trades roughly 11%–15% higher kWh per mile for true three-row cargo space and 354 miles of range."
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact weekly miles, workplace L2 share, and winter temperature penalty in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge a Rivian R1S Dual Max Pack from 0% to 100%?",
+      "a": "Delivering 141.5 kWh into the Max Pack at 89% Level 2 efficiency draws roughly 158.99 kWh from your utility meter. That costs $19.08 at $0.12/kWh overnight TOU, $27.03 at the $0.17/kWh US residential average, or $46.11 on a $0.29/kWh apartment shared Level 2 pedestal."
+    },
+    {
+      "q": "Does the Max Pack have a lower cost per mile than the R1S Dual Large Pack?",
+      "a": "At identical utility rates, no—both trims carry a 2.5 mi/kWh EPA rating ($0.0764/mi at $0.17/kWh home power). However, the Max Pack's 353.8-mile range lets apartment drivers wait for cheaper off-peak or free workplace L2 sessions instead of paying $0.56/kWh peak DCFC."
+    },
+    {
+      "q": "How long does a 120V outlet take to recharge a Rivian R1S Dual Max Pack?",
+      "a": "On a 120V 12A circuit (roughly 1.22 kW net into the battery after 15% Level 1 losses), recovering 20% to 80% (84.9 kWh) takes about 69 hours. Most Max Pack owners need 240V Level 2 (32A to 48A) for practical overnight recovery."
+    },
+    {
+      "q": "How much winter range does the Rivian R1S Dual Max Pack retain at 15°F–25°F?",
+      "a": "Applying the 1.28x freezing-winter consumption factor drops real-world efficiency from 2.50 to 1.95 mi/kWh, leaving roughly 276.4 miles of full-pack driving range—still higher than many smaller EVs deliver in mild weather."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-vortex-nacs-to-ccs1",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/rivian-r1t-dual-large-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/honda-prologue-awd-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/honda-prologue-fwd-fast-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

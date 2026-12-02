@@ -1,0 +1,305 @@
+{
+  "slug": "mercedes-eqs-450-sedan-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/mercedes-eqs-450-sedan-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mercedes-benz eqs 450+ sedan tesla supercharger and nacs compatibility",
+  "title": "Mercedes-Benz EQS 450+ Sedan Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Mercedes-Benz EQS 450+ Sedan Supercharger & Adapter Compatibility",
+  "metaDescription": "Mercedes-Benz EQS 450+ Sedan pairs CCS1 (9.6 kW AC, 200 kW DC) with Tesla Supercharger adapter access. Run 108.4 kWh charge times in our EV calculator.",
+  "excerpt": "Analyze Mercedes-Benz EQS 450+ Sedan charging compatibility across CCS1 corridors, Tesla V3/V4 Superchargers via UL 2252 NACS-to-CCS1 adapters, and 9.6 kW Level 2 outlets. Includes 108.4 kWh pack charge times and $0.042–$0.238/mile math.",
+  "quickAnswer": "The Mercedes-Benz EQS 450+ Sedan uses a native CCS1 port rated for 9.6 kW AC (40A at 240V) and 200 kW DC fast charging, unlocking Tesla V3/V4 Superchargers with a UL 2252 compliant 500A/1000V NACS-to-CCS1 DC adapter (plus Tesla Wall Connectors via a 48A/250V NACS-to-J1772 AC adapter). A 20%–80% fill stores 65.0 kWh (69.15 kWh DC metered, $26.28 at $0.38/kWh Tesla Member or $0.126/mi) to restore 208.0 mild miles.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic rear three-quarter angle of a sleek obsidian blue flagship electric luxury sedan parked at a US interstate fast charging plaza in bright late-afternoon light, NACS-to-CCS1 adapter locked cleanly into the rear passenger-side charge port, modern landscaped travel hub, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Mercedes-Benz EQS 450+ Sedan fast charging at a US highway Supercharger via NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mercedes-Benz EQS 450+ Sedan Connector Specs & Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "Built around an enormous **108.4 kWh usable battery pack**, the **Mercedes-Benz EQS 450+ Sedan** positions a native **CCS1 (Combo 1)** charging inlet on its rear passenger-side quarter panel. The upper **SAE J1772** port accepts up to **9.6 kW AC** (40A continuous at 240V), while the twin lower DC terminals deliver up to **200 kW peak DC fast charging**."
+    },
+    {
+      "type": "p",
+      "text": "With Mercedes-Benz's **adapter** Supercharger access status, EQS 450+ drivers gain reliable access to **Tesla V3 and V4 Superchargers** using a **UL 2252 compliant 500A / 1,000V NACS-to-CCS1 DC adapter** (and **Magic Dock** stations natively). For **Tesla Wall Connectors and hotel Destination Chargers**, a separate **48A / 250V NACS-to-J1772 AC adapter** delivers the sedan's full **9.6 kW AC** intake."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Flagship Wheelbase vs. Short V3 Supercharger Cables",
+      "text": "At 207+ inches long with a rear-right fender inlet, the EQS 450+ Sedan struggles with ~6.5-foot **V3 Supercharger** cords unless you pull into a right-hand end bay. Prioritizing **V4 Superchargers** (~10-foot cables) lets you park cleanly inside any stall while keeping your UL 2252 adapter free of lateral tension."
+    },
+    {
+      "type": "h2",
+      "text": "Why 500A Dispensers & 40A NEMA 14-50 Matter for a 108.4 kWh Sedan"
+    },
+    {
+      "type": "p",
+      "text": "Because the EQS 450+ Sedan uses a **400V-class battery architecture**, hitting **200 kW DC** requires **500 amps** from the dispenser. Older 150 kW CCS1 cabinets limited to 350A–375A throttle the EQS near **135–145 kW**, stretching a 65.0 kWh refill by 10+ minutes. Selecting 350 kW CCS1 towers or 250 kW V3/V4 Superchargers preserves full 200 kW peak speed."
+    },
+    {
+      "type": "p",
+      "text": "At home or in an apartment garage, **NEC Article 625** caps continuous EV loads at **80% of breaker ampacity**. That makes a **50A NEMA 14-50** receptacle (40A continuous = **9.60 kW** wall draw) an exact 100% match for the EQS's **9.6 kW** onboard AC charger—delivering **8.54 kW** to the pack (**89% Level 2 efficiency**) and finishing **20%–80% (65.0 kWh)** in **7.6 hours**. By contrast, a 120V/15A **NEMA 5-15** outlet (**1.22 kW stored** at **85% efficiency**) requires **53.1 hours** for 20%–80%."
+    },
+    {
+      "type": "table",
+      "caption": "Mercedes-Benz EQS 450+ Sedan Charging Speeds & 20%–80% Times (65.0 kWh Stored / 208.0 Mild Miles)",
+      "headers": [
+        "Outlet / Charger Setup",
+        "Circuit & 80% NEC Amps",
+        "Wall Power Drawn",
+        "Battery Power (Eff.)",
+        "20%–80% Time (65.0 kWh)",
+        "Miles Added / Hour (3.2 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "120V / 15A (12A max)",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "53.1 hours",
+          "~3.9 mi/hr"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "120V / 20A (16A max)",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "39.8 hours",
+          "~5.2 mi/hr"
+        ],
+        [
+          "NEMA 6-20 (Garage 240V)",
+          "240V / 20A (16A max)",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "19.0 hours",
+          "~10.9 mi/hr"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "240V / 30A (24A max)",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "12.7 hours",
+          "~16.4 mi/hr"
+        ],
+        [
+          "Apartment Shared L2 (208V)",
+          "208V / 50A (40A max)",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "8.8 hours",
+          "~23.7 mi/hr"
+        ],
+        [
+          "NEMA 14-50 / Wallbox (240V)",
+          "240V / 50A (40A car cap)",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "7.6 hours",
+          "~27.3 mi/hr"
+        ],
+        [
+          "V3/V4 Supercharger or 350 kW CCS1",
+          "400V DC / 500A",
+          "Up to 200 kW",
+          "Tapered curve (94%)",
+          "~31–36 minutes",
+          "~345–400 mi/hr avg"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "EQS 450+ Sedan Cost Per Mile & 208-Mile Interstate Refill Math"
+    },
+    {
+      "type": "p",
+      "text": "Sleek 0.20 Cd aerodynamics give the EQS 450+ Sedan **3.2 mi/kWh** EPA efficiency (**31.2 kWh/100 mi**), turning a single **20%–80% charge (65.0 kWh stored)** into **208.0 mild miles**—or **184.1 miles** in **95°F+ summer heat** (+13% penalty) and **162.5 miles** in **15°F–25°F freezing winters** (+28% penalty). At **94% DCFC efficiency**, each 20%–80% fast charge meters **69.15 kWh** at the dispenser (versus **73.03 kWh** on 89% Level 2)."
+    },
+    {
+      "type": "p",
+      "text": "That **69.15 kWh** session size supercharges subscription economics. **Electrify America Pass+ ($7.00/mo, $0.42/kWh)** drops a fill from **$38.72** to **$29.04**—saving **$9.68** and paying back the $7 fee on stop #1. **Tesla Non-Tesla ($12.99/mo, $0.38/kWh)** cuts a session from **$35.96** to **$26.28** (**$9.68 saved**), clearing break-even in just **2 stops** (`1.34` sessions). Even at $0.126/mi mild, Tesla Member beats a 28-MPG flagship gas sedan burning **$4.15/gal premium fuel ($0.148/mi)**."
+    },
+    {
+      "type": "table",
+      "caption": "Mercedes-Benz EQS 450+ Sedan 20%–80% Cost & Seasonal $/Mile (3.2 mi/kWh EPA)",
+      "headers": [
+        "Charging Tier / Network",
+        "Posted Rate",
+        "20%–80% Session Cost",
+        "Mild $/mi (3.20 mi/kWh)",
+        "Hot Summer +13% (2.83 mi/kWh)",
+        "Freezing Winter +28% (2.50 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (89% L2)",
+          "$0.12/kWh",
+          "$8.76 (73.03 kWh)",
+          "$0.042/mi",
+          "$0.048/mi",
+          "$0.054/mi"
+        ],
+        [
+          "US Residential Avg (89% L2)",
+          "$0.17/kWh",
+          "$12.42 (73.03 kWh)",
+          "$0.060/mi",
+          "$0.067/mi",
+          "$0.076/mi"
+        ],
+        [
+          "Apartment Shared L2 (89% L2)",
+          "$0.29/kWh",
+          "$21.18 (73.03 kWh)",
+          "$0.102/mi",
+          "$0.115/mi",
+          "$0.130/mi"
+        ],
+        [
+          "Public Curbside L2 (89% L2)",
+          "$0.34/kWh",
+          "$24.83 (73.03 kWh)",
+          "$0.119/mi",
+          "$0.135/mi",
+          "$0.153/mi"
+        ],
+        [
+          "Tesla Member ($12.99/mo, 94% DC)",
+          "$0.38/kWh",
+          "$26.28 (69.15 kWh)",
+          "$0.126/mi",
+          "$0.143/mi",
+          "$0.162/mi"
+        ],
+        [
+          "Public DCFC Off-Peak (94% DC)",
+          "$0.39/kWh",
+          "$26.97 (69.15 kWh)",
+          "$0.130/mi",
+          "$0.147/mi",
+          "$0.166/mi"
+        ],
+        [
+          "EA Pass+ ($7.00/mo, 94% DC)",
+          "$0.42/kWh",
+          "$29.04 (69.15 kWh)",
+          "$0.140/mi",
+          "$0.158/mi",
+          "$0.179/mi"
+        ],
+        [
+          "Tesla Non-Member (94% DC)",
+          "$0.52/kWh",
+          "$35.96 (69.15 kWh)",
+          "$0.173/mi",
+          "$0.195/mi",
+          "$0.221/mi"
+        ],
+        [
+          "Public DCFC Peak (94% DC)",
+          "$0.56/kWh",
+          "$38.72 (69.15 kWh)",
+          "$0.186/mi",
+          "$0.210/mi",
+          "$0.238/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Protection for 69.15 kWh / 500A Fast-Charge Cycles",
+      "text": "Pulling **69.15 kWh** at up to **500A / 400V DC** subjects fast-charging adapters to heavy continuous thermal load. Use strictly an OEM-approved or **UL 2252 compliant 500A / 1,000V DC** NACS-to-CCS1 adapter with dual-latch interlocks—review our [UL 2252 adapter safety guide](/ev-connector-standards-and-compatibility/ul-2252-safety-standard-for-ev-adapters/)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging Hardware & Adapters for the EQS 450+ Sedan"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant):** Safely sustains 500A / 200 kW highway runs at Tesla V3 and V4 Superchargers.",
+        "**Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65):** Opens resort, valet, and apartment Tesla Wall Connectors at the EQS's full 9.6 kW AC limit.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 cords saturate the EQS's 40A onboard AC charger on 50A outlets.",
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Bridges shared garage Level 2 pedestals across blocked urban bays.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI):** Maintains exact cold tire pressures so flagship aerodynamics hit full 3.2 mi/kWh range."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Supercharger & Apartment Strategy for EQS 450+ Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Activate Mercedes me Charge and Tesla app before road trips",
+          "text": "Seamless authentication avoids fumbling at the pedestal while carrying your UL 2252 NACS-to-CCS1 adapter."
+        },
+        {
+          "name": "Target V4 Superchargers or 350 kW CCS1 hubs",
+          "text": "Longer V4 cables suit the long EQS wheelbase, and 500A-capable towers deliver your full 200 kW curve."
+        },
+        {
+          "name": "Install a 50A NEMA 14-50 circuit rather than paying for 60A hardwiring",
+          "text": "Because the EQS caps AC intake at 9.6 kW (40A), a 40A NEMA 14-50 EVSE delivers maximum 7.6-hour 20%–80% overnight charging."
+        },
+        {
+          "name": "Subscribe to Tesla Member or EA Pass+ even on 1–2 stop months",
+          "text": "At 69.15 kWh per 20%–80% stop, one EA fill saves $9.68 ($2.68 net profit) and two Tesla fills net $6.37 ahead."
+        },
+        {
+          "name": "Never mix up AC and DC NACS adapters",
+          "text": "Keep your UL 2252 NACS-to-CCS1 adapter strictly for DC Superchargers and your UL 2251 NACS-to-J1772 adapter strictly for AC Wall Connectors."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model Mercedes-Benz EQS 450+ Sedan charging economics across apartment L2, Tesla Member, and $4.15/gal premium gasoline in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Mercedes-Benz EQS 450+ Sedan use Tesla Superchargers?",
+      "a": "Yes. With adapter Supercharger access enabled, the CCS1 EQS 450+ Sedan charges at Tesla V3 and V4 Superchargers via a UL 2252 compliant 500A/1000V NACS-to-CCS1 DC adapter, and at Magic Dock pedestals with no personal adapter."
+    },
+    {
+      "q": "How fast does the Mercedes EQS 450+ charge on a 40A NEMA 14-50 home outlet?",
+      "a": "A 40A NEMA 14-50 EVSE (on a 50A breaker per the 80% NEC rule) maxes out the EQS's 9.6 kW onboard charger, delivering 8.54 kW to the pack at 89% efficiency and recharging 65.0 kWh (20%–80%) in 7.6 hours."
+    },
+    {
+      "q": "Why does 120V Level 1 charging take over 50 hours on an EQS 450+?",
+      "a": "On a 120V/15A NEMA 5-15 outlet limited to 12A (1.44 kW wall / 1.22 kW stored at 85% efficiency), filling 65.0 kWh from 20% to 80% takes 53.1 hours—meaning Level 1 works only for modest daily top-ups."
+    },
+    {
+      "q": "How much does a 20%–80% fast charge cost on a Mercedes-Benz EQS 450+ Sedan?",
+      "a": "A 20%–80% refill adds 65.0 kWh (208.0 mild miles) and meters 69.15 kWh at 94% DCFC efficiency. That costs $26.28 with Tesla Member ($0.38/kWh), $29.04 with EA Pass+ ($0.42/kWh), $35.96 Tesla non-member, or $38.72 at $0.56/kWh peak."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/porsche-taycan-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/porsche-macan-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/polestar-2-lr-rwd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

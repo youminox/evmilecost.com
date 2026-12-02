@@ -1,0 +1,308 @@
+{
+  "slug": "san-diego-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/san-diego-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost san diego ca",
+  "title": "EV Charging Cost in San Diego, CA: SDG&E TOU, Apartments & Public DCFC",
+  "seoTitle": "San Diego, CA EV Charging Cost: SDG&E TOU, Apt L2 & DCFC",
+  "metaDescription": "San Diego, CA EV charging costs $0.075/mi on $0.24/kWh SDG&E TOU ($74.91/mo) vs $177.30/mo DCFC and $4.75/gal gas. Run our calculator.",
+  "excerpt": "San Diego's SDG&E electricity rates are among the highest in the US, creating a $102/month gap between overnight EV TOU and peak public DCFC. Learn how $4.75/gal gas, California Civil Code Right-to-Charge laws, summer cooling loads, and PHEV break-even rates play out locally.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in San Diego, CA costs **$74.91/mo ($0.075/mi)** on **$0.24/kWh SDG&E off-peak EV TOU**, versus **$124.84/mo ($0.125/mi)** on **$0.40/kWh flat residential** and **$127.97/mo ($0.128/mi)** on **$0.41/kWh apartment shared Level 2**. Relying on **$0.60/kWh peak DC fast charging ($177.30/mo)** costs **$7.66/mo more** than a 28 MPG gas car at **$4.75/gal ($169.64/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Clear coastal afternoon sunlight in La Jolla San Diego California showing a sleek electric crossover parked inside an open-air coastal apartment garage beside eucalyptus trees, plugged into a wall-mounted Level 2 EV charger, clean architectural lines, realistic editorial photography, no text, no logos, no watermarks.",
+    "alt": "Electric crossover charging in a sunlit San Diego coastal apartment garage near eucalyptus trees"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "SDG&E Electricity Rates vs. San Diego Apartment and DCFC Costs"
+    },
+    {
+      "type": "p",
+      "text": "San Diego drivers under **SDG&E** face the steepest utility electricity rates of any major US metro, making Time-of-Use enrollment essential rather than optional. Standard SDG&E residential power averages **$0.40/kWh**, while switching onto an **SDG&E EV-TOU-5** or overnight super off-peak schedule drops EV charging to **$0.24/kWh**. Multifamily apartment garages average **$0.41/kWh**, and peak public DC fast chargers average **$0.60/kWh**—offset only partially by **$4.75/gal California gasoline**."
+    },
+    {
+      "type": "p",
+      "text": "All fueling math below includes **wall-to-wheel charging losses**: **15% loss (85% efficiency)** on 120V Level 1, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on DC fast charging. Driving 1,000 miles per month in a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA, `277.8` battery kWh) pulls **`312.1 wall kWh/mo`** on Level 2, **`326.8 wall kWh/mo`** on Level 1, and **`295.5 wall kWh/mo`** on DCFC in mild coastal weather."
+    },
+    {
+      "type": "table",
+      "caption": "San Diego, CA EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "SDG&E Off-Peak EV TOU (L2)",
+          "$0.24/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.075/mi",
+          "$74.91/mo",
+          "$898.88/yr"
+        ],
+        [
+          "SDG&E Residential Standard (L2)",
+          "$0.40/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.125/mi",
+          "$124.84/mo",
+          "$1,498.13/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.40/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.131/mi",
+          "$130.72/mo",
+          "$1,568.63/yr"
+        ],
+        [
+          "San Diego Apartment Shared L2",
+          "$0.41/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.128/mi",
+          "$127.97/mo",
+          "$1,535.58/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.136/mi",
+          "$135.93/mo",
+          "$1,631.21/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.60/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.177/mi",
+          "$177.30/mo",
+          "$2,127.66/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.24/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.085/mi",
+          "$84.64/mo",
+          "$1,015.73/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.60/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.200/mi",
+          "$200.35/mo",
+          "$2,404.26/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($4.75/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.170/mi",
+          "$169.64/mo",
+          "$2,035.71/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($4.75/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.099/mi",
+          "$98.96/mo",
+          "$1,187.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "SDG&E TOU ($74.91/mo) vs. Flat Residential ($124.84/mo) & Gas ($169.64/mo)",
+      "text": "Staying on SDG&E's flat **$0.40/kWh residential tier ($124.84/mo)**—or plugging into a **$0.40/kWh 120V outlet ($130.72/mo)**—costs **$25.88 to $31.76/mo more** than driving a 48 MPG hybrid on **$4.75/gal gas ($98.96/mo)**. Switching to **$0.24/kWh SDG&E EV TOU ($74.91/mo)** cuts home charging by **40%**, saving **$94.73/mo ($1,136.84/yr)** against 28 MPG gas (**$169.64/mo**) and beating a 48 MPG hybrid by **$24.05/mo**. Peak **$0.60/kWh DCFC ($177.30/mo)** actually exceeds 28 MPG gas."
+    },
+    {
+      "type": "h2",
+      "text": "SDG&E Super Off-Peak Windows, Apartment L2, and DCFC Passes"
+    },
+    {
+      "type": "p",
+      "text": "On SDG&E's EV-TOU-5 plan (12 AM–6 AM super off-peak, plus 10 AM–2 PM spring weekdays in select months), avoiding the brutal 4 PM–9 PM peak window makes or breaks your electric bill. Even in **$0.41/kWh apartment shared Level 2 garages ($127.97/mo)**, a Model Y still saves **$41.67/mo** against $4.75/gal 28 MPG gasoline—and renters with workplace Level 2 or coastal ChargePoint discounts lower that blended bill further. Compare California and national city tariffs in our [city EV charging costs guide](/city-ev-charging-costs/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "If you rely on DC fast chargers along I-5, I-8, or I-15, shifting sessions after 10 PM (`~$0.46/kWh`, **$135.93/mo**) and activating a pass prevents paying $0.60/kWh peak pricing (`$177.30/mo`). On `45 kWh` sessions, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh savings) breaks even at **`50 kWh/mo`** (**2 sessions/month**), **EVgo PlusMAX** (`$12.99/mo`, removing the $0.99 session fee) breaks even at **2 sessions/month**, and **Tesla Supercharger Membership** (`$12.99/mo`) turns profitable at **3 sessions/month** (`93 kWh/mo`). Check exact session math in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in San Diego (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "San Diego's **$0.40/kWh residential** and **$0.41/kWh apartment L2** rates create a fascinating dynamic for large EVs and plug-in hybrids. While a **Tesla Model 3 RWD** (`4.3 mi/kWh`) stays around **$62.71/mo** on TOU and **$107.13/mo** on apartment L2, a **Ford F-150 Lightning ER** (`2.2 mi/kWh`) hits **$209.40/mo** on apartment L2—more expensive than a 28 MPG gas car! Meanwhile, at **$4.75/gal** gas, a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG`) has a Level 2 break-even of **`$0.323/kWh`** (`$0.308/kWh` on Level 1): **$0.24/kWh SDG&E TOU ($92.98/mo)** beats hybrid gas (**$125.00/mo**), whereas **$0.40–$0.41/kWh** residential or apartment power (**$154.97–$158.84/mo**) is **$30 to $34/mo costlier** than running on $4.75/gal gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in San Diego, CA (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "SDG&E TOU ($0.24)",
+        "Residential ($0.40)",
+        "Apartment L2 ($0.41)",
+        "Public DCFC ($0.60)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$62.71/mo",
+          "$104.52/mo",
+          "$107.13/mo",
+          "$148.44/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$74.91/mo",
+          "$124.84/mo",
+          "$127.97/mo",
+          "$177.30/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$79.31/mo",
+          "$132.19/mo",
+          "$135.49/mo",
+          "$187.73/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$86.99/mo",
+          "$144.98/mo",
+          "$148.60/mo",
+          "$205.90/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$122.57/mo",
+          "$204.29/mo",
+          "$209.40/mo",
+          "$290.14/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$92.98/mo (EV)",
+          "$154.97/mo (EV)",
+          "$158.84/mo (EV)",
+          "$125.00/mo (Gas)",
+          "$0.323/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Law and San Diego Garage Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Because **California Civil Code § 1947.6** (apartment tenants) and **§ 4745** (condo/HOA owners) grant strong statutory **Right-to-Charge** rights, San Diego renters with dedicated parking spaces can request a metered Level 1 or Level 2 installation—a crucial legal lever for unlocking SDG&E's **$0.24/kWh EV TOU** rate instead of $0.60/kWh public DCFC. Check California and SDG&E rebates in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "San Diego Garages: NEC 80% Limits, Coastal Salt Sealing & UL 2252",
+      "text": "Coastal humidity and shared condo garages demand sealed, adjustable charging gear like the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`FCC & IP65` enclosure, swappable NEMA 5-15 and 14-50 plugs, `16A–40A` adjustable). Follow the **NEC 80% continuous-load limit**: cap draw at **12A** on a 15A 120V NEMA 5-15 circuit or **40A** on a 50A 240V NEMA 14-50 receptacle. CCS1 drivers unlocking San Diego County V3/V4 Superchargers should carry a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**, while NACS drivers using apartment ChargePoint or Blink stations should use a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Coastal vs. Inland Summer Heat and How to Cut Your SDG&E Bill"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Warm summer A/C load (95°F+ inland):** Inland valleys (Escondido, El Cajon, Poway) see **10% to 14%** summer A/C load (`1.13x` multiplier), pushing Model Y Level 2 draw from `312.1 kWh` to **`352.7 kWh/mo`**—moving SDG&E TOU from **$74.91 to $84.64/mo** and peak $0.60/kWh DCFC from **$177.30 to $200.35/mo**.",
+        "**Mild coastal microclimate:** Drivers along La Jolla, Pacific Beach, and Coronado enjoy 65°F–75°F weather most of the year, keeping real-world efficiency near EPA ratings.",
+        "**Don't charge PHEVs on $0.40+ kWh power:** Without SDG&E $0.24/kWh TOU or free workplace charging, a RAV4 Prime or similar PHEV costs less per mile on $4.75/gal hybrid gasoline than on $0.40–$0.41/kWh apartment electricity."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in SDG&E EV-TOU-5 or overnight super off-peak",
+          "text": "Lock your vehicle charging schedule to 12 AM–6 AM to cut residential kWh costs by 40% (from $0.40 to $0.24/kWh)."
+        },
+        {
+          "name": "Use CA Civil Code § 1947.6 to meter an apartment spot",
+          "text": "Pair a tenant-funded UL-compliant EVSE request with a dedicated meter so you bypass $0.41/kWh shared markups and $0.60/kWh DCFC."
+        },
+        {
+          "name": "Combine off-peak DCFC with EA Pass+ or Tesla Membership",
+          "text": "If you fast-charge 2–3+ times per month, charge after 10 PM with a monthly pass to bring rates down near $0.42–$0.46/kWh."
+        },
+        {
+          "name": "Verify your SDG&E vs. $4.75/gal break-even",
+          "text": "Plug your exact commute, vehicle efficiency, and TOU ratio into the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare SDG&E TOU against $4.75/gal gas in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), test apartment vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in San Diego, CA?",
+      "a": "Using a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, San Diego charging costs $0.075/mi ($74.91 per 1,000 miles) on $0.24/kWh SDG&E off-peak TOU, $0.125/mi ($124.84/mo) on $0.40/kWh flat residential, and $0.128/mi ($127.97/mo) on $0.41/kWh apartment shared Level 2. Peak $0.60/kWh DC fast charging jumps to $0.177/mi ($177.30/mo) at 94% efficiency."
+    },
+    {
+      "q": "Is an EV still cheaper than a hybrid or gas car in San Diego?",
+      "a": "Yes on SDG&E off-peak TOU ($74.91/mo vs. $98.96/mo for a 48 MPG hybrid and $169.64/mo for a 28 MPG gas car at $4.75/gal). On $0.40/kWh flat residential ($124.84/mo) or $0.41/kWh apartment L2 ($127.97/mo), a Model Y still beats a 28 MPG gas car by $42–$45/mo, though a 48 MPG hybrid is cheaper unless you switch to TOU."
+    },
+    {
+      "q": "Can San Diego apartment tenants install an EV charger under California law?",
+      "a": "Yes, for covered properties with assigned parking. California Civil Code § 1947.6 grants apartment renters and § 4745 grants condo owners statutory Right-to-Charge protections, provided the resident pays installation and electricity costs and satisfies electrical codes and insurance terms."
+    },
+    {
+      "q": "When should a San Diego PHEV driver use electricity instead of $4.75/gal gas?",
+      "a": "At $4.75/gal gasoline, a Toyota RAV4 Prime (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.323/kWh on Level 2 (89% efficiency) and $0.308/kWh on Level 1 (85% efficiency). Charging on $0.24/kWh SDG&E TOU saves $32/month over gas, whereas paying $0.40–$0.41/kWh standard residential or apartment L2 costs more per mile than gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/austin-ev-charging-cost/",
+    "/city-ev-charging-costs/jacksonville-ev-charging-cost/",
+    "/city-ev-charging-costs/charlotte-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

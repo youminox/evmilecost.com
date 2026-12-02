@@ -1,0 +1,197 @@
+{
+  "slug": "wisconsin-madison-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/wisconsin-madison-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "wisconsin & madison high rise condo charging ev",
+  "title": "Wisconsin & Madison High-Rise Condo & Tower Garage EV Charging Costs",
+  "seoTitle": "Wisconsin & Madison High-Rise Condo EV Charging Costs & Submetering",
+  "metaDescription": "Wisconsin & Madison condo garage EV charging math: HOA submetering under Act 121, $0.034/mi off-peak vs $0.145/mi DCFC in our Home vs. Public Comparator.",
+  "excerpt": "Compare deeded meter tie-ins, NEC 625.42 load-sharing pedestals, and per-kWh submetering under Wisconsin Act 121 for high-rise condos in Madison and Milwaukee. Calculate exact payback against $0.49/kWh public DC fast charging.",
+  "quickAnswer": "High-rise condo residents in Madison and Milwaukee can cut 1,000-mile/month EV fueling from $144.80/month ($0.145/mi) on $0.49/kWh local DCFC to $34.33/month ($0.034/mi) on MG&E Shift & Save off-peak Level 2, or $87.39/month ($0.087/mi) on a $0.28/kWh sub-metered garage pedestal. Even a $2,800 long conduit pull from a condo meter stack pays back in 25.3 months versus local fast charging—and 19.8 months when factoring in freezing Wisconsin winters.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior photograph of a clean multi-level underground concrete condominium garage in Madison Wisconsin with a dark gray electric sedan parked in a numbered deeded bay beside painted gray EMT conduit and a wall-mounted steel EV charger enclosure on a structural column, crisp overhead LED lighting, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark gray electric sedan parked in a numbered Wisconsin high-rise condo garage stall beside a steel EV charger enclosure"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "High-Rise Condo Garage Bottlenecks in Madison and Milwaukee"
+    },
+    {
+      "type": "p",
+      "text": "Vertical condo towers around Madison's Capitol Square, Lake Monona, and downtown Milwaukee share two physical constraints that garden-style apartments avoid: **multi-floor concrete core-drilling** and **stacked electrical closets** separated from lower parking levels by 100 to 300 feet of structural deck. Because **Wisconsin has no statewide Right-to-Charge law**, condo associations governed under **Wis. Stat. ch. 703** evaluate individual stall requests strictly through architectural integrity, building transformer headroom, and fair cost allocation across unit owners."
+    },
+    {
+      "type": "p",
+      "text": "Fortunately, **2023 Wisconsin Act 121 (Wis. Stat. § 196.01(5)(b))** solved the billing headache for tower boards. An HOA can legally install a revenue-grade kWh sub-metering panel or networked Level 2 pedestal tied to the building's house service and bill participating EV owners per kilowatt-hour—verified under **DATCP Weights and Measures (Wis. Stat. ch. 98)**—without being treated as a regulated electric utility."
+    },
+    {
+      "type": "h2",
+      "text": "Condo Submetering vs. Load-Sharing Pedestals vs. Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "For a unit owner driving **1,000 miles per month** in a **3.6 mi/kWh** EV (27.78 kWh/100 mi), the choice between tapping your unit meter, paying an HOA commercial network rate, or relying on public fast chargers creates a **>$1,300/year** swing. Using **89% Level 2** and **94% DCFC** efficiency, plus Wisconsin's **+28% freezing winter consumption multiplier (15°F–25°F)**, here is how tower garage setups stack up:"
+    },
+    {
+      "type": "table",
+      "caption": "Wisconsin High-Rise Condo Charging Cost & Payback (3.6 mi/kWh EV, 1,000 Mi/Mo vs. $0.49/kWh DCFC)",
+      "headers": [
+        "Tower Condo Setup",
+        "Typical Upfront Cost",
+        "Mild Fuel Cost/Mo ($/Mi)",
+        "Winter Fuel Cost/Mo (1.28x)",
+        "Savings vs. $0.49 DCFC",
+        "Simple Payback (Mild)"
+      ],
+      "rows": [
+        [
+          "Unit Meter Tie-In + MG&E Off-Peak ($0.11/kWh)",
+          "$2,800",
+          "$34.33/mo ($0.034/mi)",
+          "$43.95/mo ($0.044/mi)",
+          "$110.47/mo",
+          "25.3 months"
+        ],
+        [
+          "Unit Meter Tie-In + Flat Residential ($0.18/kWh)",
+          "$2,800",
+          "$56.18/mo ($0.056/mi)",
+          "$71.91/mo ($0.072/mi)",
+          "$88.62/mo",
+          "31.6 months"
+        ],
+        [
+          "HOA Load-Managed Pedestal ($0.28/kWh)*",
+          "$1,500 buy-in",
+          "$87.39/mo ($0.087/mi)",
+          "$111.86/mo ($0.112/mi)",
+          "$57.41/mo",
+          "26.1 months"
+        ],
+        [
+          "Public Curbside / Retail Level 2 ($0.34/kWh)",
+          "$0",
+          "$106.12/mo ($0.106/mi)",
+          "$135.83/mo ($0.136/mi)",
+          "$38.68/mo",
+          "Pay-as-you-go"
+        ],
+        [
+          "WI Local Public DC Fast ($0.49/kWh)",
+          "$0",
+          "$144.80/mo ($0.145/mi)",
+          "$185.34/mo ($0.185/mi)",
+          "Baseline",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note: Commercial networked pedestals billed at **$0.28/kWh** require **312.1 kWh** mild and **399.5 kWh** winter wall electricity—still beating **$3.25/gal** regular gasoline (**$116.07/mo** at 28 MPG) in every season, though adding **$10–$20/month** in network software fees narrows the winter cushion. Compare network fees carefully using our [apartment shared garage fee breakdown](/apartment-ev-charging-guides/apartment-shared-garage-ev-charging-etiquette-and-fees/)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "How NEC 625.42 Load Sharing Prevents $15,000+ Transformer Upgrades",
+      "text": "If ten condo owners simultaneously request 40A circuits in a 1990s Madison tower garage, the building's house panel will fail an NEC Article 220 load study. Specifying **NEC 625.42 Energy Management System (EMS)** load sharing allows 4 to 8 stalls to share a single 100A feeder—dynamically delivering 16A–40A overnight while staying safely under building capacity limits."
+    },
+    {
+      "type": "h2",
+      "text": "Evaluating HOA Commercial Demand Charges vs. Unit Sub-Meters"
+    },
+    {
+      "type": "p",
+      "text": "High-rise boards often overlook **commercial demand charges** when tying shared chargers into the garage's house meter. Unlike residential MG&E (**$0.18/kWh**) or We Energies (**$0.17/kWh**) tariffs, large commercial common-area meters frequently charge a steep **monthly peak kW fee** based on the single highest 15-minute draw of the month. If three residents plug in unthrottled 48A (11.5 kW) EVs right at 6:00 PM when garage ventilation fans and elevators peak, the condo's commercial electric bill can jump dramatically—prompting boards to mark up shared L2 rates to **$0.28–$0.35/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Two engineering choices prevent demand-charge shock. First, **individual meter tie-ins** route your charger off your own residential meter stack, letting you enroll in MG&E **Shift & Save** (**$0.11/kWh** off-peak) with zero impact on HOA common expenses. Second, if a house-panel tie-in is the only physical path, program scheduled off-peak throttling (after 9:00 PM) and cap individual stalls at **16A–24A** (**3.84–5.76 kW**)."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Proposal for a Wisconsin Tower Condo Board"
+    },
+    {
+      "type": "p",
+      "text": "When presenting a request under **Wis. Stat. ch. 703**, package engineering clarity alongside [our HOA right-to-charge packet checklist](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/) so the architectural committee can vote yes without commissioning its own study:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Map your meter closet to your deeded stall",
+          "text": "Have a licensed Wisconsin commercial electrician measure exact conduit footage from your unit breaker or house panel and verify fire-stop penetration requirements through concrete garage slabs."
+        },
+        {
+          "name": "Compare 16A NEMA 6-20 vs. NEC 625.42 EMS hardware",
+          "text": "Present a conservative load option (16A continuous at 240V = 3.84 kW, adding ~120 miles in 10 overnight hours) alongside a load-managed EMS controller if your unit panel is already near 80% capacity."
+        },
+        {
+          "name": "Address Act 121 metering and MG&E commercial programs",
+          "text": "If proposing shared infrastructure on the house meter, document how Act 121 allows legal per-kWh billing and ask MG&E's multifamily team about managed charging incentives."
+        },
+        {
+          "name": "Attach contractor COI and HO-6 umbrella endorsement",
+          "text": "Include the electrical contractor's liability certificate and confirm your condo HO-6 policy covers the stall hardware and names the association as an additional insured."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Stall Hardware for Approved Condo Bays"
+    },
+    {
+      "type": "p",
+      "text": "If your Wisconsin condo board approves an enclosed 240V receptacle or shared-garage outlet in your deeded stall, these specifications keep your setup secure, NEC-compliant, and adaptable:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Adjustable 16A/24A/32A/40A settings let you dial output precisely to your condo board's approved breaker ceiling.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, Cold-Rolled Steel / IP65, J1772 / NACS):** Prevents unauthorized garage users from unplugging or using your metered outlet inside shared underground decks.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber, Universal Cord):** Shields charging leads that cross pedestrian walkways along perimeter concrete garage walls."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Madison or Milwaukee condo electrician quote against local **$0.49/kWh** DC fast charging and shared L2 tiers using our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Madison condo association require a separate EV sub-meter under Wisconsin law?",
+      "a": "Yes. Under Wis. Stat. ch. 703, condo boards can mandate an individual unit meter tie-in or an approved revenue-grade sub-meter so electricity is billed strictly to the EV owner. Thanks to 2023 Wisconsin Act 121, associations can charge per kWh for EV electricity without being regulated as a public utility."
+    },
+    {
+      "q": "Is a hardwired wall connector better than a NEMA 14-50 outlet in a condo garage?",
+      "a": "Often yes. Under current NEC 625.54 garage receptacle rules, 240V outlets require costly GFCI breakers that occasionally nuisance-trip with EV onboard chargers. Hardwired EVSEs include internal CCID protection, eliminate receptacle thermal wear, and satisfy condo fire-safety reviewers cleanly."
+    },
+    {
+      "q": "How does public fast charging compare to a $0.28/kWh condo garage pedestal in winter?",
+      "a": "In freezing 15°F–25°F Wisconsin weather (1.28x consumption penalty), 1,000 miles in a 3.6 mi/kWh EV requires 399.5 kWh at 89% Level 2 efficiency ($111.86/mo at $0.28/kWh) versus 378.3 kWh at 94% DCFC efficiency ($185.34/mo at $0.49/kWh)—saving $73.48/month while avoiding cold-soaked slow DCFC speeds."
+    },
+    {
+      "q": "What if my Madison condo building is full and my board rejects all charger requests?",
+      "a": "If panel capacity or board resistance blocks a stall install, you can combine workplace Level 2 charging with off-peak public DCFC memberships—use our EV Charging Membership Break-Even Calculator to check whether a monthly pass lowers your per-kWh rate below $0.49/kWh."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/connecticut-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/connecticut-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/rhode-island-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

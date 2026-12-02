@@ -1,0 +1,200 @@
+{
+  "slug": "ev-charging-cost-for-college-students-on-campus",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/ev-charging-cost-for-college-students-on-campus/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "college campus ev charging cost",
+  "title": "College Campus EV Charging Costs: Student Lot L2 vs. Town DCFC",
+  "seoTitle": "College Campus EV Charging Cost: Student Lot L2 vs. Town DCFC",
+  "metaDescription": "College campus EV charging runs $37.45/mo ($0.062/mi) at $0.20/kWh student L2 vs. $99.29/mo on $0.56/kWh town DCFC at 600 mi/mo. Model in our tool.",
+  "excerpt": "Budget semester and monthly EV charging expenses for US college students split between campus commuter-lot Level 2 stations, off-campus 120V rental outlets, and town DC fast chargers. Spots hidden dual-port hourly billing traps and compares total costs to a 28 MPG car.",
+  "quickAnswer": "At a typical 600 miles/month student driving profile in a 3.6 mi/kWh EV, subsidized campus Level 2 charging ($0.20/kWh at 89% efficiency) costs $37.45/month ($0.062/mi, or $168.54 per 4.5-month semester), while an off-campus rental 120V Level 1 outlet ($0.17/kWh at 85% efficiency) costs $33.33/month ($0.056/mi). Relying on $0.56/kWh peak town DC fast chargers jumps to $99.29/month ($0.165/mi, $446.81/semester)—costing $25.36/month more than a 28 MPG gas car ($73.93/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic afternoon photograph of a compact white electric hatchback parked and charging at a brick university campus parking lot Level 2 charging post with autumn trees and campus buildings softly blurred in background, natural sunlight, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric hatchback charging at a US university campus commuter lot Level 2 pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Campus EV Charging Tariffs Break Down per Month and Semester"
+    },
+    {
+      "type": "p",
+      "text": "University students drive far fewer annual miles than daily highway commuters—averaging roughly **600 miles/month** across classes, part-time jobs, grocery runs, and weekend trips home—yet they face some of the sharpest pricing swings in public charging. Evaluating **college campus ev charging cost** across a **4.5-month semester (2,700 miles)** exposes how easily a dorm or commuter-lot tariff makes or breaks your student transportation budget."
+    },
+    {
+      "type": "p",
+      "text": "In a **3.6 mi/kWh** electric crossover or hatchback, **600 miles/month** requires **166.7 stored kWh**. Accounting for canonical wall-to-wheel losses—**85% efficiency** on a rented house's 120V outlet (**196.1 billed kWh**), **89%** on campus Level 2 (**187.3 billed kWh**), and **94%** on town DCFC (**177.3 billed kWh**)—here is how every campus option compares to a **28 MPG gas car ($73.93/mo)** and **48 MPG hybrid ($43.13/mo)** at $3.45/gallon:"
+    },
+    {
+      "type": "table",
+      "caption": "College Student EV Cost by Charging Tier (600 Mi/Mo, 3.6 mi/kWh EV, 4.5-Mo Semester)",
+      "headers": [
+        "Campus / Off-Campus Charging Option",
+        "Monthly Billed kWh",
+        "Monthly Cost (Mild)",
+        "4.5-Mo Semester Cost",
+        "Cost / Mile",
+        "vs. 28 MPG Gas ($73.93/mo)"
+      ],
+      "rows": [
+        [
+          "Off-Campus Rental 120V L1 ($0.17/kWh, 85% Eff.)",
+          "196.1 kWh",
+          "$33.33/mo",
+          "$150.00/sem",
+          "$0.056/mi",
+          "Saves $40.60/mo"
+        ],
+        [
+          "Subsidized Campus Lot L2 ($0.20/kWh, 89% Eff.)",
+          "187.3 kWh",
+          "$37.45/mo",
+          "$168.54/sem",
+          "$0.062/mi",
+          "Saves $36.48/mo"
+        ],
+        [
+          "Student Apartment Garage L2 ($0.29/kWh, 89% Eff.)",
+          "187.3 kWh",
+          "$54.31/mo",
+          "$244.38/sem",
+          "$0.091/mi",
+          "Saves $19.62/mo"
+        ],
+        [
+          "Retail / Municipal Town L2 ($0.34/kWh, 89% Eff.)",
+          "187.3 kWh",
+          "$63.67/mo",
+          "$286.52/sem",
+          "$0.106/mi",
+          "Saves $10.26/mo"
+        ],
+        [
+          "Town Off-Peak DCFC ($0.39/kWh, 94% Eff.)",
+          "177.3 kWh",
+          "$69.15/mo",
+          "$311.17/sem",
+          "$0.115/mi",
+          "Saves $4.78/mo"
+        ],
+        [
+          "Town Peak DCFC ($0.56/kWh, 94% Eff.)",
+          "177.3 kWh",
+          "$99.29/mo",
+          "$446.81/sem",
+          "$0.165/mi",
+          "Costs +$25.36/mo"
+        ],
+        [
+          "Campus Dual-Port $2.00/Hr at 3.3 kW ($0.606/kWh)",
+          "187.3 kWh",
+          "$113.48/mo",
+          "$510.66/sem",
+          "$0.189/mi",
+          "Costs +$39.55/mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Two Campus Traps: Shared 3.3 kW Hourly Billing and Idle Fines"
+    },
+    {
+      "type": "p",
+      "text": "University parking departments love installing dual-port commercial Level 2 pedestals that bill **$1.50 to $2.00 per hour** instead of per kWh—or offer free charging for 3–4 hours followed by a **$5.00/hour overstay penalty**. When a fellow student plugs into the second cord on the same post, shared circuits routinely throttle from **6.6 kW down to 3.3 kW**."
+    },
+    {
+      "type": "p",
+      "text": "On an hourly tariff, that 50% speed drop doubles your cost per kilowatt-hour from **$0.303/kWh to $0.606/kWh ($113.48/month at 600 miles)**. Worse, getting stuck in a 90-minute lab past your 4-hour campus limit adds **$7.50 in idle fines**—almost erasing an entire week of savings."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Campus Permit Stack Check: Don't Double-Pay for Parking",
+      "text": "Some universities restrict EV chargers to faculty/visitor garages requiring **$2.50/hour visitor gates** even if you already hold a commuter permit. Paying $2.50/hour on top of $0.20/kWh electricity at 6.6 kW pushes your real rate to **$0.579/kWh ($108.40/mo)**—more expensive than walking 10 minutes from a standard student lot and fast-charging off-peak in town ($69.15/mo)."
+    },
+    {
+      "type": "h2",
+      "text": "Why Off-Campus Rental 120V Outlets Crush Commercial Town Chargers"
+    },
+    {
+      "type": "p",
+      "text": "Students moving out of dorms into shared off-campus houses or duplexes often overlook the ordinary **120V NEMA 5-15 exterior porch or garage outlet**. At 600 miles/month (**20 miles/day**), a 12-amp Level 1 cord delivers roughly **4 to 5 miles of range per hour**—meaning just **4.5 to 5 hours overnight** replaces your entire daily driving."
+    },
+    {
+      "type": "p",
+      "text": "Even with Level 1's lower **85% efficiency**, paying **$0.17/kWh** residential electricity bills **$33.33/month ($150.00/semester)**—saving **$65.96/month ($296.81 per semester)** compared to **$0.56/kWh** town DC fast charging. Always verify with your landlord and roommates first, use a UL-listed outdoor outlet in good condition, and offer to track kWh via your vehicle app or smart plug so electric-bill splits stay transparent."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Finals & Cold-Weather Commuting on Campus"
+    },
+    {
+      "type": "p",
+      "text": "For northern campuses experiencing **15°F–25°F** January and February terms (**+28% freezing winter multiplier**), 600 miles/month jumps from **187.3 billed L2 kWh to 239.7 kWh**. Subsidized **$0.20/kWh campus L2** rises modestly to **$47.94/month**, whereas **$0.56/kWh peak town DCFC** surges to **$127.09/month ($0.212/mi)**—nearly double a 28 MPG car. Keeping seat heaters on and running a quick **2-hour midday campus L2 session** right after driving (while the battery is still warm) maximizes kWh intake."
+    },
+    {
+      "type": "h2",
+      "text": "4 Smart Habits for Student EV Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target kWh-Billed Campus Lots Over Hourly Posts",
+          "text": "Check your university sustainability or parking portal before semester registration for commuter decks that bill per kWh (**$0.15–$0.25/kWh**) rather than flat hourly timers."
+        },
+        {
+          "name": "Skip Paid DCFC Subscriptions at 600 Miles/Month",
+          "text": "If you use campus L2 for half your miles and fast-charge only 300 miles/month (~88.7 kWh), a $12.99/month Tesla Non-Tesla pass loses money against pay-as-you-go rates, and EA Pass+ ($7/mo) saves only ~$5/month if you visit exclusively EA stalls."
+        },
+        {
+          "name": "Carry a Portable Dual-Voltage Charger for Dorm Visits & Rentals",
+          "text": "Pack a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** so a 120V rental house outlet or a family garage's 240V NEMA 14-50 receptacle replaces expensive town DCFC stops."
+        },
+        {
+          "name": "Check Off-Campus House 240V Readiness Before Signing a Lease",
+          "text": "If an off-campus rental includes a dedicated garage 240V NEMA 14-50 outlet, sharing a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** with EV-driving housemates pulls local **$0.12–$0.17/kWh** utility rates automatically and tracks each user's kWh cleanly."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact campus L2 tariff, semester mileage, and town DCFC backup mix inside our **Home vs. Public Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is it practical to own an EV in a college dorm with no dedicated garage charger?",
+      "a": "Yes, if your campus parking lot offers kWh-billed Level 2 pedestals under $0.29/kWh or you can reach a $0.34–$0.39/kWh off-peak charger near town. At 600 miles/month, you only need roughly 42–45 kWh/week—easily covered by two 3.5-hour L2 sessions while in class or one 30-minute off-peak DCFC stop."
+    },
+    {
+      "q": "How much does a standard 120V rental house outlet add overnight for a student commute?",
+      "a": "At 12 amps (1.44 kW wall / 1.22 kW net), a 120V Level 1 cord adds roughly 4.4 miles of range per hour in a 3.6 mi/kWh EV—delivering 44 miles in a 10-hour overnight plug-in, more than enough for 600–1,000 miles/month."
+    },
+    {
+      "q": "Why should students avoid shared dual-port Level 2 chargers that bill per hour?",
+      "a": "When two students plug into one dual-port pedestal, output commonly drops from 6.6 kW to 3.3 kW. Because hourly fees stay unchanged ($1.50–$2.00/hr), your effective electricity cost doubles from ~$0.30/kWh to ~$0.61/kWh—more expensive than peak fast charging."
+    },
+    {
+      "q": "Do college students driving PHEVs save money using paid campus Level 2 chargers?",
+      "a": "Only when the campus L2 rate is under $0.23/kWh (or free). Most PHEVs charge at 3.3–3.7 kW and deliver ~3.0 mi/kWh on electricity vs. ~40 MPG ($0.086/mi) on $3.45/gal gas, so $0.34/kWh retail L2 ($0.127/mi) or hourly parking fees actually cost more than gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/multi-unit-condo-submeter-cost-per-kwh-benchmark/",
+    "/home-vs-public-charging-comparisons/city-parking-meter-plus-ev-charging-combined-cost/",
+    "/home-vs-public-charging-comparisons/ev-towing-a-trailer-cost-per-mile-doubling/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

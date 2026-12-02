@@ -1,0 +1,308 @@
+{
+  "slug": "overland-park-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/overland-park-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost overland park ks",
+  "title": "EV Charging Cost in Overland Park, KS: Evergy, Apartments & Public DCFC",
+  "seoTitle": "Overland Park, KS EV Charging Cost: Evergy TOU, Apt L2 & DCFC",
+  "metaDescription": "Overland Park, KS EV charging costs $0.028/mi on $0.09/kWh Evergy TOU ($28.09/mo) vs $135.93/mo DCFC and $2.98/gal gas. Run our calculator.",
+  "excerpt": "Evergy's $0.09/kWh overnight EV plans keep Overland Park home charging under 3 cents per mile—more than 3.7x cheaper than $2.98/gal gas. Compare Johnson County apartment Level 2 costs, freezing Midwest winter consumption math, PHEV break-even thresholds, and I-435 DCFC pass ROI.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Overland Park, KS costs just **$28.09/mo ($0.028/mi)** on **$0.09/kWh Evergy off-peak TOU**, **$43.70/mo ($0.044/mi)** on **$0.14/kWh standard residential**, and **$78.03/mo ($0.078/mi)** in **$0.25/kWh apartment Level 2 garages**. Relying on **$0.46/kWh peak public DC fast charging** rises to **$135.93/mo ($0.136/mi)** mild and **$174.00/mo** in freezing winters—well above **$2.98/gal gas at 28 MPG ($106.43/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter morning photograph in Overland Park Kansas of a pearl white electric SUV parked in a suburban stone-and-siding apartment garage driveway, plugged into a wall-mounted Level 2 charger with light frost on the lawn beside Metcalf Avenue style evergreens, clear cold morning sunlight, realistic editorial photography, no text, no license plate letters, no logos, no watermarks.",
+    "alt": "Pearl white electric SUV charging in a suburban Overland Park Kansas garage driveway in crisp winter light"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Evergy Electricity Rates vs. Overland Park Gas Prices"
+    },
+    {
+      "type": "p",
+      "text": "Johnson County drivers enjoy strong Midwest electricity economics under **Evergy**, even alongside relatively low **$2.98/gal regular gasoline**. Standard Overland Park residential power averages **$0.14/kWh**, while enrolling in **Evergy EV off-peak Time-of-Use (TOU)** drops overnight charging to **$0.09/kWh**—keeping home Level 2 driving well under 4 cents per mile. Shared apartment Level 2 garages around College Boulevard, Metcalf Avenue, and I-435 typically bill **$0.25/kWh**, whereas peak public DC fast chargers average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "To measure real utility charges, we divide EPA pack energy (`1,000 mi / 3.6 mi/kWh = 277.8 battery kWh` for a **Tesla Model Y Long Range AWD**) by **wall-to-wheel charging efficiency**: **85% on 120V Level 1** (`326.8 wall kWh`), **89% on 240V Level 2** (`312.1 wall kWh`), and **94% on DCFC** (`295.5 wall kWh`). Because a 28 MPG gas car burns **$106.43/mo ($0.106/mi)** at $2.98/gal, Evergy TOU, standard residential, and apartment Level 2 all beat gasoline—while `$0.46/kWh` peak DCFC costs **$29.50/mo more** than gas in mild weather."
+    },
+    {
+      "type": "table",
+      "caption": "Overland Park, KS EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "Evergy Off-Peak EV TOU (L2)",
+          "$0.09/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.028/mi",
+          "$28.09/mo",
+          "$337.08/yr"
+        ],
+        [
+          "Evergy Residential Standard (L2)",
+          "$0.14/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.044/mi",
+          "$43.70/mo",
+          "$524.34/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.14/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.046/mi",
+          "$45.75/mo",
+          "$549.02/yr"
+        ],
+        [
+          "Overland Park Apartment Shared L2",
+          "$0.25/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.078/mi",
+          "$78.03/mo",
+          "$936.33/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.32/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.095/mi",
+          "$94.56/mo",
+          "$1,134.75/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.136/mi",
+          "$135.93/mo",
+          "$1,631.21/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — Home TOU",
+          "$0.09/kWh",
+          "89% (L2)",
+          "399.5 kWh",
+          "$0.036/mi",
+          "$35.96/mo",
+          "$431.46/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — DCFC Peak",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "378.3 kWh",
+          "$0.174/mi",
+          "$174.00/mo",
+          "$2,087.94/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($2.98/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.106/mi",
+          "$106.43/mo",
+          "$1,277.14/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($2.98/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.062/mi",
+          "$62.08/mo",
+          "$745.00/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "TOU vs. 48 MPG Hybrid vs. $2.98/gal Gas in Overland Park",
+      "text": "At **$2.98/gal**, a 28 MPG gas crossover costs **$106.43/mo** and a 48 MPG hybrid costs **$62.08/mo**. Enrolling in **$0.09/kWh Evergy EV TOU ($28.09/mo)** beats a 48 MPG hybrid by **$33.99/mo** and saves **$78.34/mo ($940.06/yr)** over 28 MPG gas. Even **$0.25/kWh apartment L2 ($78.03/mo)** beats 28 MPG gas by **$28.40/mo**, whereas **freezing winter peak DCFC climbs to $174.00/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Evergy EV Off-Peak Timing, Suburban L2 & DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Scheduling your charger to run overnight on **Evergy's EV off-peak plan** drops a Model Y's mild-weather bill from **$43.70/mo ($0.14/kWh)** down to **$28.09/mo ($0.09/kWh)**—a **36% reduction** worth `$187/year`. For apartment renters without dedicated outlets, Johnson County retail and office-park ChargePoint pedestals (`$0.22–$0.25/kWh`) retain a clear advantage over highway DC fast charging. Compare regional rate structures in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging guide](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "Drivers using fast chargers along I-435, I-35, or US-69 should combine off-peak hours with a network pass to stay below $2.98/gal gas costs. On `45 kWh` 20%–80% stops, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh discount) breaks even at **`50 kWh/mo`** (**2 sessions/month**). **EVgo PlusMAX** (`$12.99/mo`, waiving the $0.99 session fee and reducing rates by ~$0.16/kWh) also turns net-positive at **2 sessions/month**, while **Tesla Supercharger Membership** (`$12.99/mo` for non-Tesla EVs) clears break-even at **3 sessions/month** (`93 kWh`). Check your break-even count in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Overland Park (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "At **$2.98/gal**, Overland Park plug-in hybrid (PHEV) drivers see a sharp boundary between home and shared-garage electricity. A **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid) burns **$0.078/mi ($78.42/mo)** on gasoline, placing its electric break-even rate at **`$0.202/kWh`** on Level 2 (**`$0.193/kWh`** on Level 1). Home **$0.09/kWh Evergy TOU ($34.87/mo)** and **$0.14/kWh residential ($54.24/mo)** beat gas easily, while **$0.25/kWh apartment L2 ($96.86/mo)** costs **$18.44/mo more** than running on hybrid gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Overland Park, KS (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "Evergy TOU ($0.09)",
+        "Residential ($0.14)",
+        "Apartment L2 ($0.25)",
+        "Public DCFC ($0.46)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo",
+          "$36.58/mo",
+          "$65.33/mo",
+          "$113.81/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$28.09/mo",
+          "$43.70/mo",
+          "$78.03/mo",
+          "$135.93/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo",
+          "$46.27/mo",
+          "$82.62/mo",
+          "$143.93/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo",
+          "$50.74/mo",
+          "$90.61/mo",
+          "$157.86/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo",
+          "$71.50/mo",
+          "$127.68/mo",
+          "$222.44/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$34.87/mo (EV)",
+          "$54.24/mo (EV)",
+          "$96.86/mo (EV)",
+          "$78.42/mo (Gas)",
+          "$0.202/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Evergy EV Programs, Suburban Garages & Apartment Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Kansas does not have a statewide apartment Right-to-Charge mandate, so Overland Park renters often look for attached-garage townhomes or multi-family properties already wired with shared Level 2 pedestals. Fortunately, **Evergy EV off-peak plans** keep overnight home Level 2 charging under 4 cents per mile (`$0.028/mi`), making a residential meter or landlord-approved outlet extraordinarily valuable. Review available utility credits in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Midwest Garage Wiring, NEC 80% Limits & UL 2252 Adapter Specs",
+      "text": "For Overland Park townhome garages and approved apartment outlets, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** includes swappable NEMA 5-15 and 14-50 plugs with `16A–40A Adjustable` current (`110V–240V Dual`, `SAE J1772`, `FCC & IP65`). Observe the **NEC 80% continuous-load limit**: cap continuous draw at **12A** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A 120V circuit, and **40A** on a dedicated 50A 240V NEMA 14-50 receptacle. CCS1 drivers visiting Kansas City metro Tesla V3/V4 Superchargers need a **UL 2252 Compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC)**, while NACS drivers using ChargePoint or Blink stations should keep a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Freezing Kansas Winters and Action Plan to Cut Overland Park Bills"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Freezing winter penalty (15°F–25°F, 1.28x):** Kansas winter cold snaps add **22%–28%** (`1.28x` benchmark) for cabin heating and pack thermal conditioning—raising Model Y Level 2 wall energy from `312.1` to **`399.5 kWh/mo`** (`$35.96/mo` on Evergy TOU, `$99.88/mo` on `$0.25/kWh` apartment L2, and **`$174.00/mo`** on `$0.46/kWh` peak DCFC).",
+        "**240V beats 120V in sub-freezing cold:** In 15°F garages, a 120V Level 1 outlet spends significant energy warming the battery before adding real range; 240V Level 2 handles preheating smoothly.",
+        "**Precondition on grid power:** Warming your cabin while plugged into a `$0.09/kWh` overnight schedule keeps winter highway range intact."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll your Evergy account in EV off-peak TOU",
+          "text": "Lock charging after midnight to secure ~$0.09/kWh ($28.09/mo mild, $35.96/mo winter), cutting fuel spending 74% below $2.98/gal gas."
+        },
+        {
+          "name": "Prioritize 240V garage access if renting",
+          "text": "Suburban attached-garage units with a NEMA 14-50 outlet and an adjustable 16A–40A portable EVSE handle freezing winters far better than 120V outlets."
+        },
+        {
+          "name": "Bundle I-435 / I-35 fast charging with a pass",
+          "text": "Two 45 kWh sessions/month on EA Pass+ or EVgo PlusMAX drop effective DCFC from $0.46/kWh toward ~$0.32/kWh ($94.56/mo)."
+        },
+        {
+          "name": "Run your seasonal blend",
+          "text": "Compare Evergy TOU, apartment L2, and winter DCFC numbers inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Evergy rate and winter mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare townhome vs. apartment L2 in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Overland Park, KS?",
+      "a": "In mild weather at 89% Level 2 efficiency, a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $0.028/mi ($28.09 per 1,000 miles) on $0.09/kWh Evergy off-peak TOU, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential, and $0.078/mi ($78.03/mo) in $0.25/kWh apartment L2 garages. Peak $0.46/kWh public DCFC costs $0.136/mi ($135.93/mo) mild and $0.174/mi ($174.00/mo) in freezing winters."
+    },
+    {
+      "q": "How does Evergy's off-peak EV plan lower Overland Park charging costs?",
+      "a": "Evergy EV off-peak TOU scheduling drops overnight electricity from the $0.14/kWh standard residential average to ~$0.09/kWh, keeping home Level 2 driving under 4 cents per mile ($0.028/mi mild, $0.036/mi in freezing winter conditions)."
+    },
+    {
+      "q": "What is the PHEV electricity break-even rate in Overland Park at $2.98/gal gas?",
+      "a": "At $2.98/gal gasoline, a Toyota RAV4 Prime PHEV (2.9 mi/kWh EV, 38 MPG hybrid) breaks even at $0.202/kWh on Level 2 (89% efficiency) or $0.193/kWh on Level 1 (85% efficiency). Charging at $0.09/kWh Evergy TOU or $0.14/kWh residential beats gas, while $0.25/kWh apartment L2 costs more than hybrid fuel."
+    },
+    {
+      "q": "What amperage and winter charging rules apply in Overland Park garages?",
+      "a": "Under the NEC 80% continuous-load limit, cap continuous EVSE draw at 12A on a 15A 120V NEMA 5-15 outlet, 16A on a 20A 120V circuit, and 40A on a 50A 240V NEMA 14-50 outlet. Using 240V Level 2 prevents slow winter battery warming from eating up 120V session time."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/chicago-ev-charging-cost/",
+    "/city-ev-charging-costs/houston-ev-charging-cost/",
+    "/city-ev-charging-costs/san-antonio-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

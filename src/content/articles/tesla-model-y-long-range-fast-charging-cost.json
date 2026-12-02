@@ -1,0 +1,190 @@
+{
+  "slug": "tesla-model-y-long-range-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/tesla-model-y-long-range-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla model y long range awd fast charging cost",
+  "title": "Tesla Model Y Long Range AWD 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Model Y Long Range AWD 20%–80% Fast Charging Cost (250 kW)",
+  "metaDescription": "Model Y Long Range AWD 20%–80% DC fast charging adds 45.0 kWh (47.87 kWh billed) for $18.19–$26.81. Check Supercharger and EA Pass+ rates in our tool.",
+  "excerpt": "Break down exact 20%–80% DC fast charging session receipts for the 250 kW Tesla Model Y Long Range AWD across Superchargers, Electrify America, EVgo, and IONNA. See how 6% dispenser losses, winter range drops, and membership break-even math affect apartment and road-trip budgets.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Tesla Model Y Long Range AWD stores 45.0 kWh in the 75.0 kWh pack and bills 47.87 kWh at the dispenser after 6% DCFC thermal and conversion losses. That stop costs $18.19 at a $0.38/kWh off-peak Supercharger ($0.1123/mi for 162.0 mild miles added), $20.11 with Electrify America Pass+ ($0.42/kWh), or $26.81 at $0.56/kWh peak pricing ($0.1655/mi)—rising to $0.2118/mi in freezing winter conditions.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic wide-angle shot of a pearl white compact electric crossover SUV parked at a modern covered US highway DC fast charging plaza at twilight, liquid-cooled NACS charging cable connected to rear driver-side port, soft ambient canopy LED glow, crisp asphalt, zero text or logos",
+    "alt": "White compact electric crossover SUV plugged into a US highway DC fast charger at twilight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20%–80% DC Fast Charging Math for the 75.0 kWh Pack"
+    },
+    {
+      "type": "p",
+      "text": "Understanding public fast-charging receipts starts with separating **battery energy stored** from **dispenser kWh billed**. On the **Tesla Model Y Long Range AWD** (**75.0 kWh usable battery**, **3.6 mi/kWh** EPA rating, **250 kW peak DC rate**), charging from 20% to 80% state of charge stores **45.0 kWh** in the pack. Because DC fast charging runs at **94% efficiency** (a 6% loss across high-voltage cable resistance, DC-DC auxiliary loads, and active pack cooling or heating), the dispenser bills **47.87 kWh** (`45.0 ÷ 0.94`) for that session."
+    },
+    {
+      "type": "p",
+      "text": "At **3.60 mi/kWh** in mild 65°F–75°F driving, those 45.0 stored kWh replenish **162.0 real miles** of range. Across US fast-charging networks, per-kWh tariffs range from **$0.38/kWh** off-peak at native NACS Superchargers up to **$0.56/kWh** during peak late-afternoon hours on Superchargers or pay-as-you-go Electrify America dispensers—creating an **$8.62 swing** on the exact same 20%–80% stop."
+    },
+    {
+      "type": "table",
+      "caption": "Model Y Long Range AWD 20%–80% Session Cost by US DCFC Network (47.87 kWh Billed)",
+      "headers": [
+        "Network / Pricing Tier",
+        "Rate ($/kWh)",
+        "Session Fee",
+        "20%–80% Session Cost",
+        "Mild Cost / Mi (162.0 mi)",
+        "Winter Cost / Mi (126.6 mi)"
+      ],
+      "rows": [
+        ["Tesla Supercharger (Off-Peak Owner)", "$0.38", "$0.00", "$18.19", "$0.1123", "$0.1437"],
+        ["Public DCFC Off-Peak Benchmark", "$0.39", "$0.00", "$18.67", "$0.1152", "$0.1475"],
+        ["EVgo PlusMAX ($12.99/mo)", "$0.39", "$0.00", "$18.67", "$0.1152", "$0.1475"],
+        ["Electrify America Pass+ ($7.00/mo)", "$0.42", "$0.00", "$20.11", "$0.1241", "$0.1589"],
+        ["IONNA Rechargery (Standard)", "$0.44", "$0.00", "$21.06", "$0.1300", "$0.1664"],
+        ["EVgo Pay-As-You-Go", "$0.55", "$0.99", "$27.32", "$0.1686", "$0.2158"],
+        ["Public DCFC Peak / EA Standard", "$0.56", "$0.00", "$26.81", "$0.1655", "$0.2118"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "250 kW Charging Curve Reality & Idle Fee Exposure"
+    },
+    {
+      "type": "p",
+      "text": "Although the Model Y Long Range AWD peaks at **250 kW** on V3/V4 Superchargers and high-amperage 350 kW CCS1 dispensers (via adapter), that peak holds only briefly below ~30% state of charge. By 50% SoC, power tapers near 115–130 kW, and above 70% it drops toward 60–75 kW, placing a typical 20%–80% stop around **25 to 30 minutes** when the pack is preconditioned. Pushing past 80% toward 100% takes almost as long as the entire 20%–80% window while triggering congestion charges."
+    },
+    {
+      "type": "p",
+      "text": "Idle and congestion fees quietly wreck fast-charging economics if you linger after completion. Tesla bills up to **$1.00/minute** once a station reaches congestion thresholds, Electrify America charges **$0.40/minute** after a 10-minute grace period, and EVgo and IONNA charge **$0.50/minute**. Sitting just 12 minutes past shutoff at a busy Supercharger adds **$12.00**—turning an **$18.19** off-peak fill into **$30.19**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Peak DCFC Exceeds Both Regular & Premium Gasoline",
+      "text": "A 28 MPG crossover burning **$3.45/gal regular gas** costs **$0.1232/mi**, and burning **$4.15/gal premium** costs **$0.1482/mi**. At **$0.56/kWh** peak DCFC, the Model Y Long Range AWD costs **$0.1655/mi** in mild weather and **$0.2118/mi** in freezing winter—meaning peak fast charging costs more per mile than fueling a comparable gas SUV."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Preconditioning & Hot-Weather Session Range"
+    },
+    {
+      "type": "p",
+      "text": "Ambient temperature shifts both how many miles you get out of a **45.0 kWh** fill and how much extra energy goes into thermal conditioning. Under **Hot Summer A/C (95°F+)** conditions (1.13x multiplier), efficiency drops to **3.19 mi/kWh**, so a 20%–80% fill yields **143.4 real miles**. Under **Freezing Winter Heat (15°F–25°F)** (1.28x multiplier), efficiency slides to **2.81 mi/kWh**, yielding **126.6 real miles**—35.4 fewer miles per stop than in spring."
+    },
+    {
+      "type": "table",
+      "caption": "Model Y Long Range AWD 20%–80% Range & Cost by Season",
+      "headers": [
+        "Climate Condition",
+        "Real Efficiency",
+        "Miles Added (45.0 kWh)",
+        "Off-Peak ($0.39/kWh)",
+        "EA Pass+ ($0.42/kWh)",
+        "Peak ($0.56/kWh)"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F)", "3.60 mi/kWh", "162.0 mi", "$0.1152 / mi", "$0.1241 / mi", "$0.1655 / mi"],
+        ["Hot Summer (95°F+)", "3.19 mi/kWh", "143.4 mi", "$0.1302 / mi", "$0.1402 / mi", "$0.1870 / mi"],
+        ["Freezing Winter (15°F–25°F)", "2.81 mi/kWh", "126.6 mi", "$0.1475 / mi", "$0.1589 / mi", "$0.2118 / mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "When navigating to a Supercharger or CCS1 station in sub-freezing weather, Tesla's battery preconditioning draws up to 3–6 kW for 20–35 minutes en route to bring cells near optimal temperature. While preconditioning adds a small upstream energy cost, skipping it leaves the pack cold-soaked at 40–60 kW instead of 200+ kW, doubling stop duration and exposing you to peak-hour rates."
+    },
+    {
+      "type": "h2",
+      "text": "Supercharger vs. EA Pass+ vs. EVgo Membership Break-Even"
+    },
+    {
+      "type": "p",
+      "text": "Because the Model Y Long Range AWD uses a **native NACS port**, you automatically get Tesla owner-tier Supercharger pricing without paying the **$12.99/month** Non-Tesla Supercharger Membership. However, apartment renters along corridors dominated by Electrify America or EVgo can unlock lower rates using a **Lectron CCS1 to Tesla/NACS Adapter (500A max, 1000V DC, up to 250 kW, CE / FCC / IP55)**."
+    },
+    {
+      "type": "p",
+      "text": "Run the break-even math before subscribing. **Electrify America Pass+** costs **$7.00/month** and cuts rates from **$0.56/kWh** to **$0.42/kWh** (a **$0.14/kWh** savings), breaking even at exactly **50.0 kWh/month**—just **1.04 billed 20%–80% sessions**, meaning **2 sessions per month** puts you ahead by **$6.40/month**. **EVgo PlusMAX** costs **$12.99/month**, drops rates from **$0.55/kWh** to **$0.39/kWh**, and waives the **$0.99 session fee**—saving **$8.65 per 47.87 kWh session** and breaking even at **1.50 sessions (2 sessions/month)**. Meanwhile, **IONNA Rechargery** stations offer native NACS + CCS1 canopies around **$0.44/kWh** with **$0 monthly fee**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "DC Fast Charging Adapter Safety & UL 2252 Standards",
+      "text": "High-current 500A DC adapters carry serious thermal load during 250 kW Model Y sessions. Inspect pins for debris before locking in, verify dual-stage thermal cutoff protection, and prioritize **UL 2252**-certified NACS-to-CCS1 hardware as third-party safety listings expand across US charging corridors."
+    },
+    {
+      "type": "h2",
+      "text": "Practical Fast-Charging Checklist for Apartment & Road-Trip Drivers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Charge during **late-night or early-morning Supercharger TOU windows** (typically 10 PM–8 AM) to capture **$0.38/kWh** instead of **$0.56/kWh**—saving **$8.62 per 20%–80% fill**.",
+        "Keep a **J1772 to NACS Adapter (80A, 250V AC, UL / IP54) with Security Lock Ring** for overnight hotel or retail Level 2 top-ups so you arrive at highways with less reliance on peak DCFC.",
+        "Maintain door-jamb tire pressure with a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI cordless)**—a 5 PSI winter drop increases rolling resistance by 4%–8% and shrinks highway leg distance between fast chargers.",
+        "Store a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** in the front trunk; a discharged 12V battery prevents DC fast-charger handshake relays from closing."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Precondition via in-dash navigation",
+          "text": "Always route to the fast charger on the Model Y screen—even if you know the exit—so the pack warms before arrival."
+        },
+        {
+          "name": "Target the 20%–80% sweet spot",
+          "text": "Unplug around 75%–80% when DC power tapers below 70 kW; reaching the next station faster beats paying idle fees or sitting on a slow 80%–95% tail."
+        },
+        {
+          "name": "Audit network subscriptions monthly",
+          "text": "Activate EA Pass+ or EVgo PlusMAX during heavy travel months (2+ sessions/month) and cancel before returning to home or apartment Level 2 charging."
+        },
+        {
+          "name": "Verify break-even in the membership tool",
+          "text": "Enter your exact local station pricing in our [EV Charging Membership Calculator](/ev-charging-membership-calculator/) before committing to a monthly plan."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test how many monthly fast-charging stops justify EA Pass+ or EVgo PlusMAX for your 75.0 kWh pack in our [EV Charging Membership Calculator](/ev-charging-membership-calculator/), or blend DCFC and apartment L2 costs in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20% to 80% Supercharger session cost on a Tesla Model Y Long Range AWD?",
+      "a": "Adding 45.0 kWh to the battery requires billing 47.87 kWh at the dispenser after 6% DCFC thermal and conversion losses. At an off-peak $0.38/kWh Supercharger rate, that costs $18.19; at a $0.56/kWh peak daytime rate, the exact same 20%–80% session costs $26.81."
+    },
+    {
+      "q": "Does a Tesla Model Y owner need to pay the $12.99 Tesla Supercharger Membership?",
+      "a": "No. The $12.99 monthly membership applies only to non-Tesla EV drivers using Magic Dock or NACS adapters to unlock owner-tier rates. All Tesla Model Y vehicles have native NACS hardware and automatically receive Tesla owner pricing."
+    },
+    {
+      "q": "Is Electrify America Pass+ worth $7 per month for a Model Y Long Range AWD?",
+      "a": "Yes if you complete two or more 20%–80% sessions per month on Electrify America using a CCS1-to-NACS adapter. Pass+ saves $0.14/kWh ($0.42 vs $0.56), breaking even at 50.0 kWh—barely over one 47.87 kWh session."
+    },
+    {
+      "q": "Why does fast charging a Model Y Long Range AWD in winter cost so much more per mile?",
+      "a": "Freezing 15°F–25°F temperatures impose roughly a 28% efficiency penalty (dropping 3.60 mi/kWh down to 2.81 mi/kWh), meaning your 45.0 kWh 20%–80% stop delivers 126.6 miles instead of 162.0 miles. Combined with preconditioning energy, a $0.56/kWh peak session jumps from $0.1655/mile to $0.2118/mile."
+    }
+  ],
+  "amazonProductIds": [
+    "tesla-ccs1-to-nacs-adapter",
+    "j1772-to-nacs-lock-combo",
+    "fanttik-x8-apex-tire-inflator",
+    "noco-boost-gb40-jump-starter",
+    "lectron-level-1-2-portable-nacs"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/tesla-model-3-long-range-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/tesla-model-3-long-range-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/tesla-model-s-awd-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

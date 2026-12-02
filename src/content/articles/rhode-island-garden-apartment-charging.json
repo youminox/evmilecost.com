@@ -1,0 +1,260 @@
+{
+  "slug": "rhode-island-garden-apartment-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/rhode-island-garden-apartment-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "rhode island garden apartment charging ev",
+  "title": "Rhode Island: Garden-Style Apartment & Townhome Dryer-Outlet Charging",
+  "seoTitle": "Rhode Island Garden Apartment EV Charging: Dryer Outlets & Cost",
+  "metaDescription": "Rhode Island garden apartment EV charging math: compare $0.28/kWh dryer outlets ($0.087/mi) vs. $0.56/kWh DCFC & winter losses in our EV calculator.",
+  "excerpt": "Compare safe 120V patio outlets, 240V/30A dryer splitters, and outdoor carport setups for Rhode Island garden apartments and townhomes. See exact Rhode Island Energy kWh math, New England winter range penalties, and ChargeRI/PowerUpRI incentive pathways.",
+  "quickAnswer": "Charging an EV in a Rhode Island garden apartment or townhome at the $0.28/kWh Rhode Island Energy residential rate costs $87.39/month ($0.087/mi) via a 240V dryer-outlet splitter or $91.50/month ($0.092/mi) on a 120V outlet—saving $73.98 to $78.09/month ($888–$937/year) versus $0.56/kWh peak DC fast charging ($165.48/month). In 15°F–25°F New England winters, however, a 28% heating penalty pushes apartment shared Level 2 markups ($0.35/kWh) to $139.83/month, making off-peak scheduling ($0.20/kWh) or workplace L2 essential to beat $3.45/gallon gasoline ($123.21/month).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp autumn afternoon photograph of a classic New England two-story brick and clapboard garden-style apartment complex and townhome carport in Rhode Island, showing a silver electric crossover parked in an assigned ground-level stall with a tidy black charging cable running through a yellow-and-black heavy-duty sidewalk protector ramp toward a weatherproof steel wall lockbox beside a townhome utility door, fallen maple leaves on wet asphalt, natural overcast coastal daylight, 35mm wide-angle perspective, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric crossover charging via a sidewalk cable ramp and steel lockbox at a Rhode Island garden apartment carport"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Rhode Island Garden Apartment Charging Economics vs. Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Garden-style apartments and two-story townhomes across Providence, Cranston, Warwick, Pawtucket, and South County offer one major physical advantage over urban high-rise towers: ground-floor parking stalls sit just feet away from in-unit **120V patio receptacles**, attached utility closets, or **240V laundry-room dryer outlets**. Because Rhode Island carries some of the highest residential electricity rates in the continental United States—benchmarked at **$0.28/kWh** under **Rhode Island Energy** standard residential service—extracting every percentage point of charging efficiency and avoiding public fast-charging markups directly determines whether an EV beats gasoline."
+    },
+    {
+      "type": "p",
+      "text": "Using our baseline **3.6 mi/kWh** compact electric SUV driving **1,000 miles per month** (**277.78 kWh** net battery energy), wall-to-wheel charging losses vary sharply by hardware. A **120V Level 1** outlet operates at **85% efficiency** (**326.8 kWh** drawn from the wall), costing **$91.50/month ($0.092/mi)** at **$0.28/kWh**. Stepping up to a **240V Level 2** dryer-outlet splitter raises efficiency to **89%** (**312.1 kWh** drawn), trimming your bill to **$87.39/month ($0.087/mi)**. By contrast, relying exclusively on **$0.56/kWh** peak public DC fast charging (**94% efficiency**, **295.5 kWh**) drains **$165.48/month ($0.165/mi)**—roughly **$42.27/month more** than driving a **28 MPG** gasoline car on **$3.45/gallon** fuel (**$123.21/month**)."
+    },
+    {
+      "type": "table",
+      "caption": "Rhode Island Garden Apartment EV Charging Costs (3.6 mi/kWh EV, 1,000 Mi/Mo, Mild vs. 15°F–25°F Winter)",
+      "headers": [
+        "Charging Tier & Efficiency",
+        "RI Rate ($/kWh)",
+        "Mild Wall kWh",
+        "Mild Monthly ($/mi)",
+        "Winter Wall kWh (1.28x)",
+        "Winter Monthly ($/mi)"
+      ],
+      "rows": [
+        [
+          "Smart / Off-Peak L2 Benchmark (89%)",
+          "$0.20/kWh",
+          "312.1 kWh",
+          "$62.42/mo ($0.062/mi)",
+          "399.5 kWh",
+          "$79.90/mo ($0.080/mi)"
+        ],
+        [
+          "Townhome 240V Dryer / L2 (89%)",
+          "$0.28/kWh",
+          "312.1 kWh",
+          "$87.39/mo ($0.087/mi)",
+          "399.5 kWh",
+          "$111.86/mo ($0.112/mi)"
+        ],
+        [
+          "Garden Apt 120V Patio Outlet (85%)",
+          "$0.28/kWh",
+          "326.8 kWh",
+          "$91.50/mo ($0.092/mi)",
+          "418.3 kWh",
+          "$117.12/mo ($0.117/mi)"
+        ],
+        [
+          "Public Curbside / Retail L2 (89%)",
+          "$0.34/kWh",
+          "312.1 kWh",
+          "$106.12/mo ($0.106/mi)",
+          "399.5 kWh",
+          "$135.83/mo ($0.136/mi)"
+        ],
+        [
+          "Apartment Shared Garage L2 (89%)",
+          "$0.35/kWh",
+          "312.1 kWh",
+          "$109.24/mo ($0.109/mi)",
+          "399.5 kWh",
+          "$139.83/mo ($0.140/mi)"
+        ],
+        [
+          "Public DC Fast Off-Peak (94%)",
+          "$0.39/kWh",
+          "295.5 kWh",
+          "$115.25/mo ($0.115/mi)",
+          "378.3 kWh",
+          "$147.52/mo ($0.148/mi)"
+        ],
+        [
+          "Public DC Fast Peak (94%)",
+          "$0.56/kWh",
+          "295.5 kWh",
+          "$165.48/mo ($0.165/mi)",
+          "378.3 kWh",
+          "$211.82/mo ($0.212/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "New England Winter Math: Why $0.35/kWh Markups Lose to Gas"
+    },
+    {
+      "type": "p",
+      "text": "Between December and March, freezing **15°F–25°F** temperatures along Narragansett Bay trigger cabin resistance heating, battery thermal conditioning, and denser cold air drag. Under our **1.28x freezing-winter consumption factor (+28% kWh)**, a 1,000-mile monthly driver draws **399.5 kWh** on Level 2 or **418.3 kWh** on Level 1. Notice what happens in the winter column above: at Rhode Island's **$0.28/kWh** residential rate, Level 2 rises to **$111.86/month ($0.112/mi)** and Level 1 reaches **$117.12/month ($0.117/mi)**—barely undercutting a **28 MPG** gas vehicle at **$123.21/month ($0.123/mi)**."
+    },
+    {
+      "type": "p",
+      "text": "Once a commercial apartment network marks shared garage Level 2 up to **$0.35/kWh**, winter fuel cost climbs to **$139.83/month ($0.140/mi)**, while **$0.56/kWh** peak DCFC spikes to **$211.82/month ($0.212/mi)**. Plug-in hybrid (PHEV) drivers feel this crossover even faster: a **35 MPG** PHEV running on **$3.45/gallon** gas costs **$0.099/mi**, whereas charging its **3.2 mi/kWh** electric pack at **$0.28/kWh** in freezing winter costs **$0.126/mi**—meaning winter electric-only charging only beats gasoline if you secure **$0.20/kWh** off-peak power (**$0.090/mi**) or free workplace Level 2."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "ChargeRI, PowerUpRI & Rhode Island Energy Demand Response",
+      "text": "Rhode Island currently has **no statewide Right-to-Charge statute** forcing condo boards or landlords to approve EV chargers. Instead, use financial leverage: the Rhode Island Office of Energy Resources (**OER**) administers **ChargeRI** rebates for multi-unit dwellings installing ENERGY STAR Level 2 stations and **PowerUpRI** incentives for 1–4 unit residences and condos (renters need a signed landlord approval letter). If you install a smart EVSE on your own unit meter, enrolling in **Rhode Island Energy's ConnectedSolutions EV Demand Response (EVDR)** adds a **$50 enrollment reward plus $20/year** for brief summer peak pauses (3–8 p.m.)."
+    },
+    {
+      "type": "h2",
+      "text": "Safe 240V/30A Dryer-Splitter Charging in Townhomes & Garden Units"
+    },
+    {
+      "type": "p",
+      "text": "Many Rhode Island townhomes and first-floor garden apartments place an electric laundry closet along an exterior wall or attached garage. Before buying any splitter, verify your receptacle type and strictly follow the **NEC Article 625 continuous load 80% rule**. A standard electric clothes dryer sits on a **30-amp double-pole 240V breaker**, capping safe continuous EV charging at **24 amps (5.76 kW wall / 5.13 kW net at 89% efficiency)**. That delivers roughly **18.5 miles of range per hour**, or **185 miles in a 10-hour night**—more than four times faster than a 120V wall plug."
+    },
+    {
+      "type": "table",
+      "caption": "Garden Apartment & Townhome Circuit Speeds (3.6 mi/kWh EV, NEC 80% Continuous Cap)",
+      "headers": [
+        "Receptacle Type",
+        "Breaker & 80% Cap",
+        "Wall / Net Power",
+        "Range Added (10-Hr Night)",
+        "Garden Apartment Use Case"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "15A -> 12A max",
+          "1.44 kW / 1.22 kW (85%)",
+          "~44 miles (~4.4 mi/hr)",
+          "Existing outdoor GFCI porch or patio outlet"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A)",
+          "20A -> 16A max",
+          "1.92 kW / 1.63 kW (85%)",
+          "~59 miles (~5.9 mi/hr)",
+          "Dedicated modern exterior 20A GFCI receptacle"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "20A -> 16A max",
+          "3.84 kW / 3.42 kW (89%)",
+          "~123 miles (~12.3 mi/hr)",
+          "Low-cost landlord-approved carport circuit"
+        ],
+        [
+          "NEMA 10-30 / 14-30 (240V / 30A)",
+          "30A -> 24A max",
+          "5.76 kW / 5.13 kW (89%)",
+          "~185 miles (~18.5 mi/hr)",
+          "UL-listed smart dryer splitter inside laundry closet"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Older pre-1996 Rhode Island triple-deckers and garden townhomes often contain three-prong **NEMA 10-30** dryer outlets (lacking a dedicated ground wire), whereas post-1996 buildings use four-prong **NEMA 14-30** receptacles. Never use cheap passive Y-adapters that let both appliances run simultaneously—that trips the main breaker or overheats aging aluminum or copper feeders. Use only an automatic **UL-listed smart EV-dryer splitter** with internal breaker protection that completely cuts power to the EV whenever the dryer starts, and dial your portable EVSE down to **24A** (or **16A** if wiring runs warm)."
+    },
+    {
+      "type": "h2",
+      "text": "Sidewalk Cord Rules, Outdoor Lockboxes & Lease Approval Steps"
+    },
+    {
+      "type": "p",
+      "text": "Even when power comes from your own apartment electric meter, property managers routinely reject setups that dangle cords across shared brick walkways or leave unsecured chargers exposed to snowplows and tampering. Follow these four steps before plugging in outside your garden unit:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inspect your assigned stall and circuit breaker capacity",
+          "text": "Confirm your unit panel has a **dedicated 15A/20A GFCI outdoor outlet** or a **30A dryer circuit** within **20–25 feet** of your assigned parking space, and never pinch charging cables under closed exterior fire doors."
+        },
+        {
+          "name": "Secure written landlord permission and check PowerUpRI",
+          "text": "Share our [landlord EV outlet proposal guide](/apartment-ev-charging-guides/how-to-ask-apartment-landlord-for-ev-outlet/) with your property manager, noting that using your own meter adds **$0** to building common-area bills and that **1–4 unit** owners may qualify for **PowerUpRI** upgrade rebates."
+        },
+        {
+          "name": "Cap charger amperage at 80% and eliminate tripping hazards",
+          "text": "Set your portable EVSE to **12A on 120V** or **24A on a 30A dryer circuit**, and bridge every shared sidewalk or driveway apron with an **ADA-sloped rubber cable ramp**."
+        },
+        {
+          "name": "Protect outdoor equipment from coastal rain, salt, and theft",
+          "text": "House any outdoor receptacle-connected control box inside a **NEMA 3R / IP65 steel lockbox** so sleet, snowbanks, and passersby cannot unplug or damage your hardware."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware for Rhode Island Garden-Style Charging"
+    },
+    {
+      "type": "p",
+      "text": "Garden-apartment renters move between leases more frequently than condo owners, so portable, amperage-adjustable equipment you can pack on move-out day beats expensive fixed hardware:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Includes swappable NEMA 5-15 (120V) and NEMA 14-50 (240V) plugs, a 16 ft or 21 ft cable, and an LCD kWh/voltage screen—letting you lock output to 16A or 24A to match townhome circuits safely.",
+        "**VEVOR Weatherproof Steel EV Charger Lockbox (Universal Fit, NEMA 3R, Cold-Rolled Steel / IP65):** Combination-locked outdoor enclosure with a bottom cable-pass slot and tempered viewing window that shields plug-in EVSEs mounted at assigned carports from rain, snow, and tampering.",
+        "**Pyle Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber):** High-visibility yellow/black flip-open channel guard protecting thick 40A cables crossing garden-apartment walkways and shared driveways."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Run Household Extension Cords Under Windows or Doors",
+      "text": "Standard 16-gauge orange extension cords melt under continuous **12A–16A** EV loads, and pinching an EVSE cable inside a sliding patio door crushes internal ground-fault conductors. If a dryer wall pass-through is needed, have a licensed Rhode Island electrician install an exterior **UL-listed NEMA 6-20 or 14-30 weatherproof inlet/receptacle** with GFCI protection under **NEC 625.54**."
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact Rhode Island winter kWh losses, dryer-outlet savings, and public DCFC alternatives in our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Rhode Island have a Right-to-Charge law for apartment renters or condo owners?",
+      "a": "No. As of 2026, Rhode Island has not passed a statewide Right-to-Charge statute forcing landlords or condo HOAs to approve EV charger installations. Condo owners must follow association bylaws, while renters need written landlord permission. However, Rhode Island OER's ChargeRI and PowerUpRI rebate programs give property owners strong financial incentives to approve upgrades."
+    },
+    {
+      "q": "How much does a 240V dryer outlet EV charger cost per month in Rhode Island?",
+      "a": "At Rhode Island Energy's $0.28/kWh residential benchmark and 89% Level 2 efficiency, driving 1,000 miles per month in a 3.6 mi/kWh EV uses 312.1 kWh and costs $87.39/month ($0.087/mi) in mild weather. During freezing 15°F–25°F winters (1.28x energy penalty), consumption rises to 399.5 kWh, or $111.86/month ($0.112/mi)—still well below $165.48–$211.82/month on $0.56/kWh peak DC fast charging."
+    },
+    {
+      "q": "Can I plug a 40A portable EV charger into my apartment's 30A electric dryer outlet?",
+      "a": "Only if you manually throttle the charger down to 24 amps or less. Under NEC continuous-load rules (80% cap), a 30A dryer circuit supports a maximum of 24A continuous (5.76 kW). Running 32A or 40A on a 30A breaker risks tripping the breaker or overheating wiring, so always use an adjustable EVSE locked to 24A (or 16A) paired with a UL-listed automatic dryer splitter."
+    },
+    {
+      "q": "Is charging a PHEV at a Rhode Island apartment cheaper than buying $3.45/gallon gasoline?",
+      "a": "In mild weather, a 3.2 mi/kWh PHEV charged on a $0.28/kWh Level 2 circuit costs $0.098/mi—essentially tied with a 35 MPG hybrid running on $3.45/gallon gas ($0.099/mi). In freezing winter weather (1.28x consumption), flat $0.28/kWh charging rises to $0.126/mi, making gasoline cheaper unless you charge on $0.20/kWh off-peak power ($0.090/mi) or free workplace L2."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/hawaii-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/missouri-kansas-city-right-to-charge-law/",
+    "/apartment-ev-charging-guides/indiana-indianapolis-right-to-charge-law/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

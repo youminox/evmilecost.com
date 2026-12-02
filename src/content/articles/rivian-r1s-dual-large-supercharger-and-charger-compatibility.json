@@ -1,0 +1,281 @@
+{
+  "slug": "rivian-r1s-dual-large-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/rivian-r1s-dual-large-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "rivian r1s dual large pack tesla supercharger and nacs compatibility",
+  "title": "Rivian R1S Dual Large Pack Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Rivian R1S Dual Large Supercharger & NACS Adapter Compatibility",
+  "metaDescription": "Rivian R1S Dual Large Supercharger & charger compatibility: 210 kW DC V3/V4 stall alignment, 11.5 kW AC NEMA math & $0.1617/mi cost calculator.",
+  "excerpt": "See how the 109.4 kWh Rivian R1S Dual Large Pack works with Tesla V3/V4 Superchargers, Rivian Adventure Network, and apartment Level 2 outlets. Learn front-left fender cable strategy, 500A DCFC requirements, NEC 80% NEMA amperage, and real $/mile costs.",
+  "quickAnswer": "The Rivian R1S Dual Large Pack features a native CCS1 port on the front driver-side fender rated for 11.5 kW AC (48A) and 210 kW DC, and unlocks Tesla V3/V4 Superchargers with a UL 2252 NACS-to-CCS1 adapter plus native Plug & Charge billing. Because its 400V-class pack pulls ~500A to hit 210 kW, it thrives on V3/V4 Superchargers and 350 kW CCS1 stalls—adding 20%–80% (65.6 kWh) for $26.52 wall-adjusted ($0.1617/mi) on Tesla's $0.38/kWh member plan.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Front-left three-quarter photograph of a forest green three-row electric adventure SUV parked at a modern US highway charging plaza with a matte black NACS-to-CCS1 adapter locked into the front driver-side fender port, crisp mountain morning light, asphalt bays, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Rivian R1S Dual Large Pack SUV fast charging via its front driver-side fender port with a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Rivian R1S Dual Large Port Specs & Tesla Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "The **Rivian R1S Dual Large Pack** places a motorized **CCS1 (SAE J1772 + dual DC pins)** charge port on the **front driver-side (left-front) fender**. Its onboard AC charger handles up to **11.5 kW AC (48A at 240V)**, while the **109.4 kWh usable 400V-class pack** accepts up to **210 kW DC fast charging**. For **rivian r1s dual large pack tesla supercharger and nacs compatibility**, Rivian was among the first automakers integrated into Tesla's North American network: pairing a **UL 2252 compliant NACS-to-CCS1 adapter** unlocks **Tesla V3 and V4 Superchargers** with seamless Plug & Charge billing directly through your Rivian account."
+    },
+    {
+      "type": "p",
+      "text": "To get the lower **$0.38/kWh member pricing** instead of the **$0.52/kWh pay-as-you-go rate** (when driving 2+ Supercharger sessions per month), activate the **$12.99/month Tesla Supercharger Membership** inside the Tesla app and start sessions via the Tesla app rather than relying purely on Rivian Plug & Charge—otherwise Rivian's automatic handshake bills standard non-member tariffs. Legacy **V2 Superchargers** (150 kW stalls with silver collars) remain incompatible with all CCS1 adapters."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Front-Left Fender Port Alignment at Short-Cable V3 Superchargers",
+      "text": "Because the R1S port sits on the **front driver-side fender**, pulling nose-in to a standard **Tesla V3 Supercharger** puts the port on the opposite side of a Tesla-aligned pedestal—often forcing you to park diagonally or straddle into the adjacent bay's space. Always pick the **rightmost end stall** (or nose-in to the left of an unoccupied end pedestal), or filter for **long-cable V4 Superchargers** where centered hoses reach front-left ports effortlessly."
+    },
+    {
+      "type": "h2",
+      "text": "Why 500A Stall Rating Matters for 210 kW R1S Fast Charging"
+    },
+    {
+      "type": "p",
+      "text": "Because the **109.4 kWh** Large Pack operates around 400V nominal voltage, hitting its **210 kW DC ceiling** requires roughly **500 amps** of continuous current from the dispenser cable. Both **Tesla V3/V4 Superchargers (500A+)**, **Rivian Adventure Network (RAN)** dispensers, **IONNA 400 kW**, and **350 kW Electrify America** cabinets supply full amperage so the R1S completes a **20%–80% fill (65.6 kWh added, 164.0 mild miles)** in roughly **35 to 40 minutes**."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, older **150 kW CCS1 cabinets** capped at **350 amps** throttle the R1S down to **135–145 kW** even when your battery is warm and below 30% state of charge. Always route to fast chargers through Rivian's onboard navigation so automatic battery preconditioning warms the Large Pack ahead of **15°F–25°F winter** stops."
+    },
+    {
+      "type": "h2",
+      "text": "11.5 kW AC Charging, NEC 80% Rules & Apartment Realities"
+    },
+    {
+      "type": "p",
+      "text": "At **2.5 mi/kWh (40.0 kWh/100 mi)**, the three-row R1S Dual Large moves serious energy per mile—making overnight **Level 2 AC** critical for keeping monthly costs low. Following **NEC Article 625 80% continuous load limits** and wall-to-wheel conversion benchmarks (**85% L1 efficiency / 89% L2 efficiency**), restoring **65.6 kWh (20%–80%)** draws **77.18 kWh** on 120V Level 1 or **73.71 kWh** on Level 2 AC."
+    },
+    {
+      "type": "p",
+      "text": "Look at the **120V NEMA 5-15** penalty: at **1.44 kW**, filling 20%–80% takes **53.6 hours** (~3.1 miles/hour), meaning Level 1 only covers short urban commutes under 30 miles/day. Stepping up to a **40A NEMA 14-50 (9.60 kW at 240V)** cuts 20%–80% to **7.7 hours**, while **208V commercial apartment pedestals (8.32 kW at 40A)** take **8.9 hours** and a **48A hardwired wallbox or Tesla Wall Connector via adapter (11.5 kW)** finishes in **6.4 hours**."
+    },
+    {
+      "type": "table",
+      "caption": "Rivian R1S Dual Large AC Outlet Speeds, NEC 80% Limits & 20%–80% Costs (65.6 kWh / 164.0 Mi Mild)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "80% NEC Amps",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A",
+          "1.44 kW",
+          "53.6 hrs",
+          "~3.1 mi/hr",
+          "$13.12 ($0.0800/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A",
+          "3.84 kW",
+          "19.2 hrs",
+          "~8.5 mi/hr",
+          "$12.53 ($0.0764/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A",
+          "5.76 kW",
+          "12.8 hrs",
+          "~12.8 mi/hr",
+          "$12.53 ($0.0764/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (40A Pedestal, 89% eff.)",
+          "40A",
+          "8.32 kW",
+          "8.9 hrs",
+          "~18.5 mi/hr",
+          "$21.38 ($0.1303/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "40A",
+          "9.60 kW",
+          "7.7 hrs",
+          "~21.4 mi/hr",
+          "$8.85 ($0.0539/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "48A (11.5 kW car cap)",
+          "11.50 kW",
+          "6.4 hrs",
+          "~25.6 mi/hr",
+          "$25.06 ($0.1528/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DCFC Network Compatibility, Membership Break-Even & Seasonal Math"
+    },
+    {
+      "type": "p",
+      "text": "Because every **20%–80%** fast charge delivers **65.6 kWh** to the pack (**69.79 kWh billed at 94% DCFC efficiency**), monthly charging memberships pay back faster on the R1S than on small crossovers. **Electrify America Pass+ ($7.00/mo)** saves **$9.18 per session** on pack kWh alone (breaking even on **1 session/month**), while **Tesla Non-Tesla ($12.99/mo)** and **EVgo PlusMAX ($12.99/mo)** both break even at **2 sessions/month**. In **95°F+ summer heat (1.13x, 2.21 mi/kWh)**, 20%–80% delivers **145.1 miles**; in **15°F–25°F winter cold (1.28x, 1.95 mi/kWh)**, range drops to **128.1 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "Rivian R1S Dual Large Public DCFC & Supercharger Cost Table (65.6 kWh Pack / 69.79 kWh Metered)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Typical R1S Peak",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (2.5)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "210 kW",
+          "$24.93 / $26.52",
+          "$0.1617/mi",
+          "$0.2070/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1 (350 kW)",
+          "210 kW",
+          "$25.58 / $27.22",
+          "$0.1660/mi",
+          "$0.2124/mi"
+        ],
+        [
+          "Rivian Adventure Network Member ($0.40)",
+          "Native CCS1",
+          "210 kW",
+          "$26.24 / $27.92",
+          "$0.1702/mi",
+          "$0.2179/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1 (350 kW)",
+          "210 kW",
+          "$27.55 / $29.31",
+          "$0.1787/mi",
+          "$0.2288/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "210 kW",
+          "$34.11 / $36.29",
+          "$0.2213/mi",
+          "$0.2833/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1 (350 kW)",
+          "210 kW",
+          "$36.74 / $39.08",
+          "$0.2383/mi",
+          "$0.3050/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Rating & Apartment Right-to-Charge Rules",
+      "text": "Sustaining **500A DC** for 30+ minutes into a 109.4 kWh pack generates intense connector heat; never use uncertified adapters—insist on a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter**. If you live in an apartment or HOA in a Right-to-Charge state (CA, CO, FL, NY, VA, WA), request permission for a dedicated 240V circuit at your space: **$0.17/kWh** residential AC (**$0.0764/mi**) saves over **$160/month** per 1,000 miles vs. peak DCFC (**$0.2383/mi**)."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Adapter & Charging Kit for the Rivian R1S"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**500A Supercharger adapter:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) safely supports the R1S's full 210 kW DC pull on Tesla V3 and V4 stalls.",
+        "**48A Tesla Destination AC adapter:** A **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) matches the R1S's full **11.5 kW (48A)** onboard AC charger at hotel and condo Tesla Wall Connectors.",
+        "**Dual-voltage portable EVSE:** Store the **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) in the front trunk for NEMA 14-50 campground pedestals or 120V family outlets.",
+        "**Front-fender garage reach:** A **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) bridges rear-mounted apartment Level 2 cords to the R1S's front-left port when backing into tight parking stalls.",
+        "**Heavy 3-row tire care:** Keep exact PSI across 20-to-22-inch tires with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**) to prevent 4%–8% efficiency losses."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Rivian R1S Charging Compatibility Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Start Tesla app billing when holding the $12.99 membership",
+          "text": "Initiate V3/V4 Supercharger sessions inside the Tesla app rather than automatic Rivian Plug & Charge so you get $0.38/kWh instead of $0.52/kWh."
+        },
+        {
+          "name": "Target V4 stalls or rightmost V3 bays",
+          "text": "Prioritize long-cord V4 Superchargers, RAN, IONNA, or rightmost V3 stalls so your front driver-side port connects without blocking a second stall."
+        },
+        {
+          "name": "Filter for 500A+ (200–350 kW) CCS1 stations",
+          "text": "Skip older 350A-limited 150 kW CCS1 cabinets that cap the 400V R1S around 135–145 kW."
+        },
+        {
+          "name": "Activate EA Pass+ even for a single road-trip fill",
+          "text": "On a 69.79 kWh metered stop, EA Pass+ saves $9.77 immediately—more than its entire $7.00 monthly fee."
+        },
+        {
+          "name": "Move within grace windows to dodge $1.00/min idle fees",
+          "text": "Unplug by 80% when R1S speeds taper and avoid $0.40–$1.00/minute idle penalties at busy plazas."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your R1S home vs. RAN vs. Tesla Supercharger costs and winter range in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Rivian R1S Dual Large Pack work on Tesla Superchargers?",
+      "a": "Yes. With a UL 2252 compliant NACS-to-CCS1 adapter (500A / 1000V DC), the Rivian R1S Dual Large Pack charges on Tesla V3 and V4 Superchargers at up to 210 kW, supporting Plug & Charge via Rivian or $0.38/kWh member billing through the Tesla app."
+    },
+    {
+      "q": "How should I park a Rivian R1S at a short-cable Tesla V3 Supercharger?",
+      "a": "Because the R1S CCS1 port is on the front driver-side fender, choose a long-cable V4 Supercharger whenever possible, or select the rightmost end stall at a V3 plaza so you can connect cleanly without straddling an adjacent bay."
+    },
+    {
+      "q": "Why does my Rivian R1S charge slower on some 150 kW CCS1 stations?",
+      "a": "The R1S Dual Large uses a 400V-class pack, meaning hitting 210 kW requires 500A cable current. Legacy 150 kW CCS1 dispensers capped at 350A restrict the R1S to roughly 135–145 kW; 350 kW CCS1 cabinets and V3/V4 Superchargers supply 500A+."
+    },
+    {
+      "q": "Can I charge a Rivian R1S on a 120V apartment outlet or 30A dryer plug?",
+      "a": "Yes, safely within NEC 80% limits, though speeds differ sharply. A 12A / 120V NEMA 5-15 outlet adds only ~3.1 miles/hour (53.6 hours for 20%–80%), whereas a 24A / 240V NEMA 14-30 dryer outlet adds ~12.8 miles/hour (12.8 hours) and a 40A NEMA 14-50 adds ~21.4 miles/hour (7.7 hours)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/acura-zdx-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/volkswagen-id4-pro-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/nissan-leaf-sv-plus-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

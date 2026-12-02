@@ -1,0 +1,244 @@
+{
+  "slug": "30-kwh-per-100-miles-cost-guide",
+  "pillar": "ev-charging-efficiency-and-kwh-math",
+  "path": "/ev-charging-efficiency-and-kwh-math/30-kwh-per-100-miles-cost-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "30 kwh per 100 miles cost",
+  "title": "30 kWh/100 Mi (3.33 mi/kWh) Real Cost Per Mile Chart",
+  "seoTitle": "30 kWh/100 Mi (3.33 mi/kWh) Real Cost Per Mile & Gas Parity Guide",
+  "metaDescription": "30 kWh/100 mi (3.33 mi/kWh) EV charging costs $0.040–$0.179/mi ($40–$179/mo per 1,000 mi) after wall losses. Audit your monthly bill in our calculator.",
+  "excerpt": "See the complete cost-per-mile breakdown for the standard US midsize EV benchmark of 30 kWh/100 mi (3.33 mi/kWh)—matching BMW i5 eDrive40, Ford Escape PHEV, and mainstream crossovers. Compare $0.10–$0.60/kWh rates, L1/L2/DCFC losses, winter penalties, and gas parity tipping points.",
+  "quickAnswer": "An EV averaging 30 kWh/100 mi (3.33 mi/kWh, 300 Wh/mi) costs $0.040/mi ($40.45/month per 1,000 miles) on $0.12/kWh home off-peak Level 2, $0.057/mi ($57.30/month) at the $0.17/kWh US residential average ($60.00/month on 120V Level 1), $0.098/mi ($97.75/month) on $0.29/kWh apartment Level 2, and $0.179/mi ($178.72/month) at $0.56/kWh peak DC fast charging after 85%–94% wall-to-battery efficiency. Notably, 30 kWh/100 mi is the exact threshold where $0.39/kWh off-peak DCFC ($124.47/month) edges past 28 mpg regular gas ($123.21/month) even in mild weather.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide three-quarter front photograph of a white midsize electric SUV plugged into a sleek commercial apartment garage Level 2 wall station under crisp fluorescent and daylight garage lighting, clean concrete bay lines, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White midsize electric SUV charging at a commercial apartment garage Level 2 wall unit"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "30 kWh/100 Mi (3.33 mi/kWh): The Universal Midsize US EV Baseline"
+    },
+    {
+      "type": "p",
+      "text": "In US utility and EPA energy modeling, **30 kWh per 100 miles (3.33 mi/kWh, or 300 Wh/mi)** is the canonical baseline for midsize EVs and crossovers—aligning directly with the **BMW i5 eDrive40** (**30.3 kWh/100 mi**, 81.2 kWh pack) and **Ford Escape Plug-In Hybrid** (**30.3 kWh/100 mi**, 11.2 kWh usable pack, 40 mpg hybrid), and sitting just ahead of the **Ford Mustang Mach-E Standard Range**, **Honda Prologue EX FWD**, **Cadillac Optiq AWD**, and **Nissan Ariya Engage FWD** (**31.2 kWh/100 mi EPA**)."
+    },
+    {
+      "type": "p",
+      "text": "At **0.30 kWh per battery mile**, driving 1,000 mild-weather miles draws 300 kWh from the pack. Accounting for **85% Level 1 (15% loss)**, **89% Level 2 (11% loss)**, and **94% DC fast charging (6% loss)** efficiencies, your meter bills **352.9 kWh (L1)**, **337.1 kWh (L2)**, or **319.1 kWh (DCFC)**."
+    },
+    {
+      "type": "table",
+      "caption": "30 kWh/100 Mi (3.33 mi/kWh) Cost Per Mile & Monthly Spend Across $0.10–$0.60/kWh (Mild Weather, 1,000 Mi/Mo)",
+      "headers": [
+        "Posted Rate ($/kWh)",
+        "Level 1 AC (85% Eff., 352.9 kWh)",
+        "Level 2 AC (89% Eff., 337.1 kWh)",
+        "DC Fast Charging (94% Eff., 319.1 kWh)"
+      ],
+      "rows": [
+        [
+          "$0.10/kWh (Low Off-Peak)",
+          "$0.035/mi ($35.29/mo)",
+          "$0.034/mi ($33.71/mo)",
+          "$0.032/mi ($31.91/mo)"
+        ],
+        [
+          "$0.12/kWh (Home Off-Peak TOU)",
+          "$0.042/mi ($42.35/mo)",
+          "$0.040/mi ($40.45/mo)",
+          "$0.038/mi ($38.30/mo)"
+        ],
+        [
+          "$0.17/kWh (US Residential Avg)",
+          "$0.060/mi ($60.00/mo)",
+          "$0.057/mi ($57.30/mo)",
+          "$0.054/mi ($54.26/mo)"
+        ],
+        [
+          "$0.29/kWh (Apartment Shared L2)",
+          "$0.102/mi ($102.35/mo)",
+          "$0.098/mi ($97.75/mo)",
+          "$0.093/mi ($92.55/mo)"
+        ],
+        [
+          "$0.34/kWh (Public Curbside L2)",
+          "$0.120/mi ($120.00/mo)",
+          "$0.115/mi ($114.61/mo)",
+          "$0.109/mi ($108.51/mo)"
+        ],
+        [
+          "$0.39/kWh (Public DCFC Off-Peak)",
+          "$0.138/mi ($137.65/mo)",
+          "$0.131/mi ($131.46/mo)",
+          "$0.124/mi ($124.47/mo)"
+        ],
+        [
+          "$0.56/kWh (Public DCFC Peak)",
+          "$0.198/mi ($197.65/mo)",
+          "$0.189/mi ($188.76/mo)",
+          "$0.179/mi ($178.72/mo)"
+        ],
+        [
+          "$0.60/kWh (High-Peak Urban DCFC)",
+          "$0.212/mi ($211.76/mo)",
+          "$0.202/mi ($202.25/mo)",
+          "$0.191/mi ($191.49/mo)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Critical $0.39/kWh DCFC & Winter Apartment Tipping Point"
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the mild-weather **$0.39/kWh off-peak DCFC** cell: **$0.124/mi ($124.47 per 1,000 miles)**. For the first time in the 21–30 kWh/100 mi efficiency ladder, even off-peak $0.39/kWh DC fast charging crosses slightly **above** a 28 mpg regular-gas car burning $3.45/gallon (**$0.123/mi, or $123.21 per 1,000 miles**)."
+    },
+    {
+      "type": "p",
+      "text": "Meanwhile, **15°F–25°F winter driving (+28% = 38.4 kWh/100 mi)** pushes **$0.29/kWh apartment shared Level 2** to **$0.125/mi ($125.12/month)**—also matching regular gasoline. In other words, at 30 kWh/100 mi, relying heavily on public DCFC loses money versus regular gas, making access to residential ($0.12–$0.17/kWh) or apartment ($0.29/kWh) Level 2 essential."
+    },
+    {
+      "type": "h2",
+      "text": "95°F+ Summer & 15°F–25°F Winter Cost Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Applying the **13% summer A/C multiplier (1.13x = 33.9 kWh/100 mi)** and **28% freezing-winter multiplier (1.28x = 38.4 kWh/100 mi)** maps the full seasonal cost curve across all US charging tiers:"
+    },
+    {
+      "type": "table",
+      "caption": "30 kWh/100 Mi Base EV Monthly Spend Across US Climate Zones (1,000 Mi/Mo)",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F, 1.00x)",
+        "Hot Summer A/C (95°F+, 1.13x)",
+        "Freezing Winter (15°F–25°F, 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh L2)",
+          "$0.040/mi ($40.45)",
+          "$0.046/mi ($45.71)",
+          "$0.052/mi ($51.78)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L1 120V)",
+          "$0.060/mi ($60.00)",
+          "$0.068/mi ($67.80)",
+          "$0.077/mi ($76.80)"
+        ],
+        [
+          "US Residential Avg ($0.17/kWh L2 240V)",
+          "$0.057/mi ($57.30)",
+          "$0.065/mi ($64.75)",
+          "$0.073/mi ($73.35)"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "$0.098/mi ($97.75)",
+          "$0.110/mi ($110.46)",
+          "$0.125/mi ($125.12)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "$0.115/mi ($114.61)",
+          "$0.130/mi ($129.51)",
+          "$0.147/mi ($146.70)"
+        ],
+        [
+          "Public DC Fast Off-Peak ($0.39/kWh)",
+          "$0.124/mi ($124.47)",
+          "$0.141/mi ($140.65)",
+          "$0.159/mi ($159.32)"
+        ],
+        [
+          "Public DC Fast Peak ($0.56/kWh)",
+          "$0.179/mi ($178.72)",
+          "$0.202/mi ($201.96)",
+          "$0.229/mi ($228.77)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Peak DCFC Doubles Regular Gas Costs in Freezing Winters",
+      "text": "At 30 kWh/100 mi in 15°F–25°F winter weather, **$0.56/kWh peak DC fast charging** climbs to **$0.229/mi ($228.77 per 1,000 miles)**—nearly **double** a 28 mpg regular-gas vehicle ($123.21/month) and **3.2x** a 48 mpg hybrid ($71.88/month)."
+    },
+    {
+      "type": "h2",
+      "text": "Gasoline, Hybrid & PHEV Parity Thresholds at 30 kWh/100 Mi"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**vs. 28 MPG Regular Gas ($0.123/mi, $123.21/1,000 mi):** Mild-weather break-even sits at **$0.366/kWh on Level 2** and **$0.386/kWh on DCFC**. Home TOU ($40.45/mo), residential average ($57.30/mo), apartment L2 ($97.75/mo), and retail L2 ($114.61/mo) beat regular gas in mild weather.",
+        "**vs. 28 MPG Premium Gas ($0.148/mi, $148.21/1,000 mi):** Even 95°F+ summer off-peak DCFC ($140.65/mo) and winter retail L2 ($146.70/mo) stay under premium gas, though peak DCFC ($178.72–$228.77/mo) exceeds premium gas year-round.",
+        "**vs. 48 MPG Hybrid ($0.072/mi, $71.88/1,000 mi):** Parity drops to **$0.213/kWh on Level 2** and **$0.225/kWh on DCFC**. A 40 mpg Ford Escape PHEV ($0.086/mi on gas) breaks even at **$0.256/kWh L2**—meaning $0.29/kWh apartment L2 costs more than running the Escape PHEV on regular gasoline."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge & Efficiency Steps for 30 kWh/100 Mi"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Invoke Right-to-Charge for a 20A/240V or 40A/240V dedicated circuit",
+          "text": "In Right-to-Charge states (CA, CO, NY, OR, WA, NJ, FL, and others), installing a landlord-approved dedicated circuit under NEC 80% continuous load rules replaces $178.72/month peak DCFC with $57.30/month residential power—saving $1,457/year."
+        },
+        {
+          "name": "Keep tires at door-jamb PSI with a cordless 150 PSI digital inflator",
+          "text": "Monthly ±1 PSI auto-shutoff inflation avoids 4%–8% rolling-resistance drag, preventing a 30 kWh/100 mi SUV from drifting into 32 kWh/100 mi territory."
+        },
+        {
+          "name": "Track live Wh/mi and pack heating with an OBD-II BLE 5.1 scanner",
+          "text": "Pairing an overvoltage-safe OBD-II adapter with ABRP isolates HVAC draw, highway wind drag, and battery temperature so public stops stay under 20%–65% peak charging speeds."
+        },
+        {
+          "name": "Keep interstate cruise speeds at 65 mph when paying $0.34+/kWh",
+          "text": "Dropping from 75 mph to 65 mph cuts aerodynamic power draw roughly 18%–24%, bringing a 33–35 kWh/100 mi highway run back down toward 28–30 kWh/100 mi."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 30 kWh/100 mi residential charging against shared apartment L2 and DC fast networks in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What US EVs average 30 kWh per 100 miles (3.33 mi/kWh)?",
+      "a": "The BMW i5 eDrive40 and Ford Escape PHEV both carry 30.3 kWh/100 mi (3.3 mi/kWh) EPA combined ratings, while the Ford Mustang Mach-E Standard Range, Honda Prologue EX FWD, Cadillac Optiq AWD, and Nissan Ariya Engage FWD sit right behind at 31.2 kWh/100 mi."
+    },
+    {
+      "q": "How many wall kWh does 1,000 miles at 30 kWh/100 mi require?",
+      "a": "In mild 65°F–75°F weather, 300 battery kWh bills 352.9 wall kWh on 120V Level 1 (85% efficiency), 337.1 wall kWh on 240V Level 2 (89% efficiency), or 319.1 wall kWh on public DC fast charging (94% efficiency)."
+    },
+    {
+      "q": "At 30 kWh/100 mi, is DC fast charging cheaper than $3.45/gal regular gas?",
+      "a": "Only below $0.386/kWh in mild weather. At $0.39/kWh off-peak DCFC (94% efficiency), 1,000 miles costs $124.47 ($0.124/mi)—slightly above a 28 mpg regular-gas car ($123.21/month)—while $0.56/kWh peak DCFC jumps to $178.72/month mild and $228.77/month in freezing winter."
+    },
+    {
+      "q": "Why does 120V apartment charging cost $60/month at 30 kWh/100 mi?",
+      "a": "At the $0.17/kWh US residential average, 120V Level 1 operates at 85% efficiency (15% AC-to-DC and standby computer loss), pulling 352.9 wall kWh per 1,000 miles ($60.00) compared to 337.1 wall kWh on 240V Level 2 ($57.30)."
+    }
+  ],
+  "amazonProductIds": [
+    "obdlink-cx-obd2-abrp-scanner",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-charging-efficiency-and-kwh-math/",
+    "/ev-charging-efficiency-and-kwh-math/33-kwh-per-100-miles-cost-guide/",
+    "/ev-charging-efficiency-and-kwh-math/34-kwh-per-100-miles-cost-guide/",
+    "/ev-charging-efficiency-and-kwh-math/37-kwh-per-100-miles-cost-guide/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

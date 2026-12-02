@@ -1,0 +1,308 @@
+{
+  "slug": "houston-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/houston-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost houston tx",
+  "title": "EV Charging Cost in Houston, TX: CenterPoint, TXU, Apartments & DCFC",
+  "seoTitle": "Houston, TX EV Charging Cost: CenterPoint, TXU & Public DCFC",
+  "metaDescription": "Houston, TX EV charging costs $0.028/mi on $0.09/kWh off-peak TOU ($28.09/mo) vs $135.93/mo DCFC and $2.95/gal gas. Run our calculator.",
+  "excerpt": "With regular gasoline at $2.95/gal in Houston, home or apartment Level 2 access is essential to beat the pump. Compare CenterPoint/TXU Free Nights plans, apartment shared L2 markups, summer A/C load, and PHEV break-even thresholds.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Houston, TX costs **$28.09/mo ($0.028/mi)** on **$0.09/kWh off-peak TOU**, **$43.70/mo ($0.044/mi)** on **$0.14/kWh standard residential**, and **$81.15/mo ($0.081/mi)** on **$0.26/kWh apartment Level 2**. Because local **$2.95/gal gas** puts a 28 MPG car at **$105.36/mo**, relying on **$0.46/kWh public DC fast charging ($135.93/mo)** costs **$30.57/mo more** than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm late-afternoon architectural photograph in Houston Texas of a silver electric sedan parked inside a covered residential apartment carport with brick columns and live oak trees in the background, connected to a 240V portable EV charger on a wall outlet, realistic sunlight, no text, no logos, no watermarks.",
+    "alt": "Silver electric sedan charging under a covered brick apartment carport in Houston Texas"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "CenterPoint / TXU Electricity Rates vs. $2.95/gal Houston Gas"
+    },
+    {
+      "type": "p",
+      "text": "Houston's deregulated retail electric market delivers low residential electricity—averaging **$0.14/kWh** across **CenterPoint Energy** delivery plus retail plans like **TXU**, or **$0.09/kWh** effective overnight cost on Time-of-Use and EV **Free Nights** plans. At the same time, Gulf Coast refining keeps regular gasoline near **$2.95/gal**, creating a tight **$105.36/mo** ceiling for an average 28 MPG gas car (**$61.46/mo** for a 48 MPG hybrid). Apartment shared garages average **$0.26/kWh**, while public DC fast chargers average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Accurate fueling math includes **wall-to-wheel losses**: **15% loss (85% efficiency)** on 120V Level 1, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on DC fast charging. For a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA) traveling 1,000 miles per month (`277.8` battery kWh), monthly wall billing equals **`312.1 wall kWh`** on Level 2, **`326.8 wall kWh`** on Level 1, and **`295.5 wall kWh`** on DCFC in mild conditions."
+    },
+    {
+      "type": "table",
+      "caption": "Houston, TX EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "Off-Peak TOU / Free Nights (L2)",
+          "$0.09/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.028/mi",
+          "$28.09/mo",
+          "$337.08/yr"
+        ],
+        [
+          "CenterPoint / TXU Residential (L2)",
+          "$0.14/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.044/mi",
+          "$43.70/mo",
+          "$524.34/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.14/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.046/mi",
+          "$45.75/mo",
+          "$549.02/yr"
+        ],
+        [
+          "Houston Apartment Shared L2",
+          "$0.26/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.081/mi",
+          "$81.15/mo",
+          "$973.78/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.32/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.095/mi",
+          "$94.56/mo",
+          "$1,134.75/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.136/mi",
+          "$135.93/mo",
+          "$1,631.21/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — Home TOU",
+          "$0.09/kWh",
+          "89% (L2)",
+          "352.7 kWh",
+          "$0.032/mi",
+          "$31.74/mo",
+          "$380.90/yr"
+        ],
+        [
+          "Hot Summer A/C (1.13x) — DCFC Peak",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "333.9 kWh",
+          "$0.154/mi",
+          "$153.61/mo",
+          "$1,843.26/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($2.95/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.105/mi",
+          "$105.36/mo",
+          "$1,264.29/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($2.95/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.061/mi",
+          "$61.46/mo",
+          "$737.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Cheap $2.95/gal Gas Makes Home or Apartment L2 Crucial in Houston",
+      "text": "At **$2.95/gal regular gas**, a 28 MPG sedan costs **$105.36/mo** and a 48 MPG hybrid costs just **$61.46/mo**. Home **$0.09/kWh TOU ($28.09/mo)** and **$0.14/kWh flat residential ($43.70/mo)** easily crush both gasoline benchmarks—saving **$61.66 to $77.27/mo** against 28 MPG gas. Even **$0.26/kWh apartment L2 ($81.15/mo)** saves **$24.21/mo** versus 28 MPG gas. Conversely, **$0.46/kWh peak DC fast charging ($135.93/mo, or $153.61/mo in 95°F+ summer traffic)** costs **$30.57 to $48.25/mo more** than 28 MPG gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Texas Retail Choice Free Nights Plans vs. Public DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Because Houston sits inside ERCOT's deregulated retail market, renters with their own utility account and a 120V/240V garage outlet can shop **Power to Choose** or **TXU Free Nights** plans. Even when daytime rates run higher, scheduling EV charging strictly during overnight off-peak windows yields an effective **$0.09/kWh** or lower—dropping 1,000-mile fueling below $30/mo. Caution: verify CenterPoint TDU delivery pass-through fees and daytime A/C usage before choosing a Free Nights plan if you work from home in August. Compare metro benchmarks in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "When I-10, I-45, or I-610 commutes require public DC fast charging, shift stops to off-peak hours (`$0.32/kWh`, **$94.56/mo**) and activate a pass if you fast-charge regularly. On `45 kWh` sessions, **Electrify America Pass+** (`$7.00/mo`, ~$0.14/kWh savings) breaks even at **`50 kWh/mo`** (**2 sessions/month**), **EVgo PlusMAX** (`$12.99/mo`, removing the $0.99 session fee) breaks even at **2 sessions/month**, and **Tesla Supercharger Membership** (`$12.99/mo`) turns profitable at **3 sessions/month** (`93 kWh/mo`). Check pass math in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Houston (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Houston's low **$2.95/gal** gas price sets a strict ceiling for plug-in hybrids (PHEVs) and large electric trucks. A **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG`) costs only **$0.078/mi ($77.63/mo)** on gasoline, giving it a Level 2 break-even rate of **`$0.200/kWh`** (`$0.191/kWh` on Level 1). Plugging a RAV4 Prime into **$0.09/kWh TOU ($34.87/mo)** or **$0.14/kWh residential ($54.24/mo)** beats gas easily, whereas **$0.26/kWh apartment L2 ($100.74/mo)** is **$23.11/mo costlier** than running on $2.95/gal fuel."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Houston, TX (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "Off-Peak TOU ($0.09)",
+        "Residential ($0.14)",
+        "Apartment L2 ($0.26)",
+        "Public DCFC ($0.46)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo",
+          "$36.58/mo",
+          "$67.94/mo",
+          "$113.81/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$28.09/mo",
+          "$43.70/mo",
+          "$81.15/mo",
+          "$135.93/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo",
+          "$46.27/mo",
+          "$85.92/mo",
+          "$143.93/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo",
+          "$50.74/mo",
+          "$94.24/mo",
+          "$157.86/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo",
+          "$71.50/mo",
+          "$132.79/mo",
+          "$222.44/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$34.87/mo (EV)",
+          "$54.24/mo (EV)",
+          "$100.74/mo (EV)",
+          "$77.63/mo (Gas)",
+          "$0.200/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Texas Tenant Charging Access and Recommended Houston Gear"
+    },
+    {
+      "type": "p",
+      "text": "Texas has **no statewide tenant Right-to-Charge mandate**, leaving apartment Level 2 installations at landlord or HOA discretion. However, newer Midtown, Galleria, and Energy Corridor complexes frequently offer detached private garages with standard 120V outlets or optional 240V dryer-style receptacles—and renters with individually metered garages can pick Texas retail electric choice EV plans directly. Browse renter workarounds in our [apartment EV charging guides](/apartment-ev-charging-guides/) and state incentives in our [EV charging rebates guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Houston Garage Outlets: NEC 80% Continuous Load & UL 2252 Adapters",
+      "text": "In Texas apartment garages or townhomes with a standard outlet, the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** offers swappable NEMA 5-15 and 14-50 plugs, `16A–40A` current control, and `FCC & IP65` dust/rain protection. Follow the **NEC 80% continuous-load rule**: limit draw to **12A** on a 15A 120V NEMA 5-15 garage outlet or **40A** on a 50A 240V NEMA 14-50 circuit. For CCS1 vehicles accessing Houston's widespread V3/V4 Superchargers, pack a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)**, while NACS drivers using ChargePoint or Blink apartment stalls should carry a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring."
+    },
+    {
+      "type": "h2",
+      "text": "Gulf Coast Summer Heat Load and Steps to Beat $2.95/gal Gas"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hot summer A/C penalty (95°F+):** Humid Houston summers add roughly **10% to 14%** (`1.13x` benchmark) to energy per mile for heavy cabin cooling and battery thermal management. Model Y Level 2 consumption rises from `312.1 kWh` to **`352.7 kWh/mo`**, moving TOU from **$28.09 to $31.74/mo** and peak DCFC from **$135.93 to $153.61/mo**.",
+        "**Mild winters protect annual savings:** Houston rarely drops into sustained freezing weather, preserving near-EPA range from October through April.",
+        "**Remote pre-cool while plugged in:** Starting A/C 10 minutes before leaving a shaded garage pulls cooling watts from the wall instead of battery range."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare CenterPoint/TXU EV TOU vs. flat fixed-rate plans",
+          "text": "Run your household A/C usage alongside overnight EV kWh (~312–353 kWh/mo) before signing a Free Nights retail contract."
+        },
+        {
+          "name": "Negotiate a 120V or 240V garage stall in your lease",
+          "text": "Because Texas lacks a tenant Right-to-Charge statute, filter apartment searches for detached garages or complexes with sub-$0.26/kWh ChargePoint pedestals."
+        },
+        {
+          "name": "Avoid peak $0.46/kWh DCFC for daily driving",
+          "text": "Shift unavoidable fast-charging stops to off-peak hours (~$0.32/kWh) and pair with EA Pass+, EVgo PlusMAX, or Tesla Membership."
+        },
+        {
+          "name": "Verify your Houston break-even online",
+          "text": "Test your exact gas price, electric plan, and vehicle efficiency inside our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare CenterPoint/TXU TOU plans against $2.95/gal gas in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), model apartment vs. public blends in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass ROI in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Houston, TX?",
+      "a": "In a 3.6 mi/kWh Tesla Model Y Long Range AWD at 89% Level 2 efficiency, Houston charging costs $0.028/mi ($28.09 per 1,000 miles) on $0.09/kWh off-peak TOU, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential, and $0.081/mi ($81.15/mo) on $0.26/kWh apartment shared Level 2. Peak $0.46/kWh public DCFC rises to $0.136/mi ($135.93/mo) at 94% efficiency."
+    },
+    {
+      "q": "Is an EV cheaper than a $2.95/gal gas car in Houston?",
+      "a": "Yes—if you charge at home or in an apartment Level 2 garage. A 28 MPG gas car costs $105.36/mo ($0.105/mi) at $2.95/gal, compared with $28.09/mo on TOU, $43.70/mo flat residential, and $81.15/mo apartment Level 2. However, relying solely on $0.46/kWh peak DC fast charging ($135.93/mo) costs $30.57/mo more than 28 MPG gasoline."
+    },
+    {
+      "q": "Does Texas have a Right-to-Charge law for Houston apartment renters?",
+      "a": "No. Texas currently has no statewide tenant Right-to-Charge mandate, so apartment charger installations depend on landlord or HOA approval. However, Houston's deregulated ERCOT market allows renters with individually metered garages to choose competitive retail EV Time-of-Use or Free Nights plans."
+    },
+    {
+      "q": "At what electricity rate should a Houston PHEV owner switch to gasoline?",
+      "a": "With Houston gas at $2.95/gal, a Toyota RAV4 Prime PHEV (2.9 mi/kWh electric, 38 MPG hybrid) breaks even at $0.200/kWh on Level 2 (89% efficiency) and $0.191/kWh on Level 1 (85% efficiency). Charging at $0.09–$0.14/kWh home power saves money, while paying $0.26/kWh at an apartment pedestal costs more per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/san-antonio-ev-charging-cost/",
+    "/city-ev-charging-costs/san-diego-ev-charging-cost/",
+    "/city-ev-charging-costs/austin-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

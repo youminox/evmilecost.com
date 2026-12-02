@@ -1,0 +1,227 @@
+{
+  "slug": "evgo-plus-membership-break-even",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/evgo-plus-membership-break-even/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "evgo plus membership worth it break even",
+  "title": "Is EVgo Plus Membership Worth It? Monthly Break-Even Math",
+  "seoTitle": "EVgo Plus Break-Even Math: Is $6.99/Mo Worth It?",
+  "metaDescription": "EVgo Plus ($6.99/mo) cuts $0.55 to $0.47/kWh and waives $0.99 fees, breaking even at 2 sessions (75 kWh crossover to PlusMAX). Test in our calculator.",
+  "excerpt": "Exact break-even kWh and monthly 20%–80% fast-charge sessions required for EVgo Plus ($6.99/mo) across 60 kWh, 75 kWh, and 100 kWh EVs—plus the exact 75 kWh threshold where EVgo PlusMAX overtakes it.",
+  "quickAnswer": "EVgo Plus ($6.99/month, cutting $0.55 to $0.47/kWh and waiving the $0.99 session fee) breaks even at 87.4 kWh on pure energy alone—or 2 monthly 20%–80% sessions for 60 kWh (1.81 sessions), 75 kWh (1.52 sessions), and 100 kWh (1.21 sessions) EVs. However, above 75.0 kWh/month, EVgo PlusMAX ($12.99/mo, $0.39/kWh) delivers bigger net savings, leaving EVgo Plus optimal only in a narrow 65–75 kWh/month band.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic overhead three-quarter photograph of a compact blue electric crossover parked next to a public US DC fast charger kiosk in a sunlit suburban parking bay, charging cable connected, clean painted lines and pavement, sharp architectural realism, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact blue electric crossover fast charging at a sunlit US public charging bay"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Break-Even Formula for EVgo Plus ($6.99/Month)"
+    },
+    {
+      "type": "p",
+      "text": "**EVgo Plus** is priced at **$6.99 per month** and reduces pay-as-you-go EVgo charging in two places: it cuts the benchmark rate by **$0.08/kWh** (from **$0.55/kWh** down to **$0.47/kWh**) and removes the **$0.99 per-session fee**. Because of that $0.08/kWh spread, pure-energy break-even without session fees sits at **`$6.99 / $0.08 = 87.38 kWh per month`**."
+    },
+    {
+      "type": "p",
+      "text": "Once you credit the waived **$0.99 session fee**, break-even drops slightly faster. On two monthly sessions, waived session fees cover **$1.98** of your subscription automatically, leaving **$5.01** to earn back through the $0.08/kWh discount (**62.63 kWh** across both visits). When you account for **94% DCFC dispenser efficiency (6% wall loss)**, billed kWh per battery fill is 6.4% higher than battery intake, pushing Session 2 comfortably into the black."
+    },
+    {
+      "type": "h2",
+      "text": "Session Break-Even Across 60 kWh, 75 kWh, and 100 kWh EVs"
+    },
+    {
+      "type": "p",
+      "text": "Using a standard **20%–80% DC fast charge (60% of usable battery)** across three US pack sizes—**36.0 kWh** (38.30 kWh billed at 94% DCFC), **45.0 kWh** (47.87 kWh billed), and **60.0 kWh** (63.83 kWh billed)—one monthly session always loses money on EVgo Plus, while **Session 2 turns profitable** for every pack size:"
+    },
+    {
+      "type": "table",
+      "caption": "EVgo Plus ($6.99/mo) Break-Even by Pack Size & Monthly Sessions (20%–80% SoC)",
+      "headers": [
+        "Vehicle Pack Size",
+        "Battery kWh / Session (60%)",
+        "94% DCFC Billed kWh / Session",
+        "Savings / Session ($0.08/kWh + $0.99)",
+        "Exact Break-Even Sessions",
+        "Net Savings at 2 Sessions/Mo",
+        "Net Savings at 4 Sessions/Mo"
+      ],
+      "rows": [
+        [
+          "Compact EV (60 kWh)",
+          "36.0 kWh",
+          "38.30 kWh",
+          "$3.87 ($4.05 billed)",
+          "1.81 sessions (2/mo)",
+          "+$0.75 (+$1.12 billed)",
+          "+$8.49 (+$9.23 billed)"
+        ],
+        [
+          "Midsize SUV (75 kWh)",
+          "45.0 kWh",
+          "47.87 kWh",
+          "$4.59 ($4.82 billed)",
+          "1.52 sessions (2/mo)",
+          "+$2.19 (+$2.65 billed)",
+          "+$11.37 (+$12.29 billed)"
+        ],
+        [
+          "Large SUV / Truck (100 kWh)",
+          "60.0 kWh",
+          "63.83 kWh",
+          "$5.79 ($6.10 billed)",
+          "1.21 sessions (2/mo)",
+          "+$4.59 (+$5.20 billed)",
+          "+$16.17 (+$17.40 billed)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 75 kWh Crossover: Why PlusMAX Overtakes EVgo Plus Almost Immediately"
+    },
+    {
+      "type": "p",
+      "text": "Here is the math quirk EVgo's pricing page never highlights: **EVgo Plus ($6.99)** and **EVgo PlusMAX ($12.99)** both waive the $0.99 session fee, so the difference between the two plans is simply **$6.00/month** versus **$0.08/kWh** (`$0.47 - $0.39`). Dividing `$6.00 / $0.08` equals **75.00 kWh per month**. That creates an ultra-narrow sweet spot:"
+    },
+    {
+      "type": "table",
+      "caption": "Three-Way EVgo Plan Decision Table by Monthly Billed kWh (Assume ~2–6 Sessions)",
+      "headers": [
+        "Monthly Billed kWh",
+        "Pay-As-You-Go ($0.55 + $0.99)",
+        "EVgo Plus ($6.99 + $0.47)",
+        "EVgo PlusMAX ($12.99 + $0.39)",
+        "Lowest-Cost Plan"
+      ],
+      "rows": [
+        [
+          "40 kWh (1 small stop)",
+          "$22.99",
+          "$25.79",
+          "$28.59",
+          "Pay-As-You-Go ($0/mo)"
+        ],
+        [
+          "70 kWh (2 short stops)",
+          "$40.48",
+          "$39.89",
+          "$40.29",
+          "EVgo Plus (saves $0.59)"
+        ],
+        [
+          "95.7 kWh (2 x 75 kWh SUV)",
+          "$54.64",
+          "$51.99",
+          "$50.33",
+          "EVgo PlusMAX (saves $4.31)"
+        ],
+        [
+          "191.5 kWh (4 x 75 kWh SUV)",
+          "$109.28",
+          "$96.99",
+          "$87.67",
+          "EVgo PlusMAX (saves $21.61)"
+        ],
+        [
+          "295.5 kWh (1,000 mi/mo SUV)",
+          "$168.47",
+          "$145.88",
+          "$128.24",
+          "EVgo PlusMAX (saves $40.23)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 75 kWh Rule: EVgo Plus Only Wins Inside a 10 kWh Window",
+      "text": "For typical 2-session drivers, **EVgo Plus** beats Pay-As-You-Go at **~63 kWh/month** and loses to **EVgo PlusMAX** at **75 kWh/month**. Unless you consistently pull **two small top-ups totaling 65–74 kWh/month**, either Pay-As-You-Go (under 63 kWh) or [EVgo PlusMAX](/public-charging-networks-and-memberships/evgo-plusmax-membership-break-even/) (75+ kWh) leaves more cash in your pocket."
+    },
+    {
+      "type": "h2",
+      "text": "When Short-Hop Top-Ups and Multi-Session Habits Skew the Math"
+    },
+    {
+      "type": "p",
+      "text": "There is one real-world exception where EVgo Plus stretches its sweet spot: **frequent, tiny 10–15 kWh top-ups**—for example, a driver who plugs into an EVgo 50 kW station five times a month for **12 kWh per errand (60 kWh total)**. In that edge case, five waived **$0.99 session fees save $4.95** right off the top, while 60 kWh at **$0.08/kWh** saves **$4.80** ($9.75 gross savings, or **+$2.76 net** over Pay-As-You-Go), whereas PlusMAX would still cost $1.20 more (`$12.99 - $6.99 = $6.00` vs. `60 * $0.08 = $4.80`)."
+    },
+    {
+      "type": "p",
+      "text": "For **plug-in hybrid (PHEV)** owners, neither EVgo tier makes financial sense: at **$3.45/gal regular gas**, a **Toyota RAV4 Prime (2.9 mi/kWh, 38 MPG)** breaks even at **$0.247/kWh** on 94% DCFC and a **Prius Prime (4.0 mi/kWh, 52 MPG)** breaks even at **$0.249/kWh**. Paying **$0.47/kWh** on EVgo Plus costs **$0.125–$0.172/mi**, far higher than burning gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Decision Tree for Picking the Right EVgo Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull your monthly EVgo kWh and session count",
+          "text": "Review the past 60 days of receipts. Count both total dispensed kWh and how many separate plug-in sessions you initiated."
+        },
+        {
+          "name": "Apply the 63 kWh and 75 kWh thresholds",
+          "text": "Stay on **$0/mo Pay-As-You-Go** under 63 kWh; use **EVgo Plus ($6.99)** only between 63 and 75 kWh (or 4+ tiny 12 kWh errands); switch to **EVgo PlusMAX ($12.99)** at 75+ kWh."
+        },
+        {
+          "name": "Compare against free $0/month urban L2 or off-peak networks",
+          "text": "Before subscribing to EVgo Plus at $0.47/kWh, check whether a [$0/mo Blink member account ($0.39/kWh)](/public-charging-networks-and-memberships/blink-plus-membership-membership-break-even/) or [$0/mo ChargePoint L2 ($0.28/kWh)](/public-charging-networks-and-memberships/chargepoint-network-off-peak-hours-guide/) sits within two miles of your apartment."
+        },
+        {
+          "name": "Watch idle fees and track actual intake via OBD2",
+          "text": "Unplug before **$0.50/min idle fees** start, and monitor live Wh/mi and pack temperatures so winter cold does not push your consumption into a higher billing tier unexpectedly."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware to Maximize Multi-Network Break-Even"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Unlocks Tesla V3/V4 Superchargers for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs, letting low-volume EVgo Plus drivers cross-shop $0.52/kWh non-member V3/V4 stops without committing to two monthly subscriptions.",
+        "**OBDLink CX Bluetooth 5.1 OBD2 Adapter (BLE 5.1 / OBD-II Port, Overvoltage Safe):** Streams live battery state-of-charge, pack temperature, and Wh/mi directly to A Better Routeplanner (ABRP) across CCS1, J1772, and NACS EVs to forecast exact kWh before paying for a subscription tier."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your battery pack size, sessions per month, and local EVgo rates in our [EV Charging Membership Calculator](/ev-charging-membership-calculator/) or benchmark total trip costs in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh per month do I need to break even on EVgo Plus?",
+      "a": "Ignoring the $0.99 session fee, EVgo Plus ($6.99/mo, $0.08/kWh discount) breaks even at 87.4 kWh/month. Counting two waived $0.99 session fees drops break-even to 62.6 kWh/month—equivalent to 2 monthly 20%–80% sessions on a 60 kWh, 75 kWh, or 100 kWh EV."
+    },
+    {
+      "q": "Why does EVgo PlusMAX beat EVgo Plus at just 75 kWh/month?",
+      "a": "EVgo PlusMAX costs $6.00/month more than EVgo Plus ($12.99 vs. $6.99) while cutting the energy rate by an extra $0.08/kWh ($0.39 vs. $0.47). Dividing $6.00 by $0.08 yields 75.0 kWh/month—meaning two 45 kWh midsize SUV sessions (90–96 kWh) already make PlusMAX cheaper overall."
+    },
+    {
+      "q": "Is EVgo Plus better than Pay-As-You-Go for frequent tiny 15-minute top-ups?",
+      "a": "Yes, if you do 5+ tiny 10–12 kWh sessions totaling 50–65 kWh/month. Five waived $0.99 session fees alone save $4.95, and the $0.08/kWh discount on 60 kWh adds $4.80—netting +$2.76 over Pay-As-You-Go while staying below the 75 kWh PlusMAX crossover."
+    },
+    {
+      "q": "Can I combine EVgo Plus with a Tesla Supercharger adapter on road trips?",
+      "a": "Your EVgo Plus subscription only discounts EVgo chargers, but keeping a UL 2252 NACS-to-CCS1 adapter in your trunk lets you charge at pay-as-you-go Tesla V3/V4 stations ($0.52/kWh) whenever EVgo stalls are full or priced higher."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "obdlink-cx-obd2-abrp-scanner"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/blink-plus-membership-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/blink-plus-membership-membership-break-even/",
+    "/public-charging-networks-and-memberships/chargepoint-network-off-peak-hours-guide/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

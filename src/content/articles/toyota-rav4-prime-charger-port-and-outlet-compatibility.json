@@ -1,0 +1,280 @@
+{
+  "slug": "toyota-rav4-prime-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/toyota-rav4-prime-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "toyota rav4 prime phev charger port and supercharger compatibility",
+  "title": "Toyota RAV4 Prime PHEV J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Toyota RAV4 Prime J1772 Port, Outlet & Supercharger Guide (6.6 kW)",
+  "metaDescription": "Toyota RAV4 Prime uses an AC-only J1772 port (6.6 kW, 0 kW DC): no Supercharger DC, 2.47 hrs L2, and $0.234/kWh break-even vs. gas. Run EV Calculator.",
+  "excerpt": "Understand why the Toyota RAV4 Prime's SAE J1772 inlet locks out all DC Superchargers, how an AC Tesla-to-J1772 adapter unlocks Tesla Destination L2 pedestals, and which NEMA wall outlets match its 6.6 kW charger. Includes 80% NEC limits and $/kWh vs. gas math.",
+  "quickAnswer": "The Toyota RAV4 Prime PHEV uses an AC-only SAE J1772 port (6.6 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers—even with an adapter. With a UL 2251 Tesla-to-J1772 AC adapter, however, it charges at Tesla Wall Connectors and Destination Chargers at up to 6.6 kW, refilling its 14.5 kWh usable battery (42 electric miles) in 2.47 hours ($2.77 at $0.17/kWh) versus 11.85 hours on a 120V NEMA 5-15 outlet ($2.90).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up three-quarter rear view of a silver compact plug-in hybrid SUV parked inside a residential US apartment garage bay with an open rear-right J1772 charging door accepting a Tesla Wall Connector handle fitted with a compact black NACS-to-J1772 AC adapter, clean concrete floor and warm overhead LED fixtures, crisp natural contrast, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Toyota RAV4 Prime plug-in hybrid SUV charging at a Tesla Wall Connector via a J1772 AC adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the Toyota RAV4 Prime Uses J1772 and Cannot Use DC Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "Drivers searching **toyota rav4 prime phev charger port and supercharger compatibility** often run into conflicting advice about Tesla NACS adapters. On its passenger-side rear quarter panel, the Toyota RAV4 Prime carries a standard 5-pin **SAE J1772** inlet—not a 7-pin+2-pin CCS1 port and not NACS. Its onboard AC-to-DC inverter tops out at **6.6 kW AC** (note that older 2021–2022 base SE trims without the Weather/Premium package capped at **3.3 kW**), and its DC fast-charging rating is strictly **0 kW DC**."
+    },
+    {
+      "type": "p",
+      "text": "Because the J1772 inlet lacks the two high-voltage DC power pins at the bottom of a CCS1 port and the vehicle has zero DC-to-battery bypass contactors, **no adapter on earth lets a RAV4 Prime use a DC fast charger**:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Physically Incompatible):** DC Superchargers deliver high-voltage direct current over NACS or Magic Dock CCS1 handles. Neither plug fits a J1772 port, and a NACS-to-CCS1 DC adapter cannot latch into a J1772 socket.",
+        "**Electrify America / EVgo CCS1 Stalls (Physically Incompatible):** The bottom DC lobes on a CCS1 connector block insertion into the RAV4 Prime's J1772 housing.",
+        "**Tesla Wall Connectors & Destination Chargers (100% Compatible with AC Adapter):** Apartment garages, hotels, and workplace NACS AC units deliver 208V/240V AC power cleanly into the RAV4 Prime at up to **6.6 kW** when paired with a **UL 2251 Tesla-to-J1772 AC adapter**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Buy a NACS-to-CCS1 Adapter for Any PHEV",
+      "text": "Online marketplaces list both **DC NACS-to-CCS1** adapters and **AC Tesla-to-J1772** adapters. A DC NACS-to-CCS1 adapter will not physically fit the RAV4 Prime's J1772 port and cannot convert DC power into AC. Only buy an **AC NACS-to-J1772 adapter** (48A / 250V AC, UL 2251) for Tesla Destination Chargers and home Wall Connectors."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Speeds, NEC 80% Caps & 208V Apartment Drop"
+    },
+    {
+      "type": "p",
+      "text": "Because the RAV4 Prime holds **14.5 kWh usable** (**42 EPA electric miles** at **2.9 mi/kWh**, or **34.5 kWh/100 mi**), every North American AC outlet fills it far faster than a full BEV—even after applying **NEC Article 625's 80% continuous load cap** (**12A** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A NEMA 5-20, **24A** on a 30A NEMA 14-30, and **40A** on a 50A NEMA 14-50)."
+    },
+    {
+      "type": "table",
+      "caption": "Toyota RAV4 Prime (14.5 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (14.5 kWh)",
+        "Early 3.3 kW SE Time"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.5 mi/hr",
+          "11.85 hrs",
+          "11.85 hrs"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "4.7 mi/hr",
+          "8.88 hrs",
+          "8.88 hrs"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "14.9 mi/hr",
+          "2.83 hrs",
+          "4.94 hrs"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "6.24 kW",
+          "5.55 kW (89% eff.)",
+          "16.1 mi/hr",
+          "2.61 hrs",
+          "4.94 hrs"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "6.60 kW (car cap)",
+          "5.87 kW (89% eff.)",
+          "17.0 mi/hr",
+          "2.47 hrs",
+          "4.94 hrs"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "6.60 kW (car cap)",
+          "5.87 kW (89% eff.)",
+          "17.0 mi/hr",
+          "2.47 hrs",
+          "4.94 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice two key details for apartment and rental shoppers. First, a standard **120V NEMA 5-15** garage outlet already completes a 0%–100% fill in **11.85 hours** (**3.5 mi/hr**)—meaning an overnight 8:00 PM to 8:00 AM plug-in recovers all 42 EV miles with zero 240V wiring. Second, on **208V commercial apartment pedestals**, a 30A-limited AC signal delivers **6.24 kW** instead of **6.60 kW** (extending fill time by just 8 minutes to **2.61 hours**), while 40A/48A hardwired wallboxes add zero speed beyond the RAV4 Prime's **6.6 kW** ceiling."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 38 MPG Hybrid Gas: When Paid Public L2 Loses Money"
+    },
+    {
+      "type": "p",
+      "text": "Because a plug-in hybrid can simply burn gasoline at **38 MPG** when electricity gets pricey, paying high public Level 2 rates often fails the math test. At the **$3.45/gallon US regular-gas benchmark**, driving the RAV4 Prime in hybrid mode costs **$0.0908/mile** (**$90.79 per 1,000 miles**). Applying canonical **85% Level 1** and **89% Level 2** wall-to-wheel losses shows your exact break-even ceiling:"
+    },
+    {
+      "type": "table",
+      "caption": "Toyota RAV4 Prime Electric Cost Per Mile vs. 38 MPG Hybrid Gasoline ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (42 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 38 MPG Gas ($0.0908/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "16.29 kWh",
+          "$1.96",
+          "$0.0465/mi",
+          "Saves $0.0443/mi (49% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "17.06 kWh",
+          "$2.90",
+          "$0.0690/mi",
+          "Saves $0.0218/mi (24% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "16.29 kWh",
+          "$2.77",
+          "$0.0659/mi",
+          "Saves $0.0249/mi (27% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.234/kWh · 89%",
+          "16.29 kWh",
+          "$3.81",
+          "$0.0908/mi",
+          "Tie with $3.45/gal gas"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "16.29 kWh",
+          "$4.72",
+          "$0.1124/mi",
+          "Costs +$0.0216/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "16.29 kWh",
+          "$5.54",
+          "$0.1317/mi",
+          "Costs +$0.0409/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff., 38.74 wall kWh/100 mi)**, electricity beats **$3.45/gal gasoline** only when you pay **under $0.234/kWh** (**$0.224/kWh** on 85% 120V Level 1). That means **$0.12–$0.17/kWh** home charging saves **$22 to $44 per 1,000 electric miles**, whereas **$0.29/kWh apartment L2 ($0.1124/mi)** and **$0.34/kWh retail L2 ($0.1317/mi)** cost more than driving on gasoline—especially in **15°F–25°F winters (1.28x penalty)** where apartment L2 hits **$0.1438/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Apartment 120V Outlet Safety & 240V Upgrade Math",
+      "text": "Going from 85% Level 1 to 89% Level 2 at $0.17/kWh saves only $0.13 per full charge ($3.10 per 1,000 electric miles). Unless you need 2.5-hour daytime turnarounds or must switch onto a 240V off-peak TOU meter, keep a 120V NEMA 5-15 cord (12A max per NEC 80% rules) and use the extra cash for gas on long trips."
+    },
+    {
+      "type": "h2",
+      "text": "Best Portable Chargers, Adapters & Apartment Gear for RAV4 Prime"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage PHEV Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** gives apartment renters 28 feet of cord length to reach rear-quarter J1772 ports from wall outlets without an extension cord.",
+        "**Budget 120V Wall Outlet Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** serves as a reliable plug-and-play trunk charger for overnight 11.85-hour fills.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks free or flat-rate hotel, workplace, and apartment Tesla Wall Connectors at full 6.6 kW speed.",
+        "**Shared-Bay Reach & Cold-Weather Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** solves awkward shared Level 2 stalls, while a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** recovers depleted 12V batteries that lock out Ready mode."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Toyota RAV4 Prime Port & Cost Optimization Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip all DC Superchargers and CCS1 fast-charging bays",
+          "text": "Your J1772 port accepts AC only (0 kW DC); rely on your 38 MPG hybrid powertrain for highway stops."
+        },
+        {
+          "name": "Carry a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Hotels and workplaces frequently offer complimentary Tesla Wall Connectors that add 17 miles/hour at 6.6 kW."
+        },
+        {
+          "name": "Check local $/kWh before plugging into paid apartment Level 2",
+          "text": "At $3.45/gal regular gas, skip paid Level 2 stations priced above $0.234/kWh (or hourly stations exceeding ~$1.50/hr at 6.6 kW)."
+        },
+        {
+          "name": "Use a 120V NEMA 5-15 outlet overnight before paying for 240V",
+          "text": "An 11.85-hour overnight plug-in recovers all 42 EV miles while saving electrical installation costs."
+        },
+        {
+          "name": "Drop portable chargers to 8A–12A on shared 15A apartment circuits",
+          "text": "Respect the 80% NEC continuous load ceiling (12A max on 15A breakers) to prevent tripped garage GFCIs."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your local utility rate and gas pump price for the Toyota RAV4 Prime inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare 120V apartment vs. public L2 costs in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Toyota RAV4 Prime use a Tesla Supercharger with a NACS-to-CCS1 adapter?",
+      "a": "No. The RAV4 Prime uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware. A NACS-to-CCS1 DC adapter will not physically fit into a J1772 port, and standard V3/V4 Tesla Superchargers supply DC power only."
+    },
+    {
+      "q": "What adapter lets a Toyota RAV4 Prime charge at a Tesla Destination Charger?",
+      "a": "An AC Tesla-to-J1772 adapter (rated up to 48A / 250V AC, UL 2251) allows the RAV4 Prime to plug into Tesla Wall Connectors and Destination Chargers at apartments, hotels, and offices at up to its full 6.6 kW AC limit."
+    },
+    {
+      "q": "Is a 240V Level 2 charger worth installing at home for a RAV4 Prime?",
+      "a": "Usually only for convenience or off-peak TOU rates. A 120V NEMA 5-15 outlet refills all 14.5 kWh (42 miles) in 11.85 hours overnight, and upgrading to 240V Level 2 saves just $3.10 per 1,000 electric miles from efficiency (89% vs. 85%) at $0.17/kWh."
+    },
+    {
+      "q": "At what electricity price does charging a RAV4 Prime cost more than 38 MPG gas?",
+      "a": "At the $3.45/gallon regular-gas benchmark ($0.0908/mile), Level 2 charging (89% efficiency) breaks even at $0.234/kWh and Level 1 (85% efficiency) breaks even at $0.224/kWh. Public or apartment Level 2 rates at $0.29–$0.34/kWh cost more per mile than gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-grand-cherokee-4xe-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/chrysler-pacifica-hybrid-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-sorento-phev-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

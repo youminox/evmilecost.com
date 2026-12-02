@@ -1,0 +1,271 @@
+{
+  "slug": "burlington-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/burlington-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost burlington vt",
+  "title": "EV Charging Cost in Burlington, VT: Home vs. Public",
+  "seoTitle": "Burlington, VT EV Charging Cost: Burlington Electric vs. DCFC",
+  "metaDescription": "Burlington, VT EV charging costs $0.041/mi ($40.57/mo) on utility TOU vs. $0.091/mi apartment L2 and $3.45/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Burlington Electric's $0.13/kWh off-peak TOU rate and Green Mountain Power EV tariffs keep Vermont charging bills far below neighboring New England utilities, even through 28% winter heating draws. Compare residential, apartment Level 2, and public DCFC against $3.45/gal gas.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Burlington, VT costs $40.57/mo ($0.0406/mi) on Burlington Electric's $0.13/kWh off-peak Time-of-Use tier, $59.30/mo ($0.0593/mi) on $0.19/kWh standard residential Level 2, and $90.51/mo ($0.0905/mi) on $0.29/kWh apartment shared Level 2. Against $3.45/gal local regular gasoline ($123.21/mo at 28 MPG), home TOU saves $82.64/mo, while $0.50/kWh public DC fast charging ($147.75/mo) costs $24.54/mo more than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Late-afternoon winter photograph of a deep green electric crossover SUV plugged into a Level 2 charger in a tidy residential driveway outside a classic Vermont clapboard duplex in Burlington, snow-dusted evergreens and Lake Champlain hills softly lit in the background, crisp natural sunlight, realistic photography, zero text, zero street signs with words, zero logos, zero watermarks.",
+    "alt": "Deep green electric crossover charging outside a clapboard duplex in Burlington, Vermont"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Burlington Electric Rates vs. $3.45/gal Vermont Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Inside city limits, **Burlington Electric** gives EV drivers a clear rate advantage over much of New England: standard residential power averages **$0.19/kWh**, and off-peak **Time-of-Use (TOU)** drops overnight charging to **$0.13/kWh** (complemented by **Green Mountain Power** off-peak EV rates across surrounding Chittenden County towns). With regular gasoline in Burlington sitting at **$3.45/gal**, a **28 MPG** ICE vehicle costs **$0.1232/mi ($123.21 per 1,000 miles)** and a **48 MPG** hybrid costs **$0.0719/mi ($71.88/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Once we include real **wall-to-wheel conversion efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DCFC), a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DC fast chargers. On `$0.13/kWh` TOU, 1,000 miles of Model Y driving costs just **$40.57/mo**—under a third of gasoline spend and **$31.31/mo** less than a 48 MPG hybrid."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Burlington Gas Break-Even: $0.395/kWh on Level 2 vs. $0.417/kWh on DCFC",
+      "text": "With **$3.45/gal** gas putting a 28 MPG sedan at **$123.21/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.395/kWh** on Level 2 and **$0.417/kWh** on DC fast charging. Burlington Electric TOU (**$0.13/kWh**), flat residential (**$0.19/kWh**), **$0.29/kWh** apartment shared Level 2 (**$90.51/mo**), and **$0.34/kWh** public Level 2 all beat gasoline in mild weather, whereas **$0.50/kWh** public DCFC (**$147.75/mo**) runs **$24.54/mo higher** than gas."
+    },
+    {
+      "type": "h2",
+      "text": "Burlington EV Charging Cost by Tier and Vermont Winter Draw"
+    },
+    {
+      "type": "p",
+      "text": "Freezing winters in Burlington, VT (`15°F–25°F`) add **~22% to 28%** (`1.28x` Freezing Winter benchmark) to `kWh/100 mi` consumption for cabin heat and cold-soaked battery warming, while **95°F+** summer heat adds **13%** (`1.13x`). Because Burlington Electric and Green Mountain Power off-peak EV rates start low, winter charging on `$0.13/kWh` TOU rises only to **$51.94/mo**—still saving **$71.27/mo** versus gasoline, while `$0.50/kWh` winter DCFC climbs to **$189.13/mo**."
+    },
+    {
+      "type": "table",
+      "caption": "Burlington, VT 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Burlington Electric / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x",
+        "15°F–25°F Winter 1.28x",
+        "Mild vs. $3.45/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU (Burlington)",
+          "$0.13/kWh (89%)",
+          "312.1 kWh",
+          "$0.0406/mi | $40.57/mo",
+          "$0.0458/mi | $45.85/mo",
+          "$0.0519/mi | $51.94/mo",
+          "Saves $82.64/mo"
+        ],
+        [
+          "Home L2 Standard Res (Burlington)",
+          "$0.19/kWh (89%)",
+          "312.1 kWh",
+          "$0.0593/mi | $59.30/mo",
+          "$0.0670/mi | $67.01/mo",
+          "$0.0759/mi | $75.91/mo",
+          "Saves $63.91/mo"
+        ],
+        [
+          "Home L1 120V Outlet (Burlington)",
+          "$0.19/kWh (85%)",
+          "326.8 kWh",
+          "$0.0621/mi | $62.09/mo",
+          "$0.0702/mi | $70.16/mo",
+          "$0.0795/mi | $79.48/mo",
+          "Saves $61.12/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.29/kWh (89%)",
+          "312.1 kWh",
+          "$0.0905/mi | $90.51/mo",
+          "$0.1023/mi | $102.28/mo",
+          "$0.1159/mi | $115.86/mo",
+          "Saves $32.70/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.1061/mi | $106.12/mo",
+          "$0.1199/mi | $119.91/mo",
+          "$0.1358/mi | $135.83/mo",
+          "Saves $17.10/mo"
+        ],
+        [
+          "Public DCFC Off-Peak",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.1152/mi | $115.25/mo",
+          "$0.1302/mi | $130.23/mo",
+          "$0.1475/mi | $147.52/mo",
+          "Saves $7.97/mo"
+        ],
+        [
+          "Burlington Peak Public DCFC",
+          "$0.50/kWh (94%)",
+          "295.5 kWh",
+          "$0.1478/mi | $147.75/mo",
+          "$0.1670/mi | $166.96/mo",
+          "$0.1891/mi | $189.13/mo",
+          "Costs $24.54/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Economics Across Burlington Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "On Burlington Electric's `$0.13/kWh` TOU rate, a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) spends **$35.63/mo** (`$0.036/mi`), and a **Chevy Equinox EV FWD** (`3.4 mi/kWh`) spends **$42.96/mo**—while even a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) pays **$66.39/mo** versus **$241.78/mo** on `$0.50/kWh` DCFC. For Vermont PHEV drivers facing **$3.45/gal** gas, a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.0908/mi** gas) breaks even at **$0.234/kWh** on Level 2, and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0663/mi** gas) breaks even at **$0.236/kWh**. Both PHEVs win decisively on `$0.13–$0.19/kWh` home power, while `$0.29/kWh` apartment Level 2 makes running on gasoline cheaper."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Burlington (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Burlington TOU ($0.13)",
+        "Residential ($0.19)",
+        "Apartment L2 ($0.29)",
+        "Public DCFC ($0.50)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$35.63/mo ($0.036/mi)",
+          "$52.07/mo ($0.052/mi)",
+          "$79.47/mo ($0.079/mi)",
+          "$129.74/mo ($0.130/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$40.57/mo ($0.041/mi)",
+          "$59.30/mo ($0.059/mi)",
+          "$90.51/mo ($0.091/mi)",
+          "$147.75/mo ($0.148/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$42.96/mo ($0.043/mi)",
+          "$62.79/mo ($0.063/mi)",
+          "$95.84/mo ($0.096/mi)",
+          "$156.45/mo ($0.156/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$66.39/mo ($0.066/mi)",
+          "$97.04/mo ($0.097/mi)",
+          "$148.11/mo ($0.148/mi)",
+          "$241.78/mo ($0.242/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.091/mi)",
+          "$0.0504/mi EV",
+          "$0.0736/mi EV",
+          "$0.1124/mi EV (gas cheaper)",
+          "Gas cheaper above $0.234/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.066/mi)",
+          "$0.0365/mi EV",
+          "$0.0534/mi EV",
+          "$0.0815/mi EV (gas cheaper)",
+          "Gas cheaper above $0.236/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Vermont Winter Prep, NEC 80% Limits & Charger Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Green Mountain Power off-peak EV rates, Burlington Electric TOU schedules, and winter cold prep determine annual Vermont driving cost. Renters in South End, Old North End, or Winooski duplexes who secure even a 120V outlet billed at `$0.19/kWh` (`$62.09/mo`) save **$85.66/mo** versus `$0.50/kWh` DCFC—and keep their pack warm before I-89 commutes."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Caps & Lake Champlain Winter Hardware",
+      "text": "Obey **NEC 80% continuous load limits** on any rental circuit: **12A max** on a 15A 120V plug, **24A max** on a 30A 240V dryer outlet, and **40A max** on a 50A outlet. A **16A–40A adjustable SAE J1772 portable charger** (**110V–240V Dual**) featuring swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** weather sealing handles snowy driveways safely. On I-89 trips toward Montpelier or Boston, CCS1 drivers unlock Tesla V3/V4 Superchargers with a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS drivers using ChargePoint, Blink, or FLO municipal stalls should use an **80A continuous / 250V AC J1772-to-NACS adapter** (**UL / IP54**) with a **security lock ring**. Check our [apartment EV charging guides](/apartment-ev-charging-guides/) for outlet negotiation tips."
+    },
+    {
+      "type": "h2",
+      "text": "How Burlington Drivers Keep Fuel Bills Under $55/Month"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in utility off-peak EV pricing:** Moving from `$0.19/kWh` residential (`$59.30/mo`) to `$0.13/kWh` TOU (`$40.57/mo`) saves **$18.73/mo**—over **$224/year**.",
+        "**Use a 25% DCFC membership on corridor runs:** On `$0.50/kWh` public DCFC, a **$7/mo** pass drops rates to **$0.375/kWh**, breaking even at **56.0 wall kWh/mo** (~**1.17 Model Y 20%–80% sessions** of 47.9 wall kWh) and beating `$0.417/kWh` gas parity.",
+        "**Schedule departure preheating while plugged in:** Drawing cabin warmth from the wall trims the **22%–28%** winter cold penalty on short Lake Champlain trips.",
+        "**Compare western and southern markets:** Review [Billings, MT](/city-ev-charging-costs/billings-ev-charging-cost/), [Cheyenne, WY](/city-ev-charging-costs/cheyenne-ev-charging-cost/), and [Birmingham, AL](/city-ev-charging-costs/birmingham-ev-charging-cost/) via our [US city EV charging costs hub](/city-ev-charging-costs/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm whether your address sits on Burlington Electric or GMP",
+          "text": "Both utilities offer off-peak EV charging paths that cut per-mile costs near $0.041/mi."
+        },
+        {
+          "name": "Cap portable charger amperage at 80% of circuit rating",
+          "text": "Use 12A on 15A 120V outlets or 24A–40A on 240V garage receptacles to prevent winter breaker trips."
+        },
+        {
+          "name": "Pair home AC charging with a 25% DCFC pass for I-89 road trips",
+          "text": "Above 56 wall kWh/month, a $7/mo pass drops $0.50/kWh DCFC back below $3.45/gal gas equivalence."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calculate Your Exact Burlington EV or PHEV Cost"
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Burlington Electric or GMP rate and vehicle efficiency in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Burlington, VT?",
+      "a": "On Burlington Electric's $0.13/kWh off-peak TOU rate at 89% Level 2 efficiency, 1,000 miles/month in a 3.6 mi/kWh Model Y costs $40.57/mo ($0.0406/mi). Standard $0.19/kWh residential Level 2 costs $59.30/mo ($0.0593/mi), saving $63.91 to $82.64/mo compared to $3.45/gal gasoline ($123.21/mo at 28 MPG)."
+    },
+    {
+      "q": "Does apartment Level 2 charging beat gasoline in Burlington?",
+      "a": "Yes for full battery EVs. At $0.29/kWh and 89% Level 2 efficiency, a Model Y costs $90.51/mo ($0.0905/mi) in mild weather and $115.86/mo in 15°F–25°F winter cold—remaining below $123.21/mo for a 28 MPG gas car, since Burlington's Level 2 break-even is $0.395/kWh."
+    },
+    {
+      "q": "How much do Vermont winters increase Burlington EV charging costs?",
+      "a": "Freezing 15°F–25°F winters add ~22% to 28% (1.28x multiplier) to EV consumption for cabin and pack heating. That raises Burlington TOU from $40.57/mo to $51.94/mo, standard residential from $59.30/mo to $75.91/mo, and $0.50/kWh public DCFC from $147.75/mo to $189.13/mo."
+    },
+    {
+      "q": "Should a Burlington PHEV driver charge at home or at a $0.29/kWh apartment stall?",
+      "a": "Charge at home, not on $0.29/kWh flat apartment pedestals. Against $3.45/gal gas, a 38 MPG RAV4 Prime ($0.0908/mi on gas) breaks even at $0.234/kWh on Level 2 and a 52 MPG Prius Prime ($0.0663/mi) breaks even at $0.236/kWh—so $0.13–$0.19/kWh home power saves money while $0.29/kWh L2 favors gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/billings-ev-charging-cost/",
+    "/city-ev-charging-costs/cheyenne-ev-charging-cost/",
+    "/city-ev-charging-costs/birmingham-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "slug": "kia-sorento-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/kia-sorento-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia sorento plug-in hybrid level 1 vs level 2 charge time",
+  "title": "Kia Sorento Plug-In Hybrid Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Kia Sorento PHEV Level 1 vs. Level 2 Charge Time & Cost (12 kWh)",
+  "metaDescription": "Kia Sorento PHEV takes 9.8 hrs on 120V Level 1 vs. 3.6–4.1 hrs on 3.3 kW Level 2, a $3.60/mo efficiency gap. Compare losses in our EV Cost Calculator.",
+  "excerpt": "With a 12.0 kWh usable pack and a 3.3 kW onboard charger cap, the Kia Sorento Plug-In Hybrid behaves very differently from full EVs when comparing 120V outlets against 240V Level 2 stations. See exact recharge times, 85% vs. 89% wall losses, and when a 240V upgrade actually pays off for 3-row families.",
+  "quickAnswer": "A Kia Sorento Plug-In Hybrid (12.0 kWh usable, 3.3 kW max AC) charges from 0% to 100% in 9.80 hours on a standard 12A 120V Level 1 outlet (1.224 kW net at 85% efficiency) compared to 3.64 to 4.09 hours on 240V Level 2 (89% efficiency). Over 1,000 electric miles per month at $0.17/kWh, Level 1's 15% loss draws 470.6 kWh ($80.00/mo) versus Level 2's 449.4 kWh ($76.40/mo)—a difference of just $3.60/month ($43.20/year).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Close-up three-quarter view of a deep ocean blue three-row Kia Sorento size plug-in hybrid SUV parked inside a neat US single-family garage with a portable dual-voltage J1772 EVSE connected to the rear-quarter charge port and mounted next to a 240V receptacle and 120V duplex outlet, warm daylight from open garage door, photorealistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Kia Sorento Plug-In Hybrid charging inside a US garage showing 120V and 240V outlet setup"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Time Breakdown: 120V Outlets vs. 3.3 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "When shoppers bring home a **Kia Sorento Plug-In Hybrid**, the first electrical question is whether a standard 120-volt garage outlet is enough or if they need a $900+ 240-volt Level 2 circuit. Understanding the answer starts with two numbers: the Sorento PHEV holds **12.0 kWh of usable battery energy** (**30 EPA electric miles** at **2.5 mi/kWh**) and caps AC intake at **3.3 kW** with **0 kW DC fast-charging capability**."
+    },
+    {
+      "type": "p",
+      "text": "Because of that **3.3 kW onboard charger (OBC)** limit, buying a 40A or 48A Level 2 wallbox will not charge the Sorento any faster than a modest 16A (20A breaker) 240V cord. Meanwhile, a regular **120V NEMA 5-15 wall receptacle** operating at the **NEC 80% continuous load limit of 12 amps** pulls **1.44 kW from the wall** and puts **1.224 kW net into the pack** after **15% Level 1 conversion losses**—completing a full 0%–100% fill in **9.80 hours (~3.1 miles per hour)**."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Sorento PHEV Charge Time & Energy Draw by Circuit Voltage (12.0 kWh Usable)",
+      "headers": [
+        "Circuit & Amperage",
+        "Wall Draw",
+        "Net to Pack (Eff.)",
+        "0%–100% Time",
+        "EV Miles / Hour",
+        "Wall kWh / Fill",
+        "Cost / Fill ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "120V L1 @ 8A (Derated Shared Circuit)",
+          "0.96 kW",
+          "0.816 kW (85%)",
+          "14.71 hrs",
+          "~2.0 mi/hr",
+          "14.12 kWh",
+          "$2.40"
+        ],
+        [
+          "120V L1 @ 12A (Standard NEMA 5-15)",
+          "1.44 kW",
+          "1.224 kW (85%)",
+          "**9.80 hrs**",
+          "**~3.1 mi/hr**",
+          "14.12 kWh",
+          "**$2.40**"
+        ],
+        [
+          "120V L1 @ 16A (Dedicated 20A NEMA 5-20)",
+          "1.92 kW",
+          "1.632 kW (85%)",
+          "7.35 hrs",
+          "~4.1 mi/hr",
+          "14.12 kWh",
+          "$2.40"
+        ],
+        [
+          "208V/240V L2 (3.3 kW AC Input Limit)",
+          "3.30 kW",
+          "2.937 kW (89%)",
+          "**4.09 hrs**",
+          "**~7.3 mi/hr**",
+          "13.48 kWh",
+          "**$2.29**"
+        ],
+        [
+          "240V L2 (3.3 kW Net Output Spec)",
+          "3.71 kW",
+          "3.300 kW (89%)",
+          "3.64 hrs",
+          "~8.2 mi/hr",
+          "13.48 kWh",
+          "$2.29"
+        ],
+        [
+          "Public DC Fast Charger (CCS1 / NACS DC)",
+          "Unsupported",
+          "0 kW",
+          "Incompatible",
+          "0 mi/hr",
+          "N/A",
+          "N/A"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "85% vs. 89% Conversion Loss Only Costs $0.11 Per Full Charge",
+      "text": "Filling 12.0 kWh from empty pulls **14.12 kWh** from a 120V outlet (`12.0 ÷ 0.85`) versus **13.48 kWh** from a 240V Level 2 charger (`12.0 ÷ 0.89`)—a tiny **0.64 kWh** difference worth **$0.11 per full charge** at **$0.17/kWh** ($2.40 vs. $2.29). Across 1,000 pure electric miles per month, Level 2 saves just **$3.60/month ($43.20/year)**—meaning a $900 dedicated 240V wiring job takes nearly **21 years** to pay back on efficiency alone."
+    },
+    {
+      "type": "h2",
+      "text": "Why 120V Level 1 Incurs 15% Losses vs. 11% on Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Every AC charger supplies wall current to the Sorento PHEV's internal **3.3 kW onboard charger (OBC)**, while the vehicle's **battery management system (BMS), coolant circulation pumps, and 12V DC-to-DC converter** remain awake drawing roughly **200–300 watts** of overhead. Because a 12A 120V session lasts **9.80 hours** instead of **3.64–4.09 hours** on 240V Level 2, those auxiliary electronics run more than twice as long per full fill—creating **15% Level 1 losses (85% efficiency)** versus **11% Level 2 losses (89% efficiency)**."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly & Annual Dollar Comparison Across Utility Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Because **15% Level 1 losses** keep the Sorento's BMS, 12V converter, and cooling electronics awake for nearly 10 hours per charge instead of 4 hours on **11%-loss Level 2**, the monthly dollar gap scales proportionally with your utility rate. Here is what **1,000 EV miles per month** costs across four common US pricing tiers compared to **$101.47/month** in 34 MPG hybrid gasoline mode (`$3.45/gal`)."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Sorento PHEV Monthly & Annual Cost: Level 1 (85%) vs. Level 2 (89%) at 1,000 EV Mi/Mo",
+      "headers": [
+        "Charging Rate Tier",
+        "Rate ($/kWh)",
+        "120V L1 $/Mi",
+        "240V L2 $/Mi",
+        "L1 Monthly (1,000 mi)",
+        "L2 Monthly (1,000 mi)",
+        "Annual L2 Efficiency Savings"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12",
+          "$0.0565/mi",
+          "$0.0539/mi",
+          "$56.47/mo",
+          "$53.93/mo",
+          "$30.48/yr"
+        ],
+        [
+          "US Residential Average",
+          "$0.17",
+          "$0.0800/mi",
+          "$0.0764/mi",
+          "$80.00/mo",
+          "$76.40/mo",
+          "$43.20/yr"
+        ],
+        [
+          "Apartment Shared L2 / High Utility",
+          "$0.29",
+          "$0.1365/mi",
+          "$0.1303/mi",
+          "$136.47/mo",
+          "$130.34/mo",
+          "$73.56/yr"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34",
+          "$0.1600/mi",
+          "$0.1528/mi",
+          "$160.00/mo",
+          "$152.81/mo",
+          "$86.28/yr"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Level 2 Actually Wins for 3-Row Sorento PHEV Families"
+    },
+    {
+      "type": "p",
+      "text": "Even though energy-loss savings alone take decades to recoup electrician fees, **three-row family driving schedules** frequently justify 240V Level 2 through **extra daily electric miles** rather than conversion efficiency:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Split morning-and-evening family runs:** If you burn 25 electric miles on school drop-offs and errands between 7:30 AM and 1:00 PM, plugging into **3.3 kW Level 2** restores **22–30 electric miles** in 3 to 4 hours before evening sports practice—replacing `$0.1015/mi` gasoline with `$0.0539–$0.0764/mi` electricity.",
+        "**Short 5-to-6-hour utility super-off-peak windows:** Utilities offering **$0.08–$0.12/kWh** strictly between midnight and 6:00 AM cannot accommodate a 9.8-hour 120V charge; 240V Level 2 finishes inside the discount window 100% of the time, saving **$22–$30/month** vs. standard flat rates.",
+        "**Existing 240V garage receptacles:** If your laundry room or garage already has an accessible NEMA 6-20, 14-30, or 14-50 outlet, a dual-voltage **16A portable J1772 cord** unlocks 4-hour charging with zero electrical work.",
+        "**Cold-climate preconditioning:** On **15°F–25°F mornings**, 240V Level 2 delivers enough wall power (`3.3–3.7 kW`) to warm the cabin while keeping the 12.0 kWh pack topped at 100%."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Limits for 120V & 240V Circuits",
+      "text": "Under **NEC Article 625**, continuous EV charging (>3 hours) cannot exceed **80% of breaker ampacity**: **12A max on a 15A 120V circuit (1.44 kW)**, **16A max on a 20A 120V NEMA 5-20 or 20A 240V NEMA 6-20 circuit (1.92 kW / 3.84 kW)**, and **40A max on a 50A 240V circuit**. If your garage shares a 15A circuit with a deep freezer or garage door opener, dropping the portable EVSE to **8A (0.96 kW)** prevents nuisance breaker trips while completing a full charge in **14.71 hours**."
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Guide to Picking Level 1 or Level 2 Hardware"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Track your overnight park duration for two weeks",
+          "text": "If the Sorento stays plugged in **10+ hours overnight** and makes one daily round trip under 30 miles, a 12A 120V outlet already covers 100% of weekday electric miles."
+        },
+        {
+          "name": "Choose a dual-voltage 16A cord for maximum flexibility",
+          "text": "The **Schumacher SC1455 (16A Max, 120V / 240V, SAE J1772, ETL Listed)** includes a **28-foot cable** that works on standard 120V outlets today and handles full 3.3 kW Level 2 speed whenever a 240V outlet is available."
+        },
+        {
+          "name": "Keep a compact 15A NEMA 5-15 cord for simple trickle garages",
+          "text": "If you only need basic 120V overnight charging or travel to family homes, a **Lectron 15A Level 1 Charger (12A–15A, 120V AC, SAE J1772, FCC / IP65)** delivers reliable daily trickle charging."
+        },
+        {
+          "name": "Add a UL 2251 Tesla-to-J1772 adapter and J1772 extension if needed",
+          "text": "A **Lectron Tesla to J1772 Adapter (48A / 250V AC, UL 2251 / IP65)** opens Tesla Destination Chargers, while a **Lectron 20ft J1772 Extension Cable (40A Continuous, UL Cable / IP66)** bridges awkward garage bays safely."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your exact 120V vs. 240V utility rate, monthly EV mileage, and 240V upgrade payback inside our **EV Cost-Per-Mile Calculator** or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Kia Sorento PHEV on a normal 120V outlet?",
+      "a": "On a standard 15A 120V wall outlet limited to 12A continuous (1.44 kW wall draw, 1.224 kW net at 85% efficiency), the Kia Sorento PHEV's 12.0 kWh usable battery charges from 0% to 100% in 9.80 hours (~3.1 miles of range per hour). On an 8A derated setting, it takes 14.71 hours."
+    },
+    {
+      "q": "How fast does the Kia Sorento PHEV charge on Level 2 (240V)?",
+      "a": "Because the Sorento PHEV's onboard AC charger is capped at 3.3 kW, a full 0% to 100% Level 2 recharge takes roughly 3.64 to 4.09 hours (7.3 to 8.2 miles per hour) whether you use a compact 16A 240V cord or a 48A wallbox."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 per month on a Sorento PHEV?",
+      "a": "Level 2 (89% efficiency) draws 13.48 kWh per full fill versus 14.12 kWh on Level 1 (85% efficiency)—saving $0.11 per full charge at $0.17/kWh. Over 1,000 electric miles per month, Level 2 saves just $3.60/month ($43.20/year) in energy losses."
+    },
+    {
+      "q": "Can I charge a Kia Sorento PHEV on a 20A 120V garage outlet faster than 12A?",
+      "a": "A dedicated 20A 120V NEMA 5-20 circuit allows 16A continuous draw (1.92 kW wall / 1.632 kW net), trimming 0%–100% time to 7.35 hours—provided you use an EVSE specifically equipped with a NEMA 5-20 plug rather than a 12A-capped NEMA 5-15 cord."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/hyundai-tucson-phev-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/hyundai-tucson-phev-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/ford-escape-phev-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

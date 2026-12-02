@@ -1,0 +1,288 @@
+{
+  "slug": "mazda-cx90-phev-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/mazda-cx90-phev-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mazda cx-90 plug-in hybrid charger port and supercharger compatibility",
+  "title": "Mazda CX-90 Plug-In Hybrid J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Mazda CX-90 PHEV J1772 Port, 7.2 kW AC & Tesla L2 Guide",
+  "metaDescription": "Mazda CX-90 PHEV uses AC-only J1772 (7.2 kW, 0 kW DC): 2.26 hrs L2, 11.85 hrs 120V, and $0.221/kWh vs. gas. Run our EV Cost Calculator.",
+  "excerpt": "Learn why the three-row Mazda CX-90 Plug-In Hybrid uses an AC-only J1772 port locked out of DC Superchargers, how fast its 14.5 kWh battery refills across 120V and 7.2 kW 240V/208V outlets, and the exact $0.221/kWh break-even vs. 25 MPG gas. Includes NEC 80% load rules.",
+  "quickAnswer": "The Mazda CX-90 Plug-In Hybrid uses an AC-only SAE J1772 port (7.2 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. Pairing a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at full 7.2 kW speed, filling its 14.5 kWh usable battery (26 EPA electric miles) in 2.26 hours ($2.77 at $0.17/kWh) versus 11.85 hours on 120V ($2.90). Above $0.221/kWh on Level 2, $3.45/gal regular gas (25 MPG, $0.1380/mi) costs less.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear angle of a deep crimson metallic three-row plug-in hybrid SUV parked in a US suburban townhouse garage plugged into a sleek black Level 2 J1772 cable at the passenger-side rear quarter inlet, warm late-afternoon daylight entering from the open garage bay, clean concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Mazda CX-90 Plug-In Hybrid three-row SUV charging via its J1772 port in a US garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mazda CX-90 Plug-In Hybrid J1772 Port & Supercharger Limits"
+    },
+    {
+      "type": "p",
+      "text": "Families researching **mazda cx-90 plug-in hybrid charger port and supercharger compatibility** should confirm its AC-only charging architecture before planning road-trip stops. Behind the passenger-side rear quarter door sits a 5-pin **SAE J1772 AC-only inlet** wired to a **7.2 kW max AC** onboard inverter (~30A at 240V) and **0 kW DC** hardware feeding a **14.5 kWh usable lithium-ion pack** (**26 EPA electric miles** at **1.8 mi/kWh**, or **55.6 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Because the port lacks bottom DC fast-charging pins and high-voltage DC bypass contactors, Tesla and US public network support splits sharply between AC and DC stations:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 dispensers output high-voltage direct current only. Neither connector fits J1772, and a DC NACS-to-CCS1 adapter cannot convert DC to AC.",
+        "**Electrify America, EVgo & CCS1 Fast Chargers (Incompatible):** The two heavy bottom DC pins on a CCS1 connector physically block insertion into the CX-90 PHEV's J1772 port.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 7.2 kW AC):** Using a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC), the CX-90 PHEV charges cleanly at hotel, resort, and apartment Tesla Wall Connectors at full **7.2 kW** speed."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Buy a DC NACS-to-CCS1 Adapter for a Mazda CX-90 PHEV",
+      "text": "A DC NACS-to-CCS1 Supercharger adapter works only on CCS1 battery-electric vehicles and will not latch into a J1772 inlet. To unlock Tesla Wall Connectors at hotels or apartments, buy only a dedicated **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Continuous Caps & 208V Apartment Speed"
+    },
+    {
+      "type": "p",
+      "text": "Because the CX-90 PHEV supports **7.2 kW AC**, stepping up from 120V to 240V Level 2 cuts recharge duration by more than 5×. Under **NEC Article 625**, continuous EV charging loads cap at **80% of breaker ampacity**—limiting a 15A 120V NEMA 5-15 outlet to **12A (1.44 kW)**, a 20A 120V NEMA 5-20 to **16A (1.92 kW)**, a 20A 240V NEMA 6-20 to **16A (3.84 kW)**, and a 30A NEMA 14-30 dryer outlet to **24A (5.76 kW)**. A 50A NEMA 14-50 circuit (**40A / 9.60 kW** headroom) hits the vehicle's **7.20 kW** ceiling smoothly."
+    },
+    {
+      "type": "table",
+      "caption": "Mazda CX-90 Plug-In Hybrid (14.5 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (14.5 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.2 mi/hr",
+          "11.85 hrs",
+          "+4.4 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "2.9 mi/hr",
+          "8.88 hrs",
+          "+5.9 miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "6.2 mi/hr",
+          "4.24 hrs",
+          "+12.3 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "9.2 mi/hr",
+          "2.83 hrs",
+          "+18.5 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "6.24 kW",
+          "5.55 kW (89% eff.)",
+          "10.0 mi/hr",
+          "2.61 hrs",
+          "+20.0 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "7.20 kW (car cap)",
+          "6.41 kW (89% eff.)",
+          "11.5 mi/hr",
+          "2.26 hrs",
+          "+23.1 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "7.20 kW (car cap)",
+          "6.41 kW (89% eff.)",
+          "11.5 mi/hr",
+          "2.26 hrs",
+          "+23.1 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you arrive home at 7:00 PM and depart at 7:00 AM (**12 hours**), a basic **120V NEMA 5-15** outlet (**11.85 hours** 0%–100%, **2.2 mi/hr**) restores all **26 electric miles** overnight without electrical upgrades. For families doing midday school runs or evening sports trips, **240V Level 2 at 7.2 kW (2.26 hours)** or a **208V 30A apartment pedestal (2.61 hours)** delivers a rapid turnaround—and a **28ft cord** reaches rear-quarter ports cleanly on this 201-inch SUV."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 25 MPG Hybrid Gas: Exact $/kWh Break-Even & Fuel Grade Math"
+    },
+    {
+      "type": "p",
+      "text": "Moving a three-row AWD crossover yields **1.8 mi/kWh (55.6 kWh/100 mi)** in electric mode and **25 MPG combined** in hybrid mode. At **$3.45/gal regular unleaded** (accepted by the CX-90 PHEV, whereas **$4.15/gal 91-octane premium** unlocks full 323 hp output), hybrid driving costs **$0.1380/mile** ($138.00 per 1,000 miles), or **$0.1660/mile** on premium. Applying **85% Level 1** (**17.06 wall kWh** per full fill) and **89% Level 2** (**16.29 wall kWh** per full fill) conversion efficiencies reveals clear break-even thresholds:"
+    },
+    {
+      "type": "table",
+      "caption": "Mazda CX-90 Plug-In Hybrid Electric Cost Per Mile vs. 25 MPG Gas ($3.45 Reg / $4.15 Prem)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (26 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 25 MPG Reg Gas ($0.1380/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "16.29 kWh",
+          "$1.96",
+          "$0.0749/mi",
+          "Saves $0.0631/mi (46% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "17.06 kWh",
+          "$2.90",
+          "$0.1111/mi",
+          "Saves $0.0269/mi (19% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "16.29 kWh",
+          "$2.77",
+          "$0.1061/mi",
+          "Saves $0.0319/mi (23% less)"
+        ],
+        [
+          "Break-Even L2 Rate (vs. Reg Gas)",
+          "$0.221/kWh · 89%",
+          "16.29 kWh",
+          "$3.60",
+          "$0.1380/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "16.29 kWh",
+          "$4.72",
+          "$0.1810/mi",
+          "Costs +$0.0430/mi MORE than reg"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "16.29 kWh",
+          "$5.54",
+          "$0.2122/mi",
+          "Costs +$0.0742/mi MORE than reg"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff.)**, electricity beats **$3.45/gal regular gas** below **$0.221/kWh** (**$0.211/kWh** on 85% 120V Level 1)—rising to **$0.266/kWh** (**$0.254/kWh** on L1) if compared against **$4.15/gal premium gas**. Either way, **$0.29/kWh apartment L2 ($0.1810/mi)** and **$0.34/kWh retail L2 ($0.2122/mi)** cost more than burning gasoline. Seasonal weather tightens margins further: **95°F+ summer A/C (1.13x factor)** brings `$0.17/kWh` L2 to **$0.1199/mi**, and **15°F–25°F freezing winters (1.28x factor)** raise `$0.17/kWh` L2 to **$0.1358/mi** (matching regular gas) and `$0.29/kWh` L2 to **$0.2317/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Rules, Cord Length & Apartment L2 Tariffs",
+      "text": "Never use household extension cords over an 11.85-hour 120V overnight charge on a 15A garage outlet; keep continuous draw at 12A max per NEC Article 625 using an ETL/UL-listed 28ft cord. Renters in Right-to-Charge states (CA, CO, NY, OR, FL, VA) should avoid paid apartment L2 pedestals priced above $0.221/kWh ($0.266/kWh if running premium fuel)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cords & Adapters for CX-90 PHEV"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage Long-Reach Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** easily spans a 201-inch three-row CX-90 from front-wall apartment outlets to rear-quarter ports without risky extension cords.",
+        "**Everyday 120V Trunk Charger:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles overnight 11.85-hour fills from standard 15A outlets.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary hotel and resort Tesla Wall Connectors at the CX-90's full **7.2 kW** speed.",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges awkward shared L2 stalls, while a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** provides cold-weather 12V battery backup."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Mazda CX-90 Plug-In Hybrid Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip Tesla Superchargers and CCS1 fast-charging stalls",
+          "text": "Your J1772 inlet accepts AC only (0 kW DC); use the 25 MPG hybrid engine on highway trips."
+        },
+        {
+          "name": "Carry a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Complimentary hotel and office Tesla Wall Connectors refill all 26 electric miles in 2.26 hours at 7.2 kW."
+        },
+        {
+          "name": "Pass on paid Level 2 stations above $0.221/kWh",
+          "text": "Against $3.45/gal regular gas ($0.1380/mi), $0.29–$0.34/kWh L2 costs 31%–54% more per mile."
+        },
+        {
+          "name": "Use a 28ft cord or back into bays for rear-quarter port access",
+          "text": "Longer EVSE cabling avoids overheating household extension cords across 11.85-hour 120V sessions."
+        },
+        {
+          "name": "Enforce NEC 80% breaker limits on residential circuits",
+          "text": "Cap draw at 12A continuous on 15A 120V circuits or 24A on 30A NEMA 14-30 dryer outlets."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Mazda CX-90 PHEV electricity vs. regular or premium gas costs in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test home vs. apartment L2 rates in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Mazda CX-90 Plug-In Hybrid charge at a Tesla Supercharger?",
+      "a": "No. The CX-90 PHEV uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware, so it cannot plug into V3/V4 Tesla Superchargers, Magic Dock stalls, or CCS1 DC chargers with any adapter."
+    },
+    {
+      "q": "Can a Mazda CX-90 Plug-In Hybrid use Tesla Destination Chargers?",
+      "a": "Yes. Pairing a UL 2251 AC Tesla-to-J1772 adapter (48A / 250V AC) allows the CX-90 PHEV to charge at Tesla Wall Connectors and Destination Chargers at its full 7.2 kW AC maximum (2.26 hours 0%–100%)."
+    },
+    {
+      "q": "How long does a Mazda CX-90 PHEV take to charge on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), a full 14.5 kWh refill takes 11.85 hours. On 240V Level 2 at 7.2 kW (6.41 kW net at 89% efficiency), it finishes in 2.26 hours."
+    },
+    {
+      "q": "At what electricity rate is gas cheaper for a Mazda CX-90 PHEV?",
+      "a": "At $3.45/gal regular gasoline (25 MPG, $0.1380/mi), Level 2 electricity breaks even at $0.221/kWh ($0.266/kWh against $4.15/gal premium). Paid $0.29/kWh apartment L2 ($0.1810/mi) costs more than pumping gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/bmw-x5-xdrive50e-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/mitsubishi-outlander-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/80-percent-nec-continuous-load-rule-ev-charging/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "slug": "anchorage-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/anchorage-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost anchorage ak",
+  "title": "EV Charging Cost in Anchorage, AK: Home vs. Public",
+  "seoTitle": "Anchorage, AK EV Charging Cost: Chugach Electric vs. Winter",
+  "metaDescription": "Anchorage EV charging runs $0.059/mi ($59.30/mo) on Chugach TOU vs. $0.160/mi DCFC and $4.10/gal gas. Check winter penalties in our EV calculator.",
+  "excerpt": "High $4.10/gal Alaska gasoline preserves solid EV fuel savings on Chugach Electric home and apartment rates despite steep winter cold losses. Compare Chugach TOU, residential Level 2, and sub-zero battery preconditioning against $4.10/gal gasoline.",
+  "quickAnswer": "Powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Anchorage, AK costs $59.30/mo ($0.0593/mi) on Chugach Electric's $0.19/kWh off-peak TOU rate, $74.91/mo ($0.0749/mi) on $0.24/kWh residential power, and $106.12/mo ($0.1061/mi) at $0.34/kWh apartment Level 2—all well below $4.10/gal gas ($146.43/mo at 28 MPG). Freezing 15°F–25°F winters (+28%) push Chugach TOU to $75.91/mo and apartment L2 to $135.83/mo, while $0.54/kWh public DCFC climbs to $159.57/mo mild and $204.26/mo in winter.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter afternoon photograph of a white electric SUV parked in a snow-dusted driveway in Anchorage, Alaska, plugged into an outdoor weatherproof Level 2 wall charger with snow-capped Chugach Mountains rising in the distance under pale blue sky, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric SUV charging at a residential driveway in Anchorage, Alaska with snowy mountains behind"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Chugach Electric Tariffs vs. $4.10/gal Anchorage Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "In Anchorage, **Chugach Electric** residential electricity runs near **$0.24/kWh** standard and **$0.19/kWh** on off-peak Time-of-Use (**TOU**) schedules—higher than the Lower 48 average, yet consistently cheaper per mile than **$4.10/gal** Alaska regular gasoline. At **$4.10/gal**, a **28 MPG** gas vehicle spends **$0.1464/mi ($146.43 per 1,000 miles)** and a **48 MPG** hybrid spends **$0.0854/mi ($85.42/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Accounting for **wall-to-wheel conversion efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DC fast chargers), a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC. Even at `$0.24/kWh` flat Chugach residential power, home Level 2 runs **$74.91/mo**—cutting mild-weather fuel spend nearly in half versus gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Anchorage EV Charging Cost by Tier and Sub-Zero Winter Impact"
+    },
+    {
+      "type": "p",
+      "text": "Southcentral Alaska winters dominate real-world EV budgets. Sustained **15°F–25°F** temperatures add **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) for cabin heating and cold battery management, and deep sub-zero cold snaps requiring active battery preconditioning can push real-world kWh consumption up **25% to 32%** (`1.30x` adds roughly `$77.09/mo` on Chugach TOU vs. `$75.91/mo` at `1.28x`). By contrast, mild Anchorage summers keep A/C draw minimal (`1.13x` shown only for rare 95°F+ benchmark comparison)."
+    },
+    {
+      "type": "table",
+      "caption": "Anchorage, AK 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Chugach / Local)",
+        "Rate & Efficiency",
+        "Mild $/mi (Mo)",
+        "95°F+ Benchmark 1.13x",
+        "15°F–25°F Winter 1.28x",
+        "Mild vs. $4.10/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.24/kWh (85%)",
+          "$0.0784/mi ($78.43)",
+          "$0.0886/mi ($88.63)",
+          "$0.1004/mi ($100.39)",
+          "Saves $68.00/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Chugach)",
+          "$0.19/kWh (89%)",
+          "$0.0593/mi ($59.30)",
+          "$0.0670/mi ($67.01)",
+          "$0.0759/mi ($75.91)",
+          "Saves $87.13/mo"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.24/kWh (89%)",
+          "$0.0749/mi ($74.91)",
+          "$0.0846/mi ($84.64)",
+          "$0.0959/mi ($95.88)",
+          "Saves $71.52/mo"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $40.31/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Saves $40.31/mo"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.54/kWh (94%)",
+          "$0.1596/mi ($159.57)",
+          "$0.1803/mi ($180.32)",
+          "$0.2043/mi ($204.26)",
+          "Costs $13.15/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Anchorage Gas Break-Even: $0.469/kWh on L2 ($0.278/kWh for 38 MPG PHEVs)",
+      "text": "High **$4.10/gal** Anchorage gas puts a 28 MPG car at **$146.43/mo**, giving a Model Y generous mild-weather ceilings of **$0.469/kWh** on Level 2 and **$0.496/kWh** on DCFC. Even so, **$0.54/kWh** public DCFC (`$159.57/mo` mild, **$204.26/mo** in freezing winter) runs **$13.15 to $57.83/mo higher** than gasoline. Meanwhile, Chugach `$0.19/kWh` TOU stays at **$75.91/mo** even with a `+28%` winter penalty—still beating winter gasoline by **$70.52/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Monthly Fueling Math in Anchorage"
+    },
+    {
+      "type": "p",
+      "text": "Vehicle efficiency matters even more when winter heating adds 22%–32% overhead along the Glenn and Seward Highways. On Chugach `$0.19/kWh` TOU in mild weather, a **Tesla Model 3 RWD** (`4.3 mi/kWh`) costs **$49.65/mo**, while a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) costs **$97.04/mo** at home versus **$261.12/mo** on `$0.54/kWh` public DCFC. Review cold-weather hybrid comparisons in our [winter EV vs. winter hybrid cost guide](/home-vs-public-charging-comparisons/winter-ev-vs-winter-hybrid-cost-per-mile/)."
+    },
+    {
+      "type": "p",
+      "text": "For Alaska **PHEV drivers**, `$4.10/gal` gasoline puts a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.1079/mi**) at a Level 2 break-even of **$0.278/kWh** and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0788/mi**) at **$0.281/kWh**. Both beat gas on Chugach TOU (`$0.19/kWh`) and residential (`$0.24/kWh`), while `$0.34/kWh` apartment Level 2 (`$0.1317/mi` RAV4 Prime, `$0.0955/mi` Prius Prime) is pricier per mile than running on gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "1,000-Mile Monthly Fueling Cost Across Popular EVs & PHEVs in Anchorage, AK (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Chugach TOU ($0.19)",
+        "Chugach Res ($0.24)",
+        "Apt L2 ($0.34)",
+        "Public DCFC ($0.54)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$49.65/mo ($0.050/mi)",
+          "$62.71/mo ($0.063/mi)",
+          "$88.84/mo ($0.089/mi)",
+          "$133.60/mo ($0.134/mi)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$52.07/mo ($0.052/mi)",
+          "$65.77/mo ($0.066/mi)",
+          "$93.18/mo ($0.093/mi)",
+          "$140.11/mo ($0.140/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$59.30/mo ($0.059/mi)",
+          "$74.91/mo ($0.075/mi)",
+          "$106.12/mo ($0.106/mi)",
+          "$159.57/mo ($0.160/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$62.79/mo ($0.063/mi)",
+          "$79.31/mo ($0.079/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$168.96/mo ($0.169/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$68.87/mo ($0.069/mi)",
+          "$86.99/mo ($0.087/mi)",
+          "$123.23/mo ($0.123/mi)",
+          "$185.31/mo ($0.185/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$97.04/mo ($0.097/mi)",
+          "$122.57/mo ($0.123/mi)",
+          "$173.65/mo ($0.174/mi)",
+          "$261.12/mo ($0.261/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.1079/mi)",
+          "$0.0736/mi EV",
+          "$0.0930/mi EV",
+          "$0.1317/mi EV (gas cheaper)",
+          "Gas cheaper above $0.278/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0788/mi)",
+          "$0.0534/mi EV",
+          "$0.0674/mi EV",
+          "$0.0955/mi EV (gas cheaper)",
+          "Gas cheaper above $0.281/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Anchorage Apartment Outlets, Block-Heater Circuits & Cold-Weather Gear"
+    },
+    {
+      "type": "p",
+      "text": "Many Anchorage apartment carports already feature 120V block-heater outlets on shared or timer-controlled circuits. Before plugging an EV into an older winter outlet, confirm whether the circuit is shared across multiple stalls and whether a timer shuts power off intermittently. When dedicated 120V access at `$0.24/kWh` residential rates works (`$78.43/mo` mild, `$100.39/mo` winter), it still beats `$0.54/kWh` public DCFC by **$81 to $104/mo**. Check statewide EV registration fee offsets in our [Alaska EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/alaska-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Caps & Sub-Zero Charging Hardware",
+      "text": "Respect **NEC 80% continuous-load limits** on cold garage circuits: **12A max** on 15A 120V outlets, **24A max** on 30A 240V dryer circuits, and **40A max** on 50A **NEMA 14-50** plugs. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets you dial down amperage on older apartment 120V circuits while resisting snow and sleet. For corridor DCFC stops, CCS1 vehicles can tap Tesla V3/V4 Superchargers via a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**, and NACS vehicles at public J1772 pedestals should use an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How to Keep Anchorage EV Charging Costs Below Gas Year-Round"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in Chugach Electric TOU:** Moving from `$0.24/kWh` residential to `$0.19/kWh` TOU saves **$15.61/mo** in mild weather and **$19.97/mo** during freezing winter months.",
+        "**Precondition on wall power, never on battery:** Pre-warming cabin and pack while plugged in shifts the **25%–32%** cold-soak penalty onto cheaper Chugach AC power instead of draining range before hitting highway speeds.",
+        "**Use a 25% DCFC membership pass for road trips:** At **$0.54/kWh** walk-up pricing, a **$7/mo** 25% discount pass cuts **$0.135/kWh** down to **$0.405/kWh**, breaking even at **51.9 wall kWh/month** (~**1.08 Model Y 20%–80% sessions** of `47.9 wall kWh`) and dropping comfortably under the `$0.496/kWh` gas ceiling.",
+        "**Switch PHEVs to hybrid mode at $0.34/kWh+ stalls:** Above `$0.28/kWh`, burning `$4.10/gal` gas in a 38–52 MPG PHEV costs less per mile than public or apartment Level 2."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch your home meter to Chugach Electric off-peak TOU",
+          "text": "Lock in $0.19/kWh overnight charging so winter 1,000-mile fueling stays around $75.91/mo instead of $95.88/mo."
+        },
+        {
+          "name": "Verify apartment 120V block-heater circuit capacity before plugging in",
+          "text": "Cap draw at 12A (or 8A if shared) under NEC 80% rules so cold-weather loads never trip shared breakers."
+        },
+        {
+          "name": "Add a $7/mo 25%-off DCFC pass before winter highway trips",
+          "text": "Just 52 wall kWh/month (~1.1 Model Y fast-charge stops) repays the fee and pulls DCFC from $0.54/kWh down to $0.405/kWh."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Chugach Electric tariff and winter climate percentage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment L2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does winter cold increase EV charging costs in Anchorage, AK?",
+      "a": "Freezing 15°F–25°F Anchorage winters add roughly 22% to 28% (1.28x benchmark) to kWh/100 mi demand, and sub-zero battery preconditioning can push real-world consumption up 25% to 32%. That lifts Chugach $0.19/kWh TOU from $59.30/mo to $75.91/mo (+28%)—still $70.52/mo cheaper than $4.10/gal gas ($146.43/mo)."
+    },
+    {
+      "q": "Is home EV charging still worth it in Anchorage at $0.24/kWh?",
+      "a": "Yes. With local regular gas near $4.10/gal ($146.43/mo at 28 MPG), a 3.6 mi/kWh Model Y breaks even at $0.469/kWh on Level 2. Charging at $0.24/kWh residential costs $74.91/mo mild ($95.88/mo winter), saving $50 to $72/mo over gasoline."
+    },
+    {
+      "q": "Can I plug an EV into an Anchorage apartment block-heater outlet?",
+      "a": "Sometimes, if the outlet is active all night and not shared across multiple heaters on one 15A breaker. Cap portable chargers to 12A max on dedicated 15A 120V circuits (NEC 80% rule), or 8A if capacity is uncertain, and confirm landlord permission first."
+    },
+    {
+      "q": "Should Anchorage PHEV owners charge at $0.34/kWh apartment Level 2 stalls?",
+      "a": "No. At $4.10/gal gas, a 38 MPG RAV4 Prime breaks even at $0.278/kWh on Level 2 and a 52 MPG Prius Prime breaks even at $0.281/kWh. Chugach TOU ($0.19/kWh) and flat residential ($0.24/kWh) save money, whereas $0.34/kWh apartment L2 costs more per mile than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/newark-ev-charging-cost/",
+    "/city-ev-charging-costs/greensboro-ev-charging-cost/",
+    "/city-ev-charging-costs/lincoln-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

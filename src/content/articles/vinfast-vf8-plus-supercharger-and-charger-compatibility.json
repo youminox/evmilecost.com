@@ -1,0 +1,288 @@
+{
+  "slug": "vinfast-vf8-plus-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/vinfast-vf8-plus-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "vinfast vf 8 eco/plus tesla supercharger and nacs compatibility",
+  "title": "VinFast VF 8 Eco/Plus Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "VinFast VF 8 Eco/Plus Supercharger, CCS1 Port & NEMA Guide",
+  "metaDescription": "VinFast VF 8 Eco/Plus uses CCS1 (11 kW AC, 150 kW DC) with destination-only Tesla access and $0.050–$0.221/mi spend. Run our EV Calculator.",
+  "excerpt": "Verify Tesla Supercharger access limits for the CCS1-equipped VinFast VF 8 Eco/Plus, compare 120V vs. 240V NEMA outlet speeds across its 87.7 kWh battery, and avoid costly adapter mistakes. Includes 80% NEC rules, 208V apartment drops, and exact $/mile math.",
+  "quickAnswer": "The VinFast VF 8 Eco/Plus uses a native CCS1 port (11.0 kW max AC, 150 kW max DC) with destination-only Tesla access: standard V3/V4 Superchargers do not authorize VinFast VINs even with a DC adapter, while Tesla Magic Dock CCS1 stalls and AC Tesla Wall Connectors (via a UL 2251 Tesla-to-J1772 adapter) work smoothly. On its 87.7 kWh usable pack (2.7 mi/kWh), a 20%–80% refill (52.6 kWh) takes 6.16 hours on a 40A NEMA 14-50 outlet ($7.09 on $0.12/kWh TOU) or 7.10 hours on a 208V apartment pedestal, versus 42.97 hours on a 120V NEMA 5-15 plug (3.3 mi/hr).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-front three-quarter photograph of a deep crimson red midsize electric crossover SUV parked at a clean US suburban grocery retail lot plugged into a public Level 2 J1772 charging pedestal, crisp afternoon sunlight with subtle cloud cover, clean painted asphalt parking stripes, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "VinFast VF 8 electric SUV charging at a US retail Level 2 J1772 station"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "VinFast VF 8 Eco/Plus Port Specs & Destination-Only Tesla Access"
+    },
+    {
+      "type": "p",
+      "text": "Drivers checking **vinfast vf 8 eco/plus tesla supercharger and nacs compatibility** need a clear breakdown of connector hardware versus Tesla network access. Both the Eco and Plus trims pack an **87.7 kWh usable battery** (**2.7 mi/kWh**, or **37.0 kWh/100 mi**) paired with a North American **CCS1** inlet rated at **11.0 kW max AC** and **150 kW max DC**."
+    },
+    {
+      "type": "p",
+      "text": "Currently, VinFast vehicles carry **destination-only** access on Tesla's US charging infrastructure. Here is how each Tesla station type behaves when you pull up:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Standard V3 & V4 Tesla Superchargers (Locked Out):** Buying an aftermarket UL 2252 NACS-to-CCS1 DC adapter will not grant access to standard V3/V4 Superchargers, because Tesla's backend rejects unapproved VinFast VINs.",
+        "**Tesla Magic Dock Superchargers (Compatible):** Open-access Magic Dock stations release a captive CCS1 adapter through the Tesla app and fast-charge the VF 8 toward its **150 kW DC** limit.",
+        "**Tesla Wall Connectors & Destination Chargers (Compatible with AC Adapter):** With a **UL 2251 Tesla-to-J1772 AC adapter** rated at 48A / 250V AC, the VF 8 charges at up to **11.0 kW AC** at apartment garages, hotels, and offices."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why a DC NACS-to-CCS1 Adapter Fails on AC Destination Chargers",
+      "text": "A DC NACS-to-CCS1 adapter routes power solely to the two bottom DC pins and leaves the top J1772 AC pins disconnected. Plugging a DC adapter into an AC Tesla Wall Connector will never initiate charging—and standard V3/V4 Superchargers reject VinFast anyway. Carry a **48A UL 2251 Tesla-to-J1772 AC adapter** instead."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Continuous Caps & 208V Apartment Drop"
+    },
+    {
+      "type": "p",
+      "text": "With an **87.7 kWh** pack at **2.7 mi/kWh**, your choice of wall outlet dictates daily convenience. Under **NEC Article 625**, EV chargers are continuous loads limited to **80% of breaker ampacity**: **12A** on a 15A 120V NEMA 5-15 outlet, **16A** on a 20A NEMA 5-20, **24A** on a 30A NEMA 14-30 dryer circuit, **40A** on a 50A NEMA 14-50 outlet, and **48A** on a hardwired 60A circuit (matching the VF 8's **11.0 kW** AC cap)."
+    },
+    {
+      "type": "table",
+      "caption": "VinFast VF 8 Eco/Plus (87.7 kWh Usable) Charge Speed & Time by US Outlet",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "20%–80% Time (52.6 kWh)",
+        "0%–100% Time (87.7 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "3.3 mi/hr",
+          "42.97 hrs",
+          "71.65 hrs"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "4.4 mi/hr",
+          "32.23 hrs",
+          "53.74 hrs"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "13.8 mi/hr",
+          "10.26 hrs",
+          "17.11 hrs"
+        ],
+        [
+          "Apartment 208V Pedestal (40A cont.)",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "20.0 mi/hr",
+          "7.10 hrs",
+          "11.84 hrs"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "23.1 mi/hr",
+          "6.16 hrs",
+          "10.26 hrs"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "11.00 kW (car cap)",
+          "9.79 kW (89% eff.)",
+          "26.4 mi/hr",
+          "5.37 hrs",
+          "8.96 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a standard **120V NEMA 5-15** outlet, the VF 8 adds only **3.3 miles/hour** (**33–40 miles** in a 10–12 hour night) and needs **42.97 hours** for a 20%–80% refill. Switching to a **40A NEMA 14-50** cuts 20%–80% down to **6.16 hours**—and even a **208V commercial apartment Level 2 pedestal** (13.3% slower than 240V at **8.32 kW** wall) finishes in **7.10 hours** overnight."
+    },
+    {
+      "type": "h2",
+      "text": "150 kW CCS1 Fast Charging & Monthly Cost Per Mile"
+    },
+    {
+      "type": "p",
+      "text": "Public DC fast charging relies on **Electrify America, EVgo, ChargePoint, Ionna, and Tesla Magic Dock** CCS1 pedestals at up to **150 kW DC**. Adding **52.6 kWh (20%–80%)** draws **55.96 billed kWh** at canonical **94% DCFC efficiency**. Using **85% L1, 89% L2, and 94% DCFC** grid-to-battery losses, here is how real utility rates and public DCFC stack up:"
+    },
+    {
+      "type": "table",
+      "caption": "VinFast VF 8 Eco/Plus Cost Per Mile & Monthly Spend (Mild vs. Winter 1.28x)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / 100 mi",
+        "Cost / Mile (Mild)",
+        "20%–80% Fill (52.6 kWh)",
+        "1,000 mi/mo (Mild / Winter 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "41.61 kWh",
+          "$0.0499/mi",
+          "$7.09",
+          "$49.94 / $63.92"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "43.57 kWh",
+          "$0.0741/mi",
+          "$10.52",
+          "$74.07 / $94.81"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "41.61 kWh",
+          "$0.0707/mi",
+          "$10.05",
+          "$70.74 / $90.55"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "41.61 kWh",
+          "$0.1207/mi",
+          "$17.14",
+          "$120.68 / $154.47"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "41.61 kWh",
+          "$0.1415/mi",
+          "$20.09",
+          "$141.49 / $181.11"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh · 94%",
+          "39.40 kWh",
+          "$0.1537/mi",
+          "$21.82",
+          "$153.66 / $196.69"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh · 94%",
+          "39.40 kWh",
+          "$0.2206/mi",
+          "$31.34",
+          "$220.65 / $282.43"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **2.7 mi/kWh**, **$0.12/kWh home TOU ($49.94/mo)** saves **$73.27/month** over a **28 MPG regular-gas SUV ($123.21/mo at $3.45/gal)**, and **$0.29/kWh apartment L2 ($120.68/mo)** still edges below gasoline in mild weather. However, relying heavily on **$0.56/kWh peak DCFC ($220.65/mo mild; $282.43/mo in 15°F–25°F winters)** nearly doubles gas costs—making off-peak windows and DCFC memberships essential (one 55.96-kWh 20%–80% fill beats the 50-kWh break-even on a $7/mo pass saving $0.14/kWh)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Check Lease & Apartment Right-to-Charge Rules Before Wiring 240V",
+      "text": "VinFast VF 8 lease drivers living in apartments should check local Right-to-Charge statutes (active in CA, CO, NY, OR, FL, and several other states) before paying for electrical work. When using an existing 30A NEMA 14-30 dryer outlet instead, cap your portable EVSE strictly at 24A per NEC Article 625 so 6- to 10-hour sessions never overheat the circuit."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging Gear & Adapters for the VinFast VF 8"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**40A Dual-Voltage Portable Charger:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** supports both 120V top-ups and 40A (9.60 kW) NEMA 14-50 charging—reaching 87% of the VF 8's 11.0 kW AC peak.",
+        "**Tesla Destination Charger Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** lets the VF 8 draw full 11.0 kW AC power at NACS Wall Connectors.",
+        "**20ft J1772 Extension Cord:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66)** bridges awkward shared apartment pedestals.",
+        "**12V & Tire Pressure Essentials:** Carry a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (12V Lithium, UL 2743)** for winter 12V battery lockouts and a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, Auto Shutoff ±1 PSI)** to prevent rolling-resistance range drops."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step VinFast VF 8 Charging & Adapter Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stick to CCS1 and Magic Dock DC fast chargers",
+          "text": "Plan highway stops around Electrify America, EVgo, ChargePoint, Ionna, or Magic Dock sites rather than standard V3/V4 Superchargers."
+        },
+        {
+          "name": "Keep a UL 2251 Tesla-to-J1772 adapter for AC stops",
+          "text": "Access Tesla Wall Connectors at apartments and hotels at up to 11.0 kW AC."
+        },
+        {
+          "name": "Avoid relying solely on 120V outlets for heavy commuting",
+          "text": "At 3.3 miles/hour, reserve 120V NEMA 5-15 plugs for light driving under 35 miles/day and secure 40A Level 2 whenever possible."
+        },
+        {
+          "name": "Enforce NEC 80% limits on shared or dryer circuits",
+          "text": "Never pull more than 24A on a 30A breaker or 40A on a 50A NEMA 14-50 receptacle."
+        },
+        {
+          "name": "Use a DCFC pass on highway-heavy months",
+          "text": "One 55.96-kWh 20%–80% fast charge clears break-even on a $7/month discount membership."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your VinFast VF 8 Eco/Plus cost per mile across 208V apartment garages, home TOU plans, and 150 kW CCS1 fast chargers in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare plans in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a VinFast VF 8 charge at Tesla Superchargers?",
+      "a": "Only at Tesla Magic Dock Superchargers that include built-in CCS1 adapters. Because VinFast holds destination-only Tesla access, standard V3 and V4 Superchargers do not authorize the VF 8 even with a third-party NACS-to-CCS1 DC adapter."
+    },
+    {
+      "q": "Which adapter works for the VinFast VF 8 at Tesla Destination Chargers?",
+      "a": "Use a dedicated AC Tesla-to-J1772 adapter rated for 48A continuous / 250V AC (UL 2251). It delivers up to the VF 8's full 11.0 kW onboard AC charging speed at Tesla Wall Connectors."
+    },
+    {
+      "q": "How long does a VinFast VF 8 take to charge 20%–80% on a NEMA 14-50 vs. 208V apartment charger?",
+      "a": "Adding 52.6 kWh (20%–80%) takes 6.16 hours on a 240V 40A NEMA 14-50 plug (9.60 kW wall / 8.54 kW net) versus 7.10 hours on a 208V 40A commercial apartment pedestal (8.32 kW wall / 7.40 kW net)—13.3% slower due to the lower 208V line voltage."
+    },
+    {
+      "q": "Is peak DC fast charging cheaper than gas for a VinFast VF 8?",
+      "a": "Not at the $3.45/gal US regular-gas benchmark. At 2.7 mi/kWh and 94% DCFC efficiency, $0.56/kWh peak DCFC costs $0.2206/mile ($220.65 per 1,000 miles)—far higher than a 28 MPG gas SUV ($0.1232/mile). Home TOU ($0.0499/mi) and apartment Level 2 ($0.1207/mi) are where the VF 8 beats gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-wrangler-4xe-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-grand-cherokee-4xe-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-niro-phev-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

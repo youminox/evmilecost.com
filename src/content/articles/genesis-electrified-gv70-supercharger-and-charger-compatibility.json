@@ -1,0 +1,285 @@
+{
+  "slug": "genesis-electrified-gv70-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/genesis-electrified-gv70-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "genesis electrified gv70 tesla supercharger and nacs compatibility",
+  "title": "Genesis Electrified GV70 Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Genesis Electrified GV70 Supercharger & NACS Port Compatibility",
+  "metaDescription": "Genesis Electrified GV70 Supercharger & charger compatibility: front-grille CCS1 port, 235 kW 800V vs. V3 curve, 11 kW AC & $0.1444/mi calculator.",
+  "excerpt": "Learn how the 77.4 kWh Genesis Electrified GV70 connects to Tesla V3/V4 Superchargers, 350 kW CCS1 networks, and 120V/240V apartment outlets. Review front-grille V3 cable reach, 800V vs. 400V speed trade-offs, NEC 80% NEMA amperage rules, and exact $/mile math.",
+  "quickAnswer": "The Genesis Electrified GV70 uses a native CCS1 port integrated behind its front grille (11.0 kW AC / 235 kW DC) and connects to Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 adapter. Its front-grille door reaches short V3 cords cleanly when parked nose-in, though 400V V3 boost conversion caps speeds near ~95–105 kW versus 235 kW (~18 min 20%–80%) on 800V CCS1 or V4 stalls—costing $18.76 wall-adjusted ($0.1444/mi) on Tesla's $0.38/kWh member plan.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Front three-quarter view of a dark obsidian black luxury electric SUV parked nose-in at a sunlit US interstate charging canopy with a NACS-to-CCS1 DC adapter connected to its hidden front grille charging port, clean architectural concrete pillars and trees in background, photorealistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Genesis Electrified GV70 luxury SUV plugged into a fast charger via its front grille CCS1 port and NACS adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Genesis Electrified GV70 Port Specs & Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "Unlike the rear-fender GV60, the **Genesis Electrified GV70** conceals its **CCS1 (SAE J1772 + dual DC pins)** charge port seamlessly behind a flush-panel door in the **front crest grille**. That inlet supports up to **11.0 kW AC** for residential and apartment Level 2 stations and up to **235 kW DC** on ultra-fast highway chargers. Answering **genesis electrified gv70 tesla supercharger and nacs compatibility** comes down to carrying two purpose-built adapters: a **UL 2252 NACS-to-CCS1 adapter** for Tesla V3/V4 Superchargers and a **48A Tesla-to-J1772 AC adapter** for Tesla Wall Connectors."
+    },
+    {
+      "type": "p",
+      "text": "Once your Genesis account and app authorization are active, V3 and V4 Superchargers authenticate and bill automatically through the Tesla app or integrated network billing. Legacy **150 kW V2 Superchargers** (identifiable by silver collars at the cable base) lack CCS1 communication hardware and cannot charge any non-Tesla CCS1 SUV, even with an adapter."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Front-Grille Alignment Advantage vs. 800V V3 Boost Cap",
+      "text": "Parking nose-in puts the Electrified GV70's front-grille port directly in front of short **Tesla V3 Supercharger** cords without straddling adjacent spaces. However, because the GV70 runs an **800V-class pack**, 400V V3 pedestals trigger onboard rear-inverter boost conversion (~95–105 kW, ~30–35 min 20%–80%), whereas **800V 350 kW CCS1** stations (EA, IONNA, EVgo) and V4 pedestals unlock its full **235 kW** curve (~18 min)."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing 800V CCS1 Dispensers vs. Tesla V3/V4 Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "Because the Electrified GV70 shares the **77.4 kWh** 800V electrical architecture with Genesis's dedicated EVs, charger selection directly affects dwell time on road trips. When driving interstate corridors, **350 kW Electrify America**, **IONNA 400 kW Rechargery**, and **350 kW EVgo** stalls let you add **46.4 kWh (20%–80%, or 129.9 mild miles)** in under 20 minutes—long enough for a quick coffee break."
+    },
+    {
+      "type": "p",
+      "text": "When CCS1 sites are crowded, offline, or overpriced, your **NACS-to-CCS1 adapter** turns **Tesla V3/V4 Superchargers** into a reliable fallback—and at **$0.38/kWh** on Tesla's $12.99/month non-Tesla membership, Superchargers actually yield the lowest per-mile DCFC cost (**$0.1444/mi** vs. **$0.1596/mi** on EA Pass+). Just budget an extra 12–15 minutes when using a 400V V3 stall, and enter every DCFC stop in the Genesis navigation system during **15°F–25°F winters** to trigger battery preconditioning."
+    },
+    {
+      "type": "h2",
+      "text": "AC Charging: 11.0 kW Onboard Limit, NEC 80% Rules & 208V Apartments"
+    },
+    {
+      "type": "p",
+      "text": "Daily commuting is where the **2.8 mi/kWh (35.7 kWh/100 mi)** Electrified GV70 captures its biggest savings. Its **11.0 kW AC onboard charger** (~45.8A at 240V) handles full 40A NEMA 14-50 portable chargers and 48A hardwired wallboxes cleanly. Under **NEC Article 625**, continuous EVSE loads must stay at or below **80% of breaker capacity**, meaning 12A on a 15A 120V plug, 24A on a 30A NEMA 14-30 dryer outlet, and 40A on a 50A NEMA 14-50."
+    },
+    {
+      "type": "p",
+      "text": "Applying canonical wall-to-wheel efficiency (**85% L1 / 89% L2**), restoring **46.4 kWh (20%–80%)** draws **54.59 kWh** on 120V Level 1 or **52.13 kWh** on Level 2 AC. At commercial apartments wired for **208V three-phase power**, a 40A Level 2 pedestal outputs **8.32 kW instead of 9.60 kW (-13.3%)**, adding **6.3 hours** for 20%–80% instead of **5.4 hours** at a 240V home outlet."
+    },
+    {
+      "type": "table",
+      "caption": "Genesis Electrified GV70 AC Outlet Compatibility, Speeds & 20%–80% Costs (46.4 kWh / 129.9 Mi Mild)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "80% NEC Amps",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A",
+          "1.44 kW",
+          "37.9 hrs",
+          "~3.4 mi/hr",
+          "$9.28 ($0.0714/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A",
+          "3.84 kW",
+          "13.6 hrs",
+          "~9.5 mi/hr",
+          "$8.86 ($0.0682/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A",
+          "5.76 kW",
+          "9.1 hrs",
+          "~14.3 mi/hr",
+          "$8.86 ($0.0682/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (40A Pedestal, 89% eff.)",
+          "40A",
+          "8.32 kW",
+          "6.3 hrs",
+          "~20.7 mi/hr",
+          "$15.12 ($0.1164/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "40A",
+          "9.60 kW",
+          "5.4 hrs",
+          "~23.9 mi/hr",
+          "$6.26 ($0.0482/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "48A (11.0 kW car cap)",
+          "11.00 kW",
+          "4.7 hrs",
+          "~27.4 mi/hr",
+          "$17.73 ($0.1364/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DCFC Network Compatibility, Membership Break-Even & Seasonal Math"
+    },
+    {
+      "type": "p",
+      "text": "At **94% DCFC efficiency (6% loss)**, every **46.4 kWh** 20%–80% session meters **49.36 kWh** on your receipt. Because the Electrified GV70 is a heavier luxury SUV at **2.8 mi/kWh**, winter weather noticeably trims range per stop: **95°F+ summer heat (1.13x, 2.48 mi/kWh)** yields **115.0 miles**, while **15°F–25°F winter cold (1.28x, 2.19 mi/kWh)** reduces 20%–80% to **101.5 miles**."
+    },
+    {
+      "type": "table",
+      "caption": "Genesis Electrified GV70 Public DCFC & Supercharger Cost Table (46.4 kWh Pack / 49.36 kWh Metered)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Typical GV70 Peak",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (2.8)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "~100 kW (V3) / 235 kW (V4)",
+          "$17.63 / $18.76",
+          "$0.1444/mi",
+          "$0.1848/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1 (350 kW)",
+          "235 kW",
+          "$18.10 / $19.25",
+          "$0.1482/mi",
+          "$0.1897/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1 (350 kW)",
+          "235 kW",
+          "$19.49 / $20.73",
+          "$0.1596/mi",
+          "$0.2043/mi"
+        ],
+        [
+          "IONNA Rechargery Standard ($0.44)",
+          "Native CCS1 (400 kW)",
+          "235 kW",
+          "$20.42 / $21.72",
+          "$0.1672/mi",
+          "$0.2140/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "~100 kW (V3) / 235 kW (V4)",
+          "$24.13 / $25.67",
+          "$0.1976/mi",
+          "$0.2529/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1 (350 kW)",
+          "235 kW",
+          "$25.98 / $27.64",
+          "$0.2128/mi",
+          "$0.2723/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the exact luxury-gas comparison: a 28 MPG gas SUV burning **$4.15/gallon** premium fuel runs **$0.1482/mile**—an identical match to off-peak DCFC (**$0.1482/mi**) and slightly costlier than Tesla Member rates (**$0.1444/mi**), whereas **$0.56/kWh** peak DCFC (**$0.2128/mi**) costs 44% more than premium gasoline. Both **EA Pass+ ($7.00/mo)** and **Tesla Non-Tesla ($12.99/mo)** reach break-even at **2 sessions per month** (`50.0 kWh` and `92.8 kWh`). Watch idle fees closely: Tesla bills up to **$1.00/minute** and EA bills **$0.40/minute** once grace ends."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Interlocks & Shared-Garage Legal Protections",
+      "text": "Never use uncertified plastic NACS adapters on high-amperage Superchargers; choose a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** with mechanical latch interlocks and temperature shutoff. If you rent or own a condo in a Right-to-Charge state (such as CA, CO, FL, NY, or VA), property associations generally must permit a code-compliant Level 2 installation at your expense—slashing fuel costs from **$0.2128/mi** peak DCFC to **$0.0682/mi** residential AC."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Adapters Recommended for the Electrified GV70"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Supercharger V3/V4 DC adapter:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) opens Tesla Superchargers reliably with verified thermal and latch safety.",
+        "**Hotel & condo Tesla Wall Connector adapter:** A **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) unlocks up to **11.0 kW AC** at NACS Level 2 pedestals.",
+        "**Dual-voltage portable charger:** Keep the **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) in the under-floor trunk tray for 120V NEMA 5-15 trickle charging or 240V NEMA 14-50 outlets.",
+        "**Tight-bay apartment reach:** Add a **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) when backed-in parking or neighboring vehicles block a short Level 2 pedestal hose.",
+        "**Heavy-SUV tire efficiency:** Maintain exact cold PSI with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**) to avoid 4%–8% rolling-resistance range penalties."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Compatibility & Cost-Control Plan for GV70 Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair nose-in grille alignment with V4 or 350 kW CCS1 priority",
+          "text": "Take advantage of the front grille port for clean nose-in V3/V4 hookups, favoring 800V 350 kW CCS1 or V4 sites when you need 18-minute highway turnarounds."
+        },
+        {
+          "name": "Keep AC and DC NACS adapters separated in a trunk organizer",
+          "text": "Use the 500A NACS-to-CCS1 adapter solely at DC Superchargers and the 48A Tesla-to-J1772 adapter strictly at Level 2 Tesla Wall Connectors."
+        },
+        {
+          "name": "Enable preconditioning before cold-weather highway stops",
+          "text": "Route to the DC fast charger via Genesis navigation 25–30 minutes ahead so cold battery heating does not drag initial power under 70 kW."
+        },
+        {
+          "name": "Subscribe only during 2+ DCFC-session months",
+          "text": "Both EA Pass+ ($7/mo) and Tesla Non-Tesla ($12.99/mo) hit break-even at two 46.4 kWh stops per billing cycle."
+        },
+        {
+          "name": "Anchor daily driving on overnight Level 2 AC",
+          "text": "Charging 46.4 kWh overnight at home or apartment L2 ($0.0482–$0.1164/mi) avoids peak DCFC rates ($0.2128/mi) and preserves battery longevity."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your local utility tariff, winter driving share, and monthly road-trip stops into our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where is the Genesis Electrified GV70 charging port, and does it reach V3 Superchargers?",
+      "a": "The Electrified GV70's CCS1 port sits behind a flush door on the front crest grille. Pulling nose-in into a Tesla V3 Supercharger bay puts the port right beside the pedestal, letting a short V3 cord connect cleanly to your NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "How fast does the Genesis Electrified GV70 charge on Tesla Superchargers vs. 350 kW CCS1?",
+      "a": "On 800V 350 kW CCS1 stations (Electrify America, IONNA, EVgo) or V4 Superchargers, the GV70 peaks at 235 kW and finishes 20%–80% (46.4 kWh) in ~18 minutes. On 400V Tesla V3 Superchargers, rear-motor inverter boost conversion caps charging around 95–105 kW (~30–35 minutes)."
+    },
+    {
+      "q": "Does the Electrified GV70 need a UL 2252 adapter for NACS fast charging?",
+      "a": "Yes. High-power DC charging requires a UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter with dual mechanical interlocks and thermal sensors to prevent overheating or live disconnection under load."
+    },
+    {
+      "q": "What is the cheapest way for an apartment renter to charge an Electrified GV70?",
+      "a": "Charging on a residential or apartment Level 2 circuit ($0.17–$0.29/kWh at 89% efficiency) costs $0.0682–$0.1164/mile—less than half of $0.56/kWh peak DCFC ($0.2128/mi). If relying on DCFC, Tesla Member ($0.38/kWh, $0.1444/mi) and off-peak DCFC ($0.39/kWh, $0.1482/mi) match $4.15/gal 28 MPG premium gas."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/honda-prologue-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/acura-zdx-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/nissan-ariya-engage-fwd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

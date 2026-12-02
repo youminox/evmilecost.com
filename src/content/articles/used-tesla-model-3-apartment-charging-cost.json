@@ -1,0 +1,249 @@
+{
+  "slug": "used-tesla-model-3-apartment-charging-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/used-tesla-model-3-apartment-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "used tesla model 3 apartment charging cost",
+  "title": "Used Tesla Model 3 Apartment Cost: Supercharger Off-Peak Math",
+  "seoTitle": "Used Tesla Model 3 Apartment Cost: Supercharger Off-Peak Math",
+  "metaDescription": "Used Tesla Model 3 apartment charging costs $47–$145/mo ($0.047–$0.145/mi) at 4.1–4.3 mi/kWh using off-peak Superchargers. Run numbers in our EV Calculator.",
+  "excerpt": "Calculate true monthly fuel costs for a used Tesla Model 3 RWD or Long Range AWD without a private driveway charger. Factor in 4.1–4.3 mi/kWh efficiency, off-peak Supercharger rates, Sentry Mode phantom drain, and winter resistive vs. heat-pump losses.",
+  "quickAnswer": "A used Tesla Model 3 RWD (4.3 mi/kWh) stores just 232.6 kWh per 1,000 miles—billing 261.3 kWh on Level 2 (89% eff.) or 247.4 kWh on Superchargers (94% eff.). Without home charging, mild-weather monthly spend runs $75.78 ($0.076/mi) on $0.29/kWh apartment L2 and $96.49 ($0.096/mi) on $0.39/kWh off-peak Superchargers with zero membership fee—beating a 28 MPG gas car ($123.21/mo) by $26.72/month, though peak $0.56/kWh Supercharging rises to $138.55/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic early-morning photograph of a dark gray electric sport sedan plugged into a sleek public DC fast-charging pedestal outside a US suburban shopping center, crisp cool dawn light reflecting off clean wet pavement, low-angle rear three-quarter view, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Used gray Tesla Model 3 fast charging at an off-peak US Supercharger plaza at dawn"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a Used Model 3 Beats Most EVs on Apartment Charging Costs"
+    },
+    {
+      "type": "p",
+      "text": "Apartment renters shopping for a used EV face two penalties that homeowners avoid: higher public **$/kWh** tariffs and the **$12.99/month** non-Tesla Supercharger membership fee. A used **Tesla Model 3** bypasses the subscription surcharge automatically via native **NACS (J3400)** access and pairs it with class-leading aerodynamics (**4.3 mi/kWh** on the **57.5 kWh Model 3 RWD**; **4.1 mi/kWh** on the **75.0 kWh Long Range AWD**)."
+    },
+    {
+      "type": "p",
+      "text": "That efficiency gap matters every time you pay **$0.39–$0.56/kWh** at a public dispenser. At **1,000 miles per month**, a Model 3 RWD needs **232.56 kWh stored** (billing **273.60 kWh** on 85% Level 1, **261.30 kWh** on 89% Level 2, or **247.40 kWh** on 94% DCFC)—roughly **16% less energy** than a 3.6 mi/kWh crossover SUV (**277.78 kWh stored**)."
+    },
+    {
+      "type": "table",
+      "caption": "Used Model 3 Apartment Cost at 1,000 Miles/Month (Mild 65°F–75°F Weather)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Model 3 RWD (4.3 mi/kWh)",
+        "RWD $/Mi",
+        "Model 3 LR AWD (4.1 mi/kWh)",
+        "LR AWD $/Mi"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (L2)",
+          "$0.12/kWh @ 89%",
+          "$31.36/mo",
+          "$0.031/mi",
+          "$32.89/mo",
+          "$0.033/mi"
+        ],
+        [
+          "Home 120V Outlet (L1)",
+          "$0.17/kWh @ 85%",
+          "$46.51/mo",
+          "$0.047/mi",
+          "$48.78/mo",
+          "$0.049/mi"
+        ],
+        [
+          "Home Residential Avg (L2)",
+          "$0.17/kWh @ 89%",
+          "$44.42/mo",
+          "$0.044/mi",
+          "$46.59/mo",
+          "$0.047/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh @ 89%",
+          "$75.78/mo",
+          "$0.076/mi",
+          "$79.47/mo",
+          "$0.079/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh @ 89%",
+          "$88.84/mo",
+          "$0.089/mi",
+          "$93.18/mo",
+          "$0.093/mi"
+        ],
+        [
+          "Off-Peak Supercharger (DCFC)",
+          "$0.39/kWh @ 94%",
+          "$96.49/mo",
+          "$0.096/mi",
+          "$101.19/mo",
+          "$0.101/mi"
+        ],
+        [
+          "Peak Supercharger (DCFC)",
+          "$0.56/kWh @ 94%",
+          "$138.55/mo",
+          "$0.139/mi",
+          "$145.30/mo",
+          "$0.145/mi"
+        ],
+        [
+          "28 MPG Gas Benchmark ($3.45/gal)",
+          "28 MPG Regular",
+          "$123.21/mo",
+          "$0.123/mi",
+          "$123.21/mo",
+          "$0.123/mi"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Off-Peak Supercharger Timing vs. Peak Afternoon Traps"
+    },
+    {
+      "type": "p",
+      "text": "Urban V3 and V4 Supercharger plazas frequently split daily pricing into two or three tiers: steep **11 AM–8 PM peak rates ($0.48–$0.56/kWh)** and discounted **late-night/early-morning off-peak windows (often 10 PM–8 AM at $0.24–$0.39/kWh)**. On 1,000 miles/month, shifting your weekly 25-minute fast charge from **$0.56/kWh** peak to **$0.39/kWh** off-peak saves **$42.06/month ($505/year)** in a Model 3 RWD—keeping total spend **$26.72/month under** a 28 MPG gas car (**$123.21/mo**)."
+    },
+    {
+      "type": "p",
+      "text": "If you routinely plug in during afternoon rush hour at **$0.56/kWh**, however, monthly spend reaches **$138.55 (RWD)** or **$145.30 (LR AWD)**—exceeding regular gasoline by **$15 to $22/month** and nearly doubling a **48 MPG hybrid ($71.88/mo)**. And watch station congestion: Superchargers bill up to **$1.00/minute in idle fees** once your car finishes charging at busy sites, turning a single 20-minute dinner delay into an extra **$20 penalty**."
+    },
+    {
+      "type": "h2",
+      "text": "The Hidden Apartment Cost: Sentry Mode Phantom Drain"
+    },
+    {
+      "type": "p",
+      "text": "Many first-time apartment Tesla buyers discover a silent line item on their charging bill: **Sentry Mode**. Leaving external cameras and the main infotainment computer awake overnight in a busy shared apartment garage consumes roughly **200W to 300W continuously**, draining **1.5 to 2.5 kWh per 10-hour park** (**45 to 75 kWh/month**)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Sentry Mode Can Add $18–$32/Month at Public Supercharger Rates",
+      "text": "Drawing an extra **60 kWh/month** for continuous Sentry Mode requires **63.8 billed DCFC kWh** at 94% efficiency—adding **$24.89/month** at **$0.39/kWh** off-peak or **$35.74/month** at **$0.56/kWh** peak. If your apartment garage has overhead security cameras and assigned stalls, disable Sentry Mode at home (or enable Cabin Overheat Protection without A/C) to protect your sub-$100/month budget."
+    },
+    {
+      "type": "h2",
+      "text": "Model Year Watchout: Pre-2021 Resistive Heat vs. 2021+ Heat Pump"
+    },
+    {
+      "type": "p",
+      "text": "When shopping used Model 3 inventory, model year changes winter efficiency sharply. **2018–2020 Model 3** sedans rely on a resistive cabin heater, whereas **2021 and newer Model 3** builds include an **octovalve heat pump** that harvests drivetrain and ambient warmth. Under our **+13% hot summer** and **+28% freezing winter (15°F–25°F)** climate multipliers, a 4.1 mi/kWh Model 3 LR AWD scales as shown below—and pre-2021 resistive heaters often sit near the upper edge of winter cabin draw:"
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Apartment Cost for Used Model 3 LR AWD (4.1 mi/kWh, 1,000 Mi/Mo)",
+      "headers": [
+        "Charging Tier",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "Winter $/Mi"
+      ],
+      "rows": [
+        [
+          "Home 120V Outlet ($0.17, 85%)",
+          "$48.78/mo",
+          "$55.12/mo",
+          "$62.44/mo",
+          "$0.062/mi"
+        ],
+        [
+          "Apartment Shared L2 ($0.29, 89%)",
+          "$79.47/mo",
+          "$89.80/mo",
+          "$101.72/mo",
+          "$0.102/mi"
+        ],
+        [
+          "Off-Peak Supercharger ($0.39, 94%)",
+          "$101.19/mo",
+          "$114.35/mo",
+          "$129.53/mo",
+          "$0.130/mi"
+        ],
+        [
+          "Peak Supercharger ($0.56, 94%)",
+          "$145.30/mo",
+          "$164.19/mo",
+          "$185.99/mo",
+          "$0.186/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Always run **Navigate to Supercharger** 20–30 minutes before plugging in on cold mornings so battery preconditioning raises pack temperature en route—or fast-charge right after a highway commute instead of cold-soaked from overnight street parking. Review our [winter EV vs. winter hybrid cost breakdown](/home-vs-public-charging-comparisons/winter-ev-vs-winter-hybrid-cost-per-mile/) for northern-state thresholds."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Apartment Charging Setup for Used Model 3 Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify your used Model 3 includes the J1772-to-NACS AC adapter",
+          "text": "Most public apartment garages and retail pedestals use **SAE J1772** plugs rather than NACS; keep the compact J1772 adapter (plus a lock ring) in your center console so you can tap **$0.29–$0.34/kWh** Level 2 stalls."
+        },
+        {
+          "name": "Blend apartment or workplace L2 with pre-8 AM Supercharging",
+          "text": "Even shifting **50%** of your miles onto **$0.29/kWh** apartment L2 and **50%** onto **$0.39/kWh** off-peak Superchargers drops a Model 3 RWD 1,000-mile bill to **$86.14/month ($0.086/mi)**."
+        },
+        {
+          "name": "Match garage EVSE hardware if you secure a 120V or 240V stall",
+          "text": "In a townhome or assigned garage stall with a **NEMA 14-50** receptacle, pairing a J1772 adapter with a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** automates utility TOU windows—while a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** handles both 120V and 240V rental outlets."
+        },
+        {
+          "name": "Unplug before idle fees trigger and audit your trip efficiency",
+          "text": "Set your charge limit to **80%** for Superchargers (100% weekly calibration is recommended only on LFP RWD packs at AC stalls) and monitor [summer A/C traffic efficiency](/home-vs-public-charging-comparisons/summer-heat-ev-vs-gas-cost-per-mile/) and [cross-country trip costs](/home-vs-public-charging-comparisons/cross-country-2500-mile-ev-vs-gas-cost/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Model 3 RWD vs. Long Range AWD apartment bills across off-peak Superchargers, shared Level 2, and 120V outlets in our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to Supercharge a used Tesla Model 3 at an apartment per month?",
+      "a": "At 1,000 miles/month in mild weather, a 4.3 mi/kWh Model 3 RWD costs $96.49/month ($0.096/mi) on $0.39/kWh off-peak Superchargers or $138.55/month ($0.139/mi) at $0.56/kWh peak rates. A 4.1 mi/kWh Long Range AWD runs $101.19–$145.30/month."
+    },
+    {
+      "q": "Do used Tesla Model 3 owners pay the $12.99/month Supercharger membership?",
+      "a": "No. The $12.99/month Tesla Supercharger Membership applies only to non-Tesla EVs using NACS adapters or Magic Dock stalls. Native Tesla vehicles receive member-tier pricing automatically with zero monthly subscription fee."
+    },
+    {
+      "q": "Can I use a J1772 apartment charger with a Tesla Model 3?",
+      "a": "Yes. Every North American Tesla uses an included or aftermarket J1772-to-NACS passive AC adapter to plug into ChargePoint, Blink, FLO, and standard SAE J1772 apartment Level 2 pedestals at up to 48A (11.5 kW on LR AWD, 7.6 kW on RWD)."
+    },
+    {
+      "q": "Should I buy a 2018–2020 or 2021+ used Model 3 for cold-weather apartment charging?",
+      "a": "If you live in a 15°F–25°F winter market and rely on public chargers, a 2021+ Model 3 with the heat pump reduces cabin-heating energy draw compared to 2018–2020 resistive-heater trims, keeping winter bills closer to $102–$130/month rather than spiking higher."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/winter-ev-vs-winter-hybrid-cost-per-mile/",
+    "/home-vs-public-charging-comparisons/summer-heat-ev-vs-gas-cost-per-mile/",
+    "/home-vs-public-charging-comparisons/cross-country-2500-mile-ev-vs-gas-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "slug": "texas-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/texas-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "texas high rise condo charging ev",
+  "title": "Texas High-Rise Condo & Tower Garage EV Charging Costs: Submeters, Heat & DCFC",
+  "seoTitle": "Texas High-Rise Condo EV Charging: Submeters, Heat & Tower Garage Math",
+  "metaDescription": "Texas high-rise condo EV charging: compare $0.09/kWh REP TOU ($0.028/mi), $0.26/kWh tower L2 & 95°F+ summer DCFC in our Home vs. Public Comparator.",
+  "excerpt": "High-rise condos and luxury towers in Uptown Dallas, Downtown Austin, and Houston Galleria pair concrete parking decks with either HOA submeters, third-party commercial networks, or zero stall power. Compare exact $/mile math across ERCOT plans, 95°F+ summer cooling losses, and $0.46/kWh public DC fast charging.",
+  "quickAnswer": "Texas high-rise condo owners with a unit-metered Level 2 bay on a $0.09/kWh off-peak REP plan pay $28.09/month ($0.028/mi) for 1,000 mild miles, versus $81.15/month ($0.081/mi) on $0.26/kWh commercial tower pedestals and $135.93/month ($0.136/mi) on $0.46/kWh public DCFC. During 95°F+ Texas summers (1.13x A/C penalty), public DCFC surges to $153.61/month—more than triple a $49.38/month residential $0.14/kWh L2 stall.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior photograph of a bright multi-story concrete parking podium inside a modern Texas high-rise condominium tower in Houston, showing a silver electric SUV parked in an assigned numbered bay beside a wall-mounted Level 2 charger inside a ventilated steel enclosure on a structural concrete column, warm architectural lighting, crisp 35mm documentary style, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric SUV parked inside a Texas high-rise condominium concrete garage beside a mounted Level 2 charger enclosure"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Texas High-Rise Condos Structure Garage EV Billing"
+    },
+    {
+      "type": "p",
+      "text": "Unlike garden-style apartments where ground-floor breaker boxes sit yards from your bumper, 15-to-40-story condominium towers in Downtown Austin, Uptown Dallas, and Houston's Galleria corridor stack six to ten levels of concrete parking podiums above or below retail spaces. Because Texas has **no statewide Right-to-Charge mandate**, high-rise HOA boards choose between three very different charging architectures."
+    },
+    {
+      "type": "p",
+      "text": "The cheapest structure for owners is a **direct unit-meter or revenue sub-meter tie-in** billed at your ERCOT Retail Electric Provider (REP) tariff (`$0.09/kWh` off-peak or `$0.14/kWh` standard in DFW/Houston; `$0.08/kWh` TOU in Austin/San Antonio). The most common setup in newer towers is a **third-party managed HOA network** (billing roughly **$0.26/kWh** plus **$10–$20/month** software fees). Towers that disallow garage circuits push residents onto **$0.46–$0.56/kWh** public DC fast chargers—which actually cost **30%–57% more** than fueling a 28 MPG gas car at **$2.95/gallon ($105.36/month)**."
+    },
+    {
+      "type": "table",
+      "caption": "Texas High-Rise Condo Garage Cost Breakdown (3.6 mi/kWh EV, 1,000 Mi/Mo)",
+      "headers": [
+        "Texas Tower Charging Option",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild Monthly Cost",
+        "95°F+ Summer Cost (1.13x)",
+        "Typical Monthly Platform Fee",
+        "All-In Summer Cost / Mi"
+      ],
+      "rows": [
+        [
+          "Austin Energy / CPS TOU Submeter (L2)",
+          "$0.08/kWh",
+          "89% (L2)",
+          "$24.97/mo",
+          "$28.21/mo",
+          "$0–$5/mo",
+          "$0.028–$0.033/mi"
+        ],
+        [
+          "DFW / Houston ERCOT REP Off-Peak (L2)",
+          "$0.09/kWh",
+          "89% (L2)",
+          "$28.09/mo",
+          "$31.74/mo",
+          "$0–$5/mo",
+          "$0.032–$0.037/mi"
+        ],
+        [
+          "Texas Residential Standard Submeter (L2)",
+          "$0.14/kWh",
+          "89% (L2)",
+          "$43.70/mo",
+          "$49.38/mo",
+          "$0–$5/mo",
+          "$0.049–$0.054/mi"
+        ],
+        [
+          "Managed Tower Garage L2 Network",
+          "$0.26/kWh",
+          "89% (L2)",
+          "$81.15/mo",
+          "$91.70/mo",
+          "$10–$20/mo",
+          "$0.102–$0.112/mi"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34/kWh",
+          "89% (L2)",
+          "$106.12/mo",
+          "$119.91/mo",
+          "$0/mo",
+          "$0.120/mi"
+        ],
+        [
+          "Texas Public DC Fast Charging (Avg)",
+          "$0.46/kWh",
+          "94% (DCFC)",
+          "$135.93/mo",
+          "$153.61/mo",
+          "$0/mo",
+          "$0.154/mi"
+        ],
+        [
+          "Peak Public DC Fast Charging",
+          "$0.56/kWh",
+          "94% (DCFC)",
+          "$165.48/mo",
+          "$187.00/mo",
+          "$0/mo",
+          "$0.187/mi"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Texas 'Free Nights' Plans Fail on HOA House-Metered Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "Many Dallas and Houston condo buyers assume they can sign up for an overnight Free Nights REP plan and charge for pennies in their building's garage. That only works if your stall wires directly into **your individual condominium utility meter** (most common in mid-rise podiums where meter banks sit on each garage floor)."
+    },
+    {
+      "type": "p",
+      "text": "In taller Texas high-rises, garage pedestals almost always draw from the **HOA's commercial common-area house meter**. Commercial house meters run on demand-billed utility tariffs, meaning your personal REP contract never touches the charger—and the HOA bills flat **$0.26/kWh** (or tiered commercial recovery) through a third-party app. Still, **$0.26/kWh ($81.15/mo mild; $91.70/mo summer)** saves **$54.78–$61.91/month** versus `$0.46/kWh` public DCFC and comfortably beats `$2.95/gal` gasoline (`$105.36/mo` at 28 MPG)."
+    },
+    {
+      "type": "h2",
+      "text": "NEC 625.42 Load-Sharing vs. $30,000+ Tower Transformer Upgrades"
+    },
+    {
+      "type": "p",
+      "text": "Texas high-rise towers built before 2018 rarely sized garage house panels for dozens of 40A–48A chargers. Under **Texas Property Code Chapter 82**, an HOA board can legitimately block individual high-amperage pulls if electrical capacity is exhausted. Proposing an **NEC 625.42 Energy Management System (EMS)** or **16A continuous NEMA 6-20 (3.84 kW)** branch architecture solves transformer limits:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Map your assigned stall relative to the nearest meter room",
+          "text": "Conduit runs on Levels P1–P3 near utility risers typically cost $1,800–$2,800, whereas runs across six concrete decks can hit $4,200+."
+        },
+        {
+          "name": "Propose NEC 625.42 power sharing for 4–8 stalls per feeder",
+          "text": "A single 80A or 100A breaker safely feeds four to six pedestals dynamically sharing current overnight—eliminating $30,000+ Oncor or CenterPoint vault upgrades."
+        },
+        {
+          "name": "Use ANSI C12.20 revenue sub-metering on house panels",
+          "text": "If wiring cannot reach your unit meter, revenue-grade submeters satisfy HOA treasurers that common-area assessments are not subsidizing EV drivers."
+        },
+        {
+          "name": "Submit TDLR electrician license, city permit, and HOA COI",
+          "text": "Attach a $500k–$1M homeowner liability certificate and firestop penetration specs to pass ARC architectural review in one cycle."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "95°F+ Texas Summer Heat (1.13x) & Concrete Garage Thermal Derating"
+    },
+    {
+      "type": "p",
+      "text": "Even shaded multi-level concrete parking decks in Dallas, Austin, and Houston routinely stay above **95°F** well past midnight in July and August. Combined with heavy cabin A/C usage on I-35 or I-10 commutes, summer energy draw climbs **13% (1.13x)**—raising Level 2 wall consumption from `312.11 kWh` to `352.68 kWh` per 1,000 miles and DCFC wall draw from `295.51 kWh` to `333.92 kWh`."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Dial Back Amperage in 100°F+ Enclosed Tower Garages",
+      "text": "Running a cheap plug-in EVSE at 40A inside an unventilated 105°F Texas parking podium accelerates receptacle thermal wear and triggers charger derating. Keeping continuous current at **16A–24A** on a 240V circuit (within NEC 80% limits) runs dramatically cooler while still restoring 120–180 miles overnight."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Checklist for Self-Park Deeded Tower Stalls"
+    },
+    {
+      "type": "p",
+      "text": "When your Texas condo board approves a locked 240V receptacle instead of a proprietary commercial pedestal, durable, adjustable hardware keeps you compliant with **NEC 80% continuous load limits** and protects against garage tampering:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs plus stepped amperage selection let you cap output at 16A or 24A to satisfy HOA panel rules and beat summer heat throttling.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, Cold-Rolled Steel / IP65):** Secures your charger brick and J1772 or NACS connector inside a heavy-duty enclosure mounted to your assigned column bay.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber):** Protects charging cables when HOA rules permit crossing a private garage apron or tandem stall aisle."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If your tower refuses all garage charging, maximize off-peak public sessions with a **UL 2252 certified NACS-to-CCS1 adapter** and check whether a monthly fast-charging membership breaks even—usually around **4–5 sessions/month** against `$0.46–$0.56/kWh` retail rates."
+    },
+    {
+      "type": "cta",
+      "text": "Test your tower's $/kWh pedestal rate, monthly HOA platform fee, and 95°F+ summer cooling multiplier in our **Home vs. Public Charging Comparator** or **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a Texas Free Nights electricity plan on my high-rise condo garage charger?",
+      "a": "Only if your charger is wired directly to your individual apartment utility meter. If your high-rise tower uses shared pedestals wired to the HOA's commercial house meter, the HOA sets the kWh rate (typically around $0.26/kWh) and your residential REP plan does not apply."
+    },
+    {
+      "q": "How much does a high-rise condo charger installation typically cost in Dallas, Austin, or Houston?",
+      "a": "Simple runs on lower garage decks near utility closets typically cost $1,800–$2,800, while long multi-deck concrete conduit pulls with ANSI revenue submeters run $3,200–$4,500. Against $0.46/kWh public DCFC ($135.93/mo mild), a $0.14/kWh condo submeter ($43.70/mo) saves $92.23/month and pays back $2,800 in 30.4 months."
+    },
+    {
+      "q": "How does Texas 95°F+ summer heat affect EV charging costs?",
+      "a": "Heavy cabin air conditioning and battery cooling add roughly 13% (1.13x) to energy consumption, raising 1,000-mile monthly Level 2 wall draw from 312.11 kWh to 352.68 kWh. On $0.46/kWh public DCFC, summer costs jump from $135.93/mo to $153.61/mo."
+    },
+    {
+      "q": "What amperage should Texas condo owners request to avoid HOA panel rejection?",
+      "a": "Request a 20A/240V circuit capped at 16A continuous (3.84 kW) or propose an NEC 625.42 load-sharing EMS pedestal. That reduces panel allocation by 60% compared with a 50A circuit while still delivering ~125 miles per 10-hour overnight plug-in."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/florida-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/florida-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/illinois-chicago-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

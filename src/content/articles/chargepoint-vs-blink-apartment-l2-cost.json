@@ -1,0 +1,247 @@
+{
+  "slug": "chargepoint-vs-blink-apartment-l2-cost",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/chargepoint-vs-blink-apartment-l2-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chargepoint vs blink cost per kwh",
+  "title": "ChargePoint vs. Blink: Shared Apartment Level 2 Cost Breakdown",
+  "seoTitle": "ChargePoint vs. Blink Apartment L2 Cost: Rates & Idle Fees",
+  "metaDescription": "ChargePoint vs. Blink cost per kWh in apartments: $0.28 vs. $0.39 member L2 ($87.39 vs. $121.72/mo), idle fees & gas math. Run our calculator.",
+  "excerpt": "Compare ChargePoint ($0.28/kWh member, $0.32/kWh guest) against Blink ($0.39/kWh member, $0.49/kWh guest) in shared apartment garages at 89% Level 2 efficiency. See why Blink erases EV fuel savings over 28 MPG gas in summer and winter—and how renters can cut monthly bills.",
+  "quickAnswer": "At 1,000 miles/month in a 3.6 mi/kWh electric SUV (312.11 billed kWh at 89% Level 2 efficiency), a ChargePoint apartment charger costs $87.39/month ($0.087/mi) at the $0.28/kWh member rate versus $121.72/month ($0.122/mi) on Blink's $0.39/kWh member rate—saving $34.33/month ($411.96/year). On guest rates ($0.32 vs. $0.49/kWh), ChargePoint saves $53.05/month and avoids Blink's steeper $0.35/min idle penalty.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior view of a multi-level US apartment residential parking garage showing two wall-mounted Level 2 EV charging stations on painted concrete columns with J1772 cables plugged into parked compact electric crossovers, warm overhead LED garage lighting, crisp depth of field, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Two electric crossovers charging at shared wall-mounted Level 2 stations inside a US apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ChargePoint vs. Blink Apartment Pricing & Account Traps"
+    },
+    {
+      "type": "p",
+      "text": "**ChargePoint** and **Blink** dominate US multifamily apartment garages, yet they follow opposite business models. Property owners typically buy ChargePoint hardware and set utility-plus-margin tariffs averaging **$0.28/kWh for members ($0.32/kWh guest)**, right around our **$0.29/kWh** US apartment Level 2 benchmark. Blink frequently finances and maintains hardware for complexes, recovering costs through higher default tariffs averaging **$0.39/kWh for members ($0.49/kWh guest tap)**."
+    },
+    {
+      "type": "p",
+      "text": "Neither network charges a mandatory monthly subscription fee ($0/month for basic accounts), and both operate at **89% Level 2 AC efficiency (11% wall-to-wheel conversion loss)**. That 11% loss means delivering **277.78 kWh** into a 3.6 mi/kWh SUV battery for 1,000 monthly miles bills **312.11 kWh** at the apartment pedestal—magnifying every penny per kWh between the two networks."
+    },
+    {
+      "type": "table",
+      "caption": "ChargePoint vs. Blink Apartment L2 Cost Breakdown (3.6 mi/kWh SUV, 1,000 Miles/Month, 89% Efficiency)",
+      "headers": [
+        "Network & Tier",
+        "Rate ($/kWh)",
+        "Idle Fee",
+        "Billed kWh (Mild)",
+        "Monthly Cost (Mild)",
+        "Cost / Mile",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "ChargePoint Member ($0/mo)",
+          "$0.28/kWh",
+          "$0.25/min ($15/hr)",
+          "312.11 kWh",
+          "$87.39/mo",
+          "$0.087/mi",
+          "Saves $35.82/mo"
+        ],
+        [
+          "ChargePoint Guest / Standard",
+          "$0.32/kWh",
+          "$0.25/min ($15/hr)",
+          "312.11 kWh",
+          "$99.88/mo",
+          "$0.100/mi",
+          "Saves $23.33/mo"
+        ],
+        [
+          "Blink Member ($0/mo)",
+          "$0.39/kWh",
+          "$0.35/min ($21/hr)",
+          "312.11 kWh",
+          "$121.72/mo",
+          "$0.122/mi",
+          "Saves $1.49/mo"
+        ],
+        [
+          "Blink Guest / Credit Card Tap",
+          "$0.49/kWh",
+          "$0.35/min ($21/hr)",
+          "312.11 kWh",
+          "$152.93/mo",
+          "$0.153/mi",
+          "Costs $29.72/mo more"
+        ],
+        [
+          "US Residential Avg L2 (Ref)",
+          "$0.17/kWh",
+          "$0.00/min",
+          "312.11 kWh",
+          "$53.06/mo",
+          "$0.053/mi",
+          "Saves $70.15/mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Weather Math & Gas / PHEV Break-Even Reality"
+    },
+    {
+      "type": "p",
+      "text": "At **$0.39/kWh**, Blink sits right on a razor-thin edge against **28 MPG regular gasoline ($3.45/gal = $0.123/mi, or $123.21/month)** even in 65°F–75°F spring weather. Once **95°F+ summer A/C (+13%)** or **15°F–25°F winter cabin heating (+28%)** kicks in, Blink becomes significantly more expensive to fuel than a standard gas crossover—whereas ChargePoint stays cheaper than 28 MPG gas year-round:"
+    },
+    {
+      "type": "table",
+      "caption": "Climate & Vehicle Type Comparison: ChargePoint vs. Blink (1,000 Miles/Month, 89% L2 Efficiency)",
+      "headers": [
+        "Scenario (1,000 Mi/Mo)",
+        "Billed L2 kWh",
+        "ChargePoint ($0.28)",
+        "Blink ($0.39)",
+        "28 MPG Gas ($3.45/gal)",
+        "48 MPG Hybrid ($3.45/gal)"
+      ],
+      "rows": [
+        [
+          "Compact Sedan (4.3 mi/kWh, Mild)",
+          "261.30 kWh",
+          "$73.16/mo",
+          "$101.91/mo",
+          "$123.21/mo",
+          "$71.88/mo"
+        ],
+        [
+          "Midsize SUV (3.6 mi/kWh, Mild)",
+          "312.11 kWh",
+          "$87.39/mo",
+          "$121.72/mo",
+          "$123.21/mo",
+          "$71.88/mo"
+        ],
+        [
+          "Midsize SUV (Hot Summer +13%)",
+          "352.68 kWh",
+          "$98.75/mo",
+          "$137.55/mo",
+          "$123.21/mo",
+          "$71.88/mo"
+        ],
+        [
+          "Midsize SUV (Freezing Winter +28%)",
+          "399.50 kWh",
+          "$111.86/mo",
+          "$155.81/mo",
+          "$123.21/mo",
+          "$71.88/mo"
+        ],
+        [
+          "3-Row EV SUV (2.5 mi/kWh, Mild)",
+          "449.44 kWh",
+          "$125.84/mo",
+          "$175.28/mo",
+          "$123.21/mo",
+          "$71.88/mo"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Plug-In Hybrids (PHEVs) Lose Money on Blink—and Break Even Tightly on ChargePoint",
+      "text": "If you drive a **Toyota Prius Prime** (4.0 mi/kWh electric, 52 MPG hybrid = **$0.066/mi** on $3.45/gal gas) or **Toyota RAV4 Prime** (2.9 mi/kWh electric, 38 MPG hybrid = **$0.091/mi** on gas), 89% Level 2 efficiency pushes ChargePoint ($0.28/kWh) to **$0.079/mi** on the Prius Prime and **$0.108/mi** on the RAV4 Prime—and Blink ($0.39/kWh) to **$0.110/mi** and **$0.151/mi**. PHEV renters should skip Blink pedestals entirely and run on gasoline unless electricity is **$0.22/kWh or less**."
+    },
+    {
+      "type": "h2",
+      "text": "Idle Fees, Garage Cell Dead Zones & Landlord Negotiations"
+    },
+    {
+      "type": "p",
+      "text": "Beyond per-kWh rates, apartment chargers penalize commuters who plug in overnight and unplug after breakfast. **ChargePoint** hosts commonly apply a **$0.25/minute ($15.00/hour)** idle fee once charging ends and a 15–30 minute grace window expires (though many residential properties disable idle fees from 10 PM to 7 AM). **Blink** units configured with **$0.35/minute ($21.00/hour)** occupancy fees charge **$42.00 for two forgotten hours** on a weekend morning."
+    },
+    {
+      "type": "p",
+      "text": "Remember too that underground apartment garages frequently have weak cellular signal. Request a free **RFID tap card** from both ChargePoint and Blink so your session starts reliably without fumbling in basement dead zones—and check whether your state's **Right-to-Charge** statute lets you install a dedicated metered sub-panel or request a **Resident Group Rate** if Blink defaults to public $0.39–$0.49/kWh pricing. Review detailed breakdowns in our [apartment ChargePoint pricing guide](/apartment-ev-charging-guides/apartment-chargepoint-shared-pricing-guide/) and [apartment Blink cost guide](/apartment-ev-charging-guides/apartment-blink-shared-charger-cost-guide/)."
+    },
+    {
+      "type": "h2",
+      "text": "When Switching to Public DCFC Beats Shared Blink L2"
+    },
+    {
+      "type": "p",
+      "text": "Here is an underappreciated physics advantage: **DC fast charging loses 6% (94% efficiency)**, whereas **Level 2 AC loses 11% (89% efficiency)**. Because of that 5% efficiency edge, **$0.39/kWh on Blink L2 ($121.72/mo)** actually costs **$6.47/month more** than **$0.39/kWh off-peak DC fast charging ($115.25/mo)**—and forces an 8-hour tether instead of a 25-minute top-up. If your building charges **$0.39–$0.49/kWh** on Blink, unlocking **Tesla V3/V4 Superchargers ($0.38/kWh with $12.99 membership)** or **IONNA ($0.42–$0.44/kWh, $0/mo)** with a **UL 2252** NACS-to-CCS1 adapter turns fast charging into a cheaper backup:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Opens Tesla V3/V4 Superchargers to CCS1 renters stuck with high-markup apartment L2 pedestals.",
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Pairs dual thermal cutoff sensors with a single-button release latch for frequent public DCFC use."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Playbook for Apartment Renters on ChargePoint or Blink"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Never swipe a credit card as a guest",
+          "text": "Register a $0/month ChargePoint or Blink account and carry the physical RFID card; avoiding Blink's $0.49/kWh guest rate alone saves **$31.21/month** per 1,000 miles."
+        },
+        {
+          "name": "Ask property management for a Resident Group Code or off-peak tier",
+          "text": "Both ChargePoint and Blink dashboards allow landlords to discount verified tenants to **$0.20–$0.28/kWh** while keeping public visitors at higher rates."
+        },
+        {
+          "name": "Verify overnight idle-fee exemptions before plugging in at night",
+          "text": "Confirm in the app whether idle fees pause overnight (e.g., 10 PM–7 AM), or set an 80%–90% charge limit timed to finish right before your morning departure."
+        },
+        {
+          "name": "Pivot to FLO curbside or off-peak DCFC if your complex charges $0.39+/kWh",
+          "text": "Compare nearby **FLO street poles ($0.25/kWh)** in our [FLO vs. ChargePoint guide](/public-charging-networks-and-memberships/flo-curbside-vs-chargepoint-cost/) or model a DCFC membership alternative."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your apartment ChargePoint or Blink rate against off-peak DCFC memberships and 28 MPG gas in our [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much cheaper is ChargePoint than Blink in an apartment garage?",
+      "a": "Using US network averages ($0.28/kWh ChargePoint member vs. $0.39/kWh Blink member) at 89% Level 2 efficiency, ChargePoint costs $87.39/month vs. $121.72/month for 1,000 miles in a 3.6 mi/kWh SUV—saving $34.33/month ($411.96/year). On guest rates ($0.32 vs. $0.49/kWh), ChargePoint saves $53.05/month."
+    },
+    {
+      "q": "Why does Blink cost more per mile than gas in winter for many EVs?",
+      "a": "Cold 15°F–25°F driving raises EV energy consumption by 28%, lifting 1,000-mile billed L2 consumption to 399.50 kWh for a 3.6 mi/kWh SUV. At Blink's $0.39/kWh member rate, that equals $155.81/month ($0.156/mi), compared with $123.21/month ($0.123/mi) for a 28 MPG gas car at $3.45/gal."
+    },
+    {
+      "q": "Do ChargePoint and Blink charge a monthly subscription fee?",
+      "a": "No. Basic ChargePoint and Blink member accounts are $0/month. Registering a free account simply unlocks lower resident/member tariffs and lets you order an RFID tap card for underground garages."
+    },
+    {
+      "q": "What NEC safety rule applies if I ask my landlord to install a dedicated 240V outlet instead?",
+      "a": "Under NEC 625 continuous-load rules, EV chargers can only draw 80% of a circuit's breaker rating—meaning a 40A breaker supports 32A continuous (7.7 kW) and a 50A NEMA 14-50 outlet supports 40A continuous (9.6 kW). Many states with Right-to-Charge laws allow renters to pay for sub-metered installation at their own expense."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "a2z-typhoon-pro-nacs-to-ccs1"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/rivian-adventure-network-vs-tesla-supercharger/",
+    "/public-charging-networks-and-memberships/flo-curbside-vs-chargepoint-cost/",
+    "/public-charging-networks-and-memberships/charging-membership-math-300-miles-60kwh-compact-ev/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

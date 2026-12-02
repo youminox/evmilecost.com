@@ -1,0 +1,172 @@
+{
+  "slug": "louisiana-ev-registration-fee-and-charging-rebates",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/louisiana-ev-registration-fee-and-charging-rebates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "louisiana ev registration fee and charging rebates",
+  "title": "Louisiana EV Registration Fee ($110/Yr) & Entergy $250 L2 Rebates",
+  "seoTitle": "Louisiana EV Registration Fee ($110/Yr) & Entergy L2 Rebates",
+  "metaDescription": "Louisiana's $110/yr EV fee ($60 PHEV) adds 0.92¢/mi at 12,000 mi/yr. Stack Entergy & SWEPCO $250 L2 rebates + $0.09/kWh TOU vs. $2.92/gal gas. Run tool.",
+  "excerpt": "Louisiana charges a $110 annual EV road-usage fee ($60 for PHEVs and hybrids) alongside cheap Gulf Coast electricity ($0.08–$0.12/kWh) and $250 residential Level 2 charger rebates from Entergy, SWEPCO, and Cleco. Compare home vs. $0.46/kWh DCFC math against $2.92/gal gas.",
+  "quickAnswer": "Louisiana's $110/year EV road-usage fee adds $0.009/mi (0.92¢/mi) at 12,000 miles/year—or $0.018/mi (1.83¢/mi) at 6,000 miles/year, equivalent to +$0.027/kWh at 30 kWh/100 mi and 89% Level 2 efficiency ($60/yr for PHEVs). Stacking Entergy or SWEPCO's $250 ENERGY STAR Level 2 rebate with $0.09/kWh TOU power brings all-in fuel plus the $110 fee to $474.04/year ($0.040/mi), beating a 28 MPG gas car on $2.92/gal fuel ($1,251.43/yr) by $777.39/year—whereas 100% $0.46/kWh DCFC ($1,871.70/yr) loses to gas by $620.27/yr.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic warm late-afternoon photograph of a raised New Orleans Louisiana home carport beside a live oak tree, an electric hatchback plugged into a weatherproof NEMA 4 smart Level 2 EV charger mounted cleanly on a painted post, dappled Gulf Coast sunlight, wide three-quarter angle, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric hatchback charging under a shaded New Orleans Louisiana carport with a smart Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Louisiana's $110/Yr EV & $60/Yr PHEV Road-Usage Fee Per Mile"
+    },
+    {
+      "type": "p",
+      "text": "Administered through the Louisiana Department of Revenue, Louisiana levies an annual **$110 road-usage fee on all-electric vehicles (BEVs)** and a **$60 annual road-usage fee on plug-in hybrids (PHEVs) and conventional hybrids**. Because the fee is a fixed dollar amount rather than a mileage-based charge, low-mileage New Orleans or Baton Rouge urban drivers pay twice as much per mile as 12,000-mile suburban commuters."
+    },
+    {
+      "type": "table",
+      "caption": "Louisiana $110/Yr EV & $60/Yr PHEV Fee Amortized by Annual Mileage (30 kWh/100 mi, 89% L2)",
+      "headers": [
+        "Annual Miles Driven",
+        "BEV Fee ($110/Yr)",
+        "Equivalent $/kWh (BEV)",
+        "PHEV Fee ($60/Yr) Impact (Electric Miles)"
+      ],
+      "rows": [
+        ["6,000 mi/yr (City Apartment Renter)", "1.83¢/mi ($0.018/mi)", "+$0.054/kWh", "1.00¢/mi ($0.010/mi)"],
+        ["9,000 mi/yr (Light Commuter)", "1.22¢/mi ($0.012/mi)", "+$0.036/kWh", "0.67¢/mi ($0.007/mi)"],
+        ["12,000 mi/yr (US Baseline)", "0.92¢/mi ($0.009/mi)", "+$0.027/kWh", "0.50¢/mi ($0.005/mi)"],
+        ["15,000 mi/yr (I-10 / Commuter)", "0.73¢/mi ($0.007/mi)", "+$0.022/kWh", "0.40¢/mi ($0.004/mi)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Entergy & SWEPCO Rates vs. $2.92/Gal Gulf Coast Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Louisiana pairs low Gulf Coast electric tariffs with some of the lowest gasoline prices in the US (**$2.92/gal regular**). Across New Orleans and Baton Rouge, **Entergy New Orleans** and **Entergy Louisiana** residential electricity averages **$0.12/kWh** and off-peak TOU drops to **$0.09/kWh**; in Shreveport, **SWEPCO** averages **$0.11/kWh** residential and **$0.08/kWh** TOU. Shared apartment Level 2 garages typically charge **$0.24/kWh**, while public DC fast chargers average **$0.45–$0.46/kWh** (with zero statewide per-kWh charging excise tax)."
+    },
+    {
+      "type": "table",
+      "caption": "Louisiana Annual Fuel + $110 EV Fee vs. $2.92/Gal Gas & Hybrid (12,000 mi/yr, 30 kWh/100 mi)",
+      "headers": [
+        "Charging Tier (Louisiana / Entergy Benchmark)",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Annual Fuel Bill",
+        "Total w/ $110 Fee",
+        "All-In Cost/Mile"
+      ],
+      "rows": [
+        ["SWEPCO Off-Peak TOU (Shreveport, L2)", "$0.08", "89% (4,045 kWh)", "$323.60", "$433.60", "$0.036/mi"],
+        ["Entergy Off-Peak TOU (NOLA/BR, L2)", "$0.09", "89% (4,045 kWh)", "$364.04", "$474.04", "$0.040/mi"],
+        ["Entergy Standard Residential (L2)", "$0.12", "89% (4,045 kWh)", "$485.39", "$595.39", "$0.050/mi"],
+        ["Home 120V Outlet (L1, 15% Loss)", "$0.12", "85% (4,235 kWh)", "$508.24", "$618.24", "$0.052/mi"],
+        ["Apartment Shared Garage (L2)", "$0.24", "89% (4,045 kWh)", "$970.79", "$1,080.79", "$0.090/mi"],
+        ["Louisiana Public DC Fast Charging (DCFC)", "$0.46", "94% (3,830 kWh)", "$1,761.70", "$1,871.70", "$0.156/mi"],
+        ["28 MPG Gas Car ($2.92/gal)", "Gas", "428.6 gal", "$1,251.43", "$1,251.43", "$0.104/mi"],
+        ["48 MPG Non-Plug-In Hybrid ($2.92/gal)", "Gas", "250.0 gal", "$730.00", "$730.00", "$0.061/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The math shows an enormous divide between home/apartment charging and public DCFC when gas sits at **$2.92/gal**: **Entergy $0.09/kWh TOU** ($474.04/yr all-in) beats a 28 MPG gas car ($1,251.43/yr) by **$777.39/year** and beats a 48 MPG hybrid ($730.00/yr) by **$255.96/year**—and even **$0.24/kWh apartment L2** ($1,080.79/yr all-in) stays **$170.64/year cheaper** than 28 MPG gas. By contrast, 100% **$0.46/kWh public DCFC** ($1,871.70/yr all-in) costs **$620.27/year MORE** than a 28 MPG gas car! Furthermore, scorching **95°F+ humid summer traffic (1.13x A/C penalty)** raises residential fuel pace from $485.39/yr to **$548.49/yr** ($0.046/mi before the fee). Explore New Orleans benchmarks in our [New Orleans EV charging cost guide](/city-ev-charging-costs/new-orleans-ev-charging-cost/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Entergy, SWEPCO & Cleco $250 Level 2 Rebates Pay Back 2+ Years of Fees",
+      "text": "Unlike many low-rate states that skip hardware rebates, **Entergy Louisiana**, **SWEPCO**, and **Cleco Power** offer **$250 residential rebates** (via eTech and smart-charger programs) when you install a qualifying **ENERGY STAR Level 2 charger**. One $250 utility check covers more than **two full years** of Louisiana's $110 EV road-usage fee."
+    },
+    {
+      "type": "h2",
+      "text": "Stacking Utility $250 L2 Rebates with Federal 30C Credits"
+    },
+    {
+      "type": "p",
+      "text": "To claim the **$250 Level 2 charger rebate** from Entergy, SWEPCO, or Cleco, homeowners must purchase an eligible **UL-listed, ENERGY STAR-certified smart Level 2 unit** and submit proof of installation within the utility's program window. Homeowners and commercial/multifamily landlords located in eligible non-urban or low-income Louisiana census tracts—which cover substantial areas across Orleans, East Baton Rouge, Caddo, and rural parishes—can also claim the **Federal Section 30C credit (30% up to $1,000 residential via IRS Form 8911; up to 30% / $100,000 commercial)** on top of utility rebates. Review full credit rules in our [EV charging rebates hub](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "h2",
+      "text": "Gulf Coast Weatherproof Hardware & NEC 80% Rental Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Because Louisiana has no statewide tenant Right-to-Charge statute and experiences intense heat, heavy summer downpours, and high humidity, outdoor carports and raised-home parking pads demand **NEMA 4 watertight enclosures** alongside **NEC Article 625 80% continuous-load limits** (40A max on a 50A/240V NEMA 14-50 outlet, 32A on 40A, 12A on 15A/120V)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ENERGY STAR Rebate & TOU Sync:** The **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 plug-in, 16A–50A on 240V AC, SAE J1772, UL Listed / ENERGY STAR)** qualifies for utility ENERGY STAR rebates and syncs automatically with Entergy or SWEPCO off-peak windows.",
+        "**NEMA 4 Storm Protection & Landlord Submetering:** The **Emporia Smart Level 2 EV Charger (NEMA 14-50, 6A–48A on 240V AC, SAE J1772, UL 2594 / ENERGY STAR)** pairs a **NEMA 4 watertight enclosure** suited for Gulf Coast rain with exact per-session kWh and $/mile tracking for rental billing.",
+        "**L2 vs. L1 Efficiency:** Stepping up from 120V Level 1 (85% efficiency, $508.24/yr at $0.12/kWh) to 240V Level 2 (89% efficiency, $485.39/yr) saves **$22.85/year** in wasted heat and unlocks utility rebate eligibility."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook for Louisiana EV & PHEV Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Claim your utility's $250 ENERGY STAR Level 2 charger rebate",
+          "text": "Check Entergy eTech, SWEPCO, or Cleco program rules before ordering so your UL/ENERGY STAR wallbox qualifies for the $250 check."
+        },
+        {
+          "name": "Enroll in $0.08–$0.09/kWh off-peak TOU pricing",
+          "text": "Saving $121.35–$161.80/year over standard residential tariffs offsets 100%+ of Louisiana's $110 annual EV fee every single year."
+        },
+        {
+          "name": "Keep public DCFC strictly for highway road trips",
+          "text": "At $0.46/kWh against $2.92/gal Gulf Coast gas, 100% DCFC ($1,871.70/yr all-in) costs $620.27/year more than a 28 MPG gas car."
+        },
+        {
+          "name": "Check IRS Form 8911 census-tract eligibility",
+          "text": "Stack the 30% up-to-$1,000 Federal 30C credit on qualifying tracts alongside your $250 utility rebate."
+        },
+        {
+          "name": "Budget the $110 BEV or $60 PHEV road-usage fee in your tax return",
+          "text": "Remember that Louisiana collects its annual EV/PHEV road-usage fee via the Department of Revenue separately from dealership tag renewals."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run Louisiana's $110 BEV or $60 PHEV fee, Entergy/SWEPCO rates, and $2.92/gal gas benchmarks through our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test home vs. DCFC splits in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How is Louisiana's $110 EV road-usage fee collected?",
+      "a": "Louisiana assesses its $110/year EV fee ($60/year for PHEVs and hybrids) through the Louisiana Department of Revenue road-usage fee system rather than at the fuel pump, adding 0.92¢/mi at 12,000 miles/year or 1.83¢/mi at 6,000 miles/year."
+    },
+    {
+      "q": "Which Louisiana utilities offer Level 2 EV charger rebates?",
+      "a": "Entergy Louisiana, SWEPCO, and Cleco Power each offer $250 residential rebates for purchasing and installing a qualifying ENERGY STAR-certified Level 2 EV charger—enough to cover more than two years of Louisiana's $110 EV road-usage fee."
+    },
+    {
+      "q": "Is driving an EV cheaper than $2.92/gal gas in Louisiana?",
+      "a": "Yes when charging at home or apartment Level 2, no when relying on public DCFC. On $0.09/kWh Entergy TOU, fuel plus the $110 fee totals $474.04/year ($0.040/mi), beating a 28 MPG gas car ($1,251.43/yr) by $777.39/year. Relying 100% on $0.46/kWh DCFC hits $1,871.70/yr all-in, losing to gas by $620.27/yr."
+    },
+    {
+      "q": "What charger specs handle Louisiana's hot, rainy climate safely?",
+      "a": "Look for a UL-listed, ENERGY STAR smart Level 2 EVSE inside a NEMA 4 watertight enclosure (like the Emporia Smart 48A) wired to NEC Article 625 80% continuous-load limits (40A max on a 50A/240V NEMA 14-50 outlet)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/massachusetts-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/michigan-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/missouri-ev-registration-fee-and-charging-rebates/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

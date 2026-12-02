@@ -1,0 +1,256 @@
+{
+  "slug": "cost-of-0-to-100-percent-charge-by-battery-size",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/cost-of-0-to-100-percent-charge-by-battery-size/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cost to fully charge 60 75 100 kwh ev",
+  "title": "Cost to Charge 60 kWh, 75 kWh & 100 kWh EVs From 0% to 100%",
+  "seoTitle": "Cost to Charge 60, 75 & 100 kWh EVs From 0% to 100% (US Rates)",
+  "metaDescription": "Cost to fully charge 60, 75 & 100 kWh EVs from 0% to 100%: $8.09–$13.48 at $0.12 TOU vs. $35.74–$59.57 at $0.56 peak DCFC with losses. Run our Calculator.",
+  "excerpt": "Calculate the exact US dollar cost to refill a 60 kWh, 75 kWh, or 100 kWh electric vehicle battery from 0% to 100%—and for routine 20% to 80% top-ups—across Home TOU, 120V outlets, apartment garages, and public DC fast chargers with real wall-to-wheel losses.",
+  "quickAnswer": "With real charging losses included (85% Level 1, 89% Level 2, 94% DCFC), a full 0%–100% charge at $0.12/kWh Home TOU Level 2 costs $8.09 for a 60 kWh pack (67.42 wall kWh), $10.11 for a 75 kWh pack (84.27 wall kWh), and $13.48 for a 100 kWh pack (112.36 wall kWh). On $0.17/kWh residential average L2, those full charges run $11.46, $14.33, and $19.10—while $0.56/kWh peak public DC fast charging jumps to $35.74, $44.68, and $59.57.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US garage studio photograph showing three distinct sizes of electric vehicle battery charging setups next to a compact sedan, midsize crossover SUV, and full-size electric SUV plugged into Level 2 wall connectors under clean daylight, 35mm architectural composition, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact sedan, midsize electric SUV, and large three-row EV lined up at charging connectors"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why a '75 kWh Battery' Pulls 80 to 88 kWh From the Wall"
+    },
+    {
+      "type": "p",
+      "text": "Multiplying your vehicle's usable battery capacity by your utility's $/kWh rate always understates your real electricity bill by **6% to 18%**. Every watt leaving the meter passes through onboard AC-to-DC rectifiers, cable resistance, and battery thermal cooling or heating pumps before reaching chemical storage inside the cells."
+    },
+    {
+      "type": "p",
+      "text": "Using verified US charging benchmarks, **Level 1 (120V)** runs at **85% efficiency** (15% loss), **Level 2 (240V home, apartment, or curbside)** runs at **89% efficiency** (11% loss), and **public DC fast charging** averages **94% efficiency** (6% dispenser-to-pack loss). For a **75 kWh** battery—the standard pack size in a **Tesla Model Y Long Range AWD** or **Model 3 Long Range AWD**—a full 0%–100% refill bills **88.24 kWh** on 120V L1, **84.27 kWh** on 240V L2, and **79.79 kWh** at a DC fast charger."
+    },
+    {
+      "type": "h2",
+      "text": "0% to 100% Full Charge Cost by Battery Size (60, 75 & 100 kWh)"
+    },
+    {
+      "type": "p",
+      "text": "Representative US models across these three battery tiers include **60 kWh** packs (Tesla Model Y RWD, Nissan Leaf SV Plus), **75 kWh** packs (Model Y Long Range, Model 3 Long Range, Hyundai Ioniq 5/6 at 77.4 kWh), and **100 kWh** class packs (Ford F-150 Lightning Standard Range 98 kWh, Chevrolet Blazer EV / Cadillac Lyriq 102 kWh, Model S/X 95 kWh):"
+    },
+    {
+      "type": "table",
+      "caption": "Exact 0% to 100% Full-Pack Charging Cost by US Rate Tier (Including Wall-to-Wheel Losses)",
+      "headers": [
+        "Charging Tier & Efficiency",
+        "60 kWh EV (Wall kWh)",
+        "60 kWh Full Cost",
+        "75 kWh EV (Wall kWh)",
+        "75 kWh Full Cost",
+        "100 kWh EV (Wall kWh)",
+        "100 kWh Full Cost"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2 @ 89%)",
+          "67.42 kWh",
+          "$8.09",
+          "84.27 kWh",
+          "$10.11",
+          "112.36 kWh",
+          "$13.48"
+        ],
+        [
+          "Home US Average ($0.17 L2 @ 89%)",
+          "67.42 kWh",
+          "$11.46",
+          "84.27 kWh",
+          "$14.33",
+          "112.36 kWh",
+          "$19.10"
+        ],
+        [
+          "Home 120V Outlet ($0.17 L1 @ 85%)",
+          "70.59 kWh",
+          "$12.00",
+          "88.24 kWh",
+          "$15.00",
+          "117.65 kWh",
+          "$20.00"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2 @ 89%)",
+          "67.42 kWh",
+          "$19.55",
+          "84.27 kWh",
+          "$24.44",
+          "112.36 kWh",
+          "$32.58"
+        ],
+        [
+          "Public Curbside L2 ($0.34 L2 @ 89%)",
+          "67.42 kWh",
+          "$22.92",
+          "84.27 kWh",
+          "$28.65",
+          "112.36 kWh",
+          "$38.20"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39 @ 94%)",
+          "63.83 kWh",
+          "$24.89",
+          "79.79 kWh",
+          "$31.12",
+          "106.38 kWh",
+          "$41.49"
+        ],
+        [
+          "Public DCFC Peak ($0.56 @ 94%)",
+          "63.83 kWh",
+          "$35.74",
+          "79.79 kWh",
+          "$44.68",
+          "106.38 kWh",
+          "$59.57"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare those numbers against filling a **14-gallon** gasoline tank at **$3.45/gal ($48.30)** or **$4.15/gal premium ($58.10)**: charging a **75 kWh** SUV 0%–100% at **$0.12/kWh** Home TOU costs **$10.11** (less than a quarter of a gas fill-up), while **$0.29/kWh** apartment Level 2 costs **$24.44** (about half). Push up to **$0.56/kWh** peak public DC fast charging on a **100 kWh** SUV or pickup, however, and a single 0%–100% refill hits **$59.57**—matching or exceeding a full tank of premium gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Routine 20% to 80% Charging Sessions (60% Battery Window)"
+    },
+    {
+      "type": "p",
+      "text": "In daily US driving and highway DC fast charging, you rarely drain a pack from 0% and charge to 100%—most battery management strategies target the **20% to 80% state-of-charge window** (**36 kWh** delivered on a 60 kWh EV, **45 kWh** on a 75 kWh EV, and **60 kWh** on a 100 kWh EV):"
+    },
+    {
+      "type": "table",
+      "caption": "Typical 20% to 80% Session Cost by Battery Size (60% of Usable Capacity)",
+      "headers": [
+        "Charging Tier",
+        "60 kWh Pack (36 kWh net)",
+        "75 kWh Pack (45 kWh net)",
+        "100 kWh Pack (60 kWh net)",
+        "Charge Time @ 9.6 kW L2 / 150 kW DC"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2)",
+          "$4.85",
+          "$6.07",
+          "$8.09",
+          "4.2 to 7.0 hours (L2)"
+        ],
+        [
+          "Home US Avg ($0.17 L2)",
+          "$6.88",
+          "$8.60",
+          "$11.46",
+          "4.2 to 7.0 hours (L2)"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2)",
+          "$11.73",
+          "$14.66",
+          "$19.55",
+          "4.2 to 7.0 hours (L2)"
+        ],
+        [
+          "DCFC Off-Peak ($0.39 DC)",
+          "$14.94",
+          "$18.67",
+          "$24.89",
+          "22 to 36 minutes (DCFC)"
+        ],
+        [
+          "DCFC Peak ($0.56 DC)",
+          "$21.45",
+          "$26.81",
+          "$35.74",
+          "22 to 36 minutes (DCFC)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Why 80% to 100% at a Public Fast Charger Costs Extra Time & Idle Fees",
+      "text": "Above **80% state of charge**, DC fast chargers taper power sharply—often taking another **25 to 35 minutes** just to cram the final 20% (**15 kWh** on a 75 kWh EV). Worse, networks that bill **per minute ($0.25–$0.60/min)** or enforce **congestion fees past 85%** turn that slow 80%–100% tail into **$0.80–$1.20/kWh** electricity. Unplug at 80% on road trips and finish to 100% only on Level 2 at home or an apartment."
+    },
+    {
+      "type": "h2",
+      "text": "Cold Weather Preconditioning & Charging Speed Reality Check"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Winter Heating Overhead at 15°F–25°F:** Heating a cold lithium-ion pack to optimal charging temperature draws **3 to 6 kW** of extra power. On a **120V Level 1 (1.44 kW)** apartment outlet, winter pack heating consumes so much power that charging a **100 kWh** EV from 0%–100% can stretch beyond **80+ hours** while pushing wall losses higher.",
+        "**NEC 80% Continuous Load Sizing for Home 100 kWh Packs:** A **100 kWh** SUV or pickup needs **112.36 wall kWh** for a full Level 2 charge. On a **50A NEMA 14-50** receptacle limited to **40A continuous (9.6 kW)** under NEC Article 625, a full 0%–100% charge takes **11.7 hours**, while a **60% routine 20%–80% refill (67.42 wall kWh)** finishes easily in **7.0 hours** inside an overnight TOU window.",
+        "**Right Hardware for Large & Small Packs:** Homeowners running 60–100 kWh EVs on overnight tariffs can schedule automatically with the **ChargePoint Home Flex Level 2 EV Charger (16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)**. Renters switching between 120V carport outlets and 240V garage receptacles can pack the **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Keep Per-Charge Bills Low Regardless of Battery Size"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match your daily charge limit to battery chemistry",
+          "text": "Set daily L2 charging to **80%** on NMC packs (for faster regen and longevity) or **100%** weekly on LFP packs like the 60 kWh Model Y RWD, reserving public DCFC strictly for 10%–80% windows."
+        },
+        {
+          "name": "Use off-peak utility scheduling for 75 kWh and 100 kWh refills",
+          "text": "Saving **$0.05/kWh** by shifting from flat **$0.17/kWh** to **$0.12/kWh** TOU trims **$4.21** off every 75 kWh fill-up and **$5.62** off every 100 kWh fill-up."
+        },
+        {
+          "name": "Check per-kWh vs. per-minute public billing",
+          "text": "Always pick kWh-billed stations if your EV charges under 100 kW or is cold-soaked; per-minute DCFC rates punish slow winter sessions and 80%–100% tapers."
+        },
+        {
+          "name": "Audit DCFC memberships for 75–100 kWh apartment drivers",
+          "text": "A single **20%–80% refill on a 100 kWh pack** pulls **63.83 wall kWh**—meaning just **two** fast-charge sessions per month (**127.66 kWh**) already pass the **93 kWh** break-even on a **$12.99/month** network pass."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact battery size (kWh), real mi/kWh efficiency, and local home or DCFC $/kWh rate into our **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to fully charge a 75 kWh Tesla or EV SUV at home vs. public?",
+      "a": "Accounting for 89% Level 2 efficiency (84.27 wall kWh) and 94% DCFC efficiency (79.79 wall kWh), a 0%–100% charge on a 75 kWh pack costs $10.11 at $0.12/kWh Home TOU, $14.33 at $0.17/kWh US residential average, $24.44 at $0.29/kWh apartment L2, $31.12 at $0.39/kWh off-peak DCFC, and $44.68 at $0.56/kWh peak DCFC."
+    },
+    {
+      "q": "Why does a 100 kWh EV need 112.4 kWh of electricity on Level 2 to fill from 0% to 100%?",
+      "a": "Level 2 240V AC charging averages 89% wall-to-wheel efficiency (11% conversion and thermal management losses). Dividing 100 usable battery kWh by 0.89 equals 112.36 metered wall kWh."
+    },
+    {
+      "q": "How long does it take to charge a 60, 75, or 100 kWh EV from 20% to 80% at home?",
+      "a": "On a 40A NEMA 14-50 Level 2 charger delivering 9.6 kW (8.54 kW entering the battery at 89% efficiency), a 20%–80% session takes roughly 4.2 hours for a 60 kWh EV, 5.3 hours for a 75 kWh EV, and 7.0 hours for a 100 kWh EV."
+    },
+    {
+      "q": "Does a bigger 100 kWh battery cost more per mile to drive than a 60 kWh EV?",
+      "a": "A larger battery does not automatically cost more per kWh, and its full-charge dollar figure is simply higher because it stores more energy. However, heavier 95–102 kWh three-row SUVs and trucks often average 2.3–2.9 mi/kWh versus 3.8–4.3 mi/kWh for 60 kWh models, raising cost per mile by 35%–70%."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/paying-for-apartment-l2-install-vs-public-charging/",
+    "/home-vs-public-charging-comparisons/submetered-apartment-garage-vs-public-fast-charger/",
+    "/home-vs-public-charging-comparisons/low-electricity-states-ev-vs-gas-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "slug": "ev-vs-gas-at-3-75-per-gallon",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/ev-vs-gas-at-3-75-per-gallon/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev vs gas cost at $3.75 per gallon",
+  "title": "EV Charging vs. $3.75/Gallon Gas: Exact $/kWh Break-Even",
+  "seoTitle": "EV vs. $3.75/Gal Gas: Exact $/kWh Break-Even & Cost Per Mile",
+  "metaDescription": "EV vs. $3.75/gal gas break-even: beat 30 MPG below $0.401/kWh L2 or $0.423/kWh DCFC, and 45 MPG under $0.267/kWh. Run your numbers in our EV Cost Calculator.",
+  "excerpt": "See the exact $/kWh break-even ceilings where home Level 2, apartment shared garages, and public DC fast charging beat $3.75/gallon gasoline across 25, 30, and 45 MPG cars. Includes wall-to-wheel losses, winter heat penalties, and 1,000-mile monthly budgets.",
+  "quickAnswer": "At $3.75/gallon gasoline, a 3.6 mi/kWh electric SUV breaks even with a 25 MPG car ($0.150/mi) at $0.481/kWh on Level 2 (89% eff.) or $0.508/kWh on DCFC (94% eff.), with a 30 MPG sedan ($0.125/mi) at $0.401/kWh L2 or $0.423/kWh DCFC, and with a 45 MPG hybrid ($0.083/mi) at $0.267/kWh L2 or $0.282/kWh DCFC. Home Off-Peak TOU ($0.12/kWh = $0.038/mi) and Apartment Shared L2 ($0.29/kWh = $0.091/mi) easily undercut 30 MPG gas, whereas $0.56/kWh peak DC fast charging ($0.165/mi) costs more per mile than every gas baseline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon exterior photograph comparing a compact dark-blue electric crossover plugged into a residential Level 2 garage wallbox in a suburban American driveway while a sunlit neighborhood street stretches into the background, 35mm wide-angle lens, crisp natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Compact dark-blue electric crossover charging on a residential Level 2 wallbox in a sunny suburban US driveway"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why $3.75/Gallon Gas Exposes the Public Fast-Charging Divide"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating **ev vs gas cost at $3.75 per gallon** captures the real-world spring and summer fuel reality across suburban Northeast, Mid-Atlantic, Mountain West, and coastal metros. At **$3.75/gal**, internal-combustion fuel runs **$0.150/mile** in a 25 MPG crossover (**$150.00/month** at 1,000 miles), **$0.125/mile** in a 30 MPG midsize sedan (**$125.00/month**), and **$0.083/mile** in a 45 MPG hybrid (**$83.33/month**)."
+    },
+    {
+      "type": "p",
+      "text": "Unlike $5.00+ coastal pump spikes that mask expensive public charging markups, **$3.75/gal** leaves zero margin for walk-up fast-charging mistakes. Once you include real wall-to-wheel conversion losses—**85% efficiency (15% loss)** on 120V Level 1, **89% efficiency (11% loss)** on 240V Level 2, and **94% efficiency (6% loss)** on public DC fast chargers—every billed kWh translates into a strict ceiling price above which gasoline wins."
+    },
+    {
+      "type": "h2",
+      "text": "Exact $/kWh Break-Even Ceilings at $3.75/Gallon Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "To find your exact break-even utility rate, multiply the gas car's cost per mile (`$3.75 / MPG`) by your EV's driving efficiency (`mi/kWh`) and charger conversion efficiency (`0.89` for L2 or `0.94` for DCFC). The matrix below covers aerodynamic **4.3 mi/kWh sedans**, benchmark **3.6 mi/kWh SUVs**, and heavy **2.8 mi/kWh three-row crossovers**."
+    },
+    {
+      "type": "table",
+      "caption": "Maximum $/kWh Rate to Beat $3.75/Gallon Gasoline (Mild 65°F–75°F & Freezing Winter 15°F–25°F)",
+      "headers": [
+        "Gas Vehicle Baseline ($3.75/Gal)",
+        "Gas Cost / Mi (1,000 Mi/Mo)",
+        "4.3 mi/kWh EV Sedan (L2 / DCFC)",
+        "3.6 mi/kWh EV SUV (L2 / DCFC)",
+        "2.8 mi/kWh Large EV (L2 / DCFC)",
+        "Winter 3.6 mi/kWh Ceiling (+28% Draw)"
+      ],
+      "rows": [
+        [
+          "25 MPG Crossover / V6 SUV",
+          "$0.150/mi ($150.00)",
+          "$0.574 / $0.606 per kWh",
+          "$0.481 / $0.508 per kWh",
+          "$0.374 / $0.395 per kWh",
+          "$0.375 L2 / $0.397 DCFC"
+        ],
+        [
+          "30 MPG Midsize Gas Sedan",
+          "$0.125/mi ($125.00)",
+          "$0.478 / $0.505 per kWh",
+          "$0.401 / $0.423 per kWh",
+          "$0.311 / $0.329 per kWh",
+          "$0.313 L2 / $0.330 DCFC"
+        ],
+        [
+          "45 MPG Hybrid Sedan / Crossover",
+          "$0.083/mi ($83.33)",
+          "$0.319 / $0.337 per kWh",
+          "$0.267 / $0.282 per kWh",
+          "$0.208 / $0.219 per kWh",
+          "$0.209 L2 / $0.220 DCFC"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look closely at the **3.6 mi/kWh EV SUV** column. In mild weather, **Off-Peak DCFC at $0.39/kWh** barely clears the **$0.423/kWh** ceiling against a 30 MPG gas car, whereas **Peak DCFC at $0.56/kWh** exceeds even the **$0.508/kWh** ceiling for a 25 MPG gas vehicle. Meanwhile, **Apartment Shared L2 at $0.29/kWh** easily beats both 25 MPG and 30 MPG gas cars, yet trails a **45 MPG hybrid ($0.267/kWh L2 ceiling)** unless you drive an efficient **4.3 mi/kWh** sedan."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly & Annual Dollar Comparison Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Translating those break-even ceilings into an actual **1,000 miles/month (12,000 miles/year)** budget reveals how drastically home access reshapes fuel savings when gas sits at **$3.75/gallon**."
+    },
+    {
+      "type": "table",
+      "caption": "1,000 Miles/Month & Annual Fuel Spend vs. $3.75/Gallon Gas (3.6 mi/kWh EV, Mild Weather)",
+      "headers": [
+        "Charging / Fuel Tier",
+        "Effective $/Mi",
+        "1,000 Mi/Mo Spend",
+        "12,000 Mi/Yr Spend",
+        "Annual Gap vs. 30 MPG ($1,500/yr)",
+        "Annual Gap vs. 45 MPG ($1,000/yr)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2 @ 89%)",
+          "$0.038/mi",
+          "$37.45/mo",
+          "$449.44/yr",
+          "Saves $1,050.56/yr",
+          "Saves $550.56/yr"
+        ],
+        [
+          "Home Residential Avg ($0.17 L2 @ 89%)",
+          "$0.053/mi",
+          "$53.06/mo",
+          "$636.70/yr",
+          "Saves $863.30/yr",
+          "Saves $363.30/yr"
+        ],
+        [
+          "Home 120V Outlet ($0.17 L1 @ 85%)",
+          "$0.056/mi",
+          "$55.56/mo",
+          "$666.67/yr",
+          "Saves $833.33/yr",
+          "Saves $333.33/yr"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2 @ 89%)",
+          "$0.091/mi",
+          "$90.51/mo",
+          "$1,086.14/yr",
+          "Saves $413.86/yr",
+          "Costs +$86.14/yr"
+        ],
+        [
+          "Public Curbside L2 ($0.34 L2 @ 89%)",
+          "$0.106/mi",
+          "$106.12/mo",
+          "$1,273.41/yr",
+          "Saves $226.59/yr",
+          "Costs +$273.41/yr"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39 @ 94%)",
+          "$0.115/mi",
+          "$115.25/mo",
+          "$1,382.98/yr",
+          "Saves $117.02/yr",
+          "Costs +$382.98/yr"
+        ],
+        [
+          "Public DCFC Peak ($0.56 @ 94%)",
+          "$0.165/mi",
+          "$165.48/mo",
+          "$1,985.82/yr",
+          "Costs +$485.82/yr",
+          "Costs +$985.82/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Freezing Winter Compresses Break-Even Ceilings by 22%",
+      "text": "In **15°F–25°F winter driving (+28% EV energy draw)**, your 3.6 mi/kWh SUV drops to roughly **2.81 mi/kWh effective**, lowering its 30 MPG break-even ceiling from **$0.401/kWh L2** down to **$0.313/kWh L2 ($0.330/kWh DCFC)**. That means even **$0.34/kWh curbside Level 2 ($0.136/mi)** and **$0.39/kWh off-peak DCFC ($0.148/mi)** cost more than $3.75/gal in a 30 MPG car during January freezes."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Renters and PHEV Drivers: Avoiding the $0.29/kWh Trap"
+    },
+    {
+      "type": "p",
+      "text": "If you live in an apartment with a **$0.29/kWh shared Level 2** garage pedestal, **$3.75/gallon gas** rewards pure BEV sedans over gas crossovers while penalizing inefficient plug-in hybrids. A **4.3 mi/kWh EV sedan** billed at **$0.29/kWh** runs just **$0.076/mile ($75.78/month)**, still beating even a **45 MPG hybrid ($83.33/month)**."
+    },
+    {
+      "type": "p",
+      "text": "By contrast, a **2.9 mi/kWh PHEV crossover** paying **$0.29/kWh** at 89% efficiency spends **$0.112/mile** on electric miles—virtually identical to running on **$3.75/gal gas at 34 MPG ($0.110/mile)**. Unless your complex offers flat-rate 120V garage access or off-peak utility pass-through pricing under **$0.24/kWh**, PHEV apartment drivers should prioritize free workplace plugs or hybrid driving over marked-up shared pedestals."
+    },
+    {
+      "type": "h2",
+      "text": "Smart Hardware and 4 Tactics to Stay Under $0.10/Mile"
+    },
+    {
+      "type": "p",
+      "text": "Whether you own a home with Time-of-Use billing or rent a townhouse with a garage outlet, locking in sub-$0.10/mile charging takes deliberate rate control and compliant hardware:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Emporia Smart Level 2 EV Charger (6A–48A, 240V AC, SAE J1772, UL 2594 / ENERGY STAR):** Logs exact per-session $/kWh costs and restricts charging to overnight off-peak TOU windows ($0.12/kWh) while complying with NEC Article 625's 80% continuous load limit (40A on a 50A NEMA 14-50 receptacle, or 48A hardwired on a 60A circuit).",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swaps between NEMA 5-15 (120V) and NEMA 14-50 (240V) plugs, making it practical for renters using approved 120V garage outlets today and 240V circuits after moving."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your local residential tariff before buying an EV",
+          "text": "If your home rate is **$0.17/kWh** or your utility offers **$0.12/kWh EV TOU**, home charging saves **$863 to $1,051/year** against a 30 MPG car at $3.75/gallon."
+        },
+        {
+          "name": "Replace walk-up peak DCFC with paid memberships if public-reliant",
+          "text": "Dropping from **$0.56/kWh** peak down to **$0.38–$0.42/kWh** via Tesla Non-Tesla or Electrify America Pass+ pulls 1,000-mile monthly spend from **$165.48** down to **$125.29–$131.12**, staying competitive with a 30 MPG car ($125.00)."
+        },
+        {
+          "name": "Reserve $0.29/kWh apartment L2 for BEVs and skip session-fee plugs for PHEVs",
+          "text": "Flat **$1.00–$2.00 start fees** on short 10 kWh PHEV sessions inflate effective rates past **$0.45/kWh**, wiping out all savings against $3.75/gal gasoline."
+        },
+        {
+          "name": "Compare summer and winter blends before committing to an EV-ready parking premium",
+          "text": "If a landlord charges an extra **$50/month** for a dedicated EV spot at $0.29/kWh, your combined **$140.51/month** exceeds **$125.00/month** in a 30 MPG gas sedan."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug in your exact local $/kWh tariff, vehicle mi/kWh, and regional gas price inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is an EV cheaper than $3.75/gallon gas if I rely on public fast chargers?",
+      "a": "At $3.75/gal, a 3.6 mi/kWh EV on $0.56/kWh peak DCFC costs $0.165/mile ($165.48/mo)—more expensive than a 25 MPG ($0.150/mi), 30 MPG ($0.125/mi), or 45 MPG ($0.083/mi) gas car. Off-peak $0.39/kWh DCFC ($0.115/mi) beats 25 and 30 MPG cars in mild weather, though it still trails a 45 MPG hybrid."
+    },
+    {
+      "q": "What is the maximum electricity rate where an EV beats a 30 MPG car at $3.75/gal?",
+      "a": "Accounting for wall-to-wheel losses, a 3.6 mi/kWh EV breaks even with a 30 MPG car ($0.125/mi) at $0.401/kWh on Level 2 (89% efficiency) and $0.423/kWh on DC fast charging (94% efficiency) in mild 65°F–75°F weather. In freezing 15°F–25°F winter weather, that ceiling drops to $0.313/kWh L2 and $0.330/kWh DCFC."
+    },
+    {
+      "q": "Can an EV beat a 45 MPG hybrid when gas is $3.75 per gallon?",
+      "a": "Yes—if you charge at home or on sub-$0.267/kWh Level 2 pedestals. Home Off-Peak TOU ($0.12/kWh = $0.038/mi) saves $550.56/year over a 45 MPG hybrid ($0.083/mi) at 12,000 miles/year, and $0.17/kWh residential average saves $363.30/year. Above $0.267/kWh L2, the 45 MPG hybrid wins for a 3.6 mi/kWh EV SUV."
+    },
+    {
+      "q": "How do NEC 80% continuous load rules affect home charger setup for beating gas costs?",
+      "a": "Under NEC Article 625, continuous EV charging may draw at most 80% of a circuit's breaker rating—meaning 40A max (9.6 kW) on a 50A NEMA 14-50 outlet or 48A (11.5 kW) hardwired on a 60A circuit. That speed ensures your entire daily commute refills inside short overnight off-peak TOU windows ($0.12/kWh) rather than spilling into expensive daytime rates."
+    }
+  ],
+  "amazonProductIds": [
+    "emporia-level-2-ev-charger-48a",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/ev-vs-gas-at-5-00-per-gallon/",
+    "/home-vs-public-charging-comparisons/ev-vs-gas-at-5-50-per-gallon/",
+    "/home-vs-public-charging-comparisons/ev-vs-50-mpg-hybrid-prius-corolla-energy-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

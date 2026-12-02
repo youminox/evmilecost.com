@@ -1,0 +1,165 @@
+{
+  "slug": "v2-vs-v3-vs-v4-tesla-supercharger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/v2-vs-v3-vs-v4-tesla-supercharger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla v2 vs v3 vs v4 supercharger compatibility",
+  "title": "V2 vs. V3 vs. V4 Superchargers: Which Ones Accept Non-Tesla EVs?",
+  "seoTitle": "Tesla V2 vs. V3 vs. V4 Superchargers: Non-Tesla Access & kW Speeds",
+  "metaDescription": "Compare Tesla V2 (150 kW, Tesla-only), V3 (250 kW, adapter access) & V4 Superchargers: 800V curve, cable reach & $0.39–$0.56/kWh math in our calculator.",
+  "excerpt": "Only V3 and V4 Tesla Superchargers support non-Tesla EVs—older 150 kW V2 stalls remain strictly Tesla-only forever. Learn how to identify V2, V3, and V4 hardware from the driver's seat, avoid 800V speed bottlenecks, and compare $0.39–$0.56/kWh Supercharger rates against apartment Level 2 charging.",
+  "quickAnswer": "Non-Tesla CCS1 and NACS EVs can only charge at Tesla V3 (250 kW) and V4 (250–350+ kW) Superchargers—and only at V3/V4 sites opened to NACS partners in the Tesla app. Older V2 Superchargers (150 kW max, thick cable with a silver collar) use proprietary Tesla CAN-bus signaling and will never accept non-Tesla EVs, even with a UL 2252 NACS-to-CCS1 adapter. Using a non-Tesla on an open V3/V4 stall at 94% DCFC efficiency costs 12.4¢/mile at $0.39/kWh off-peak or 17.9¢/mile at $0.56/kWh peak, making off-peak or membership pricing critical for apartment drivers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide architectural daylight photograph of a modern US highway EV fast-charging hub showing tall white V4 Supercharger dispensers with long overhead-mounted cables next to sleek compact red-and-white V3 stalls, two different non-Tesla electric SUVs parked cleanly in stalls, crisp clear sky, photorealistic, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Comparison of tall V4 Supercharger stalls with longer cables beside compact V3 stalls at a US charging hub"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why V2 Superchargers Can Never Accept Non-Tesla Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "The single most common road-trip mistake non-Tesla drivers make after buying a NACS-to-CCS1 adapter is pulling up to an older V2 Supercharger site—often near older hotels or legacy Interstate exits—expecting it to authenticate. Hardware generation, not just adapter fit, determines whether a stall can talk to your car."
+    },
+    {
+      "type": "p",
+      "text": "Tesla **V2 Superchargers (150 kW max)** communicate exclusively over Tesla's legacy single-wire CAN-bus protocol and pair every two stalls (such as 1A and 1B) onto a shared power cabinet. Because V2 posts lack the Power Line Communication (PLC) hardware needed for **ISO 15118 / DIN 70121** CCS1 handshakes—and because non-Tesla access requires V3/V4 power-electronics isolation—no software update or UL 2252 adapter will ever unlock a V2 stall for a Ford, Rivian, GM, Hyundai, or Kia."
+    },
+    {
+      "type": "h2",
+      "text": "V2 vs. V3 vs. V4 Hardware, Cable Length & Speed Breakdown"
+    },
+    {
+      "type": "p",
+      "text": "Spotting the difference from your windshield takes five seconds once you know the physical cues: cable thickness, silver collar presence, pedestal height, and cable length."
+    },
+    {
+      "type": "table",
+      "caption": "Tesla V2 vs. V3 vs. V4 Supercharger Specs, Non-Tesla Compatibility & Real Charging Speeds",
+      "headers": [
+        "Feature",
+        "V2 Supercharger (Legacy)",
+        "V3 Supercharger",
+        "V4 Dispenser (V3 or V4 Cabinet)"
+      ],
+      "rows": [
+        [
+          "Visual Identification",
+          "White/red loop + thick black cable + silver metal collar at handle base",
+          "White/red loop + thin liquid-cooled cable (~6.5 ft), all-black handle",
+          "Tall solid white monolith (~6 ft) + long ~9.8 ft cable + card reader"
+        ],
+        [
+          "Peak Output & Voltage",
+          "150 kW max (shared A/B pair), ~400V DC",
+          "250 kW max (dedicated per stall), 400V–500V DC",
+          "250 kW (on V3 cabinet) or 350+ kW / up to 1,000V (on V4 cabinet)"
+        ],
+        [
+          "Communication Protocol",
+          "Legacy Tesla CAN-bus only",
+          "PLC (ISO 15118 / DIN 70121) + Tesla",
+          "PLC (ISO 15118) + NFC / credit card terminal"
+        ],
+        [
+          "Non-Tesla CCS1 Access",
+          "Never compatible",
+          "Yes (open sites) via UL 2252 NACS-to-CCS1 adapter",
+          "Yes (open sites) via adapter or built-in Magic Dock"
+        ],
+        [
+          "800V EV Speed (e.g., Ioniq 5 / EV6)",
+          "N/A (blocked)",
+          "~97–135 kW (car's internal DC boost limit on 400V bus)",
+          "~97–135 kW on V3 cabinets; up to 235–350 kW on native 800V+ V4 cabinets"
+        ],
+        [
+          "Non-Tesla Cable Reach",
+          "N/A",
+          "Short (~6.5 ft); often blocks adjacent stall for non-rear-left ports",
+          "Long (~9.8 ft); reaches driver or passenger ports without straddling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The V3+V4 Hybrid Pedestal Trap for 800V Drivers",
+      "text": "Many US sites installed during 2024–2026 feature tall white V4 dispensers wired to older 400V V3 power cabinets behind the fence. While the longer ~9.8 ft V4 cable eliminates parking straddling, an 800V vehicle like a Hyundai Ioniq 5, Kia EV6, or Porsche Taycan will still cap around 97–135 kW until Tesla upgrades that site's back-end cabinets to true 1,000V V4 hardware."
+    },
+    {
+      "type": "h2",
+      "text": "Adapter Safety, Cable Reach & Port Placement at V3 vs. V4 Stalls"
+    },
+    {
+      "type": "p",
+      "text": "When charging a non-Tesla CCS1 vehicle at an open V3 or V4 Supercharger, push a **UL 2252-compliant NACS-to-CCS1 adapter** rated for 500A Max / 1000V DC (such as the Lectron Vortex Plug) firmly onto the NACS handle before latching it to your vehicle. Always verify the adapter's dual-latch mechanism clicks securely—high-current 250 kW sessions generate significant heat if pins sit partially seated."
+    },
+    {
+      "type": "p",
+      "text": "On short-cable V3 pedestals (~6.5 ft), vehicles with front-left ports (Ford F-150 Lightning, Mustang Mach-E, Rivian R1T/R1S) or rear-right ports (Hyundai/Kia) often cannot park inside the painted lines to reach the cable without straddling the next stall. Tesla explicitly instructs drivers to use the rightmost stall or pull straight in where geometry allows without blocking two spaces if an end stall is free—while V4 dispensers solve this completely with ~9.8 ft side-mounted cables."
+    },
+    {
+      "type": "h2",
+      "text": "Supercharger Rates vs. Apartment Level 2 & Gas Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Even when a V3 or V4 site accepts your non-Tesla EV, pricing varies dramatically by time of day and whether you pay non-Tesla rack rates or subscribe to a monthly Tesla Supercharger membership. Modeling a **30 kWh/100 mi EV** at **94% DCFC efficiency** (versus **89% Level 2 efficiency**) shows why apartment drivers should never treat peak Supercharging as a default substitute for home or garage AC power."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Off-Peak DCFC ($0.39/kWh):** Stored energy costs $0.415/kWh, yielding **12.4¢/mile** in mild 65°F–75°F weather ($124.47 per 1,000 miles)—essentially tied with the US $3.45/gallon regular gas benchmark at 28 MPG (**12.3¢/mile**).",
+        "**Peak DCFC ($0.56/kWh):** Stored energy climbs to $0.596/kWh, pushing mild-weather cost to **17.9¢/mile** ($178.72 per 1,000 miles). In freezing 15°F–25°F winter weather (+28% energy penalty), peak Supercharging hits **22.9¢/mile**.",
+        "**Apartment Shared Level 2 ($0.29/kWh):** Dropping back to AC Level 2 at your building cuts driving cost to **9.8¢/mile** ($97.75 per 1,000 miles)—saving **$80.97 every 1,000 miles** versus peak V3/V4 DCFC."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Always Filter Inside the Tesla App Before Driving to a Site"
+    },
+    {
+      "type": "p",
+      "text": "Even among V3 stations, roughly 20% to 30% of older urban or high-congestion V3 locations remain restricted to Tesla vehicles only. Never rely on Google Maps or generic station pins when navigating with a NACS-to-CCS1 adapter: enter your exact vehicle make, model, and adapter status inside the Tesla app or your automaker's Plug & Charge navigation so excluded V2 and Tesla-only V3 sites are filtered out automatically. For long-term apartment charging economics, check our [208V vs. 240V apartment charging guide](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/) and [Tesla Model Y Supercharger compatibility breakdown](/ev-connector-standards-and-compatibility/tesla-model-y-long-range-supercharger-and-charger-compatibility/)."
+    },
+    {
+      "type": "cta",
+      "text": "Run your vehicle's exact mi/kWh efficiency, Supercharger peak vs. off-peak rates, and Tesla membership break-even in our EV Cost-Per-Mile and Membership Calculators."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use a Tesla Magic Dock or UL 2252 adapter at a V2 Supercharger?",
+      "a": "No. Tesla V2 Superchargers (150 kW max, thick cables with silver collars) do not contain the PLC communication hardware required for CCS1 or NACS-partner authentication, and Tesla has never retrofitted V2 stalls with Magic Docks. Only V3 and V4 sites listed as open to your brand in the Tesla app work."
+    },
+    {
+      "q": "Why does a V4 Supercharger sometimes charge my 800V Hyundai or Kia at only 100–135 kW?",
+      "a": "Many V4 dispensers deployed across the US are paired with 400V V3 power cabinets behind the site, limiting bus voltage to ~500V. An 800V E-GMP vehicle has to step up 400V input via its rear inverter boost stage, capping speeds around 97–135 kW until true 1,000V V4 cabinets are installed."
+    },
+    {
+      "q": "Do I need both a NACS-to-CCS1 adapter and a Tesla-to-J1772 adapter for road trips?",
+      "a": "Yes, if your non-Tesla EV uses CCS1. Your 500A/1000V NACS-to-CCS1 adapter unlocks V3 and V4 DC Superchargers along highways, whereas a separate 48A AC Tesla-to-J1772 adapter unlocks slower Level 2 Tesla Destination Chargers at hotels and apartment garages."
+    },
+    {
+      "q": "How do I know if a V3 Supercharger has a built-in Magic Dock?",
+      "a": "Filter for Charge Your Other EV inside the Tesla app without checking the I Have a NACS Adapter toggle. Sites equipped with Magic Dock show a built-in CCS1 release latch inside the upper holster that unlocks automatically when you initiate the stall in the app."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/",
+    "/ev-connector-standards-and-compatibility/extension-cord-awg-gauge-rules-for-ev-charging/",
+    "/ev-connector-standards-and-compatibility/tesla-model-y-long-range-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "slug": "blink-plus-membership-cost-per-kwh-and-fees",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/blink-plus-membership-cost-per-kwh-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "blink charging plus / apartment shared l2 cost per kwh",
+  "title": "Blink Charging Plus / Apartment Shared L2: Cost Per kWh, Session & Idle Fees",
+  "seoTitle": "Blink L2/DC Cost Per kWh: $0.39 Member vs. $0.49 Guest",
+  "metaDescription": "Blink Charging Plus ($0/mo) lowers $0.49/kWh guest rates to $0.39/kWh ($0.122/mi on L2) with $0.35/min idle fees. Compare public rates in our tool.",
+  "excerpt": "Complete US fee breakdown for Blink Charging Plus and Blink apartment shared Level 2 stations: $0/mo member pricing ($0.39/kWh) vs. guest taps ($0.49/kWh), $0.35/min idle penalties, and 89% L2 vs. 94% DCFC losses.",
+  "quickAnswer": "Blink Charging Plus / Apartment Shared L2 carries a $0.00/month membership fee and drops energy rates from $0.49/kWh (guest) to $0.39/kWh (member), with $0.00 session fees across J1772 and CCS1 plugs. At 89% Level 2 efficiency, a 3.6 mi/kWh SUV pays $121.72/month ($0.122/mi) for 1,000 mild miles as a Blink member versus $152.93/month ($0.153/mi) as a guest—though $0.35/minute ($21.00/hour) idle fees can erase those savings fast.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic interior photograph of a modern US residential apartment garage showing a charcoal wall-mounted Level 2 J1772 charging station beside a silver electric crossover plugged in overnight under warm LED ceiling fixtures, clean concrete columns, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric crossover charging at a wall-mounted Level 2 unit inside a US apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Blink Charging Plus Fee Structure: $0/Month Member vs. Guest Rates"
+    },
+    {
+      "type": "p",
+      "text": "Unlike EVgo PlusMAX ($12.99/month) or Electrify America Pass+ ($7.00/month), **Blink Charging Plus / Apartment Shared L2** does **not** charge a recurring monthly subscription (**$0.00/month**). Instead, Blink splits pricing strictly between registered **Blink Members ($0.39/kWh benchmark)** and **Guest / Credit-Card Tap drivers ($0.49/kWh benchmark)** across its Level 2 **J1772** and DC **CCS1** stations."
+    },
+    {
+      "type": "p",
+      "text": "Both tiers carry **$0.00 per-session connection fees** on standard configurations, making the **$0.10/kWh member discount** a pure gift to anyone who registers a free Blink app account or RFID card before plugging in. However, Blink properties frequently enable steep **$0.35/minute ($21.00/hour) idle fees** after charging finishes—turning an overnight apartment plug-in into an expensive mistake if the host enforces 24/7 occupancy billing."
+    },
+    {
+      "type": "table",
+      "caption": "Blink Charging Plus / Apartment Shared L2 Complete US Fee Breakdown",
+      "headers": [
+        "Pricing Component",
+        "Blink Guest (Tap / Non-Member)",
+        "Blink Member Account",
+        "Financial Impact (1,000 Mi/Mo, 3.6 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Monthly Membership Fee",
+          "$0.00/mo",
+          "$0.00/mo",
+          "Zero fixed cost; free app/RFID registration"
+        ],
+        [
+          "Level 2 / DC Energy Benchmark",
+          "$0.49/kWh",
+          "$0.39/kWh",
+          "Member saves $0.10/kWh ($31.21/mo on L2)"
+        ],
+        [
+          "Per-Session Connection Fee",
+          "$0.00/session",
+          "$0.00/session",
+          "No plug-in surcharge on standard tariffs"
+        ],
+        [
+          "Post-Charge Idle Fee",
+          "$0.35/min ($21/hr)",
+          "$0.35/min ($21/hr)",
+          "30 min/wk idle adds +$42.00/month"
+        ],
+        [
+          "Off-Peak Window Rules",
+          "Host property set",
+          "Host property set",
+          "Often flat 24/7 or overnight discount"
+        ],
+        [
+          "Connectors Supported",
+          "J1772 / CCS1",
+          "J1772 / CCS1",
+          "NACS EVs need a J1772-to-NACS adapter on L2"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why 89% Level 2 Efficiency Makes Blink $0.39/kWh Cost More Than DCFC $0.39/kWh"
+    },
+    {
+      "type": "p",
+      "text": "Most Blink apartment garage pedestals are **208V–240V Level 2 AC** stations operating at **89% wall-to-wheel efficiency (11% conversion loss)** inside your vehicle's onboard charger. By contrast, Blink's rarer **CCS1 DC fast chargers** operate at **94% efficiency (6% loss)**. That 5-percentage-point efficiency gap changes real per-mile costs:"
+    },
+    {
+      "type": "table",
+      "caption": "Blink Member ($0.39/kWh) vs. Guest ($0.49/kWh) Real Cost Per Mile Across Vehicles & Weather",
+      "headers": [
+        "Scenario (1,000 Miles / Month)",
+        "Charger Type & Eff.",
+        "Billed kWh",
+        "Blink Member ($0.39/kWh)",
+        "Blink Guest ($0.49/kWh)",
+        "Member Cost / Mi",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "Model 3 RWD (4.3 mi/kWh, Mild)",
+          "Blink L2 (89%)",
+          "261.3 kWh",
+          "$101.90/mo",
+          "$128.02/mo",
+          "$0.102/mi",
+          "Saves $21.31/mo"
+        ],
+        [
+          "Chevy Bolt EV (3.8 mi/kWh, Mild)",
+          "Blink L2 (89%)",
+          "295.7 kWh",
+          "$115.32/mo",
+          "$144.89/mo",
+          "$0.115/mi",
+          "Saves $7.89/mo"
+        ],
+        [
+          "Midsize SUV (3.6 mi/kWh, Mild)",
+          "Blink L2 (89%)",
+          "312.1 kWh",
+          "$121.72/mo",
+          "$152.93/mo",
+          "$0.122/mi",
+          "Saves $1.49/mo"
+        ],
+        [
+          "Midsize SUV (3.6 mi/kWh, Mild)",
+          "Blink DCFC (94%)",
+          "295.5 kWh",
+          "$115.25/mo",
+          "$144.80/mo",
+          "$0.115/mi",
+          "Saves $7.96/mo"
+        ],
+        [
+          "Midsize SUV + Hot Summer (+13%)",
+          "Blink L2 (89%)",
+          "352.7 kWh",
+          "$137.55/mo",
+          "$172.82/mo",
+          "$0.138/mi",
+          "Costs $14.34/mo more"
+        ],
+        [
+          "Midsize SUV + Freezing Winter (+28%)",
+          "Blink L2 (89%)",
+          "399.5 kWh",
+          "$155.81/mo",
+          "$195.76/mo",
+          "$0.156/mi",
+          "Costs $32.60/mo more"
+        ],
+        [
+          "Ioniq 5 AWD (3.1 mi/kWh, Mild)",
+          "Blink L2 (89%)",
+          "362.5 kWh",
+          "$141.37/mo",
+          "$177.61/mo",
+          "$0.141/mi",
+          "Costs $18.16/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Same $0.39/kWh Tag, $6.47/Month Difference",
+      "text": "At **$0.39/kWh**, a Blink Level 2 charger costs **$121.72/month ($0.122/mi)** per 1,000 miles in a 3.6 mi/kWh SUV because 89% efficiency demands **312.1 billed kWh**—whereas a **$0.39/kWh DC fast charger** (including Blink DC or [EVgo PlusMAX](/public-charging-networks-and-memberships/evgo-plusmax-membership-break-even/)) bills **295.5 kWh ($115.25/mo)** at 94% efficiency."
+    },
+    {
+      "type": "h2",
+      "text": "Host-Set Rates, Idle Traps, and Why PHEVs Lose Money on Blink"
+    },
+    {
+      "type": "p",
+      "text": "Because Blink allows apartment owners, hospitals, and municipal parking garages to set custom pricing—often to recover hardware leases—local Blink stations can vary significantly from the **$0.39/$0.49/kWh** benchmark. In addition, **208V commercial apartment panels** deliver roughly 6.0–6.6 kW rather than full 240V residential speeds, lengthening session times and raising the odds you stay plugged in past the idle-fee grace period."
+    },
+    {
+      "type": "p",
+      "text": "For **plug-in hybrid (PHEV)** drivers, $0.39/kWh Blink Level 2 charging is almost always a financial loss against **$3.45/gal regular gasoline**. A **Toyota RAV4 Prime (2.9 mi/kWh, 38 MPG)** burns **$0.091/mi** on gasoline (break-even **$0.234/kWh** on 89% L2) but pays **$0.151/mi** on $0.39/kWh Blink L2. Even an ultra-efficient **Toyota Prius Prime (4.0 mi/kWh, 52 MPG)** burns **$0.066/mi** on gas (break-even **$0.236/kWh** on L2) versus **$0.110/mi** on Blink."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Checklist to Avoid Blink Guest Surcharges & Idle Fines"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Create a free $0/month Blink Member account and order an RFID card",
+          "text": "Never tap a credit card at $0.49/kWh; a free Blink account immediately saves **$0.10/kWh ($31.21/month)**, and the physical RFID card activates basement garage units with zero cellular signal."
+        },
+        {
+          "name": "Verify exact grace periods before leaving a car overnight",
+          "text": "Check the station detail screen for **$0.35/minute idle fees** and ask property management whether overnight occupancy fees are waived between 11 PM and 7 AM."
+        },
+        {
+          "name": "Negotiate a Resident Group Rate Code with your landlord",
+          "text": "Apartment hosts can assign discounted resident pricing (**$0.22–$0.29/kWh**) to verified tenant accounts while keeping outside visitors at $0.39–$0.49/kWh."
+        },
+        {
+          "name": "Keep NACS and J1772 adapters ready so you can cross-shop cheaper plugs",
+          "text": "If your complex's Blink L2 rate sits at $0.39–$0.49/kWh, carrying a UL 2252 NACS-to-CCS1 adapter lets you pivot to $0.38/kWh off-peak Superchargers or [$0.28/kWh ChargePoint stalls](/public-charging-networks-and-memberships/chargepoint-network-cost-per-kwh-and-fees/)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Essential Adapters for Shared Blink L2 & Alternative Fast-Charge Stalls"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Unlocks Tesla V3/V4 Superchargers for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs whenever apartment Blink L2 stations charge more per mile than off-peak Superchargers.",
+        "**J1772 to NACS Adapter with Public Charger Security Lock Ring (80A Continuous / 250V AC, UL / IP54):** Connects NACS vehicles to ChargePoint, Blink, and FLO Level 2 stations while preventing unauthorized unplugging in busy apartment garages."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your apartment Blink kWh rate against EVgo, Tesla, and 120V outlets in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a Blink Charging Plus membership cost per month?",
+      "a": "Blink Charging Plus / Member access costs $0.00 per month. Registering a free Blink account cuts the benchmark rate from $0.49/kWh (guest credit card tap) to $0.39/kWh (member), saving $31.21 per 1,000 miles on an 89%-efficient Level 2 charger."
+    },
+    {
+      "q": "Why does $0.39/kWh on Blink Level 2 cost more than $0.39/kWh on DC fast charging?",
+      "a": "Level 2 AC charging averages 89% efficiency (11% loss in the car's onboard AC-to-DC charger), requiring 312.1 billed kWh ($121.72) for 1,000 miles in a 3.6 mi/kWh SUV. DC fast charging averages 94% efficiency (6% loss), needing 295.5 billed kWh ($115.25)."
+    },
+    {
+      "q": "How expensive are Blink idle fees in apartment garages?",
+      "a": "Where enabled by the property host, Blink idle fees run $0.35 per minute ($21.00/hour). Leaving your EV plugged in for 90 minutes after reaching full charge triggers $31.50 in penalties—wiping out an entire month of member rate savings."
+    },
+    {
+      "q": "Do NACS EVs need an adapter to use Blink apartment Level 2 chargers?",
+      "a": "Yes, most existing Blink apartment pedestals use SAE J1772 handles. NACS drivers need an 80A / 250V J1772-to-NACS adapter—ideally paired with a public security lock ring so neighbors cannot disconnect the handle mid-session."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/blink-plus-membership-apartment-driver-cost-review/",
+    "/public-charging-networks-and-memberships/chargepoint-network-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/chargepoint-network-apartment-driver-cost-review/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

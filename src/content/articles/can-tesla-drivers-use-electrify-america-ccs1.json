@@ -1,0 +1,184 @@
+{
+  "slug": "can-tesla-drivers-use-electrify-america-ccs1",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/can-tesla-drivers-use-electrify-america-ccs1/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "can tesla use electrify america ccs1 adapter",
+  "title": "How Tesla Drivers Use Electrify America & EVgo via CCS1 Adapters",
+  "seoTitle": "Tesla at Electrify America: CCS1 Adapter Support, Speed & Rate Math",
+  "metaDescription": "CCS-enabled Teslas can charge at Electrify America & EVgo using a CCS1-to-NACS adapter: compare $0.39–$0.56/kWh (12.4–17.9¢/mi) in our EV cost calculator.",
+  "excerpt": "Tesla owners can fast charge at Electrify America, EVgo, and ChargePoint CCS1 stations as long as the car has CCS Adapter Support enabled and uses a reverse CCS1-to-NACS DC adapter. Check vehicle ECU eligibility, 350A vs. 500A cable speed limits, and when EA Pass+ beats peak Supercharger pricing.",
+  "quickAnswer": "Yes—any Tesla with CCS Adapter Support enabled in its touchscreen software (standard on 2022–2026 Model S, 3, X, Y, and Cybertruck; optional service retrofit on older 2014–2021 units) can fast charge at Electrify America and EVgo using a CCS1-to-NACS DC adapter. Expect 140–250 kW peak speeds depending on whether the CCS1 stall uses a 350A or 500A cable. Comparing rates at 94% DCFC efficiency on a 30 kWh/100 mi vehicle, off-peak $0.39/kWh costs 12.4¢/mile versus 17.9¢/mile at peak $0.56/kWh—and an Electrify America Pass+ ($7/month) plan typically breaks even around 50 kWh/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Realistic daytime editorial photograph of a metallic gray Tesla sedan parked at an outdoor US public Electrify America CCS1 fast-charging station, thick liquid-cooled CCS1 cable connected via a compact black CCS1-to-NACS adapter to the rear left charge port, clean concrete island, soft overcast daylight, photorealistic, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Tesla sedan fast charging at a public CCS1 station using a CCS1-to-NACS DC adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How to Check Whether Your Tesla Supports CCS1 Fast Charging"
+    },
+    {
+      "type": "p",
+      "text": "Before purchasing a CCS1-to-NACS DC adapter for Electrify America, EVgo, or Ionna corridors, verify that your Tesla's charge port controller speaks Power Line Communication (PLC) over DIN 70121 / ISO 15118 rather than Tesla's legacy CAN-bus protocol alone. Most Teslas built from late 2021 onward include the PLC-capable ECU from the factory, whereas many 2014–2020 Model S, X, 3, and early Y builds require a Tesla Service Center Gen 4 charge port ECU retrofit."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Open Additional Vehicle Information on the center screen",
+          "text": "Tap Controls, then Software, and tap the blue Additional Vehicle Information link underneath your VIN and odometer."
+        },
+        {
+          "name": "Verify the CCS Adapter Support line item",
+          "text": "If it reads Enabled, your car is hardware-ready for CCS1 fast charging; if it reads Not Installed, schedule a mobile or service-center PLC ECU retrofit before buying an adapter."
+        },
+        {
+          "name": "Match the adapter direction to your port",
+          "text": "Tesla drivers need a CCS1-to-NACS adapter (female CCS1 receptacle to male NACS plug) for Electrify America DC stalls—never a NACS-to-CCS1 adapter like the Lectron Vortex Plug, which works in the opposite direction for non-Tesla cars at Superchargers."
+        },
+        {
+          "name": "Start the CCS1 session in the network app first",
+          "text": "At Electrify America or EVgo, plug the CCS1 handle into your adapter, authorize the stall inside the network app (to capture membership pricing), and then latch it into your Tesla port."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Direction Matters: CCS1-to-NACS vs. NACS-to-CCS1 vs. AC Adapters"
+    },
+    {
+      "type": "p",
+      "text": "Multi-EV households and apartment renters who switch between a Tesla and a non-Tesla EV often confuse adapter directions. A **NACS-to-CCS1 adapter** (such as the UL 2252-compliant Lectron Vortex Plug, rated 500A Max / 1000V DC) lets a non-Tesla CCS1 vehicle plug into a Tesla V3 or V4 Supercharger, while a **Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251 / IP65) lets a J1772 BEV or PHEV use a Tesla Wall Connector."
+    },
+    {
+      "type": "p",
+      "text": "Tesla drivers visiting third-party stations need the mirror image: a **CCS1-to-NACS DC adapter** for Electrify America and EVgo DC stalls, alongside the compact **J1772-to-NACS AC adapter** already included in most Tesla trunks for apartment, hotel, and ChargePoint Level 2 pedestals. Just as with non-Tesla kits, DC and AC adapters are never cross-compatible."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Amperage Limits Differ on 350 kW Electrify America Stalls",
+      "text": "Most Model 3 and Model Y packs run around 350V–400V, so charging speed equals battery voltage multiplied by charger amperage. On older 350A-limited CCS1 cables, a 400V Tesla tops out near 140–160 kW regardless of whether the cabinet says 150 kW or 350 kW. Newer liquid-cooled 500A Electrify America cables let compatible Teslas reach 200–250 kW, while the 800V Cybertruck draws high power even on 350A handles."
+    },
+    {
+      "type": "h2",
+      "text": "Electrify America vs. Tesla Supercharger Cost-Per-Mile Math"
+    },
+    {
+      "type": "p",
+      "text": "Adding CCS1 capability is not just about rural corridor backup—it lets apartment-dwelling Tesla drivers rate-shop between networks. In many US metros, peak Supercharger pricing reaches **$0.56/kWh**, while off-peak Superchargers or discounted Electrify America Pass+ stalls sit near **$0.39–$0.42/kWh** (and local municipal utility CCS1 fast chargers sometimes bill even less). Applying the **94% DCFC wall-to-wheel efficiency (6% loss)** reveals the exact cost per mile."
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Fast-Charging Cost Breakdown: Supercharger vs. Electrify America vs. Apartment L2 & Gas (30 kWh/100 mi Baseline)",
+      "headers": [
+        "Charging Scenario",
+        "Meter Rate ($/kWh)",
+        "Stored Cost/kWh (Eff.)",
+        "Mild Cost/Mile",
+        "Winter Cost/Mile (+28%)",
+        "Monthly Bill (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Peak Public DCFC (Supercharger or EA Rack)",
+          "$0.56/kWh",
+          "$0.596/kWh (94%)",
+          "17.9¢/mi",
+          "22.9¢/mi",
+          "$178.72/mo"
+        ],
+        [
+          "EA Pass+ Discounted Tier (~25% Off Peak)",
+          "$0.42/kWh + $7/mo",
+          "$0.447/kWh (94%)",
+          "13.4¢/mi",
+          "17.2¢/mi",
+          "$141.04/mo (incl. $7)"
+        ],
+        [
+          "Off-Peak Supercharger / Public DCFC",
+          "$0.39/kWh",
+          "$0.415/kWh (94%)",
+          "12.4¢/mi",
+          "15.9¢/mi",
+          "$124.47/mo"
+        ],
+        [
+          "Apartment Shared Garage Level 2 (J1772 Adapter)",
+          "$0.29/kWh",
+          "$0.326/kWh (89%)",
+          "9.8¢/mi",
+          "12.5¢/mi",
+          "$97.75/mo"
+        ],
+        [
+          "US Regular Gasoline Benchmark (28 MPG)",
+          "$3.45/gal",
+          "N/A (ICE)",
+          "12.3¢/mi",
+          "13.5¢/mi (est. cold)",
+          "$123.21/mo"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The numbers highlight a critical financial boundary for Tesla apartment renters: paying **$0.56/kWh** peak DCFC costs **17.9¢/mile**, which is **5.6¢/mile more expensive than a 28 MPG gas car at $3.45/gallon (12.3¢/mile)**. Moving those sessions to an off-peak $0.39/kWh stall drops your cost to **12.4¢/mile**, while shifting baseline charging to a $0.29/kWh apartment garage J1772 pedestal (using Tesla's AC J1772-to-NACS adapter) saves **$80.97 every 1,000 miles** compared with peak fast charging."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even: When EA Pass+ Pays for Itself"
+    },
+    {
+      "type": "p",
+      "text": "If an apartment Tesla driver cannot charge at home and relies on Electrify America because nearby stalls sit off-highway with shorter lines, the $7/month Pass+ subscription typically cuts per-kWh pricing by roughly 25% (for example, from $0.56/kWh down to $0.42/kWh—a $0.14/kWh savings). Dividing $7.00 by $0.14/kWh gives a **break-even of just 50 kWh per month**, or roughly one full 20%-to-80% Model Y Long Range charge. At 1,000 miles/month (319.1 billed DCFC kWh), Pass+ nets **$37.68/month after the $7 fee**."
+    },
+    {
+      "type": "h2",
+      "text": "208V Apartment Pedestals & GFCI Caveats on Third-Party Trips"
+    },
+    {
+      "type": "p",
+      "text": "When using third-party AC J1772 stations at apartment garages or commercial lots, remember that commercial three-phase power runs at 208V instead of residential 240V—a **13.3% speed reduction** we break down in our [208V vs. 240V apartment charging guide](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/). If you ever plug a portable Mobile Connector into a newer 240V garage receptacle and encounter sudden shutoffs, check our [GFCI breaker nuisance-tripping fix](/ev-connector-standards-and-compatibility/gfci-breaker-tripping-with-portable-ev-chargers/) and [onboard AC charger limit guide](/ev-connector-standards-and-compatibility/ac-onboard-charger-limits-7kw-11kw-19kw/)."
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact Supercharger vs. Electrify America Pass+ monthly break-even and compare DC fast charging against apartment Level 2 rates in our EV Cost-Per-Mile and Membership Calculators."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does every Tesla come ready to use an Electrify America CCS1 adapter?",
+      "a": "No. Most 2022–2026 Teslas come with CCS Adapter Support enabled from the factory, whereas many 2014–2021 Model S, 3, X, and early Y builds lack the PLC communication chip. Always check Controls > Software > Additional Vehicle Information on your screen before ordering an adapter."
+    },
+    {
+      "q": "Can I use a NACS-to-CCS1 adapter backward on a Tesla at Electrify America?",
+      "a": "No. Adapters are strictly directional because the plug housing and locking latches differ on each side. A NACS-to-CCS1 adapter (like the Lectron Vortex Plug) fits non-Tesla CCS1 cars at Superchargers, while a Tesla needs a CCS1-to-NACS adapter at Electrify America or EVgo."
+    },
+    {
+      "q": "Why does my Model 3 or Model Y charge slower on some 350 kW Electrify America stalls than on V3 Superchargers?",
+      "a": "A 350 kW CCS1 charger only delivers 350 kW to 800V vehicles. Because most Model 3 and Model Y packs operate near 350V–400V, their peak kW depends on the CCS1 cable's amp limit—around 140–175 kW on 350A cables or up to ~250 kW on 500A liquid-cooled handles."
+    },
+    {
+      "q": "Will Electrify America Plug & Charge work on my Tesla with an adapter?",
+      "a": "Not natively. Because Teslas use a passive CCS1-to-NACS adapter and do not enroll in Electrify America's OEM ISO 15118 Plug & Charge certificate program, you must initiate the session in the Electrify America app or tap-to-pay at the kiosk. EVgo Autocharge+, however, can enroll most CCS-enabled Teslas by vehicle MAC address."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/ac-onboard-charger-limits-7kw-11kw-19kw/",
+    "/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/",
+    "/ev-connector-standards-and-compatibility/gfci-breaker-tripping-with-portable-ev-chargers/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

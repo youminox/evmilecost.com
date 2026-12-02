@@ -1,0 +1,275 @@
+{
+  "slug": "charging-membership-math-300-miles-60kwh-compact-ev",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/charging-membership-math-300-miles-60kwh-compact-ev/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging membership worth it at 300 miles 60kwh compact ev",
+  "title": "Is a Charging Membership Worth It at 300 Miles/Month (60 kWh Compact EV)?",
+  "seoTitle": "300 Mi/Mo EV Membership Math (60 kWh Compact EV): EA, Tesla & EVgo",
+  "metaDescription": "60 kWh Compact EV at 300 mi/mo needs 84.0 kWh/mo DCFC: EA Pass+ saves $4.76/mo while Tesla ($12.99) loses $1.23. Run your break-even in our calculator.",
+  "excerpt": "See whether Electrify America Pass+, Tesla Supercharger Membership, or EVgo PlusMAX actually saves money for a 60 kWh Compact EV driven 300 miles per month. Compare exact 94% DCFC wall-loss math, 50/50 network split penalties, and $0/month alternatives.",
+  "quickAnswer": "At 300 miles per month in a 60 kWh Compact EV (3.8 mi/kWh), you need 84.0 billed kWh/month on DC fast charging (94% efficiency). Electrify America Pass+ ($7.00/mo) is the only clearly profitable paid plan at 100% single-network loyalty, saving $4.76/month ($42.27 vs. $47.03) and lowering cost to $0.141/mile; EVgo PlusMAX nets $2.43/month across two sessions, while Tesla's $12.99 Non-Tesla Membership loses $1.23/month because 84.0 kWh falls short of its 92.8 kWh break-even threshold.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-morning shot of a compact blue electric hatchback parked at a US suburban retail DC fast charging pedestal, thick fast-charging cable plugged into the front fender port under crisp partly cloudy daylight, low three-quarter front angle, clean asphalt parking bay, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Compact blue electric hatchback plugged into a US public DC fast charger on a crisp morning"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Monthly kWh Demand & 94% DCFC Wall-Loss Math for a 60 kWh Compact EV"
+    },
+    {
+      "type": "p",
+      "text": "Light-commute apartment renters and second-car EV households driving **300 miles per month** (~70 miles per week) sit in the most deceptive public-charging bracket in the United States. At **3.8 mi/kWh**—typical for a **60 kWh Compact EV** such as a Tesla Model Y RWD, Chevrolet Bolt EV/EUV, Hyundai Kona Electric, or Kia Niro EV—driving 300 miles consumes **78.95 kWh** of stored battery energy (`26.3 kWh/100 mi`)."
+    },
+    {
+      "type": "p",
+      "text": "Because public DC fast chargers (DCFC) bill for electricity metered at the dispenser cabinet rather than what lands inside your battery cells, you must divide vehicle consumption by **94% DCFC charging efficiency (6% wall-to-wheel loss)**. That brings mild-weather (**65°F–75°F**) monthly billed demand to exactly **83.99 kWh/month** (~**84.0 kWh**, or `28.00 kWh/100 mi` at the dispenser). For a 60 kWh pack, a standard **20%–80% session** stores **36.0 kWh** (~**136.8 miles** of range) and bills **38.30 kWh**—meaning 300 miles/month requires roughly **2.19 sessions** (two routine 20%–80% stops plus a small top-up)."
+    },
+    {
+      "type": "h2",
+      "text": "EA Pass+ vs. Tesla Non-Tesla vs. EVgo PlusMAX at 300 Miles/Month"
+    },
+    {
+      "type": "p",
+      "text": "Every paid fast-charging plan trades a fixed monthly subscription for a per-kWh discount and, on EVgo, a waived **$0.99 per-session fee**. At just **84.0 billed kWh/month**, high fixed fees punish low-mileage compact EVs immediately unless 100% of your charging lands on a single network:"
+    },
+    {
+      "type": "table",
+      "caption": "300 Mi/Mo Membership ROI Matrix — 60 kWh Compact EV (3.8 mi/kWh, 84.0 Billed DCFC kWh/Mo)",
+      "headers": [
+        "Network & Plan",
+        "Monthly Fee",
+        "Pay-As-You-Go Bill",
+        "Member Total Bill",
+        "Net Monthly Savings",
+        "Member Cost / Mile"
+      ],
+      "rows": [
+        [
+          "Electrify America Pass+ ($0.56 → $0.42)",
+          "$7.00",
+          "$47.03",
+          "$42.27",
+          "+$4.76/mo",
+          "$0.141/mi"
+        ],
+        [
+          "EVgo PlusMAX ($0.55+$0.99 → $0.39, 2 sess)",
+          "$12.99",
+          "$48.17",
+          "$45.74",
+          "+$2.43/mo",
+          "$0.152/mi"
+        ],
+        [
+          "EVgo Plus ($0.55+$0.99 → $0.47, 2 sess)",
+          "$6.99",
+          "$48.17",
+          "$46.46",
+          "+$1.71/mo",
+          "$0.155/mi"
+        ],
+        [
+          "Tesla Non-Tesla ($0.52 → $0.38)",
+          "$12.99",
+          "$43.67",
+          "$44.90",
+          "-$1.23/mo (Loss)",
+          "$0.150/mi"
+        ],
+        [
+          "IONNA Rechargery ($0/mo @ $0.44/kWh)",
+          "$0.00",
+          "$36.95",
+          "$36.95",
+          "Cheapest DCFC",
+          "$0.123/mi"
+        ],
+        [
+          "Apartment Shared L2 ($0/mo @ $0.29/kWh, 89% eff)",
+          "$0.00",
+          "$25.72",
+          "$25.72",
+          "Cheapest Renter Option",
+          "$0.086/mi"
+        ],
+        [
+          "28 MPG Gas Car Baseline ($3.45/gal)",
+          "$0.00",
+          "$36.96",
+          "$36.96",
+          "Parity Benchmark",
+          "$0.123/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two sharp conclusions jump off the table. First, **Electrify America Pass+ ($7.00/month)** clears its **50.0 kWh** break-even threshold easily, returning **+$4.76/month** (**$57.12/year**) if every kilowatt-hour comes from EA stalls. Second, **Tesla's $12.99 Non-Tesla Membership** actually **loses $1.23/month** at 300 miles because its **92.8 kWh** break-even sits 8.8 kWh above a compact EV's mild-weather demand. Note that native Tesla NACS owners receive owner-tier rates without paying the $12.99 fee, whereas CCS1 drivers paying $12.99 are better off paying Tesla's **$0.52/kWh** non-member rate (`$43.67/month`) than subscribing."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why $0/Month Networks Beat Every Paid Plan at 300 Miles/Month",
+      "text": "Even with **EA Pass+** active, paying **$42.27/month ($0.141/mi)** still trails a 28 MPG gasoline compact at **$3.45/gal ($36.96/month, $0.123/mi)** and loses to **$0/month IONNA Rechargery ($36.95/month)** or **Apartment Shared Level 2 ($25.72/month at 89% efficiency)**. At 300 miles/month, finding a single free-account L2 or off-peak **$0.39/kWh** DCFC site (`$32.76/month`) saves more than any subscription."
+    },
+    {
+      "type": "h2",
+      "text": "50/50 Network Split Risk & Seasonal Climate Shifts (+13% Summer / +28% Winter)"
+    },
+    {
+      "type": "p",
+      "text": "Pure single-network math assumes you never plug in elsewhere—yet real apartment drivers frequently split half their miles at an office Level 2 plug, grocery station, or rival fast charger. If just **50% of your 300 miles (42.0 billed kWh)** shifts off your subscribed network, **every paid plan turns cash-negative**: EA Pass+ drops to **-$1.12/month**, EVgo PlusMAX falls to **-$5.28/month** (even with one $0.99 session fee waived), and Tesla Non-Tesla bleeds **-$7.11/month**."
+    },
+    {
+      "type": "p",
+      "text": "Weather swings push the math in the opposite direction. Hot summer A/C (`95°F+`, **1.13x** multiplier) raises monthly billed DCFC energy to **94.9 kWh**, nudging Tesla Non-Tesla barely past break-even (**+$0.30/month**). Freezing winter (`15°F–25°F`, **1.28x** multiplier) pushes demand to **107.5 kWh/month**, making EA Pass+ net **+$8.05/month** and Tesla net **+$2.06/month**—provided you keep 100% of your winter stops on that network."
+    },
+    {
+      "type": "table",
+      "caption": "Climate & 50/50 Split-Network Sensitivity at 300 Mi/Mo (60 kWh Compact EV)",
+      "headers": [
+        "Scenario",
+        "Billed DCFC kWh/Mo",
+        "EA Pass+ Net ROI",
+        "Tesla Non-Tesla Net ROI",
+        "EVgo PlusMAX Net ROI",
+        "Recommended Strategy"
+      ],
+      "rows": [
+        [
+          "Mild (65°F–75°F · 100% Loyal)",
+          "84.0 kWh",
+          "+$4.76/mo",
+          "-$1.23/mo",
+          "+$2.43/mo (2 sess)",
+          "EA Pass+ or $0/mo IONNA / Off-Peak"
+        ],
+        [
+          "Hot Summer A/C (95°F+ · +13%)",
+          "94.9 kWh",
+          "+$6.29/mo",
+          "+$0.30/mo",
+          "+$4.17/mo (2 sess)",
+          "EA Pass+ ($7) or EVgo PlusMAX if loyal"
+        ],
+        [
+          "Freezing Winter (15°F–25°F · +28%)",
+          "107.5 kWh",
+          "+$8.05/mo",
+          "+$2.06/mo",
+          "+$6.19/mo (3 sess)",
+          "Subscribe winter-only, cancel in spring"
+        ],
+        [
+          "Mild 50/50 Split (42.0 kWh on Plan)",
+          "42.0 kWh on plan",
+          "-$1.12/mo",
+          "-$7.11/mo",
+          "-$5.28/mo (1 sess)",
+          "Cancel all paid memberships; pay-as-you-go"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Off-Peak Timing, Idle Penalties & EVgo Plus vs. PlusMAX Crossover"
+    },
+    {
+      "type": "p",
+      "text": "Before paying **$7.00 or $12.99/month**, check two easy leaks that erase a full month of membership savings on a compact EV:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**EVgo Plus ($6.99) vs. PlusMAX ($12.99) Crossover:** PlusMAX beats EVgo Plus above **75.0 kWh/month** (`$6.00 ÷ $0.08/kWh`). At **84.0 kWh/month**, PlusMAX costs **$45.74** versus **$46.46** on Plus—never pick mid-tier EVgo Plus if you use EVgo for all 300 miles.",
+        "**Single-Session Idle Traps:** A 60 kWh compact EV finishes a 20%–80% stop in roughly 25–38 minutes. Lingering just 10 minutes past grace triggers **$4.00 at EA ($0.40/min)**, **$5.00 at EVgo ($0.50/min)**, or **$10.00 at Tesla ($1.00/min)**—wiping out an entire month's **$4.76** Pass+ profit.",
+        "**Plug & Charge Billing Conflicts:** If your compact EV supports automaker Plug & Charge, disable it or initiate sessions inside the EA or Tesla app first so the charger bills your member wallet instead of guest retail rates."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware Minimum-Spend Rounding on 2 Monthly Stops",
+      "text": "If you take **zero road trips** and only fast-charge twice in a 30-day month—or cover 80 miles via a friend's 120V outlet—your EA volume drops near **55–60 kWh**, shrinking Pass+ net profit to under **$1.50/month**. Skip auto-renew unless both monthly charges consistently hit EA stalls."
+    },
+    {
+      "type": "h2",
+      "text": "Cross-Network Adapter Hardware: Avoiding Expensive Single-Plug Traps"
+    },
+    {
+      "type": "p",
+      "text": "For 300-mile/month compact EV drivers, carrying the right DC adapter prevents getting stranded at a **$0.56/kWh** guest station when a **$0.39/kWh** off-peak Tesla V3/V4 or **$0.44/kWh** IONNA stall sits two miles away:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Unlocks Tesla V3/V4 Superchargers for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs with dual mechanical interlocks.",
+        "**Lectron CCS1 to Tesla/NACS Adapter (500A Max / 1000V DC, CE / FCC / IP55):** Allows NACS vehicles to pull up to **250 kW** at Electrify America, EVgo, IONNA, and state-funded CCS1 stations whenever off-peak CCS1 pricing undercuts local Superchargers."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Membership Decision Playbook for 300 Mi/Mo Compact EVs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check for Apartment L2, Curbside FLO, or IONNA first",
+          "text": "If you can capture **$0.25–$0.34/kWh** Level 2 (`$22–$30/mo`) or **$0.44/kWh** IONNA DCFC (`$36.95/mo`), skip every paid monthly membership."
+        },
+        {
+          "name": "Verify 100% network exclusivity before subscribing",
+          "text": "Only buy **Electrify America Pass+ ($7.00)** if at least **65–84 kWh/month** will definitively hit EA dispensers—yielding **+$4.76/month** in mild weather and **+$8.05/month** in freezing winter."
+        },
+        {
+          "name": "Skip Tesla Non-Tesla ($12.99) outside winter",
+          "text": "At **84.0 kWh/month**, paying Tesla's **$0.52/kWh** guest rate (`$43.67`) beats paying **$12.99 + $0.38/kWh** (`$44.90`). Only activate Tesla's plan during **15°F–25°F** winter months or road-trip months."
+        },
+        {
+          "name": "Set a calendar reminder before day 28",
+          "text": "Use [our membership hub](/public-charging-networks-and-memberships/) rules and pause subscriptions before vacation months or low-mile stretches so idle fees or unused renewals never erode your gains."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact compact EV efficiency, local station rates, and monthly miles into our **EV Charging Membership Break-Even Calculator** or **Home vs. Public Charging Comparator** to see your personalized monthly savings."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Electrify America Pass+ worth it for a 60 kWh EV driven 300 miles per month?",
+      "a": "Yes, if nearly all 300 miles are charged at Electrify America. At 3.8 mi/kWh and 94% DCFC efficiency, 300 miles requires 84.0 billed kWh/month, which saves $4.76/month net on EA Pass+ ($42.27 vs. $47.03 pay-as-you-go). If you split half your charging onto another network or a workplace Level 2 plug, Pass+ loses $1.12/month."
+    },
+    {
+      "q": "Why does Tesla's $12.99 Non-Tesla Membership lose money at 300 miles/month?",
+      "a": "Tesla's Non-Tesla plan charges $12.99/month to cut rates by an average $0.14/kWh ($0.52 to $0.38/kWh), which sets its exact break-even at 92.8 billed kWh/month. A 60 kWh compact EV driven 300 miles in mild weather only pulls 84.0 billed kWh/month—leaving you $1.23 behind unless freezing winter driving pushes demand past 93 kWh."
+    },
+    {
+      "q": "Can a compact CCS1 EV use a UL 2252 NACS-to-CCS1 adapter at all Tesla Superchargers?",
+      "a": "No. A UL 2252-compliant NACS-to-CCS1 adapter works only at partner-enabled Tesla V3 and V4 Superchargers (250 kW+ cabinets) and Magic Dock stalls. Legacy V2 150 kW Superchargers use proprietary signaling and will not charge CCS1 vehicles even with an adapter."
+    },
+    {
+      "q": "How much does Level 2 apartment charging save vs. DCFC memberships at 300 miles/month?",
+      "a": "At 89% Level 2 efficiency, 300 miles in a 3.8 mi/kWh compact EV bills 88.7 kWh/month. At a $0.29/kWh shared apartment garage L2 rate, your total bill is just $25.72/month ($0.086/mi)—saving $16.55/month compared to EA Pass+ ($42.27) and beating a 28 MPG gas car ($36.96/month)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "tesla-ccs1-to-nacs-adapter"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/charging-membership-math-300-miles-120kwh-electric-truck-suv/",
+    "/public-charging-networks-and-memberships/charging-membership-math-500-miles-60kwh-compact-ev/",
+    "/public-charging-networks-and-memberships/charging-membership-math-500-miles-120kwh-electric-truck-suv/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

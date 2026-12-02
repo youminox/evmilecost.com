@@ -1,0 +1,305 @@
+{
+  "slug": "bmw-ix-xdrive50-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/bmw-ix-xdrive50-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "bmw ix xdrive50 tesla supercharger and nacs compatibility",
+  "title": "BMW iX xDrive50 Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "BMW iX xDrive50 Supercharger, CCS1 & Adapter Compatibility",
+  "metaDescription": "BMW iX xDrive50 runs CCS1 (11.0 kW AC, 195 kW DC) and Tesla V3/V4 Superchargers via UL 2252 adapter. Check 105.2 kWh charge times and our EV calculator.",
+  "excerpt": "Navigate charging compatibility for the 105.2 kWh BMW iX xDrive50 across CCS1 networks, Tesla V3/V4 Superchargers via UL 2252 NACS-to-CCS1 adapters, and 11.0 kW AC wallboxes. Includes NEMA 80% NEC charge times and $0.048–$0.272/mile math.",
+  "quickAnswer": "The BMW iX xDrive50 uses a native CCS1 port rated for 11.0 kW AC and up to 195 kW DC fast charging, unlocking Tesla V3/V4 Superchargers with a UL 2252 compliant 500A/1000V NACS-to-CCS1 DC adapter (and Tesla Wall Connectors via a separate 48A/250V NACS-to-J1772 AC adapter). Its 105.2 kWh pack stores 63.1 kWh for 20%–80% (67.13 kWh DC metered, $25.51 at $0.38/kWh Tesla Member or $0.144/mi), restoring 176.7 mild miles.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear view of a dark bronze luxury electric SUV parked at a spacious US highway V4 Supercharger station under clear midday sunlight, NACS-to-CCS1 adapter locked cleanly into the rear-right fender port, modern concrete island and desert mountain backdrop, zero text, zero words, zero logos, zero watermarks",
+    "alt": "BMW iX xDrive50 luxury electric SUV charging at a US V4 Supercharger via NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "BMW iX xDrive50 Charging Port & Supercharger Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "Equipped with a massive **105.2 kWh usable battery pack**, the **BMW iX xDrive50** carries a native **CCS1 (Combo 1)** charging inlet on the rear passenger-side quarter panel. The upper **SAE J1772** port accepts up to **11.0 kW AC** (~46A–48A continuous at 240V), while the lower DC pins deliver up to **195 kW peak DC fast charging**."
+    },
+    {
+      "type": "p",
+      "text": "With BMW's **adapter** Supercharger access status, iX xDrive50 owners can fast charge across **Tesla V3 and V4 Superchargers** using a **UL 2252 compliant 500A / 1,000V NACS-to-CCS1 DC adapter** (plus **Magic Dock** stalls without an adapter). For **Tesla Wall Connectors and Destination Chargers**, a separate **48A / 250V NACS-to-J1772 AC adapter** lets the iX pull its full **11.0 kW AC** rate on 48A Tesla pedestals."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 120V Level 1 Outlets Are Emergency-Only for a 105.2 kWh iX",
+      "text": "Because a 20%–80% fill requires **63.1 kWh stored** (**74.24 kWh** wall draw at 85% L1 efficiency), a standard 120V/15A **NEMA 5-15** outlet (12A = 1.44 kW) takes **51.6 hours**—over two full days—to finish 20%–80%, adding just ~3.4 miles/hour. Apartment iX drivers without 240V garage outlets must anchor on **shared 208V/240V Level 2** or **V3/V4 Superchargers**."
+    },
+    {
+      "type": "h2",
+      "text": "80% NEC Outlet Rules & 11.0 kW vs. 9.6 kW Level 2 Times"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging cannot exceed **80% of circuit breaker capacity**. On a **50A NEMA 14-50** portable charger (40A max = **9.60 kW** wall draw, **8.54 kW** stored at **89% Level 2 efficiency**), the iX xDrive50 finishes **20%–80% (63.1 kWh)** in **7.4 hours**—easily overnight. Upgrading to a **48A hardwired wallbox on a 60A circuit** (or a 48A Tesla Wall Connector with a 48A NACS-to-J1772 adapter) hits the iX's full **11.0 kW AC** rate (**9.79 kW stored**), cutting 20%–80% to **6.4 hours**."
+    },
+    {
+      "type": "p",
+      "text": "In commercial apartment garages wired on **208V three-phase power**, a 40A station delivers **8.32 kW wall power** (**7.40 kW stored**), stretching 20%–80% to **8.5 hours**. Meanwhile, a **30A NEMA 14-30 dryer outlet** capped at 24A (5.76 kW wall / 5.13 kW stored) needs **12.3 hours** for a full 20%–80% recovery."
+    },
+    {
+      "type": "table",
+      "caption": "BMW iX xDrive50 Charging Speeds & 20%–80% Recovery Times (63.1 kWh Stored / 176.7 Mild Miles)",
+      "headers": [
+        "Outlet / Charger Setup",
+        "Circuit & 80% NEC Amps",
+        "Wall Power Drawn",
+        "Battery Power (Eff.)",
+        "20%–80% Time (63.1 kWh)",
+        "Miles Added / Hour (2.8 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "120V / 15A (12A max)",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "51.6 hours",
+          "~3.4 mi/hr"
+        ],
+        [
+          "NEMA 6-20 (Garage 240V)",
+          "240V / 20A (16A max)",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "18.5 hours",
+          "~9.6 mi/hr"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "240V / 30A (24A max)",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "12.3 hours",
+          "~14.4 mi/hr"
+        ],
+        [
+          "Apartment Shared L2 (208V)",
+          "208V / 50A (40A max)",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "8.5 hours",
+          "~20.7 mi/hr"
+        ],
+        [
+          "NEMA 14-50 Portable (240V)",
+          "240V / 50A (40A max)",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "7.4 hours",
+          "~23.9 mi/hr"
+        ],
+        [
+          "Hardwired 48A / Tesla WC (240V)",
+          "240V / 60A (46–48A car cap)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "6.4 hours",
+          "~27.4 mi/hr"
+        ],
+        [
+          "V3/V4 Supercharger or 350 kW CCS1",
+          "400V DC / 500A",
+          "Up to 195 kW",
+          "Tapered curve (94%)",
+          "~34–39 minutes",
+          "~270–310 mi/hr avg"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "105.2 kWh Pack Economics: Single-Stop Membership Break-Evens"
+    },
+    {
+      "type": "p",
+      "text": "Rated at **2.8 mi/kWh** (**35.7 kWh/100 mi**), a **20%–80% charge (63.1 kWh stored)** adds **176.7 mild miles**, **156.4 miles** in **95°F+ summer heat** (+13% penalty), and **138.0 miles** in **15°F–25°F winters** (+28% penalty). Because of the large battery capacity, a single 20%–80% DCFC fill draws **67.13 kWh** at the dispenser (**94% efficiency**), versus **70.90 kWh** on Level 2."
+    },
+    {
+      "type": "p",
+      "text": "That high per-stop kWh volume makes fast-charging memberships pay off remarkably fast. **Electrify America Pass+ ($7.00/mo, $0.42/kWh)** drops a stop from **$37.59** to **$28.19**—saving **$9.40 on stop #1** alone (clearing its 50.0 kWh break-even immediately). Likewise, **Tesla Non-Tesla Membership ($12.99/mo, $0.38/kWh)** cuts a stop from **$34.91** to **$25.51**—saving **$9.40 per stop** so just two monthly stops net **$5.81** ahead. Compared against a 28-MPG luxury SUV burning **$4.15/gal premium fuel ($0.148/mile)**, the iX beats gas on **$0.29/kWh apartment L2 ($0.116/mi)** and **Tesla Member DCFC ($0.144/mi)**."
+    },
+    {
+      "type": "table",
+      "caption": "BMW iX xDrive50 20%–80% Cost & Seasonal $/Mile (2.8 mi/kWh EPA)",
+      "headers": [
+        "Charging Tier / Network",
+        "Posted Rate",
+        "20%–80% Session Cost",
+        "Mild $/mi (2.80 mi/kWh)",
+        "Hot Summer +13% (2.48 mi/kWh)",
+        "Freezing Winter +28% (2.19 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (89% L2)",
+          "$0.12/kWh",
+          "$8.51 (70.90 kWh)",
+          "$0.048/mi",
+          "$0.054/mi",
+          "$0.062/mi"
+        ],
+        [
+          "US Residential Avg (89% L2)",
+          "$0.17/kWh",
+          "$12.05 (70.90 kWh)",
+          "$0.068/mi",
+          "$0.077/mi",
+          "$0.087/mi"
+        ],
+        [
+          "Apartment Shared L2 (89% L2)",
+          "$0.29/kWh",
+          "$20.56 (70.90 kWh)",
+          "$0.116/mi",
+          "$0.132/mi",
+          "$0.149/mi"
+        ],
+        [
+          "Public Curbside L2 (89% L2)",
+          "$0.34/kWh",
+          "$24.11 (70.90 kWh)",
+          "$0.136/mi",
+          "$0.154/mi",
+          "$0.175/mi"
+        ],
+        [
+          "Tesla Member ($12.99/mo, 94% DC)",
+          "$0.38/kWh",
+          "$25.51 (67.13 kWh)",
+          "$0.144/mi",
+          "$0.163/mi",
+          "$0.185/mi"
+        ],
+        [
+          "Public DCFC Off-Peak (94% DC)",
+          "$0.39/kWh",
+          "$26.18 (67.13 kWh)",
+          "$0.148/mi",
+          "$0.167/mi",
+          "$0.190/mi"
+        ],
+        [
+          "EA Pass+ ($7.00/mo, 94% DC)",
+          "$0.42/kWh",
+          "$28.19 (67.13 kWh)",
+          "$0.160/mi",
+          "$0.180/mi",
+          "$0.204/mi"
+        ],
+        [
+          "Tesla Non-Member (94% DC)",
+          "$0.52/kWh",
+          "$34.91 (67.13 kWh)",
+          "$0.198/mi",
+          "$0.223/mi",
+          "$0.253/mi"
+        ],
+        [
+          "Public DCFC Peak (94% DC)",
+          "$0.56/kWh",
+          "$37.59 (67.13 kWh)",
+          "$0.213/mi",
+          "$0.240/mi",
+          "$0.272/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Thermal Safety at Sustained 195 kW / ~480A Loads",
+      "text": "Because the iX xDrive50 pulls **67.13 kWh** per 20%–80% DC session near 480A–500A at 400V, adapter pins stay under high current longer than smaller crossovers. Only use a **UL 2252 compliant 500A / 1,000V DC** NACS-to-CCS1 adapter with dual thermal cutoff protection—never uncertified budget couplers."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware & Adapters for the BMW iX xDrive50"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant):** Supports sustained 480A–500A loads to unlock Tesla V3 and V4 Superchargers at up to 195 kW.",
+        "**Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65):** Pairs with 48A Tesla Wall Connectors to deliver full 11.0 kW AC speed overnight.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Delivers 9.60 kW on NEMA 14-50 garage plugs or 12A 120V backup trickle charging.",
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Bridges wide SUV parking bays when apartment L2 pedestals are blocked.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI):** Keeps heavy SUV tires at exact cold PSI to prevent premature shoulder wear and 4%–8% range loss."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Strategy for BMW iX xDrive50 Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize 40A–48A Level 2 over 120V outlets",
+          "text": "With 63.1 kWh needed for 20%–80%, install a 50A–60A 240V circuit or lease an apartment bay with 208V/240V shared Level 2."
+        },
+        {
+          "name": "Pair V3/V4 Superchargers with a UL 2252 NACS-to-CCS1 adapter",
+          "text": "Prefer V4 ~10-foot cable pedestals or right-end V3 stalls to align easily with the iX's rear-right port."
+        },
+        {
+          "name": "Turn on EA Pass+ or Tesla Non-Tesla even for 1–2 monthly stops",
+          "text": "At 67.13 kWh metered per 20%–80% fill, a single EA stop pays back Pass+ ($9.40 saved vs. $7 fee) and two Tesla stops pay back Tesla Non-Tesla."
+        },
+        {
+          "name": "Precondition the 105.2 kWh pack in cold weather",
+          "text": "Trigger battery preconditioning 25–30 minutes before winter DC stops so thermal resistance doesn't cut acceptance below 80 kW."
+        },
+        {
+          "name": "Keep AC and DC NACS adapters cleanly separated",
+          "text": "Use the UL 2251 NACS-to-J1772 coupler for hotel/apartment Wall Connectors and the UL 2252 NACS-to-CCS1 coupler strictly for DC Superchargers."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run exact 105.2 kWh BMW iX xDrive50 monthly costs across apartment L2, Tesla Member, and EA Pass+ in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the BMW iX xDrive50 charge at Tesla V3 and V4 Superchargers?",
+      "a": "Yes. With adapter Supercharger access enabled, the BMW iX xDrive50 connects to Tesla V3 and V4 Superchargers using a UL 2252 compliant 500A/1000V NACS-to-CCS1 DC adapter (and Magic Dock locations with no personal adapter)."
+    },
+    {
+      "q": "How long does it take to charge a BMW iX xDrive50 on a standard 120V outlet?",
+      "a": "On a 120V/15A NEMA 5-15 outlet limited to 12A (1.44 kW wall / 1.22 kW stored at 85% efficiency), a 20%–80% refill (63.1 kWh) takes 51.6 hours—adding only ~3.4 miles per hour."
+    },
+    {
+      "q": "Is a 48A hardwired charger worth it over a 40A NEMA 14-50 for the BMW iX?",
+      "a": "At 11.0 kW max AC intake, a 48A hardwired wallbox on a 60A breaker completes 20%–80% in 6.4 hours versus 7.4 hours on a 40A NEMA 14-50 (9.60 kW). Both finish comfortably overnight while sleeping."
+    },
+    {
+      "q": "How much does a 20%–80% fast charge cost on a BMW iX xDrive50?",
+      "a": "Adding 63.1 kWh into the pack meters 67.13 kWh at 94% DCFC efficiency. That costs $25.51 with Tesla Member ($0.38/kWh), $28.19 with EA Pass+ ($0.42/kWh), $34.91 non-member Tesla ($0.52/kWh), and $37.59 at $0.56/kWh peak."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/mercedes-eqs-450-sedan-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/audi-q4-e-tron-55-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/porsche-macan-ev-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

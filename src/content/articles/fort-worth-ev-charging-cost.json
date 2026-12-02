@@ -1,0 +1,277 @@
+{
+  "slug": "fort-worth-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/fort-worth-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost fort worth tx",
+  "title": "EV Charging Cost in Fort Worth, TX: Oncor & TXU Rates vs. Gas",
+  "seoTitle": "Fort Worth, TX EV Charging Cost: Oncor & TXU kWh vs. Gas",
+  "metaDescription": "Fort Worth, TX EV charging costs $0.09/kWh TXU TOU ($28/mo) to $0.46/kWh DCFC vs. $2.95/gal gas. Compare apartment L2 & run our cost calculator.",
+  "excerpt": "Fort Worth EV owners pairing Oncor delivery with TXU Energy off-peak plans pay under 3 cents per mile, while pickup and SUV commuters face steep fast-charging markups. Compare TXU kWh tiers, apartment Level 2 rates, and $2.95/gal gas parity.",
+  "quickAnswer": "In Fort Worth, TX, driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $28.09/mo ($0.028/mi) on a $0.09/kWh Oncor / TXU off-peak Time-of-Use plan or $43.70/mo ($0.044/mi) at the $0.14/kWh residential average—saving $61.66 to $77.27/mo versus $2.95/gal regular gasoline ($105.36/mo at 28 MPG). Apartment shared Level 2 garages at $0.26/kWh cost $81.15/mo, whereas $0.46/kWh public DC fast charging climbs to $135.93/mo ($153.61/mo in 95°F+ summer traffic), $30.57/mo more than gasoline.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial golden-hour photograph of an electric pickup truck and compact SUV parked at a modern covered brick apartment carport with a wall-mounted Level 2 charger in Fort Worth Texas, warm western sunset light, clean concrete driveway, realistic architectural photography, no text, no license plates, no logos, no watermarks.",
+    "alt": "Electric truck and SUV parked beside a covered Level 2 carport charger in Fort Worth, Texas"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Oncor Delivery & TXU Retail Plans vs. $2.95/gal Fort Worth Fuel"
+    },
+    {
+      "type": "p",
+      "text": "Tarrant County EV drivers operate inside Texas's competitive ERCOT retail market: **Oncor** owns the local distribution grid while retail providers such as **TXU Energy** offer flat and Time-of-Use (TOU) EV plans. Standard residential electricity averages **$0.14/kWh**, and TXU overnight Free Nights or EV off-peak plans bring effective overnight charging costs near **$0.09/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Because Fort Worth gas stations average **$2.95/gal** for regular unleaded, an average **28 MPG** sedan spends just **$105.36 per 1,000 miles** ($0.105/mi), while a **20 MPG** full-size gas pickup along I-30 or I-35W burns **$147.50/mo** ($0.148/mi). That cheap gas baseline rewards drivers who plug in at home or in **$0.26/kWh** apartment garages while punishing over-reliance on **$0.46/kWh** public DC fast chargers."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Fort Worth EV Charging Cost Breakdown (Mild vs. 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Real-world utility bills always include wall-to-wheel conversion losses: **85% efficiency** on 120V Level 1 (`326.8` wall kWh per 1,000 mi for a `3.6 mi/kWh` Model Y Long Range AWD), **89% efficiency** on 240V Level 2 (`312.1` wall kWh), and **94% efficiency** on DC fast charging (`295.5` wall kWh). During **95°F+ Tarrant County summer heat**, heavy A/C demand on Chisholm Trail Parkway and Loop 820 adds a **13% penalty** (`1.13x`, or `352.7` L2 wall kWh/mo)."
+    },
+    {
+      "type": "table",
+      "caption": "Fort Worth, TX Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild Weather $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $2.95/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "TXU / Oncor Off-Peak TOU ($0.09/kWh)",
+          "89% (L2)",
+          "$0.0281/mi",
+          "$28.09/mo",
+          "$31.74/mo",
+          "Saves $77.27/mo (mild)"
+        ],
+        [
+          "Fort Worth Residential Avg L2 ($0.14/kWh)",
+          "89% (L2)",
+          "$0.0437/mi",
+          "$43.70/mo",
+          "$49.38/mo",
+          "Saves $61.66/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.14/kWh)",
+          "85% (L1)",
+          "$0.0458/mi",
+          "$45.75/mo",
+          "$51.70/mo",
+          "Saves $59.61/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.26/kWh)",
+          "89% (L2)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$91.70/mo",
+          "Saves $24.21/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.92/mo",
+          "+$0.76/mo vs. gas"
+        ],
+        [
+          "Public DC Fast Charging ($0.46/kWh)",
+          "94% (DCFC)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$30.57/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $2.95/gal)",
+          "Pump",
+          "$0.1054/mi",
+          "$105.36/mo",
+          "$105.36/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Electric Pickups & SUVs in Fort Worth: Home TOU vs. Public DCFC Spread",
+      "text": "On a **2.2 mi/kWh Ford F-150 Lightning Extended Range**, Fort Worth's spread is dramatic: **TXU $0.09/kWh TOU costs $45.97/mo** per 1,000 miles—saving **$101.53/mo** against a 20 MPG gas truck ($147.50/mo at $2.95/gal). Yet feeding that same electric truck exclusively on **$0.46/kWh public DC fast chargers** costs **$222.44/mo** ($74.94/mo more than gas). Verify how vehicle size affects your budget in our [home vs. public charging comparisons hub](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "h2",
+      "text": "Fort Worth Cost Comparison Across EVs and Plug-In Hybrids"
+    },
+    {
+      "type": "p",
+      "text": "From high-efficiency sedans commuting between Alliance and Downtown to family crossovers and PHEVs around West 7th and TCU, per-mile costs scale sharply across Oncor / TXU tiers:"
+    },
+    {
+      "type": "table",
+      "caption": "Fort Worth 1,000-Mile Monthly Cost Across Popular EVs and PHEVs (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "TOU L2 ($0.09/kWh)",
+        "Res L2 ($0.14/kWh)",
+        "Apt L2 ($0.26/kWh)",
+        "DCFC ($0.46/kWh)",
+        "PHEV Gas Mode ($2.95/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo ($0.024/mi)",
+          "$36.58/mo ($0.037/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.030/mi)",
+          "$46.27/mo ($0.046/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$143.93/mo ($0.144/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.033/mi)",
+          "$50.74/mo ($0.051/mi)",
+          "$94.24/mo ($0.094/mi)",
+          "$157.86/mo ($0.158/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.046/mi)",
+          "$71.50/mo ($0.072/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$222.44/mo ($0.222/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0349/mi EV",
+          "$0.0542/mi EV",
+          "$0.1007/mi EV",
+          "No DCFC port",
+          "$0.0776/mi gas ($0.200/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$0.0253/mi EV",
+          "$0.0393/mi EV",
+          "$0.0730/mi EV",
+          "No DCFC port",
+          "$0.0567/mi gas ($0.202/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **$0.14/kWh** residential power, a Toyota RAV4 Prime pays **$2.28** per full `14.5 kWh` Level 2 charge (`$0.0542/mi`), comfortably beating its `$0.0776/mi` hybrid gas cost. In a **$0.26/kWh** West 7th or Near Southside apartment garage (`$4.24` per full charge, or `$0.1007/mi`), $2.95/gal gas is 23% cheaper—making workplace or residential outlets the key threshold for PHEV savings."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Rules, TXU EV Plans, and Public Fast-Charging Options"
+    },
+    {
+      "type": "p",
+      "text": "Texas does not mandate tenant Right-to-Charge access for multifamily properties, so Fort Worth renters lean on smart tariff selection and apartment-friendly charging setups:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**TXU & Competitive Retail Choice:** Townhome and single-family renters with an Oncor smart meter can pick TXU Free Nights or off-peak EV plans. Always check the Electricity Facts Label for daytime energy rates so A/C bills on 100°F August afternoons do not erase overnight EV savings.",
+        "**Shared 120V Garage Outlets:** If your landlord allows plugging into an existing 120V NEMA 5-15 outlet, limit continuous draw to **12A (`1.44 kW`)** under the NEC 80% rule. That recovers ~45 miles in a 10-hour overnight plug-in at `$45.75/mo` (`$0.14/kWh` residential).",
+        "**Public Network Pass Break-Even:** Apartment drivers stuck with **$0.46/kWh** DCFC plazas can trim bills with **EA Pass+ ($7.00/mo)**—breaking even after just **50 kWh/month** (~1.1 sessions)—or **Tesla Supercharger Membership ($12.99/mo)** at **93 kWh/month**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Hardware for Tarrant County Garages & Highway Corridors",
+      "text": "Renters moving between 120V duplex outlets and 240V NEMA 14-50 garage receptacles should pack a **dual-voltage portable EVSE (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65)** so you never overload a 15A or 20A branch circuit. CCS1 EV owners traveling I-30 toward Arlington and Dallas unlock dense Tesla V3/V4 Superchargers using a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers using ChargePoint or Blink L2 garages in Downtown Fort Worth benefit from an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Cut Your Fort Worth EV Charging Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare TXU TOU plans against flat $0.14/kWh tariffs",
+          "text": "Calculate both your overnight EV kWh and daytime home A/C usage before enrolling in a Free Nights or TOU schedule."
+        },
+        {
+          "name": "Pre-cool your cabin on wall power before hitting I-35W",
+          "text": "Pulling 10 minutes of air conditioning from your garage outlet instead of the battery protects range during 95°F+ summer commutes."
+        },
+        {
+          "name": "Cap portable charger amperage at 80% of breaker rating",
+          "text": "Dial down to 12A on 15A 120V circuits or 32A–40A on 40A–50A 240V NEMA 14-50 outlets to stay NEC compliant."
+        },
+        {
+          "name": "Avoid unsubsidized $0.46/kWh DCFC for daily driving",
+          "text": "With $2.95/gal gas in Fort Worth, Level 2 home ($28–$44/mo) or apartment L2 ($81/mo) beats gas, while unbundled DCFC ($136/mo) does not."
+        },
+        {
+          "name": "Test your monthly commute in our calculators",
+          "text": "Compare local electric plans, apartment L2 markups, and DCFC memberships in our interactive calculators before changing plans."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Fort Worth electric plan and vehicle mi/kWh inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare home vs. apartment Level 2 in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check fast-charger pass payoff in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Fort Worth, TX?",
+      "a": "At Fort Worth's $0.14/kWh residential average, charging a 3.6 mi/kWh Model Y Long Range AWD for 1,000 miles costs $43.70/mo ($0.044/mi) on Level 2 (89% efficiency) or $45.75/mo on 120V Level 1 (85% efficiency). A $0.09/kWh TXU off-peak Time-of-Use plan drops that to $28.09/mo."
+    },
+    {
+      "q": "Is driving an EV cheaper than a gas truck or sedan in Fort Worth?",
+      "a": "Yes with home or apartment Level 2 charging. Home TOU saves $77.27/mo over a 28 MPG gas car ($105.36/mo at $2.95/gal) and saves $101.53/mo in a 2.2 mi/kWh F-150 Lightning ER versus a 20 MPG gas truck ($147.50/mo). However, relying solely on $0.46/kWh DC fast chargers costs more than gasoline."
+    },
+    {
+      "q": "Do Fort Worth apartment complexes have to allow EV charger installations?",
+      "a": "No. Texas has no statewide tenant Right-to-Charge law. Fort Worth apartment renters typically choose properties with existing shared Level 2 stations ($0.26/kWh average), negotiate 120V garage outlet access, or combine workplace L2 with off-peak DCFC memberships."
+    },
+    {
+      "q": "What is the break-even electricity price against $2.95/gal Fort Worth gas?",
+      "a": "For a 3.6 mi/kWh EV versus a 28 MPG gas car at $2.95/gal ($0.105/mi), Level 2 electricity breaks even at $0.338/kWh (89% efficiency) and DC fast charging breaks even at $0.357/kWh (94% efficiency)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/indianapolis-ev-charging-cost/",
+    "/city-ev-charging-costs/san-francisco-ev-charging-cost/",
+    "/city-ev-charging-costs/washington-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

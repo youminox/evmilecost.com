@@ -1,0 +1,213 @@
+{
+  "slug": "how-to-keep-public-ev-charging-under-10-cents-mile",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/how-to-keep-public-ev-charging-under-10-cents-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "how to keep public ev charging under 10 cents per mile",
+  "title": "Blueprint: Keeping 100% Public Apartment EV Charging Under $0.10/Mile",
+  "seoTitle": "Keep 100% Public EV Charging Under $0.10/Mile: Blueprint & Math",
+  "metaDescription": "Keep 100% public EV charging under $0.10/mi by targeting <=$0.32/kWh L2 or blending free stalls with off-peak DCFC. Compare in our EV Calculator.",
+  "excerpt": "Learn the exact $/kWh rate ceilings, off-peak fast-charging windows, and free Level 2 blending ratios needed to keep 100% public apartment EV charging under $0.10 per mile. Includes wall-to-wheel efficiency math for 3.6 mi/kWh SUVs and 4.2 mi/kWh sedans.",
+  "quickAnswer": "To keep 100% public EV charging under $0.10/mile in a 3.6 mi/kWh SUV, your blended rate must stay at or below $0.320/kWh on Level 2 (89% efficiency) or $0.338/kWh on DC fast charging (94% efficiency). Relying solely on $0.34/kWh retail L2 ($0.106/mi) or $0.39/kWh off-peak DCFC ($0.115/mi) misses the mark, unless you drive a 4.2 mi/kWh sedan ($0.091–$0.099/mi) or blend 30% free workplace/grocery L2 with 70% off-peak DCFC ($0.081/mi).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic golden-hour street-level photograph of a silver electric sedan plugged into a clean municipal curbside Level 2 charging station along a tree-lined American apartment street, low-angle three-quarter perspective, crisp natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric sedan charging at a US municipal curbside Level 2 station beside an apartment street"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact $/kWh Ceiling for Sub-$0.10/Mile Public Charging"
+    },
+    {
+      "type": "p",
+      "text": "Most apartment renters who lose access to a residential garage quickly discover that commercial charging tariffs vary by more than 200%. Figuring out **how to keep public ev charging under 10 cents per mile** starts with one governing formula that accounts for charger-to-battery losses:"
+    },
+    {
+      "type": "p",
+      "text": "`Max Rate ($/kWh) = $0.10 × Vehicle Efficiency (mi/kWh) × Charger Efficiency`. Because public Level 2 AC pedestals operate at **89% wall-to-wheel efficiency (11% loss)** and public DC fast chargers operate at **94% efficiency (6% loss)**, your vehicle's EPA driving efficiency directly dictates which stations keep you below **$0.10/mile ($100.00/month at 1,000 miles)**."
+    },
+    {
+      "type": "p",
+      "text": "In a mainstream **3.6 mi/kWh electric crossover/SUV**, your strict ceiling is **$0.320/kWh on Level 2** or **$0.338/kWh on DCFC**. Step into a sleek **4.2 mi/kWh sedan**, and that ceiling opens up to **$0.374/kWh on Level 2** and **$0.395/kWh on DCFC**—suddenly pulling standard **$0.34/kWh** retail L2 and **$0.39/kWh** off-peak DCFC underneath the ten-cent wire."
+    },
+    {
+      "type": "table",
+      "caption": "Public Charging Tiers Tested Against the $0.10/Mile Target (1,000 Mi/Mo, Mild 65°F–75°F)",
+      "headers": [
+        "Public Charging Tier / Blend",
+        "3.6 mi/kWh SUV ($/Mi)",
+        "3.6 SUV Monthly Bill",
+        "4.2 mi/kWh Sedan ($/Mi)",
+        "4.2 Sedan Monthly Bill",
+        "Under $0.10/Mi?"
+      ],
+      "rows": [
+        [
+          "Municipal Curbside L2 ($0.25/kWh, 89% Eff.)",
+          "$0.078/mi",
+          "$78.03/mo",
+          "$0.067/mi",
+          "$66.88/mo",
+          "Yes (Both)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.29/kWh, 89% Eff.)",
+          "$0.091/mi",
+          "$90.51/mo",
+          "$0.078/mi",
+          "$77.58/mo",
+          "Yes (Both)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh, 89% Eff.)",
+          "$0.106/mi",
+          "$106.12/mo",
+          "$0.091/mi",
+          "$90.96/mo",
+          "4.2 Sedan Only"
+        ],
+        [
+          "Off-Peak Public DCFC ($0.39/kWh, 94% Eff.)",
+          "$0.115/mi",
+          "$115.25/mo",
+          "$0.099/mi",
+          "$98.78/mo",
+          "4.2 Sedan Only"
+        ],
+        [
+          "30% Free L2 + 70% Off-Peak DCFC ($0.39/kWh)",
+          "$0.081/mi",
+          "$80.67/mo",
+          "$0.069/mi",
+          "$69.15/mo",
+          "Yes (Both)"
+        ],
+        [
+          "EA Pass+ ($7/mo + $0.42/kWh DCFC, 295.5 kWh)",
+          "$0.131/mi",
+          "$131.11/mo",
+          "$0.113/mi",
+          "$113.38/mo",
+          "No (Needs Free L2 Mix)"
+        ],
+        [
+          "Peak Public DCFC ($0.56/kWh, 94% Eff.)",
+          "$0.165/mi",
+          "$165.48/mo",
+          "$0.142/mi",
+          "$141.84/mo",
+          "No (Exceeds 28 MPG Gas)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Blending Free Level 2 Beats Chasing Fast-Charger Subscriptions"
+    },
+    {
+      "type": "p",
+      "text": "Many renters assume an **Electrify America Pass+ ($7.00/month)** or **Tesla Non-Tesla membership ($12.99/month)** will carry them below ten cents a mile. Check the arithmetic at **1,000 miles/month** in a 3.6 mi/kWh SUV (**295.5 billed DCFC kWh**): even with Pass+ dropping peak rates from $0.56/kWh to **$0.42/kWh**, your energy plus $7 fee totals **$131.11/month ($0.131/mi)**—actually above a **28 MPG gas car at $3.45/gal ($123.21/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Instead, replacing just **30% of your monthly miles** (300 miles, or roughly **94 L2 kWh**) at free grocery, library, gym, or employer Level 2 stalls transforms your budget. Charging the remaining 700 miles on **$0.39/kWh off-peak DCFC** drops your monthly total to **$80.67/month ($0.081/mi)**—delivering a **$42.54/month savings** against gasoline and beating even the **$0.29/kWh** apartment garage tier."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 30% Free-L2 Rule for Apartment SUVs",
+      "text": "At 1,000 miles/month in a 3.6 mi/kWh crossover, capturing just **83.3 stored kWh/month** (~2.8 hours/week on a 6.6 kW free retail or workplace Level 2 station) lets you pay **$0.39/kWh off-peak DCFC** for the remaining 700 miles and still finish at **$0.081/mile**. Even against **$0.56/kWh peak DCFC**, a 50% free L2 split lands at **$82.74/month ($0.083/mi)**."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Reality: Protecting Your $0.10/Mile Budget in Winter and Summer"
+    },
+    {
+      "type": "p",
+      "text": "Mild spring and fall weather (**65°F–75°F**, **1.00x multiplier**) hides how fragile public-charging margins become when temperatures swing. Under **Hot Summer A/C (95°F+, 1.13x multiplier)**, energy consumption climbs 13%, trimming your 3.6 mi/kWh Level 2 ceiling from **$0.320/kWh to $0.283/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "In **Freezing Winter conditions (15°F–25°F, 1.28x multiplier)**, cabin heating and cold-battery internal resistance raise energy draw by **28%**. A **$0.25/kWh municipal curbside L2** stays at **$99.88/month ($0.100/mi)**—barely holding the line—while **$0.29/kWh apartment L2** climbs to **$115.86/mo** and **$0.34/kWh public L2** hits **$135.83/mo**. In winter, maximizing seat heaters over full-cabin resistive blast and parking out of freezing winds directly protects your cents-per-mile target."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden Fees That Quietly Push Public Sessions Past $0.15/Mile"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hourly Parking Meters Stacked on L2:** Paying a **$2.00/hour street meter** while drawing **6.6 kW** adds **$0.303/kWh** to the tariff, turning a seemingly fair $0.25/kWh curbside pole into **$0.553/kWh ($0.173/mi)**.",
+        "**Per-Session Activation Fees:** A **$1.50 or $2.00 session start fee** on short 15 kWh top-ups adds **$0.10–$0.13/kWh** on top of the advertised energy price. Fewer, deeper 20%–80% sessions spread flat fees thinly.",
+        "**Dual-Port 3.3 kW Throttling on Time-Billed Posts:** Many shared commercial L2 pedestals split 6.6 kW down to **3.3 kW** when a second EV plugs in. If the station bills per hour instead of per kWh, your effective energy rate doubles instantly.",
+        "**DCFC Idle & Dwell Penalties:** Getting distracted in a store while a fast charger bills **$0.40–$1.00/minute** after a 10-minute grace period turns a $12 session into $22—wiping out an entire week of sub-$0.10/mi discipline."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Weekly Routine to Lock Public Charging Under $0.10/Mile"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit Every Public L2 Station Within 1.5 Miles for True $/kWh",
+          "text": "Use PlugShare and network apps to filter for municipal curbside poles under **$0.28/kWh**, free city-hall or library L2 stalls, and grocery stations with free 2-hour parking."
+        },
+        {
+          "name": "Schedule Off-Peak DCFC Before 8 AM or After 9 PM",
+          "text": "Shifting fast-charge stops out of **$0.56/kWh** daytime peak into **$0.39/kWh** off-peak windows (or **$0.28–$0.35/kWh** early-morning Supercharger tiers) cuts DCFC spend by **30%–45%**."
+        },
+        {
+          "name": "Verify NACS Adapter Safety Before Using Tesla V3/V4 Stalls",
+          "text": "If you drive a CCS1 EV, use only a **UL 2252 compliant** NACS-to-CCS1 adapter so you can tap lower off-peak Supercharger pricing without thermal derating."
+        },
+        {
+          "name": "Pack a Dual-Voltage Portable Cordset for Opportunistic Outlets",
+          "text": "Keep a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** in your trunk so weekend stays at family homes or Airbnb 120V/240V outlets displace paid corridor DCFC."
+        },
+        {
+          "name": "Lock In Smart Home Scheduling Whenever You Gain 240V Access",
+          "text": "If your building adds a NEMA 14-50 stall or you move into a duplex, installing a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** captures **$0.12/kWh** overnight TOU automatically—dropping 1,000 miles to **$37.45/mo ($0.037/mi)**."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact vehicle mi/kWh, local municipal L2 tariff, and free-charging mix inside our **Home vs. Public Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you really keep 100% public EV charging under $0.10 per mile without home charging?",
+      "a": "Yes, provided your blended effective rate stays under $0.320/kWh on Level 2 or $0.338/kWh on DCFC for a 3.6 mi/kWh SUV—or under $0.374/kWh L2 and $0.395/kWh DCFC for a 4.2 mi/kWh sedan. Municipal curbside L2 ($0.25/kWh) or blending 30% free grocery/workplace L2 with 70% off-peak DCFC ($0.39/kWh) hits $0.078–$0.081/mile."
+    },
+    {
+      "q": "Is a $7/month Electrify America Pass+ or $12.99/month Tesla membership enough to beat $0.10/mile?",
+      "a": "Usually not by itself for a midsize EV SUV. At 1,000 miles/month (295.5 billed DCFC kWh), EA Pass+ ($0.42/kWh + $7/mo) works out to $131.11/month ($0.131/mi). You still need either a higher-efficiency 4.2+ mi/kWh sedan, off-peak Supercharger windows under $0.31/kWh, or free L2 sessions mixed in."
+    },
+    {
+      "q": "How does PHEV electric vs. gas break-even compare to public charging rates?",
+      "a": "A plug-in hybrid averaging 40 MPG on $3.45/gal gasoline costs $0.086/mile on fuel. If your PHEV delivers 3.0 mi/kWh in EV mode at 89% L2 efficiency, any public L2 charger priced above $0.230/kWh costs more per mile than burning gasoline—so PHEV apartment drivers should skip paid public L2 over $0.23/kWh."
+    },
+    {
+      "q": "What NEC safety rule applies if my apartment offers a shared 240V NEMA 14-50 outlet?",
+      "a": "Under the National Electrical Code (NEC) 80% continuous load rule, a 50-amp NEMA 14-50 receptacle is limited to 40 amps continuous output (9.6 kW), and a 40-amp breaker is limited to 32 amps (7.7 kW). Using an adjustable EVSE lets you dial amperage safely to match the building circuit."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/nurse-and-shift-worker-daytime-off-peak-ev-charging/",
+    "/home-vs-public-charging-comparisons/retiree-low-mileage-300-mi-month-ev-cost/",
+    "/home-vs-public-charging-comparisons/public-l2-free-first-2-hours-then-penalty-rate/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "slug": "lucid-air-pure-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/lucid-air-pure-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "lucid air pure rwd tesla supercharger and nacs compatibility",
+  "title": "Lucid Air Pure RWD Charging Port, Supercharger & 19.2 kW AC Guide",
+  "seoTitle": "Lucid Air Pure RWD Charging Port, Supercharger & 19.2kW Guide",
+  "metaDescription": "Lucid Air Pure RWD pairs 19.2 kW AC & 250 kW DC charging with UL 2252 NACS-to-CCS1 Supercharger access. Costs $0.031–$0.135/mi. Run our calculator.",
+  "excerpt": "Explore exact CCS1 specs (19.2 kW AC, 250 kW DC), 900V boost behavior on 400V Tesla Superchargers, and UL 2252 NACS-to-CCS1 adapter rules for the 84.0 kWh Lucid Air Pure RWD. See why 4.4 mi/kWh efficiency beats premium gas even at peak DCFC.",
+  "quickAnswer": "The Lucid Air Pure RWD uses a CCS1 port (up to 19.2 kW AC on an 80A hardwired circuit, 250 kW DC) with adapter-based Tesla Supercharger access—allowing V3 and V4 Supercharger charging via a UL 2252-compliant 500A/1000V NACS-to-CCS1 DC adapter and Tesla AC Wall Connectors via a UL 2251 Tesla-to-J1772 adapter. Because its 4.4 mi/kWh powertrain leads the class, a 20%–80% fill (50.4 kWh stored, 56.63 kWh L2 wall-metered) adds 221.8 mild miles in 5.9 hours on a 240V NEMA 14-50 (or 2.9 hours at 19.2 kW) and costs just $0.031/mi at $0.12/kWh home off-peak, $0.074/mi at $0.29/kWh apartment L2, or $0.135/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front-side photograph of a sleek champagne-silver luxury electric sedan parked in an upscale residential garage bay beside a wall-mounted Level 2 charger, J1772 cable connected neatly to the driver-side front fender port, crisp daylight streaming through an open garage door, clean concrete floor, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Lucid Air Pure RWD luxury electric sedan charging at a Level 2 residential wall station via its front fender CCS1 port"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Lucid Air Pure RWD Port Specs, 19.2 kW AC Charger & High-Voltage Pack"
+    },
+    {
+      "type": "p",
+      "text": "The **Lucid Air Pure RWD** pairs an **84.0 kWh** usable high-voltage battery with a driver-side front-fender **CCS1** port and two rare hardware capabilities. First, its bidirectional Wunderbox onboard AC charger accepts up to **19.2 kW** (**80A on a 100A circuit**)—nearly double the **9.6–11.0 kW** AC ceiling found on most rival luxury EVs. Second, its **4.4 mi/kWh** EPA rating (**22.7 kWh/100 mi**) turns a **20%–80%** fill (**50.4 kWh** stored) into **221.8 mild miles** (**173.2 freezing-winter miles**)."
+    },
+    {
+      "type": "p",
+      "text": "On DC fast chargers, the Air Pure RWD peaks at **250 kW** on 800V–900V **350 kW CCS1** dispensers (Electrify America, IONNA Rechargery, EVgo 350 kW units) and 1000V-class Tesla V4 Superchargers. When plugged into 400V–500V **Tesla V3 Superchargers**, Lucid's Wunderbox actively steps up incoming 400V DC to match the high-voltage pack, typically delivering around ~50–100 kW depending on hardware/software revision—still very useful for highway backup, though 350 kW CCS1 or V4 dispensers stay noticeably faster."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access: Driver-Front Port & Two-Adapter Kit"
+    },
+    {
+      "type": "p",
+      "text": "With **adapter-based Supercharger access**, Lucid Air Pure RWD owners can unlock V3 and V4 Tesla Superchargers using a **UL 2252 NACS-to-CCS1 DC adapter**. Keep an eye on stall geometry at older V3 Superchargers: because the Air Pure's CCS1 port sits on the **driver-side front fender** (ahead of the A-pillar), pulling nose-in to the right side of a V3 pedestal—or choosing end stalls and pull-through V4 bays—lets the shorter V3 NACS cord reach cleanly without straining the latch."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 DC vs. UL 2251 AC Adapters (And Why 48A AC Limits Apply)",
+      "text": "1) **For V3/V4 Superchargers (DC):** Use a **UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC)**. Older 150 kW **V2 Superchargers** with silver cable collars do not work with CCS1 adapters—see our [V2 vs. V3 vs. V4 Supercharger compatibility guide](/ev-connector-standards-and-compatibility/v2-vs-v3-vs-v4-tesla-supercharger-compatibility/). 2) **For Apartment & Hotel Tesla Wall Connectors (AC):** Carry a dedicated **UL 2251 / IP65 Tesla-to-J1772 AC adapter (48A / 250V AC)**—most Tesla Wall Connectors max out at 48A (11.5 kW), comfortably within a 48A AC adapter, whereas [DC NACS-to-CCS1 adapters omit AC pins completely](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & 19.2 kW Hardwired Charging Math (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Even with a **19.2 kW** onboard AC charger, **NEC Article 625** limits plug-in receptacles to **80% of breaker capacity** (`12A` on 15A, `16A` on 20A, `24A` on 30A, `40A` on 50A). Factoring in **85% Level 1 efficiency**, **89% Level 2 efficiency**, and **208V** multi-family garage voltage (`13.3%` lower than 240V), here is how every outlet fills **50.4 kWh** (20%–80%):"
+    },
+    {
+      "type": "table",
+      "caption": "Lucid Air Pure RWD Charging Speeds by NEMA Outlet & 19.2 kW Hardwired Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (50.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "5.4 mi/hr",
+          "41.2 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "7.2 mi/hr",
+          "30.9 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "15.0 mi/hr",
+          "14.7 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "22.6 mi/hr",
+          "9.8 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "32.6 mi/hr",
+          "6.8 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "37.6 mi/hr",
+          "5.9 hours"
+        ],
+        [
+          "Hardwired 100A EVSE (Max 19.2 kW)",
+          "100A breaker / 80A max",
+          "19.20 kW",
+          "17.09 kW (89% L2)",
+          "75.2 mi/hr",
+          "2.9 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at how **4.4 mi/kWh** transforms everyday AC charging: even a basic **120V NEMA 5-15** apartment outlet adds **5.4 mi/hr** (**54–65 miles** overnight in 10–12 hours), outpacing most competitors on a 240V workshop circuit! Meanwhile, a 40A **NEMA 14-50** circuit adds **37.6 mi/hr** at home (**32.6 mi/hr** on [208V commercial apartment power](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)), and an 80A hardwired 19.2 kW EVSE restores an astonishing **75.2 mi/hr** (**2.9 hours** 20%–80%)."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Unmatched Sedan Economics"
+    },
+    {
+      "type": "p",
+      "text": "At **89% Level 2 efficiency**, a 20%–80% fill (`50.4 kWh` stored) bills **56.63 kWh** at the wall; at **94% DCFC efficiency**, it meters **53.62 kWh**. Under freezing 15°F–25°F winter driving (**28% penalty**), economy shifts from `4.40 mi/kWh` (`221.8 miles`) to `3.44 mi/kWh` (**173.2 miles** per 20%–80% cycle)."
+    },
+    {
+      "type": "table",
+      "caption": "Lucid Air Pure RWD Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "56.63 kWh",
+          "$6.80",
+          "$0.031/mi",
+          "$0.039/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "56.63 kWh",
+          "$9.63",
+          "$0.043/mi",
+          "$0.056/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "56.63 kWh",
+          "$16.42",
+          "$0.074/mi",
+          "$0.095/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "56.63 kWh",
+          "$19.25",
+          "$0.087/mi",
+          "$0.111/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "53.62 kWh",
+          "$20.91",
+          "$0.094/mi",
+          "$0.121/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "53.62 kWh",
+          "$30.03",
+          "$0.135/mi",
+          "$0.173/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Even $0.56/kWh Peak DCFC Beats Premium Gasoline in Mild Weather",
+      "text": "Against a 28 MPG luxury sedan burning **$4.15/gal premium gasoline ($0.148/mi)**, the Lucid Air Pure RWD breaks even all the way up to **$0.580/kWh** on Level 2 and **$0.613/kWh** on DC fast chargers in mild weather—and beats **$3.45/gal regular ($0.123/mi)** up to **$0.483/kWh** L2 and **$0.510/kWh** DCFC! With **53.62 kWh** metered per 20%–80% DCFC fill, a single stop clears EA Pass+ (`50.0 kWh` threshold), while two stops exceed Tesla's **$12.99/mo** Supercharger pass break-even (`92.8 kWh`)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Adapters, Portable Chargers & Efficiency Gear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks V3 and V4 Tesla Superchargers reliably on road trips.",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V AC, IP65):** Taps hotel and apartment Tesla Wall Connectors up to 48A (11.5 kW on 240V, 10.0 kW on 208V).",
+        "**16A–40A Portable Level 1/Level 2 EVSE (NEMA 5-15 & 14-50, FCC & IP65):** Covers 120V overnight charging (5.4 mi/hr) and 40A NEMA 14-50 garage plugs (37.6 mi/hr).",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66) & 150 PSI Cordless Tire Inflator:** Bridges awkward garage bays to the front-fender port and keeps tire pressure dialed in so you never lose 4%–8% of that `4.4 mi/kWh` benchmark."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Playbook for Lucid Air Pure RWD Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize 350 kW CCS1 & V4 Superchargers for maximum kW",
+          "text": "Choose 800V–900V 350 kW CCS1 cabinets (Electrify America, IONNA, EVgo) or 1000V V4 Superchargers for up to 250 kW, keeping V3 Superchargers as high-reliability backup."
+        },
+        {
+          "name": "Position nose-in carefully at V3 Superchargers",
+          "text": "Because the CCS1 port sits on the driver-side front fender, favor end stalls, pull-through V4 bays, or right-aligned nose-in parking so short V3 cables reach."
+        },
+        {
+          "name": "Carry both UL 2252 DC and UL 2251 AC adapters",
+          "text": "Use the 500A/1000V DC adapter at Superchargers and the 48A/250V AC adapter at Tesla Destination Chargers."
+        },
+        {
+          "name": "Don't overbuild residential wiring if 40A NEMA 14-50 suffices",
+          "text": "Although the Air Pure supports 19.2 kW (100A circuit), a 50A NEMA 14-50 outlet already delivers 37.6 mi/hr (5.9 hours 20%–80%) without heavy panel upgrades."
+        },
+        {
+          "name": "Check network memberships on travel months",
+          "text": "One 53.62 kWh stop breaks even on EA Pass+—explore full network math in our [Lucid Air Pure fast charging guide](/ev-cost-per-mile-by-model/lucid-air-pure-fast-charging-cost/) and [Lucid Air Pure cost per mile](/ev-cost-per-mile-by-model/lucid-air-pure-cost-per-mile/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Lucid Air Pure RWD utility rate, 208V apartment charging speed, and Supercharger membership break-even in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Lucid Air Pure RWD use Tesla Superchargers?",
+      "a": "Yes. With adapter-based Tesla Supercharger access, the Lucid Air Pure RWD charges at V3 and V4 Superchargers using a UL 2252-compliant 500A / 1,000V NACS-to-CCS1 DC adapter. Older 150 kW V2 Superchargers remain incompatible."
+    },
+    {
+      "q": "Why does the Lucid Air Pure RWD charge slower at 400V V3 Superchargers than at 350 kW CCS1 stations?",
+      "a": "The Lucid Air Pure uses a high-voltage battery architecture engineered for 800V–900V chargers (up to 250 kW). On ~400V–500V V3 Superchargers, the car's Wunderbox must boost incoming voltage, capping speeds noticeably lower than on 350 kW CCS1 or V4 dispensers."
+    },
+    {
+      "q": "Do I need a 100-amp circuit to take advantage of the Lucid Air Pure's 19.2 kW AC onboard charger?",
+      "a": "Only if you specifically want 75.2 mi/hr (2.9-hour 20%–80% refills) at home. Under the 80% NEC rule, 19.2 kW requires an 80A continuous hardwired EVSE on a 100A breaker—whereas a standard 50A NEMA 14-50 circuit at 40A still adds a fast 37.6 mi/hr (5.9 hours 20%–80%)."
+    },
+    {
+      "q": "How much does it cost per mile to drive a Lucid Air Pure RWD on apartment or public charging?",
+      "a": "At 4.4 mi/kWh EPA, the Air Pure RWD costs $0.074/mi on a $0.29/kWh apartment Level 2 charger (89% efficiency), $0.094/mi on $0.39/kWh off-peak DCFC (94% efficiency), and $0.135/mi even at $0.56/kWh peak DCFC in mild weather—still cheaper than $4.15/gal premium gas in a 28 MPG sedan ($0.148/mi)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/mini-countryman-se-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/dodge-charger-daytona-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/toyota-rav4-prime-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

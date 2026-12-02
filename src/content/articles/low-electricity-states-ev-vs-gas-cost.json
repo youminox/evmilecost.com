@@ -1,0 +1,193 @@
+{
+  "slug": "low-electricity-states-ev-vs-gas-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/low-electricity-states-ev-vs-gas-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "low electricity states ev vs gas cost",
+  "title": "Low-Electricity States (WA, ID, TN, LA, UT): Sub-3.5¢/Mile EV Cost Guide",
+  "seoTitle": "Low-Rate States (WA, ID, TN, LA, UT): Sub-3.5¢/Mile EV Cost Math",
+  "metaDescription": "Low-electricity US states (WA, ID, TN, LA, UT) hit $0.022–$0.037/mi at home vs. $0.133–$0.142/mi on public DCFC. Model your state in our EV Cost Calculator.",
+  "excerpt": "Explore EV fuel economics across America's lowest-rate power grids—Washington, Idaho, Tennessee, Louisiana, and Utah—where residential TOU power drops below $0.035/mile. Learn why home and apartment L2 crush gasoline while commercial DC fast charging can still cost more than cheap Southern gas.",
+  "quickAnswer": "In low-electricity states (WA, ID, TN, LA, UT), residential rates of $0.11–$0.12/kWh and overnight TOU rates of $0.08–$0.10/kWh deliver 1,000 miles/month in a 3.6 mi/kWh EV for just $24.97–$37.45/month ($0.025–$0.037/mi)—or $21.92/month ($0.022/mi) in a 4.1 mi/kWh sedan in Seattle. However, apartment drivers relying 100% on $0.45–$0.48/kWh public DC fast chargers pay $132.98–$141.84/month, wiping out the cheap-grid advantage.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic morning photograph of a dark gray electric sedan plugged into a wall-mounted Level 2 EV charger inside a Pacific Northwest timber-trimmed suburban carport with misty evergreen trees in the background, soft cool daylight, 35mm lens framing, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark gray electric sedan charging at a Level 2 wallbox under a Pacific Northwest carport surrounded by evergreens"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Hydro, Nuclear, and Low-Cost Grids Unlock Sub-3.5¢/Mile Driving"
+    },
+    {
+      "type": "p",
+      "text": "When analyzing **low electricity states ev vs gas cost**, states powered heavily by hydroelectricity, nuclear, or low-cost wholesale generation—specifically **Washington, Idaho, Tennessee, Louisiana, and Utah**—deliver residential tariffs between **$0.11 and $0.12/kWh** flat and **$0.08 to $0.10/kWh** on overnight Time-of-Use (TOU) plans. Even after applying our **89% Level 2 wall-to-wheel efficiency (11% loss)**, residential EV fuel costs drop well below **3.5 cents per mile**."
+    },
+    {
+      "type": "p",
+      "text": "Compare that against regional gasoline prices. In **Seattle ($4.25/gal)**, a 28 MPG gas vehicle costs **$151.79/month** for 1,000 miles, whereas a 3.6 mi/kWh EV on **$0.08/kWh** Seattle City Light TOU spends **$24.97/month ($0.025/mi)**—saving **$126.82/month ($1,521.84/year)**. Even in **Louisiana ($2.92/gal)** and **Tennessee ($2.98/gal)**, where pump prices are among the lowest in the country, **$0.09–$0.10/kWh** home charging cuts monthly fuel bills by more than **70%**."
+    },
+    {
+      "type": "table",
+      "caption": "Low-Electricity State Metro Comparison (1,000 Mi/Mo, 89% L2 / 94% DCFC Eff., Mild Weather)",
+      "headers": [
+        "Metro / Utility",
+        "EV TOU (3.6 SUV)",
+        "EV TOU (4.1 Sedan)",
+        "Flat Res L2 (3.6 SUV)",
+        "Apt Garage L2 (3.6 SUV)",
+        "Public DCFC (3.6 SUV)",
+        "28 MPG Gas ($/Mo)"
+      ],
+      "rows": [
+        [
+          "Seattle, WA (Seattle City Light)",
+          "$0.08 -> $24.97 ($0.025/mi)",
+          "$21.92 ($0.022/mi)",
+          "$0.12 -> $37.45",
+          "$0.24 -> $74.91",
+          "$0.48 -> $141.84",
+          "$4.25/gal -> $151.79"
+        ],
+        [
+          "Boise, ID (Idaho Power)",
+          "$0.09 -> $28.09 ($0.028/mi)",
+          "$24.66 ($0.025/mi)",
+          "$0.11 -> $34.33",
+          "$0.23 -> $71.79",
+          "$0.45 -> $132.98",
+          "$3.55/gal -> $126.79"
+        ],
+        [
+          "Nashville, TN (NES)",
+          "$0.10 -> $31.21 ($0.031/mi)",
+          "$27.40 ($0.027/mi)",
+          "$0.12 -> $37.45",
+          "$0.24 -> $74.91",
+          "$0.45 -> $132.98",
+          "$2.98/gal -> $106.43"
+        ],
+        [
+          "New Orleans, LA (Entergy)",
+          "$0.09 -> $28.09 ($0.028/mi)",
+          "$24.66 ($0.025/mi)",
+          "$0.12 -> $37.45",
+          "$0.24 -> $74.91",
+          "$0.46 -> $135.93",
+          "$2.92/gal -> $104.29"
+        ],
+        [
+          "Salt Lake City, UT (Rocky Mtn Power)",
+          "$0.09 -> $28.09 ($0.028/mi)",
+          "$24.66 ($0.025/mi)",
+          "$0.12 -> $37.45",
+          "$0.24 -> $74.91",
+          "$0.45 -> $132.98",
+          "$3.45/gal -> $123.21"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Low-Rate State Renter Paradox: Why Public DCFC Still Costs $133–$142/Month"
+    },
+    {
+      "type": "p",
+      "text": "Notice the jarring jump in the table above between **residential power ($25–$37/month)** and **public DC fast charging ($133–$142/month)**. Even though utilities in Tennessee, Louisiana, Idaho, and Utah sell home kilowatt-hours for **$0.08–$0.12**, national DCFC operators price stations at **$0.44–$0.48/kWh** to cover commercial demand charges, 480V transformer amortization, and network margins."
+    },
+    {
+      "type": "p",
+      "text": "That commercial markup creates an unexpected trap for apartment renters without home outlets in **New Orleans ($2.92/gal)** and **Nashville ($2.98/gal)**: fueling a 28 MPG gasoline car runs **$104.29–$106.43/month**, whereas relying 100% on **$0.45–$0.46/kWh** public DCFC costs **$132.98–$135.93/month**—roughly **$27 to $32/month MORE than gasoline**. Even a 48 MPG hybrid (**$60.83–$62.08/mo** on $2.92–$2.98 gas) undercuts **apartment shared L2 ($74.91/mo at $0.24/kWh)** in cheap-gas Southern metros unless the renter accesses residential rates."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Even Apartment L2 Saves $58–$77/Month vs. DCFC in Low-Rate States",
+      "text": "Apartment shared Level 2 pedestals in WA, ID, TN, LA, and UT typically sit at **$0.23–$0.24/kWh ($71.79–$74.91/month)**—still nearly **50% cheaper** than **$0.45–$0.48/kWh** public fast chargers (**$132.98–$141.84/mo**) and comfortably ahead of 28 MPG gas in every one of these five states."
+    },
+    {
+      "type": "h2",
+      "text": "Summer A/C vs. Winter Heating in Low-Rate Climates"
+    },
+    {
+      "type": "p",
+      "text": "Regional climate penalties reshape real annual spending even when electricity is inexpensive:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cold-Winter Markets (Seattle, Boise, Salt Lake City):** Freezing **15°F–25°F winters (+28% energy draw)** lift 1,000 miles/month in a 3.6 mi/kWh SUV on **$0.09/kWh** TOU from **$28.09** to just **$35.95/month**—an extra **$7.86/mo** that barely dents household budgets. On **$0.45/kWh** DCFC, however, winter pushes costs from **$132.98** to **$170.21/month**.",
+        "**Hot-Summer Markets (Nashville, New Orleans):** Peak **95°F+ A/C operation (+13% draw)** lifts **$0.09–$0.10/kWh** residential TOU by only **$3.65–$4.06/month** (to **$31.74–$35.27/mo**), while lifting **$0.45–$0.46/kWh** DCFC to **$150.27–$153.60/month**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Annual State Registration Fees vs. Fuel Savings"
+    },
+    {
+      "type": "p",
+      "text": "Several low-rate states—including Washington, Idaho, Tennessee, and Utah—assess **$138 to $225/year** in supplemental EV registration surcharges to offset lost state gas taxes. Subtracting a **$200/year ($16.67/mo)** EV fee from Seattle's **$126.82/month** TOU fuel savings still leaves **$110.15/month ($1,322/year)** net ahead of 28 MPG gas. In contrast, an apartment driver paying **$141.84/month** at public DCFC plus a **$200/year** registration fee ends up paying slightly more than gasoline in low-gas-tax states."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Charging Habits to Capture Sub-3.5¢/Mile Rates"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize Any Residential 120V or 240V Outlet Over DCFC",
+          "text": "Even at **85% Level 1 efficiency**, plugging a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** into an ordinary **$0.12/kWh** duplex outlet drops 1,000 miles to **$39.22/month ($0.039/mi)**—beating public DCFC by nearly **$100/month**."
+        },
+        {
+          "name": "Pair 240V Garages With Utility TOU Scheduling",
+          "text": "If your home or rental has a NEMA 14-50 receptacle, install a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** so charging automatically shifts into **$0.08–$0.10/kWh** overnight windows."
+        },
+        {
+          "name": "Target Apartment Shared L2 or Workplace Charging Before Fast Chargers",
+          "text": "Renters in Seattle, Boise, Salt Lake City, Nashville, and New Orleans who use **$0.23–$0.24/kWh** apartment L2 or free workplace L2 cut annual fuel bills by **$700–$800/year** compared to public DCFC."
+        },
+        {
+          "name": "Factor Local EV Registration Fees Into Total Cost",
+          "text": "Budget roughly **$12–$19/month** for annual state EV registration fees in WA, ID, TN, and UT so your annual cost-per-mile model stays accurate."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your state's residential TOU tariff, apartment garage rate, and local gas price side by side in our **EV Cost-Per-Mile Calculator** and **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which US states let EV drivers charge for under 3.5 cents per mile?",
+      "a": "Washington, Idaho, Tennessee, Louisiana, and Utah routinely deliver residential flat or overnight TOU rates between $0.08 and $0.12/kWh. At 89% Level 2 efficiency in a 3.6 mi/kWh EV, $0.08–$0.10/kWh translates to $0.025–$0.031/mile ($24.97–$31.21/month for 1,000 miles), and a 4.1 mi/kWh sedan hits $0.022–$0.027/mile."
+    },
+    {
+      "q": "Why can public EV fast charging cost more than gas in Tennessee and Louisiana?",
+      "a": "Regular gasoline averages $2.92–$2.98/gallon in Louisiana and Tennessee ($104–$106/month for 1,000 miles at 28 MPG), whereas public DC fast charging runs $0.45–$0.46/kWh ($133–$136/month for 1,000 miles in a 3.6 mi/kWh EV). Renters without home or apartment Level 2 access pay a commercial DCFC premium."
+    },
+    {
+      "q": "How much does a PHEV cost per mile in low-electricity states?",
+      "a": "In a 2.9 mi/kWh PHEV SUV charging on $0.09/kWh residential TOU at 89% Level 2 efficiency, electric miles cost just $0.035/mile—less than half the $0.077/mile cost of burning $2.92/gal gasoline at 38 MPG."
+    },
+    {
+      "q": "Does Seattle's $4.25/gal gas price make apartment Level 2 charging worthwhile even at $0.24/kWh?",
+      "a": "Yes. At $0.24/kWh (89% L2 efficiency), 1,000 miles/month in a 3.6 mi/kWh SUV costs $74.91/month—saving $76.88/month ($923/year) compared to a 28 MPG gas car paying $4.25/gal ($151.79/month)."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/100-percent-electrify-america-cost-vs-gas/",
+    "/home-vs-public-charging-comparisons/100-percent-public-level-2-cost-vs-gas/",
+    "/home-vs-public-charging-comparisons/used-nissan-leaf-apartment-charging-budget/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

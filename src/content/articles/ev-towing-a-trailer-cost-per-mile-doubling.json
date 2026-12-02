@@ -1,0 +1,208 @@
+{
+  "slug": "ev-towing-a-trailer-cost-per-mile-doubling",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/ev-towing-a-trailer-cost-per-mile-doubling/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev towing cost per mile increase",
+  "title": "Towing With an Electric SUV/Truck: Why Cost Per Mile Doubles",
+  "seoTitle": "Towing With an Electric SUV or Truck: Why Cost Per Mile Doubles",
+  "metaDescription": "Towing halves EV efficiency from 3.6 to 1.8 mi/kWh (or 2.2 to 1.1), jumping costs to $0.174/mi home L2 and $0.542/mi DCFC. Model towing in our tool.",
+  "excerpt": "Quantify how towing a travel trailer, enclosed cargo hauler, or boat slashes EV efficiency by 50% and doubles your cost per mile across home Level 2 and highway DC fast charging. Compares electric crossovers and pickups directly against a 10.5 MPG gas tow truck.",
+  "quickAnswer": "Towing a trailer typically cuts EV efficiency by 50%—dropping a 3.6 mi/kWh electric SUV to 1.8 mi/kWh and a 2.2 mi/kWh electric pickup to 1.1 mi/kWh—which doubles your cost per mile. At $0.17/kWh Home Level 2 (89% efficiency), electric pickup towing rises from $0.087/mi to $0.174/mi ($52.09 per 300 miles), still beating a 10.5 MPG gas tow truck ($0.329/mi, $98.57), whereas $0.56/kWh Peak DCFC surges to $0.542/mi ($162.48 per 300 miles)—65% costlier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon American highway overlook photograph of a charcoal gray full-size electric pickup truck hitch-towing a sleek tandem-axle travel trailer along a scenic two-lane western road, natural golden sunlight, wide three-quarter angle, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Charcoal electric pickup truck towing a travel trailer along a sunny US highway"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Towing Doubles EV Energy Consumption Faster Than Gas Trucks"
+    },
+    {
+      "type": "p",
+      "text": "Every driver who hooks up a travel trailer, U-Haul cargo box, or boat quickly notices a stark **ev towing cost per mile increase**. While a gas pickup loses roughly 40%–45% of its fuel economy when towing (say 18 MPG down to 10.5 MPG), an electric vehicle is already hyper-optimized for low aerodynamic drag and regenerative braking—so adding a tall, flat-fronted trailer commonly slices EV efficiency cleanly in half (**50% range loss, 2.0× cost per mile**)."
+    },
+    {
+      "type": "p",
+      "text": "Specifically, a **3.6 mi/kWh electric crossover/SUV** hauling a small enclosed cargo or teardrop trailer drops to roughly **1.8 mi/kWh (55.6 kWh/100 mi)**, while a **2.2 mi/kWh full-size electric pickup** pulling a 6,500-lb boxy travel trailer drops to **1.1 mi/kWh (90.9 kWh/100 mi)**. Factoring in canonical **89% Level 2** and **94% DCFC** charging efficiency, here is how a **300-mile tow trip** prices out:"
+    },
+    {
+      "type": "table",
+      "caption": "Unladen vs. Towing Cost Per Mile & 300-Mile Trip Spend (Mild 65°F–75°F Weather)",
+      "headers": [
+        "Vehicle & Charging Tier",
+        "Unladen $/Mi",
+        "Towing $/Mi (50% Eff. Drop)",
+        "Unladen 300-Mi Trip",
+        "Towing 300-Mi Trip",
+        "vs. 10.5 MPG Gas Tow ($98.57)"
+      ],
+      "rows": [
+        [
+          "EV SUV (3.6 -> 1.8 mi/kWh) @ $0.12 Home TOU L2",
+          "$0.037/mi",
+          "$0.075/mi",
+          "$11.24",
+          "$22.47",
+          "Saves $76.10"
+        ],
+        [
+          "EV SUV (3.6 -> 1.8 mi/kWh) @ $0.17 Home Avg L2",
+          "$0.053/mi",
+          "$0.106/mi",
+          "$15.92",
+          "$31.84",
+          "Saves $66.73"
+        ],
+        [
+          "EV SUV (3.6 -> 1.8 mi/kWh) @ $0.39 Off-Peak DCFC",
+          "$0.115/mi",
+          "$0.230/mi",
+          "$34.57",
+          "$69.15",
+          "Saves $29.42"
+        ],
+        [
+          "EV SUV (3.6 -> 1.8 mi/kWh) @ $0.56 Peak DCFC",
+          "$0.165/mi",
+          "$0.331/mi",
+          "$49.65",
+          "$99.29",
+          "Ties gas (+$0.72)"
+        ],
+        [
+          "EV Pickup (2.2 -> 1.1 mi/kWh) @ $0.12 Home TOU L2",
+          "$0.061/mi",
+          "$0.123/mi",
+          "$18.39",
+          "$36.77",
+          "Saves $61.80"
+        ],
+        [
+          "EV Pickup (2.2 -> 1.1 mi/kWh) @ $0.17 Home Avg L2",
+          "$0.087/mi",
+          "$0.174/mi",
+          "$26.05",
+          "$52.09",
+          "Saves $46.48"
+        ],
+        [
+          "EV Pickup (2.2 -> 1.1 mi/kWh) @ $0.39 Off-Peak DCFC",
+          "$0.189/mi",
+          "$0.377/mi",
+          "$56.58",
+          "$113.15",
+          "Costs +$14.58"
+        ],
+        [
+          "EV Pickup (2.2 -> 1.1 mi/kWh) @ $0.56 Peak DCFC",
+          "$0.271/mi",
+          "$0.542/mi",
+          "$81.24",
+          "$162.48",
+          "Costs +$63.91 (+65%)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Local Home-Charged Towing vs. Long-Distance Corridor DCFC"
+    },
+    {
+      "type": "p",
+      "text": "The table above reveals a sharp split between **local/regional towing** and **interstate highway towing**. For boaters, landscapers, and weekend campers towing within 100 miles of home who recharge overnight at **$0.12–$0.17/kWh**, an electric pickup costs **$0.123–$0.174/mile**—still **47% to 63% cheaper** than a **10.5 MPG gas truck at $3.45/gallon ($0.329/mile)**."
+    },
+    {
+      "type": "p",
+      "text": "Once a trip exceeds one full pack and forces reliance on **$0.56/kWh highway DCFC**, however, the electric pickup climbs to **$0.542/mile ($162.48 per 300 miles)**—costing **65% more per mile** than gasoline towing. Even **$0.39/kWh off-peak DCFC ($0.377/mi)** edges slightly above $3.45/gal gas towing unless you use an **Electrify America Pass+ ($7/mo, $0.42/kWh)** or off-peak **Tesla Supercharger ($0.32–$0.38/kWh)** rate."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Winter Freezing Towing Can Hit $0.69/Mile on Highway Fast Chargers",
+      "text": "Towing a camper or snowmobile trailer in **15°F–25°F freezing weather (+28% winter penalty)** compounds cold-air density drag with cabin and battery heating. A **1.1 mi/kWh** towing baseline drops to roughly **0.86 mi/kWh**—pushing **$0.56/kWh Peak DCFC** to **$0.693/mile ($207.97 per 300 miles)** and requiring charging stops every 85–110 miles."
+    },
+    {
+      "type": "h2",
+      "text": "Why Frontal Area Beats Weight—and How Speed Changes the Bill"
+    },
+    {
+      "type": "p",
+      "text": "Contrary to intuition, **trailer frontal area and roofline height hurt EV cost per mile far more than trailer weight**. Pulling a heavy, low-profile 5,000-lb flatbed or boat below the tow vehicle's roofline often preserves **1.4–1.6 mi/kWh** in an electric pickup, whereas towing a light 3,500-lb tall boxy camper creates massive aerodynamic drag that grows with the square of speed."
+    },
+    {
+      "type": "p",
+      "text": "Dropping cruise speed from **70 mph down to 58–60 mph** cuts aerodynamic drag sharply—typically recovering **18% to 22% towing efficiency** (lifting 1.1 mi/kWh to ~1.32 mi/kWh). On a 300-mile **$0.56/kWh** corridor haul, slowing down trims your fast-charging bill from **$162.48 to ~$135.40**—and often makes the overall trip *faster* by eliminating an extra 25-minute unhitch-and-charge stop."
+    },
+    {
+      "type": "h2",
+      "text": "Unhitching Delays & Mountain Grade Spikes on Tow Routes"
+    },
+    {
+      "type": "p",
+      "text": "Beyond energy tariffs, most interstate fast-charging plazas still use nose-in stalls that force tow drivers to unhitch a 24-foot trailer in a back row—adding **15 to 20 minutes per stop**—or risk blocking four stalls sideways. Seeking out pull-through travel-center stalls keeps stops predictable, while remembering that sustained **6% interstate mountain grades** temporarily pull towing efficiency below **0.9 mi/kWh** until regenerative braking recovers a portion of that potential energy on the descent."
+    },
+    {
+      "type": "h2",
+      "text": "4 Practical Steps to Cut EV Towing Costs & Charging Friction"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Start Every Tow Morning at 100% on Home Off-Peak Power",
+          "text": "Charging a 131 kWh pickup pack from 0% to 100% at **$0.12/kWh** Home TOU saves roughly **$60 per tank** compared to buying those same kWh at **$0.56/kWh** highway DCFC. Use a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** overnight so you depart full."
+        },
+        {
+          "name": "Pack a Portable Cordset for RV Pedestal Charging at Campgrounds",
+          "text": "Campsites with 240V NEMA 14-50 RV hookups let you replenish 100% overnight while hitched—often included in your campsite fee. Carry a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** and verify campsite NEC/RV-park rules before plugging in."
+        },
+        {
+          "name": "Filter Routes for Pull-Through DCFC Stalls & Use UL 2252 Adapters",
+          "text": "Unhitching a trailer twice a day wastes 30+ minutes per trip. Filter PlugShare and network apps for pull-through stalls, and if driving a CCS1 tow vehicle, carry a **UL 2252 certified** NACS-to-CCS1 adapter to access lower off-peak Tesla V3/V4 Supercharger rates."
+        },
+        {
+          "name": "Buy a 1-Month DCFC Membership Before Any 500+ Mile Tow Trip",
+          "text": "At **1.1 mi/kWh**, just 300 highway miles draws **290 billed DCFC kWh**—clearing EA Pass+ ($7/mo, 50 kWh break-even) nearly six times over and saving **$33.60 net** on a single weekend haul."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your towing mi/kWh drop, home L2 vs. highway DCFC mix, and gas truck MPG into our **EV Cost-Per-Mile Calculator** or **Membership Break-Even Calculator** before hitching up."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does towing a trailer increase EV cost per mile?",
+      "a": "Towing typically cuts EV efficiency by 45% to 55%—effectively doubling cost per mile. A 3.6 mi/kWh SUV drops to ~1.8 mi/kWh ($0.053/mi -> $0.106/mi at $0.17/kWh Home L2), while a 2.2 mi/kWh pickup drops to ~1.1 mi/kWh ($0.087/mi -> $0.174/mi at home, or $0.542/mi on $0.56/kWh Peak DCFC)."
+    },
+    {
+      "q": "Is towing with an electric pickup cheaper than a gas truck?",
+      "a": "For local trips charged at home ($0.12–$0.17/kWh), yes: $0.123–$0.174/mile beats a 10.5 MPG gas tow truck ($0.329/mile at $3.45/gal) by 47%–63%. On long highway trips using $0.56/kWh Peak DCFC ($0.542/mile), gas towing is 65% cheaper per mile."
+    },
+    {
+      "q": "Does trailer weight or aerodynamics matter more for EV towing range?",
+      "a": "Aerodynamics dominate at highway speeds above 55 mph. A tall, boxy 3,500-lb camper destroys more mi/kWh than a sleek 6,000-lb flatbed or boat sitting in the truck's slipstream."
+    },
+    {
+      "q": "Can I charge my EV at an RV campground NEMA 14-50 pedestal while towing?",
+      "a": "Yes—most 50A RV pedestals use a standard NEMA 14-50 receptacle, letting an adjustable 40A portable EVSE (following the NEC 80% continuous load rule) fully recharge a large pickup battery overnight, though you should always confirm campground EV charging policies first."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/heated-seats-vs-cabin-heater-kwh-cost/",
+    "/home-vs-public-charging-comparisons/heat-pump-ev-vs-resistive-heater-winter-cost/",
+    "/home-vs-public-charging-comparisons/ev-charging-cost-at-10-cents-kwh-1000-miles/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

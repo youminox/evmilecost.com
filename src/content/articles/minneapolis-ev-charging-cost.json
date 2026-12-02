@@ -1,0 +1,197 @@
+{
+  "slug": "minneapolis-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/minneapolis-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost minneapolis mn",
+  "title": "EV Charging Cost in Minneapolis, MN: Home vs. Public",
+  "seoTitle": "Minneapolis, MN EV Charging Cost: Xcel Rates & Winter Math",
+  "metaDescription": "Minneapolis EV charging costs $0.025/mi ($24.97/mo) on Xcel TOU, rising to $31.96/mo in 15°F–25°F winters vs. $3.28/gal gas. Run our EV calculator.",
+  "excerpt": "See exact Minneapolis EV and PHEV charging costs across Xcel Energy Time-of-Use, standard residential, apartment Level 2, and public DC fast chargers in both mild weather and freezing 15°F–25°F Minnesota winters. Learn why overnight Level 2 locks in $85+/month savings against $3.28/gal gasoline while winter DCFC exceeds gas.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Minneapolis costs just $0.025/mi ($24.97/mo) in mild weather on Xcel Energy's $0.08/kWh off-peak TOU plan, $0.047/mi ($46.82/mo) on $0.15/kWh standard residential, and $0.084/mi ($84.27/mo) on $0.27/kWh apartment Level 2—beating a 28 MPG gas car at $3.28/gal ($0.117/mi or $117.14/mo). Even with a 28% freezing-winter penalty (15°F–25°F), Xcel TOU rises only to $31.96/mo, whereas $0.49/kWh public DC fast charging surges from $144.80/mo mild to $185.34/mo in winter.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp winter morning photograph of an electric crossover parked in a clean Minneapolis residential garage driveway dusted with light snow, plugged into a heavy-duty Level 2 charging cable from an insulated brick townhouse garage, low winter sunlight glinting on frost, wide three-quarter angle, zero text, zero logos, zero watermarks",
+    "alt": "Electric crossover plugged into a Level 2 charger outside a snowy Minneapolis townhouse garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Xcel Energy Tariffs vs. Twin Cities $3.28/Gal Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Twin Cities drivers pairing **Xcel Energy** residential service with an off-peak EV program enjoy some of the lowest per-mile fueling costs in the country. Standard Xcel residential power averages **$0.15/kWh**, while dedicated Xcel off-peak Time-of-Use (TOU) charging drops overnight rates to **$0.08/kWh**. Multifamily apartment Level 2 garages typically bill **$0.27/kWh**, and commercial DC fast chargers (DCFC) along I-94 and I-35W average **$0.49/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "With Minneapolis regular gasoline averaging **$3.28/gal**, a 28 MPG gas sedan spends **$0.117 per mile** (**$117.14/month** or **$1,405.71/year**), while a 48 MPG non-plug-in hybrid spends **$0.068/mi** (**$68.33/month**). Every utility comparison must include **wall-to-wheel conversion losses**: **85% efficiency** (15% loss) on 120V Level 1, **89%** (11% loss) on 240V Level 2, and **94%** (6% loss) on DC fast charging."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Minneapolis TOU vs. Winter DCFC Contrast",
+      "text": "On **Xcel Energy $0.08/kWh overnight TOU**, a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/) spends **$24.97/month** in mild weather and **$31.96/month** in freezing 15°F–25°F winters—saving **$85.18 to $92.17/month** versus $3.28/gal gasoline ($117.14/mo). By contrast, relying on **$0.49/kWh public DCFC** costs **$144.80/mo** mild and **$185.34/mo** in freezing winter (**$68.20/mo more than gas**)."
+    },
+    {
+      "type": "h2",
+      "text": "Minneapolis EV Charging Cost Across 7 Tiers (Mild Baseline)"
+    },
+    {
+      "type": "p",
+      "text": "In mild 65°F–75°F spring through early-fall driving, storing 27.78 kWh per 100 miles in a 3.6 mi/kWh EV draws **32.68 kWh/100 mi** on 120V Level 1, **31.21 kWh/100 mi** on 240V Level 2, and **29.55 kWh/100 mi** on DCFC. The table below summarizes all seven Twin Cities and US reference tiers at 1,000 miles per month."
+    },
+    {
+      "type": "table",
+      "caption": "Minneapolis EV Charging Cost by Tier (3.6 mi/kWh Crossover, 1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Minneapolis Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "Monthly Bill",
+        "Annual Bill"
+      ],
+      "rows": [
+        ["Xcel Energy Off-Peak TOU (L2)", "$0.08", "89%", "31.21 kWh", "$0.025/mi", "$24.97", "$299.63"],
+        ["Xcel Standard Residential (L2)", "$0.15", "89%", "31.21 kWh", "$0.047/mi", "$46.82", "$561.80"],
+        ["Home / Garage 120V Outlet (L1)", "$0.15", "85%", "32.68 kWh", "$0.049/mi", "$49.02", "$588.24"],
+        ["Apartment Shared Garage (L2)", "$0.27", "89%", "31.21 kWh", "$0.084/mi", "$84.27", "$1,011.24"],
+        ["Public Retail L2 (US Benchmark)", "$0.34", "89%", "31.21 kWh", "$0.106/mi", "$106.12", "$1,273.41"],
+        ["Public DCFC Off-Peak (US Benchmark)", "$0.39", "94%", "29.55 kWh", "$0.115/mi", "$115.25", "$1,382.98"],
+        ["Minneapolis Public DCFC", "$0.49", "94%", "29.55 kWh", "$0.145/mi", "$144.80", "$1,737.59"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Apartment renters who split 500 miles on **$0.27/kWh apartment L2** and 500 miles on **$0.49/kWh public DCFC** average **$114.53/month** in mild weather—barely $2.61/month under 28 MPG gasoline. Switching half of your charging to Xcel TOU drops that 50/50 split to **$84.88/month**. Model your exact winter and commute mix in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Freezing Winter (15°F–25°F) Range Loss and Cost Impact"
+    },
+    {
+      "type": "p",
+      "text": "Unlike Sunbelt metros, Minneapolis faces prolonged **15°F–25°F** winters (and colder January snaps) that add **22%–28%** to EV consumption for resistive or heat-pump cabin heating, battery thermal conditioning, denser cold air, and slush rolling resistance. Using our **1.28x freezing-winter multiplier** (28% penalty), a 3.60 mi/kWh crossover drops to **2.81 mi/kWh**, increasing wall energy draw accordingly."
+    },
+    {
+      "type": "table",
+      "caption": "Freezing Winter (15°F–25°F) vs. Mild Season Cost in Minneapolis (1,000 Miles/Month)",
+      "headers": [
+        "Vehicle / Season Scenario",
+        "Efficiency",
+        "Xcel TOU ($0.08)",
+        "Xcel Res ($0.15)",
+        "Apartment L2 ($0.27)",
+        "Public DCFC ($0.49)"
+      ],
+      "rows": [
+        ["Model Y LR — Mild (65°F–75°F)", "3.60 mi/kWh", "$24.97/mo", "$46.82/mo", "$84.27/mo", "$144.80/mo"],
+        ["Model Y LR — Freezing Winter (15°F–25°F)", "2.81 mi/kWh", "$31.96/mo", "$59.93/mo", "$107.87/mo", "$185.34/mo"],
+        ["AWD Midsize SUV — Mild", "3.00 mi/kWh", "$29.96/mo", "$56.18/mo", "$101.12/mo", "$173.76/mo"],
+        ["Toyota RAV4 Prime PHEV — Mild (EV)", "2.90 mi/kWh", "$30.99/mo", "$58.11/mo", "$104.60/mo", "N/A (AC Only)"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 120V Outlets Struggle in Sub-Freezing Garages",
+      "text": "A 12A/120V Level 1 cord delivers only ~1.22 kW net after 15% AC loss. In an unheated Minneapolis carport at 10°F–20°F, the car's battery heater can consume much of that 1.22 kW just warming the pack before meaningful state-of-charge gain occurs. Upgrading to a 240V NEMA 14-50 outlet (or indoor heated garage Level 2) ensures overnight recovery and wall-powered cabin preconditioning."
+    },
+    {
+      "type": "h2",
+      "text": "Gasoline & PHEV Break-Even Math in Minneapolis"
+    },
+    {
+      "type": "p",
+      "text": "Even with $3.28/gal Twin Cities gasoline ($0.117/mi at 28 MPG) and winter weather penalties, home and apartment Level 2 stay firmly ahead of conventional cars, while plug-in hybrids like the [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/) hit tight winter thresholds:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28 MPG Gas Break-Even (Mild vs. Winter):** In mild weather, a 3.6 mi/kWh EV beats $3.28/gal gas up to **$0.375/kWh on Level 2** (**$0.396/kWh on DCFC**). In freezing 15°F–25°F winter (1.28x), that ceiling drops to **$0.293/kWh on Level 2** (**$0.309/kWh on DCFC**)—meaning $0.27/kWh apartment L2 ($107.87/mo) still edges out gas ($117.14/mo), while $0.49/kWh DCFC ($185.34/mo) costs $68.20/mo extra.",
+        "**48 MPG Hybrid Break-Even:** Against a 48 MPG hybrid ($68.33/mo), the EV wins below **$0.219/kWh Level 2** mild (**$0.171/kWh** winter)—easily cleared by Xcel TOU ($0.08/kWh) and standard residential ($0.15/kWh).",
+        "**RAV4 Prime PHEV Math (38 MPG = $0.086/mi):** A full 14.5 kWh fill costs **$1.30** on Xcel TOU (16.29 kWh L2), **$2.44** on standard residential L2 (**$2.56** on 120V L1), and **$4.40** on apartment L2. Electric driving costs **$0.031/mi** on TOU and **$0.058/mi** on residential L2, breaking even at **$0.223/kWh L2** mild—or **$0.174/kWh L2** in freezing winter, when many PHEVs also fire the gas engine for cabin heat."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Xcel Energy Off-Peak Programs and Apartment Strategies"
+    },
+    {
+      "type": "p",
+      "text": "Minnesota does not yet enforce a California-style statewide apartment tenant Right-to-Charge statute, so Twin Cities renters in North Loop, Uptown, or St. Anthony Main gain the biggest savings by selecting buildings with Xcel-supported **multifamily Level 2** stalls or heated garages with 240V receptacles. Single-family and townhome renters with dedicated meters can enroll in Xcel Energy's off-peak EV charging programs to drop overnight energy to **$0.08/kWh**—check program rules in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "p",
+      "text": "For apartment drivers dependent on Twin Cities DC fast chargers, unbundled $0.49–$0.56/kWh rates escalate fast in January. Pairing a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)** with a **Tesla Non-Tesla Supercharger Membership** ($12.99/mo, $0.14/kWh off -> breaks even at **92.8 kWh/month**) or **Electrify America Pass+** ($7.00/mo, ~$0.14/kWh off -> breaks even at **50 kWh/month**) softens winter fast-charge bills—especially when charging during off-peak late-evening hours after driving so the pack is already warm."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Winter-Proof Charging Playbook for Minneapolis"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Xcel Energy Off-Peak EV Pricing",
+          "text": "Locking in $0.08/kWh overnight electricity keeps 1,000-mile monthly costs at $24.97 mild and $31.96 in freezing January weather."
+        },
+        {
+          "name": "Prioritize 240V Over 120V for Unheated Garages",
+          "text": "Use a 16A–40A adjustable dual-voltage portable EVSE (swappable NEMA 5-15 and 14-50 plugs, IP65 sealed) on a 240V receptacle—respecting NEC 80% limits (40A max on a 50A breaker, 32A on 40A)—so cold battery heating doesn't stall overnight recovery."
+        },
+        {
+          "name": "Precondition Battery and Cabin on Wall Power",
+          "text": "Set your departure schedule 20–30 minutes ahead while plugged in so shore power heats the cabin and pack before pulling onto I-35W."
+        },
+        {
+          "name": "Fast Charge Warm After Commuting, Not Cold at Dawn",
+          "text": "Arriving at a DCFC stall with a cold-soaked battery cuts charge speed and keeps thermal heaters running longer; fast charge at the end of a drive and use a UL 2252 NACS-to-CCS1 adapter or 80A/250V J1772-to-NACS adapter with lock ring where needed."
+        },
+        {
+          "name": "Join a DCFC Pass Before Winter Hits",
+          "text": "If you use more than 50–93 kWh/month at public fast stalls, EA Pass+, EVgo PlusMAX (~69 kWh break-even across two sessions), or Tesla Membership pays for itself immediately."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Toggle freezing 15°F–25°F winter penalties and Xcel Energy rates inside the **EV Cost-Per-Mile Calculator**, compare heated-garage L2 vs. DCFC in the **Home vs. Public Charging Calculator**, or test winter pass break-even in the **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Minnesota winter weather raise EV charging costs in Minneapolis?",
+      "a": "Freezing 15°F–25°F temperatures add roughly 22%–28% to EV consumption (1.28x multiplier), dropping a 3.60 mi/kWh Model Y Long Range to 2.81 mi/kWh. On Xcel Energy's $0.08/kWh off-peak TOU rate, 1,000 miles/month rises modestly from $24.97 to $31.96/month—but on $0.49/kWh public DC fast chargers, winter pushes the bill from $144.80 to $185.34/month."
+    },
+    {
+      "q": "Can I rely on a standard 120V outlet in Minneapolis during winter?",
+      "a": "In a heated underground apartment garage, 12A/120V Level 1 (~1.22 kW net after 15% loss) adds ~35–48 miles overnight cleanly. In an unheated outdoor driveway at 10°F–20°F, however, battery thermal warming eats much of a 120V circuit's 1.22 kW output, making a 240V NEMA 14-50 Level 2 setup strongly preferable."
+    },
+    {
+      "q": "Does Xcel Energy offer off-peak EV charging discounts for Minneapolis residents?",
+      "a": "Yes. Xcel Energy's residential off-peak EV charging programs drop overnight electricity to roughly $0.08/kWh versus $0.15/kWh standard residential rates, cutting annual 12,000-mile mild-weather charging spend from $561.80 to $299.63—even before accounting for Minnesota winter heating efficiency drops."
+    },
+    {
+      "q": "Which adapters help Minneapolis apartment renters without assigned garage chargers?",
+      "a": "Drivers of CCS1 EVs benefit from a UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC) to access dense Twin Cities Tesla V3/V4 Superchargers, while NACS drivers using workplace or municipal ChargePoint/Blink pedestals need an 80A/250V J1772-to-NACS adapter paired with a security lock ring. Portable 16A–40A dual-voltage J1772 chargers with swappable NEMA 5-15/14-50 plugs cover rented garage outlets."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/new-orleans-ev-charging-cost/",
+    "/city-ev-charging-costs/tampa-ev-charging-cost/",
+    "/city-ev-charging-costs/aurora-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

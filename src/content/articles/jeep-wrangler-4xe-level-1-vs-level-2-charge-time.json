@@ -1,0 +1,178 @@
+{
+  "slug": "jeep-wrangler-4xe-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/jeep-wrangler-4xe-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "jeep wrangler 4xe phev level 1 vs level 2 charge time",
+  "title": "Jeep Wrangler 4xe PHEV Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Jeep Wrangler 4xe Level 1 vs. Level 2 Charge Time & Cost (7.2 kW)",
+  "metaDescription": "Jeep Wrangler 4xe charges in 12.1 hrs on 120V Level 1 vs. 2.3 hrs on 7.2 kW Level 2—saving 9.8 hrs and unlocking $0.12/kWh TOU. Run our calculator.",
+  "excerpt": "Compare 120V Level 1 wall outlet charging (15% conversion loss) against 7.2 kW Level 2 charging speed (11% loss) for the 14.8 kWh Jeep Wrangler 4xe PHEV. Discover how cutting charge time by 9.8 hours unlocks overnight TOU savings and double-cycle daily EV range.",
+  "quickAnswer": "A depleted Jeep Wrangler 4xe PHEV (14.8 kWh usable battery) takes 12.1 hours on a standard 120V/12A Level 1 outlet (17.41 kWh wall draw at 85% efficiency) versus just 2.3 hours at its 7.2 kW Level 2 maximum (16.63 kWh wall draw at 89% efficiency). At $0.17/kWh, the 4-point efficiency gain saves only $0.13 per charge ($5.99 per 1,000 EV miles)—but 2.3-hour Level 2 unlocks $0.12/kWh off-peak TOU windows ($43.44 saved per 1,000 EV miles vs. $0.17 Level 1) and midday double-cycles.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side view of a bright blue 4x4 plug-in hybrid SUV inside a tidy residential US two-car garage with both a 240V wall charger and a standard 120V wall outlet visible beside the driver fender, bright natural daylight entering from the open garage door, crisp concrete floor, zero text, words, logos, or watermarks",
+    "alt": "Jeep Wrangler 4xe style 4x4 plug-in hybrid SUV inside a US residential garage next to Level 1 and Level 2 outlets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Time Breakdown: 12.1 Hours on 120V vs. 2.3 Hours on 7.2 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Unlike the 3.3 kW Toyota Prius Prime, Stellantis equipped the **Jeep Wrangler 4xe PHEV** with a brisk **7.2 kW onboard AC charger** (`maxAcKw: 7.2`, `SAE J1772`, `maxDcKw: 0`). That engineering choice turns Level 2 into a legitimate **2.3-hour turnaround** for the **14.8 kWh usable battery**—while 120V Level 1 stretches across an entire 12-hour night."
+    },
+    {
+      "type": "p",
+      "text": "Using US benchmark charging losses—**85% efficiency** (15% loss) on 120V Level 1 versus **89% efficiency** (11% loss) on 240V/208V Level 2—refilling `14.8 kWh` into the cells pulls **17.41 kWh** from a 120V wall outlet and **16.63 kWh** from a Level 2 circuit. The table below compares five real-world US charging speeds."
+    },
+    {
+      "type": "table",
+      "caption": "Jeep Wrangler 4xe 0%–100% Charge Time & Cost (14.8 kWh Usable / 1.5 mi/kWh)",
+      "headers": [
+        "Charging Tier & Amperage",
+        "Wall Power",
+        "Eff. (%)",
+        "Wall kWh / Full",
+        "0%–100% Time",
+        "Cost / Charge ($0.17)",
+        "Cost / 1,000 EV Mi"
+      ],
+      "rows": [
+        ["Level 1 Conservative (120V / 8A)", "0.96 kW", "85%", "17.41 kWh", "18.1 hrs", "$2.96", "$133.33 ($0.1333/mi)"],
+        ["Level 1 Standard (120V / 12A)", "1.44 kW", "85%", "17.41 kWh", "12.1 hrs", "$2.96", "$133.33 ($0.1333/mi)"],
+        ["Level 2 Portable (240V / 16A NEMA 6-20)", "3.84 kW", "89%", "16.63 kWh", "4.3 hrs", "$2.83", "$127.34 ($0.1273/mi)"],
+        ["Level 2 Commercial (208V / 32A)", "6.66 kW", "89%", "16.63 kWh", "2.5 hrs", "$2.83", "$127.34 ($0.1273/mi)"],
+        ["Level 2 Onboard Max (240V / 30A -> 7.2 kW)", "7.20 kW", "89%", "16.63 kWh", "2.3 hrs", "$2.83", "$127.34 ($0.1273/mi)"],
+        ["Level 2 Home Off-Peak TOU ($0.12/kWh)", "7.20 kW", "89%", "16.63 kWh", "2.3 hrs", "$2.00", "$89.89 ($0.0899/mi)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Conversion Losses vs. Utility TOU Arbitrage: Where the Real Money Lives"
+    },
+    {
+      "type": "p",
+      "text": "Purely from electrical conversion efficiency (`85%` vs. `89%`), Level 2 trims **0.78 kWh** per full Wrangler 4xe cycle (`17.41 - 16.63 kWh`). At the `$0.17/kWh` US residential average, that is **$0.13 per charge**—or **$5.99 per 1,000 electric miles** (`$133.33` L1 vs. `$127.34` L2). If you pay flat electricity rates and only recharge once overnight, a `$1,200` 240V circuit installation would take **200,000+ electric miles** to pay off on conversion savings alone."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 7.2 kW Level 2 Saves $43–$100/Month Anyway: TOU Windows & Double-Cycles",
+      "text": "Level 2 pays off on a Wrangler 4xe for two behavioral reasons, not the 4% efficiency boost: **(1) Tight overnight TOU windows**—many utilities restrict `$0.12/kWh` super-off-peak rates to midnight–6 AM (6 hours), which `2.3-hour` Level 2 clears easily while `12.1-hour` Level 1 spills half its energy into `$0.25–$0.38/kWh` daytime tiers; and **(2) Midday double-cycles**—a 2.3-hour afternoon top-up adds another **21 electric miles** (`$2.00–$2.83`), replacing `$3.62–$4.36` of `20 MPG` gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile vs. 20 MPG Gas Across Charging Speeds & Climates"
+    },
+    {
+      "type": "p",
+      "text": "At **$3.45/gal regular gas**, 20 MPG hybrid mode costs **$0.1725/mi** (`$172.50 / 1,000 mi`; or `$0.2075/mi` on `$4.15/gal` premium). Because `1.5 mi/kWh` (`66.7 kWh/100 mi`) leaves a narrower cushion than compact PHEVs, cold winters test Level 1 economics sharply. Under **15°F–25°F freezing weather** (`1.28x` consumption penalty, dropping efficiency to `1.17 mi/kWh`), `$0.17/kWh` Level 1 climbs to **`$0.1707/mi`**—virtually tied with `$3.45/gal` gas—while `$0.12/kWh` Level 2 TOU remains a crisp **`$0.1151/mi`**."
+    },
+    {
+      "type": "table",
+      "caption": "Wrangler 4xe Seasonal Cost Per Mile: Level 1 vs. Level 2 vs. Gasoline ($3.45/gal)",
+      "headers": [
+        "Climate Scenario",
+        "Real EV Eff.",
+        "Home L1 ($0.17)",
+        "Home Avg L2 ($0.17)",
+        "Home TOU L2 ($0.12)",
+        "Gas Baseline (20 MPG)"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F, 1.00x)", "1.50 mi/kWh", "$0.1333/mi", "$0.1273/mi", "$0.0899/mi", "$0.1725/mi"],
+        ["Hot Summer (95°F+, 1.13x)", "1.33 mi/kWh", "$0.1507/mi", "$0.1439/mi", "$0.1016/mi", "$0.1725/mi"],
+        ["Freezing Winter (15°F–25°F, 1.28x)", "1.17 mi/kWh", "$0.1707/mi", "$0.1630/mi", "$0.1151/mi", "$0.1725/mi"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Matching Portable EVSEs & Breakers to Your Wrangler 4xe"
+    },
+    {
+      "type": "p",
+      "text": "Because the Wrangler 4xe maxes out at **7.2 kW** (`30A` continuous at 240V), you do not need an oversized 60A breaker or 48A hardwired box unless you are future-proofing for a full BEV. Under the **NEC 80% continuous load rule**, a **40A 240V circuit** (`32A` max continuous) already delivers the Wrangler 4xe's full **7.2 kW** (`2.3-hour`) ceiling."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Existing 20A garage plugs (`NEMA 6-20` or `5-15`):** A **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, SAE J1772, ETL Listed)** cuts charge time nearly in third—from `12.1 hours` on 120V down to **`4.3 hours` on 240V/16A (`3.84 kW`)**—often using existing 12-AWG wiring converted by an electrician to 240V.",
+        "**Budget 120V trunk backup:** A **Lectron Level 1 EV Charger (12A–15A, 120V AC, NEMA 5-15, SAE J1772, FCC / IP65)** stays light and portable for overnight family visits or apartment outlets.",
+        "**Tesla Destination Chargers at cabins or hotels:** A **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65)** unlocks full `7.2 kW` AC charging at NACS wall connectors (AC only; never DC Superchargers).",
+        "**Blocked shared stalls & cold 12V safety:** Pair a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** with a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** for winter trailheads."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Avoid the Jeep Default Level 1 Amp Drop When Possible",
+      "text": "If your Wrangler 4xe's Uconnect charging menu or a shared garage circuit drops 120V intake from **12A (`1.44 kW`)** down to **8A (`0.96 kW`)**, full charge time balloons from **12.1 hours to 18.1 hours**—leaving the battery only ~55% full after a 10-hour night. Always confirm your 120V circuit is dedicated before selecting 12A (`1.44 kW`), and never use household extension cords."
+    },
+    {
+      "type": "h2",
+      "text": "How to Decide Between Level 1 and Level 2 for Your Wrangler 4xe"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check whether you park 12+ hours nightly on a flat utility rate",
+          "text": "If you commute under 21 miles once daily and pay a flat `$0.12–$0.17/kWh`, 12A Level 1 finishes overnight and loses only `$0.13/charge` in efficiency."
+        },
+        {
+          "name": "Check utility Time-of-Use hours and double-trip days",
+          "text": "If you work from home, run afternoon errands, or have a 6-hour overnight `$0.12/kWh` TOU window, 2.3-hour Level 2 doubles daily EV range and cuts electricity costs by ~30%."
+        },
+        {
+          "name": "Price a NEMA 6-20 (20A/240V) vs. NEMA 14-50 (50A/240V) circuit",
+          "text": "If your electrical panel is near capacity, a 20A/240V (`4.3-hour`) setup costs less than half a 50A run while still finishing inside overnight TOU schedules."
+        },
+        {
+          "name": "Verify your payback math in our calculator",
+          "text": "Enter your local TOU rates, gas price, and daily trips into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Level 1 (`$0.133/mi`) vs. Level 2 TOU (`$0.090/mi`) monthly payback for your exact driving schedule in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test home vs. public rates in our [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Jeep Wrangler 4xe on Level 1 vs. Level 2?",
+      "a": "Refilling the 14.8 kWh usable battery from 0% to 100% takes 12.1 hours on a 120V/12A Level 1 outlet (17.41 wall kWh at 85% efficiency, or 18.1 hours at 8A) versus 2.3 hours on a 7.2 kW 240V Level 2 charger (16.63 wall kWh at 89% efficiency)—a 9.8-hour time savings."
+    },
+    {
+      "q": "What size circuit breaker does a Jeep Wrangler 4xe need for maximum Level 2 speed?",
+      "a": "The Wrangler 4xe maxes out at 7.2 kW AC (30A continuous at 240V). Under the NEC 80% continuous load rule, a 40A breaker (32A continuous) already delivers the Wrangler 4xe's fastest 2.3-hour charge time; a 50A or 60A circuit will not charge it any faster."
+    },
+    {
+      "q": "How much electricity cost does Level 2 save over Level 1 on a Wrangler 4xe?",
+      "a": "Purely from lower conversion loss (11% vs. 15%), Level 2 uses 0.78 kWh less per full charge—saving just $0.13 per charge ($5.99 per 1,000 electric miles) at $0.17/kWh. The bigger financial win comes when 2.3-hour Level 2 keeps all charging inside a $0.12/kWh overnight TOU window ($89.89 vs. $133.33 per 1,000 EV miles)."
+    },
+    {
+      "q": "Will a 16A 240V portable charger work well for a Wrangler 4xe?",
+      "a": "Yes. A 16A 240V portable cord (3.84 kW) charges the 14.8 kWh Wrangler 4xe from 0% to 100% in 4.3 hours—easily completing inside any 6-hour overnight utility off-peak window while costing far less to wire than a 50A garage circuit."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/jeep-grand-cherokee-4xe-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/jeep-grand-cherokee-4xe-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/chrysler-pacifica-hybrid-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

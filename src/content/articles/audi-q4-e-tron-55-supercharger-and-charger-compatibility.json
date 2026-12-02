@@ -1,0 +1,292 @@
+{
+  "slug": "audi-q4-e-tron-55-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/audi-q4-e-tron-55-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "audi q4 e-tron 55 quattro tesla supercharger and nacs compatibility",
+  "title": "Audi Q4 e-tron 55 Quattro Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Audi Q4 e-tron 55 Charging Port, Supercharger & Adapter Guide",
+  "metaDescription": "Audi Q4 e-tron 55 Quattro uses CCS1 (11.0 kW AC, 175 kW DC) with Magic Dock & destination Tesla access. Costs $0.045–$0.199/mi. Run our calculator.",
+  "excerpt": "Verify exact CCS1, J1772, and NEMA outlet limits for the 77.0 kWh Audi Q4 e-tron 55 Quattro, plus why its destination-only Tesla status blocks standard Supercharger adapters. Compare real wall-to-wheel charging speeds and mild versus winter costs per mile for apartment and road-trip drivers.",
+  "quickAnswer": "The Audi Q4 e-tron 55 Quattro uses a native CCS1 port (11.0 kW AC max, 175 kW DC max) with destination-only Tesla access—meaning it charges at Tesla AC Wall Connectors using a UL 2251 Tesla-to-J1772 adapter and at Magic Dock Superchargers with built-in CCS1 couplers, but cannot use third-party NACS-to-CCS1 adapters at standard V3/V4 Superchargers yet. On a 240V 40A NEMA 14-50 outlet (89% L2 efficiency), a 20%–80% refill (46.2 kWh stored, 51.91 kWh wall-metered) takes 5.4 hours and costs $0.045/mi at $0.12/kWh home off-peak, $0.109/mi on a $0.29/kWh apartment garage pedestal, or $0.199/mi at $0.56/kWh peak DC fast charging.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear side photograph of a metallic dark blue luxury compact electric SUV parked beside an illuminated apartment garage Level 2 charging pedestal at dusk, charging cable plugged cleanly into the rear passenger-side CCS1 port, coiled cord and compact AC adapter resting neatly on concrete curb, natural twilight lighting, crisp focus, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Audi Q4 e-tron 55 Quattro luxury compact electric SUV charging at a Level 2 pedestal in an apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Audi Q4 e-tron 55 Quattro Port Architecture & Power Limits"
+    },
+    {
+      "type": "p",
+      "text": "The **Audi Q4 e-tron 55 Quattro** ships with a North American **CCS1 (Combined Charging System)** inlet located on the passenger-side rear quarter panel. The upper seven-pin **SAE J1772** section handles all Level 1 (120V) and Level 2 (240V/208V) alternating-current charging up to the vehicle's **11.0 kW** onboard charger ceiling, while the lower two heavy-duty pins handle direct-current fast charging up to **175 kW** across its **77.0 kWh** usable lithium-ion battery pack."
+    },
+    {
+      "type": "p",
+      "text": "Because the Q4 e-tron 55 rides on a 400V-class MEB platform, hitting its full **175 kW** DC peak requires a high-amperage **350 kW CCS1** dispenser capable of pushing roughly 440 amps. Older 150 kW stations capped at 350A typically throttle the Q4 e-tron 55 near 130–140 kW even when the battery is preconditioned and below 25% state of charge. For day-to-day budgeting, a **20%–80%** cycle stores **46.2 kWh** inside the pack, restoring **138.6 EPA miles** in mild 65°F–75°F weather (`3.0 mi/kWh` / `33.3 kWh/100 mi`) or **108.3 miles** during freezing 15°F–25°F winter driving."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger & NACS Compatibility: Why Destination-Only Matters"
+    },
+    {
+      "type": "p",
+      "text": "Under its current **destination-only** access status, the Audi Q4 e-tron 55 Quattro is **not** provisioned on Tesla's open V3/V4 Supercharger adapter whitelist. That means plugging a third-party NACS-to-CCS1 DC adapter into a standard Tesla Supercharger stall will fail the vehicle-to-charger handshake, even if the adapter physically latches."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Do Not Buy a DC NACS-to-CCS1 Adapter Yet—Use AC Destination & Magic Dock Only",
+      "text": "With **destination-only** Supercharger status, Q4 e-tron 55 drivers should skip DC NACS-to-CCS1 adapters for now and focus on two reliable Tesla options: **Tesla Magic Dock** Supercharger stalls (which unlock a built-in CCS1 coupler via the Tesla app) and **Tesla AC Wall Connectors / Destination Chargers** at apartments, workplaces, and hotels using an AC-only **Tesla-to-J1772 adapter** rated for **48A continuous / 250V AC (UL 2251 / IP65)**. Remember that [DC NACS-to-CCS1 adapters cannot pass AC current](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/) because they omit the upper J1772 AC pins."
+    },
+    {
+      "type": "p",
+      "text": "On open CCS1 public networks, the Q4 e-tron 55 plugs directly into **Electrify America**, **EVgo**, **IONNA Rechargery**, **ChargePoint Express**, and **Rivian Adventure Network** (open CCS1 sites) with zero adapter required. If you frequently stay at hotels or live in an apartment building outfitted with Tesla Wall Connectors, an AC Tesla-to-J1772 adapter instantly adds thousands of overnight Level 2 stalls up to the car's full **11.0 kW** AC intake."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Charging Math (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, EV charging is a continuous load capped at **80% of the circuit breaker rating**. In addition, multi-family apartment garages normally supply **208V** commercial three-phase power rather than **240V** single-phase residential service, trimming Level 2 amperage delivery by **13.3%** (`208V ÷ 240V`). Factoring in real wall-to-wheel conversion losses (**85% efficiency / 15% loss** on Level 1 120V and **89% efficiency / 11% loss** on Level 2 240V/208V), the table below shows exact added miles per hour and 20%–80% refill times (`46.2 kWh` stored)."
+    },
+    {
+      "type": "table",
+      "caption": "Audi Q4 e-tron 55 Quattro Charging Speeds by NEMA Outlet & Hardwired Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (46.2 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "3.7 mi/hr",
+          "37.7 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "4.9 mi/hr",
+          "28.3 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "10.3 mi/hr",
+          "13.5 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "15.4 mi/hr",
+          "9.0 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "22.2 mi/hr",
+          "6.2 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "25.6 mi/hr",
+          "5.4 hours"
+        ],
+        [
+          "Hardwired EVSE (Max 11.0 kW)",
+          "60A breaker / 48A max (capped 45.8A)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "29.4 mi/hr",
+          "4.7 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how a standard 120V **NEMA 5-15** outlet adds just **3.7 mi/hr**—meaning a 10-hour overnight plug-in covers only 37 mild miles, and a full 20%–80% refill stretches to **37.7 hours**. Stepping up to a 24A **NEMA 14-30** dryer circuit or a 40A **NEMA 14-50** portable unit cuts that 20%–80% window to **9.0 hours** or **5.4 hours** (6.2 hours on [208V commercial apartment power](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)). Because the Q4 e-tron 55's onboard charger caps AC input at **11.0 kW**, a 60A hardwired wallbox gains only **3.8 mi/hr** over a 40A NEMA 14-50 plug—so renters rarely need to chase 48A hardwired circuits."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Home, Apartment & Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Electric bills charge for **wall-metered kWh**, not stored battery kWh. At **89% Level 2 efficiency**, a 20%–80% Q4 e-tron 55 fill (`46.2 kWh` stored) pulls **51.91 kWh** from an apartment or home wallbox. On DC fast chargers (**94% DCFC efficiency**), the dispenser bills **49.15 kWh**. Meanwhile, freezing 15°F–25°F winter temperatures impose a **28% efficiency penalty**, dropping effective range per kWh from `3.00 mi/kWh` to `2.34 mi/kWh` (`108.3 miles` per 20%–80% cycle)."
+    },
+    {
+      "type": "table",
+      "caption": "Audi Q4 e-tron 55 Quattro Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "51.91 kWh",
+          "$6.23",
+          "$0.045/mi",
+          "$0.058/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "51.91 kWh",
+          "$8.82",
+          "$0.064/mi",
+          "$0.081/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "51.91 kWh",
+          "$15.05",
+          "$0.109/mi",
+          "$0.139/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "51.91 kWh",
+          "$17.65",
+          "$0.127/mi",
+          "$0.163/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "49.15 kWh",
+          "$19.17",
+          "$0.138/mi",
+          "$0.177/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "49.15 kWh",
+          "$27.52",
+          "$0.199/mi",
+          "$0.254/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gas Break-Even & Cold-Weather 12V Protection",
+      "text": "Compared to a 28 MPG luxury compact SUV running on **$4.15/gal premium gasoline ($0.148/mi)**, the Q4 e-tron 55 stays cheaper per mile up to **$0.396/kWh** on Level 2 and **$0.418/kWh** on DC fast chargers in mild weather. At **$0.56/kWh** peak DCFC, driving costs **$0.199/mi** (**$0.254/mi** in winter)—more expensive than premium gas. Keep a **1000A 12V UL 2743 lithium jump starter** in the trunk so a depleted auxiliary battery never locks out high-voltage contactors on freezing mornings."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Portable Chargers, Adapters & Apartment Gear"
+    },
+    {
+      "type": "p",
+      "text": "For Q4 e-tron 55 renters and commuters, assembling the right sub-trunk kit prevents breaker trips, blocked pedestals, and wasted range:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Dual-voltage portable EVSE (16A–40A, NEMA 5-15 & 14-50):** Lets you plug into an apartment 120V outlet at 12A or dial up to 40A on a 50A garage NEMA 14-50 receptacle with FCC and IP65 weather sealing.",
+        "**AC Tesla-to-J1772 adapter (48A / 250V, UL 2251 / IP65):** Unlocks apartment, workplace, and hotel Tesla Wall Connectors at up to the Q4 e-tron 55's full 11.0 kW AC intake.",
+        "**20ft J1772 extension cable (40A continuous, UL Cable / IP66):** Bridges shared apartment Level 2 bays when an adjacent vehicle blocks the short pedestal cord from reaching your passenger-rear port.",
+        "**1000A 12V lithium jump starter (UL 2743) & 150 PSI cordless digital tire inflator:** Prevents 12V contactor lockouts in freezing temperatures and stops 4%–8% rolling-resistance range loss from underinflated tires."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Setup for Reliable Apartment & Road-Trip Charging"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Inspect the receptacle and breaker before plugging in",
+          "text": "Confirm your apartment or rental outlet breaker amperage and set a portable EVSE to 80% continuous load (12A on 15A NEMA 5-15, 24A on 30A NEMA 14-30, or 40A on 50A NEMA 14-50)."
+        },
+        {
+          "name": "Filter navigation apps for CCS1 and Magic Dock sites",
+          "text": "Because the Q4 e-tron 55 is destination-only on Tesla's network, set route planners to show CCS1 350 kW stations (Electrify America, EVgo, IONNA, Rivian RAN) and Tesla Magic Dock locations only."
+        },
+        {
+          "name": "Pack an AC Tesla-to-J1772 adapter for overnight stays",
+          "text": "Carry a UL 2251 48A/250V NACS-to-J1772 adapter to tap hotel and apartment Tesla Destination Chargers while keeping DC NACS adapters off your shopping list until official Audi access opens."
+        },
+        {
+          "name": "Use a 20ft 40A J1772 extension only when needed",
+          "text": "Keep a heavy-duty IP66 J1772 extension cable stowed for awkward passenger-rear parking bays, and inspect connectors periodically for heat or moisture."
+        },
+        {
+          "name": "Compare monthly public plans before paying rack rates",
+          "text": "With 49.15 kWh metered per 20%–80% DCFC fill, two monthly stops easily break even on discounted network passes—see our [Audi Q4 e-tron 55 fast charging cost breakdown](/ev-cost-per-mile-by-model/audi-q4-e-tron-55-fast-charging-cost/) and [Q4 e-tron 55 cost per mile guide](/ev-cost-per-mile-by-model/audi-q4-e-tron-55-cost-per-mile/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact utility rate, apartment 208V Level 2 speed, and public DCFC membership break-even in the EV Cost-Per-Mile Calculator, Home vs. Public Charging Calculator, and EV Charging Membership Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an Audi Q4 e-tron 55 Quattro use Tesla Superchargers with a NACS-to-CCS1 adapter?",
+      "a": "No. The Audi Q4 e-tron 55 Quattro has destination-only Tesla status, meaning standard V3 and V4 Superchargers do not authorize it through third-party NACS-to-CCS1 adapters. You can DC fast charge on Tesla's network only at Magic Dock locations equipped with built-in CCS1 adapters."
+    },
+    {
+      "q": "Which adapter lets an Audi Q4 e-tron 55 charge at apartment or hotel Tesla Destination Chargers?",
+      "a": "Use an AC-only Tesla-to-J1772 adapter rated for 48A continuous at 250V AC (UL 2251 / IP65). It connects Tesla Wall Connectors and Mobile Connectors to the upper J1772 pins on the Q4 e-tron 55's port, delivering up to the vehicle's full 11.0 kW AC limit."
+    },
+    {
+      "q": "How fast does the Audi Q4 e-tron 55 charge on a 120V apartment outlet versus a 240V NEMA 14-50?",
+      "a": "On a 120V 15A NEMA 5-15 outlet capped at 12A continuous (1.44 kW wall draw, 1.22 kW stored at 85% efficiency), the Q4 e-tron 55 adds roughly 3.7 miles per hour (37.7 hours for 20%–80%). On a 240V 40A NEMA 14-50 outlet (9.60 kW wall, 8.54 kW stored at 89% efficiency), it adds 25.6 miles per hour and finishes 20%–80% in 5.4 hours."
+    },
+    {
+      "q": "Why does a shared apartment Level 2 charger deliver 22.2 mi/hr instead of 25.6 mi/hr on the Q4 e-tron 55?",
+      "a": "Commercial multi-family parking garages typically run 208V three-phase power rather than 240V split-phase residential wiring. At 40A continuous, 208V supplies 8.32 kW from the pedestal (7.40 kW stored at 89% efficiency), which trims speed by 13.3% from 25.6 mi/hr to 22.2 mi/hr."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/porsche-macan-ev-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-ex30-twin-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/polestar-3-lr-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

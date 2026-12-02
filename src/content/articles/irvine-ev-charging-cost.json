@@ -1,0 +1,295 @@
+{
+  "slug": "irvine-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/irvine-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost irvine ca",
+  "title": "EV Charging Cost in Irvine, CA: Home vs. Public",
+  "seoTitle": "Irvine, CA EV Charging Cost: SCE TOU, Apt L2 & DCFC",
+  "metaDescription": "Irvine, CA EV charging costs $0.066/mi ($65.54/mo) on $0.21/kWh SCE TOU vs. $121.72/mo apt L2, $174.35/mo DCFC & $4.75/gal gas. Try our EV calculator.",
+  "excerpt": "Southern California Edison's $0.34/kWh standard tier and $0.21/kWh off-peak TOU rate create a $40+/month gap for Irvine EV drivers, while $4.75/gal gas shifts the break-even math. Learn how California Right-to-Charge laws, apartment Level 2 rates, and inland summer cooling loads affect BEVs and PHEVs.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Irvine, CA costs $0.066/mi ($65.54/mo) on Southern California Edison's $0.21/kWh off-peak TOU plan versus $0.106/mi ($106.12/mo) on $0.34/kWh standard residential—saving $63.53 to $104.10/mo over $4.75/gal regular gasoline ($169.64/mo at 28 MPG). Apartment shared Level 2 ($0.39/kWh) runs $121.72/mo ($0.122/mi), while un-discounted $0.59/kWh public DC fast charging climbs to $174.35/mo mild ($197.02/mo in 95°F+ summer traffic).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Golden late-afternoon California sunlight photograph of a sleek grey electric sedan charging inside a clean Mediterranean-style townhome garage courtyard in Irvine, California, terracotta roof tiles and manicured eucalyptus trees in background, realistic editorial photography, no text, no logos, no watermarks.",
+    "alt": "Sleek grey electric sedan charging at a Mediterranean townhome garage in Irvine, California"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Southern California Edison Rates vs. $4.75/Gal Irvine Gas"
+    },
+    {
+      "type": "p",
+      "text": "Irvine sits inside **Southern California Edison (SCE)** territory, where electricity rates sit roughly double the US residential average—making tariff selection the single largest lever in your monthly fueling budget. Standard SCE residential electricity averages **$0.34/kWh**, while enrolling in an off-peak EV schedule such as **SCE TOU-D-PRIME** drops overnight and mid-day super off-peak charging to **$0.21/kWh**. Shared multifamily apartment Level 2 stations average **$0.39/kWh**, and peak public DC fast chargers (DCFC) along I-405 and I-5 reach **$0.59/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Offsetting those high kilowatt-hour prices is **$4.75/gal California gasoline**, which pushes a 28 MPG gas car to **$0.170/mi** (**$169.64/month** or **$2,035.71/year**) and a 48 MPG hybrid to **$0.099/mi** (**$98.96/month**). Factoring in real **wall-to-wheel conversion efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DCFC), a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8` battery kWh per 1,000 miles) pulls **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Irvine Charging Cost Breakdown & Summer A/C Load"
+    },
+    {
+      "type": "p",
+      "text": "Orange County's mild winter temperatures preserve EPA range nearly year-round, but warm **95°F+ summer afternoons** in inland Irvine, Portola Springs, and I-405 rush-hour traffic add **10% to 14%** (`1.13x` Hot Summer A/C multiplier) for cabin cooling. That pushes Model Y Level 2 wall consumption from `312.1 kWh` to **352.7 kWh/month**."
+    },
+    {
+      "type": "table",
+      "caption": "Irvine, CA Monthly & Per-Mile EV Cost (3.6 mi/kWh Model Y LR AWD, 1,000 Miles/Month)",
+      "headers": [
+        "Charging Tier (SCE / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Weather ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild vs. $4.75/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "SCE Off-Peak TOU (L2)",
+          "$0.21/kWh (89%)",
+          "312.1 kWh",
+          "$0.066/mi | $65.54/mo",
+          "$0.074/mi | $74.06/mo",
+          "Saves $104.10/mo"
+        ],
+        [
+          "SCE Standard Residential (L2)",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.120/mi | $119.91/mo",
+          "Saves $63.53/mo"
+        ],
+        [
+          "Home 120V Outlet (L1 Res)",
+          "$0.34/kWh (85%)",
+          "326.8 kWh",
+          "$0.111/mi | $111.11/mo",
+          "$0.126/mi | $125.56/mo",
+          "Saves $58.53/mo"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.39/kWh (89%)",
+          "312.1 kWh",
+          "$0.122/mi | $121.72/mo",
+          "$0.138/mi | $137.55/mo",
+          "Saves $47.92/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.120/mi | $119.91/mo",
+          "Saves $63.53/mo"
+        ],
+        [
+          "Public DCFC Off-Peak (Benchmark)",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.115/mi | $115.25/mo",
+          "$0.130/mi | $130.23/mo",
+          "Saves $54.39/mo"
+        ],
+        [
+          "Irvine Public DC Fast (Peak)",
+          "$0.59/kWh (94%)",
+          "295.5 kWh",
+          "$0.174/mi | $174.35/mo",
+          "$0.197/mi | $197.02/mo",
+          "Costs $4.71/mo more"
+        ],
+        [
+          "Gas Baseline (28 MPG @ $4.75/gal)",
+          "Pump (ICE)",
+          "35.7 gal/mo",
+          "$0.170/mi | $169.64/mo",
+          "$169.64/mo*",
+          "Fuel parity ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Irvine Hybrid Trap: Flat $0.34/kWh Beats 28 MPG Gas, Loses to 48 MPG Hybrids",
+      "text": "Against **$4.75/gal gasoline** (`$169.64/mo` at 28 MPG), a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/) breaks even at **$0.544/kWh on Level 2** (**$0.574/kWh on DCFC**) mild, or **$0.481/kWh L2** (**$0.508/kWh DCFC**) in `95°F+` summers. Yet against a **48 MPG hybrid (`$98.96/mo`)**, the Model Y breaks even at **$0.317/kWh on Level 2**. That means flat **$0.34/kWh residential (`$106.12/mo`)** and **$0.39/kWh apartment L2 (`$121.72/mo`)** cost more than a 48 MPG hybrid—whereas switching to **$0.21/kWh SCE TOU (`$65.54/mo`)** undercuts the hybrid by **$33.42/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Economics Under SCE Rates"
+    },
+    {
+      "type": "p",
+      "text": "In Orange County, vehicle efficiency and TOU enrollment determine whether a plug-in vehicle beats gasoline or gets penalized by SCE's standard residential tier:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular EVs & PHEVs in Irvine, CA (Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "SCE TOU ($0.21)",
+        "SCE Res ($0.34)",
+        "Apartment L2 ($0.39)",
+        "Public DCFC ($0.59)",
+        "Gas / Break-Even Note"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$54.87/mo",
+          "$88.84/mo",
+          "$101.91/mo",
+          "$145.97/mo",
+          "BEV (beats 48 MPG hybrid on TOU & Res)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$57.55/mo",
+          "$93.18/mo",
+          "$106.88/mo",
+          "$153.09/mo",
+          "BEV"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$69.40/mo",
+          "$112.36/mo",
+          "$128.88/mo",
+          "$184.61/mo",
+          "BEV (DCFC +$14.97/mo vs. gas)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$76.11/mo",
+          "$123.23/mo",
+          "$141.36/mo",
+          "$202.47/mo",
+          "BEV"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$107.25/mo",
+          "$173.65/mo",
+          "$199.18/mo",
+          "$285.30/mo",
+          "BEV (Res & Apt L2 exceed 28 MPG gas)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$81.36/mo ($0.081/mi)",
+          "$131.73/mo ($0.132/mi)",
+          "$151.10/mo ($0.151/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.125/mi ($125.00/mo); BE $0.323/kWh L2"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$58.99/mo ($0.059/mi)",
+          "$95.51/mo ($0.096/mi)",
+          "$109.55/mo ($0.110/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $0.091/mi ($91.35/mo); BE $0.325/kWh L2"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Irvine PHEV Owners Must Enroll in SCE TOU Before Plugging In",
+      "text": "With **$4.75/gal gas**, a 38 MPG [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/) breaks even at **$0.323/kWh on Level 2** (`$0.308/kWh` on Level 1), and a 52 MPG Prius Prime breaks even at **$0.325/kWh on Level 2** (`$0.311/kWh` on Level 1). On **$0.21/kWh SCE TOU**, a full `16.29` L2 wall kWh charge costs **$3.42** (`$0.081/mi`) for the RAV4 Prime and **$2.57** (`$0.059/mi`) for the Prius Prime—beating gas by ~35%. Paying **$0.34/kWh standard residential** (`$5.54` / `$4.16`) or **$0.39/kWh apartment L2** (`$6.35` / `$4.78`) actually costs **more per mile** than running on gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "California Civil Code Right-to-Charge & Apartment Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Irvine's high concentration of Irvine Company apartments and master-planned Woodbridge, Northwood, and Great Park HOAs makes **California Civil Code § 1947.6** (apartment tenants) and **§ 4745** (condo/HOA owners) essential tools. Both statutes prohibit landlords and HOAs from unreasonably blocking an assigned-space charger installation at the resident's expense—enabling renters and townhome owners to get onto dedicated SCE TOU meters instead of paying `$0.39/kWh` shared markups or `$0.59/kWh` peak DCFC. See step-by-step request templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and California rebates in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Townhome Garage Rules & UL 2252 Fast-Charge Adapters",
+      "text": "Always enforce **NEC 80% continuous-load limits** on garage circuits: **12A max** on a 15A 120V NEMA 5-15 outlet, **24A max** on a 30A 240V circuit, and **40A max** on a 50A NEMA 14-50 receptacle. A **16A–40A Adjustable** dual-voltage portable charger (`110V–240V Dual`, `SAE J1772`, swappable `NEMA 5-15 and 14-50` plugs, `FCC & IP65`) adapts cleanly between townhome 120V outlets and 240V garage receptacles. For busy Spectrum, UCI, and I-5 Supercharger corridors, CCS1 drivers should carry a **UL 2252 Compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)**, while NACS drivers using retail or workplace J1772 stations should pair an **80A Continuous / 250V AC J1772-to-NACS adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Irvine Charging Bills with Off-Peak & Passes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Never charge during 4 PM–9 PM SCE peak hours:** Even on TOU plans, late-afternoon plug-ins trigger peak pricing; lock vehicle departure schedules for overnight `12 AM–6 AM` or super-off-peak midday windows.",
+        "**Fast-charge pass pays off in under 1 session:** On Irvine's `$0.59/kWh` peak DCFC rate, a `$7/mo` 25%-discount pass (`$0.148/kWh` savings) breaks even at just **47.5 wall kWh/mo**—roughly **0.99 Model Y 20%–80% sessions** (`47.9 wall kWh`). A `$12.99/mo` Supercharger pass (`$0.14/kWh` savings) breaks even at **92.8 wall kWh/mo** (~1.94 sessions).",
+        "**Leverage workplace or off-peak `$0.39/kWh` DCFC:** Shifting fast sessions after 10 PM saves `$59.10/mo` compared to `$0.59/kWh` peak DCFC. Compare options in our [public charging networks guide](/public-charging-networks-and-memberships/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch your SCE account to TOU-D-PRIME",
+          "text": "Moving from $0.34/kWh flat residential to $0.21/kWh off-peak TOU saves $40.58/month on 1,000 miles of Model Y driving."
+        },
+        {
+          "name": "Use Civil Code § 1947.6 or § 4745 for dedicated metering",
+          "text": "Submit a compliant EVSE request to your Irvine HOA or property manager so you pay utility TOU rates rather than $0.39/kWh garage markups."
+        },
+        {
+          "name": "Keep PHEVs off $0.34–$0.39/kWh power",
+          "text": "Charge RAV4 Prime or Prius Prime models only on $0.21/kWh SCE TOU or discounted workplace L2; use hybrid gas when stuck on $0.39/kWh shared stations."
+        },
+        {
+          "name": "Activate a 25% DCFC membership for any regular fast charging",
+          "text": "Above 47.5 wall kWh/month, a $7/mo fast-charging pass pays for itself in a single 20%–80% session."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Model Your Exact Irvine SCE & Driving Costs"
+    },
+    {
+      "type": "cta",
+      "text": "Compare SCE TOU against $4.75/gal gas in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh apartment Level 2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per mile in Irvine, CA?",
+      "a": "In a 3.6 mi/kWh Model Y Long Range AWD at 89% Level 2 efficiency, Irvine charging costs $0.066/mi ($65.54/mo) on $0.21/kWh SCE off-peak TOU, $0.106/mi ($106.12/mo) on $0.34/kWh standard residential, and $0.122/mi ($121.72/mo) on $0.39/kWh apartment shared Level 2. Peak $0.59/kWh DCFC reaches $0.174/mi ($174.35/mo) at 94% efficiency."
+    },
+    {
+      "q": "Is an EV cheaper than a hybrid in Irvine under SCE rates?",
+      "a": "Yes on $0.21/kWh SCE TOU ($65.54/mo vs. $98.96/mo for a 48 MPG hybrid at $4.75/gal). On $0.34/kWh standard residential ($106.12/mo) or $0.39/kWh apartment Level 2 ($121.72/mo), a Model Y beats a 28 MPG gas car ($169.64/mo) easily but costs slightly more per mile than a 48 MPG hybrid."
+    },
+    {
+      "q": "Can Irvine apartment renters and HOA residents install an EV charger?",
+      "a": "Yes, for covered properties with dedicated parking. California Civil Code § 1947.6 protects apartment tenants and § 4745 protects condo/HOA homeowners from unreasonable bans on assigned-space EVSE installations when the resident funds the electrical work, metering, and required liability coverage."
+    },
+    {
+      "q": "When is a PHEV cheaper on gas than electricity in Irvine?",
+      "a": "At $4.75/gal gasoline, a 38 MPG RAV4 Prime breaks even at $0.323/kWh on Level 2 ($0.308/kWh L1) and a 52 MPG Prius Prime breaks even at $0.325/kWh on Level 2. Both save ~35% on $0.21/kWh SCE TOU, but cost more per mile on $0.34/kWh standard residential or $0.39/kWh apartment L2 than burning gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/chula-vista-ev-charging-cost/",
+    "/city-ev-charging-costs/durham-ev-charging-cost/",
+    "/city-ev-charging-costs/laredo-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

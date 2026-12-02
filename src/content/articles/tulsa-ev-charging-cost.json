@@ -1,0 +1,201 @@
+{
+  "slug": "tulsa-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/tulsa-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost tulsa ok",
+  "title": "EV Charging Cost in Tulsa, OK: Home vs. Public",
+  "seoTitle": "Tulsa, OK EV Charging Cost: PSO Rates, Apt L2 vs. $2.88 Gas",
+  "metaDescription": "Tulsa EV charging costs $0.025/mi ($24.97/mo) on PSO TOU vs. $0.133/mi public DCFC and $2.88/gal gasoline. Run your numbers in our EV Cost Calculator.",
+  "excerpt": "Analyze Tulsa EV and PHEV fueling math across Public Service Company of Oklahoma (PSO) Time-of-Use, residential, apartment Level 2, and public DC fast stations against $2.88/gal Oklahoma gasoline. See how cheap local electricity competes with state EV registration fees and summer A/C loads.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Tulsa costs just $0.025/mi ($24.97/mo) on PSO's $0.08/kWh off-peak TOU plan, $0.037/mi ($37.45/mo) on $0.12/kWh standard residential power, and $0.075/mi ($74.91/mo) on $0.24/kWh apartment shared Level 2—beating a 28 MPG car on $2.88/gal gasoline ($0.103/mi or $102.86/mo). Relying on $0.45/kWh public DC fast chargers jumps to $0.133/mi ($132.98/mo), costing $30.12/mo more than gasoline, while Oklahoma's annual EV registration surcharge trims net savings for low-mileage drivers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic golden-hour photograph of a sleek electric crossover parked in a clean Tulsa Oklahoma brick duplex driveway plugged into a portable Level 2 EV charger, warm late-afternoon Plains sunlight across manicured lawn and mature oak trees, low-angle three-quarter shot, zero text, zero logos, zero watermarks",
+    "alt": "Electric crossover charging in a Tulsa brick duplex driveway at golden hour"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "PSO Electricity Rates vs. $2.88/Gal Tulsa Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Tulsa pairs some of the lowest electricity tariffs in the United States with the lowest gasoline prices in the country, creating a clear divide between home charging and commercial fast stations. **PSO (Public Service Company of Oklahoma)** standard residential power averages **$0.12/kWh**, while off-peak Time-of-Use (TOU) schedules drop overnight EV charging to **$0.08/kWh**. Apartment shared Level 2 pedestals average **$0.24/kWh**, and public DC fast charging (DCFC) along I-44 and US-169 sits near **$0.45/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "At **$2.88/gal regular gasoline**, a 28 MPG gasoline vehicle burns **$0.103 per mile** (**$102.86 per 1,000 miles** or **$1,234.29/year**), while a 48 MPG non-plug-in hybrid costs just **$0.060/mi** (**$60.00/month**). Accurate comparison requires counting **wall-to-wheel losses**: **85% efficiency** (15% loss) on 120V Level 1, **89%** (11% loss) on 240V Level 2, and **94%** (6% loss) on DC fast chargers."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Tulsa Fueling Spread & Registration Overhead",
+      "text": "At 1,000 miles/month in a 3.6 mi/kWh [Model Y Long Range](/ev-cost-per-mile-by-model/tesla-model-y-long-range-cost-per-mile/), **PSO $0.08/kWh TOU ($24.97/mo)** saves **$77.89/month** (**$934.66/year**) over $2.88/gal gasoline—and even **$0.24/kWh apartment L2 ($74.91/mo)** saves **$27.95/month** (**$335.41/year**). Remember that Oklahoma levies an annual state EV and PHEV registration surcharge on top of standard tag fees, so driving higher annual miles at home TOU/residential rates preserves the widest net advantage."
+    },
+    {
+      "type": "h2",
+      "text": "Tulsa EV Charging Cost Across 7 Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Storing 27.78 kWh per 100 miles in a 3.6 mi/kWh crossover draws **32.68 kWh/100 mi** from a 120V wall outlet, **31.21 kWh/100 mi** from a 240V Level 2 pedestal, and **29.55 kWh/100 mi** from a DC fast charger. The table below maps all seven Tulsa and US reference tiers for 1,000 miles per month in mild 65°F–75°F weather."
+    },
+    {
+      "type": "table",
+      "caption": "Tulsa EV Charging Cost by Tier (3.6 mi/kWh Crossover, 1,000 Miles/Month)",
+      "headers": [
+        "Tulsa Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "Monthly Bill",
+        "Annual Bill"
+      ],
+      "rows": [
+        ["PSO Off-Peak TOU (L2)", "$0.08", "89%", "31.21 kWh", "$0.025/mi", "$24.97", "$299.63"],
+        ["PSO Standard Residential (L2)", "$0.12", "89%", "31.21 kWh", "$0.037/mi", "$37.45", "$449.44"],
+        ["Home / Garage 120V Outlet (L1)", "$0.12", "85%", "32.68 kWh", "$0.039/mi", "$39.22", "$470.59"],
+        ["Apartment Shared Garage (L2)", "$0.24", "89%", "31.21 kWh", "$0.075/mi", "$74.91", "$898.88"],
+        ["Public Retail L2 (US Benchmark)", "$0.34", "89%", "31.21 kWh", "$0.106/mi", "$106.12", "$1,273.41"],
+        ["Public DCFC Off-Peak (US Benchmark)", "$0.39", "94%", "29.55 kWh", "$0.115/mi", "$115.25", "$1,382.98"],
+        ["Tulsa Public DCFC", "$0.45", "94%", "29.55 kWh", "$0.133/mi", "$132.98", "$1,595.74"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Because PSO's residential $0.12/kWh rate is so affordable, even 120V Level 1 outlet losses add just **$1.77/month** ($21.15/year) compared with 240V Level 2. On the flip side, an apartment renter splitting 500 miles on **$0.24/kWh shared Level 2** and 500 miles on **$0.45/kWh public DCFC** pays **$103.94/month**—$1.08/month above 28 MPG gasoline. Shifting the low-cost half to PSO TOU drops that split to **$78.97/month**. Test your mix in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Oklahoma Summer A/C Load, SUVs, and PHEV Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Tulsa's mild winters preserve EPA range most of the cold season, though July and August **95°F+ afternoons** along Broken Arrow Expressway and US-75 add **10%–14% cooling draw** (1.13x multiplier), trimming a 3.60 mi/kWh crossover to **3.19 mi/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Summer Heat & Vehicle Efficiency in Tulsa (1,000 Miles/Month)",
+      "headers": [
+        "Vehicle / Climate Scenario",
+        "Efficiency",
+        "PSO TOU ($0.08)",
+        "PSO Res ($0.12)",
+        "Apartment L2 ($0.24)",
+        "Public DCFC ($0.45)"
+      ],
+      "rows": [
+        ["Model Y LR — Mild (65°F–75°F)", "3.60 mi/kWh", "$24.97/mo", "$37.45/mo", "$74.91/mo", "$132.98/mo"],
+        ["Model Y LR — Peak Summer (95°F+)", "3.19 mi/kWh", "$28.21/mo", "$42.32/mo", "$84.64/mo", "$150.27/mo"],
+        ["AWD Midsize SUV — Mild", "3.00 mi/kWh", "$29.96/mo", "$44.94/mo", "$89.89/mo", "$159.57/mo"],
+        ["Toyota RAV4 Prime PHEV (EV Mode)", "2.90 mi/kWh", "$30.99/mo", "$46.49/mo", "$92.98/mo", "N/A (AC Only)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Sub-$3.00/gal Tulsa fuel sets the lowest gasoline break-even ceiling in our regional comparison, which matters sharply for heavy SUVs and plug-in hybrids like the [Toyota RAV4 Prime](/phev-electric-vs-gas-costs/toyota-rav4-prime-electric-vs-gas-cost/):"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28 MPG Gas Break-Even Ceiling:** Against $2.88/gal gasoline ($0.103/mi), a 3.6 mi/kWh EV wins up to **$0.330/kWh on Level 2** (**$0.348/kWh on DCFC**). That makes $0.24/kWh apartment L2 ($74.91/mo) and $0.28–$0.32/kWh public ChargePoint stalls clear winners, while $0.45/kWh DCFC ($132.98/mo) runs $30.12/mo higher than gas.",
+        "**48 MPG Hybrid Break-Even Ceiling:** A 48 MPG hybrid costs $0.060/mi ($60.00/mo), setting a **$0.192/kWh Level 2** threshold—beaten by PSO TOU ($24.97/mo) and standard residential ($37.45/mo), but not $0.24/kWh apartment L2.",
+        "**RAV4 Prime PHEV Cutoff ($2.88/gal, 38 MPG = $0.076/mi):** Filling the 14.5 kWh pack draws 16.29 kWh on Level 2 (**$1.30** TOU, **$1.95** res, **$3.91** apartment) or 17.06 kWh on Level 1 (**$2.05** res). Electric mode costs **$0.031/mi** on TOU and **$0.046/mi** on residential L2, breaking even at **$0.196/kWh L2** (**$0.187/kWh L1**)—meaning $0.24/kWh apartment L2 ($0.093/mi) costs more than running on hybrid gasoline."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Rules, State EV Fees, and Hardware Safety in Tulsa"
+    },
+    {
+      "type": "p",
+      "text": "Oklahoma does not enforce a statewide apartment tenant Right-to-Charge statute, making unit selection and portable hardware crucial for Tulsa renters in Downtown, Brookside, and South Tulsa. Townhome or duplex renters with an attached garage can often plug directly into a 120V NEMA 5-15 outlet or request landlord permission for a 240V NEMA 14-50 receptacle on an existing panel. When comparing total cost of ownership, remember to weigh **Oklahoma's annual state EV and PHEV registration fee** against your projected home fuel savings inside our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rule for Duplex & Garage Outlets",
+      "text": "Whether using a 120V carport plug or a 240V garage receptacle, **NEC Article 625** caps EV continuous current at **80% of circuit breaker rating**: **12A max on a 15A/120V circuit**, **32A on a 40A/240V circuit**, and **40A on a 50A/240V NEMA 14-50 circuit**. Choosing an adjustable **16A–40A** portable charger with **FCC & IP65** weather protection prevents nuisance trips on older rental wiring."
+    },
+    {
+      "type": "h2",
+      "text": "Public Network Strategy Around Tulsa"
+    },
+    {
+      "type": "p",
+      "text": "Because $0.45/kWh unbundled fast charging exceeds $2.88/gal gasoline by $30.12/month, apartment drivers without residential Level 2 should treat public DCFC as a backup rather than a primary fuel source—or stack off-peak memberships. Carrying a **UL 2252 compliant NACS-to-CCS1 adapter (500A Max / 1000V DC)** opens Tesla V3/V4 Superchargers along the Tulsa corridor to CCS1 vehicles."
+    },
+    {
+      "type": "p",
+      "text": "With **Electrify America Pass+** ($7.00/mo, ~$0.14/kWh off), break-even takes just **50 kWh/month**; **EVgo PlusMAX** ($12.99/mo, $0.39/kWh off-peak and no $0.99 session fee) breaks even near **69 kWh across two sessions**; and **Tesla Non-Tesla Membership** ($12.99/mo, $0.14/kWh off) breaks even at **92.8 kWh/month**. Even with a membership dropping DCFC to ~$0.38–$0.39/kWh ($112–$115/mo), public Level 2 below $0.33/kWh remains essential to undercut $2.88/gal gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Plan to Maximize EV Savings in Tulsa"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize Home PSO Rates or Sub-$0.24/kWh Apartment L2",
+          "text": "Locking in PSO $0.08/kWh TOU ($24.97/mo) or $0.12/kWh residential ($37.45/mo) generates $65–$78/month in fuel savings to comfortably offset Oklahoma's annual EV registration fee."
+        },
+        {
+          "name": "Use a 120V Outlet Before Paying for Panel Upgrades",
+          "text": "At PSO's $0.12/kWh flat rate, 120V Level 1 costs just $39.22/month ($0.039/mi) and recovers ~44–53 miles overnight for daily Tulsa commutes."
+        },
+        {
+          "name": "Carry Dual-Voltage and Adapter Hardware",
+          "text": "Keep a 16A–40A dual-voltage SAE J1772 portable charger (swappable NEMA 5-15 & 14-50 plugs, IP65), a 500A/1000V UL 2252 NACS-to-CCS1 adapter for Superchargers, and an 80A/250V J1772-to-NACS adapter with a security lock ring for public J1772 pedestals."
+        },
+        {
+          "name": "Precondition on Shore Power During 95°F+ Oklahoma Summers",
+          "text": "Running cabin A/C while plugged in trims the 13% summer cooling penalty so you avoid mid-week $0.45/kWh fast-charge stops."
+        },
+        {
+          "name": "Run High-Rate PHEV Miles on $2.88/Gal Gasoline",
+          "text": "If you drive a 38 MPG PHEV and lack home or free workplace J1772 power, skip $0.24/kWh apartment L2 ($0.093/mi) and run hybrid gas ($0.076/mi)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Tulsa PSO tariff and annual mileage in the **EV Cost-Per-Mile Calculator**, compare apartment L2 against $2.88/gal gas in the **Home vs. Public Charging Calculator**, or check pass break-even in the **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Tulsa with PSO?",
+      "a": "Driving 1,000 miles per month in a 3.6 mi/kWh EV costs $24.97/month ($0.025/mi) on PSO's $0.08/kWh off-peak TOU rate and $37.45/month ($0.037/mi) on standard $0.12/kWh residential power at 89% Level 2 efficiency—saving $65 to $78/month compared with $2.88/gal gasoline at 28 MPG ($102.86/mo)."
+    },
+    {
+      "q": "Does apartment Level 2 charging beat $2.88/gal gasoline in Tulsa?",
+      "a": "Yes for full battery-electric crossovers: $0.24/kWh apartment Level 2 costs $74.91/month ($0.075/mi) for 1,000 miles, saving $27.95/month ($335.41/year) against a 28 MPG gas car. However, $0.45/kWh public DC fast charging costs $132.98/month ($30.12/mo more than gas), and 38 MPG PHEVs break even at $0.196/kWh L2."
+    },
+    {
+      "q": "How do Oklahoma's annual EV registration fees affect Tulsa EV savings?",
+      "a": "Because Oklahoma assesses an annual road-user registration surcharge on EVs and PHEVs, drivers who log very few miles per year or rely heavily on $0.45/kWh public DCFC see slower payback. Drivers logging 10,000–12,000+ miles annually on PSO $0.08–$0.12/kWh home power save $785–$935/year on fuel alone, easily absorbing the state fee."
+    },
+    {
+      "q": "What portable charger and adapters fit Tulsa duplexes and public stations?",
+      "a": "A dual-voltage 16A–40A portable J1772 charger with swappable NEMA 5-15 (120V) and NEMA 14-50 (240V) plugs and IP65 rating adapts to both standard duplex outlets and 240V garage receptacles under NEC 80% breaker rules. Pair it with a UL 2252 500A/1000V NACS-to-CCS1 adapter for Superchargers, or an 80A/250V J1772-to-NACS adapter with a lock ring for public ChargePoint/Blink L2 stalls."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/tampa-ev-charging-cost/",
+    "/city-ev-charging-costs/honolulu-ev-charging-cost/",
+    "/city-ev-charging-costs/santa-ana-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

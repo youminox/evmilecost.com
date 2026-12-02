@@ -1,0 +1,269 @@
+{
+  "slug": "plano-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/plano-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost plano tx",
+  "title": "EV Charging Cost in Plano, TX: Home vs. Public",
+  "seoTitle": "Plano, TX EV Charging Cost: Oncor & Texas TOU vs. $2.95 Gas",
+  "metaDescription": "Plano EV charging drops to $0.028/mi ($28.09/mo) on Oncor overnight TOU vs. $0.136/mi DCFC and $2.95/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Low Texas gasoline ($2.95/gal) narrows public charging margins in Plano, making Oncor-delivered off-peak and Free Nights EV plans essential for home and townhome drivers. Compare Oncor tariffs, apartment Level 2 rates, Texas electric choice rules, and 95°F+ summer A/C draw.",
+  "quickAnswer": "Driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD in Plano, TX costs $28.09/mo ($0.0281/mi) on an Oncor-area $0.09/kWh off-peak TOU plan or $43.70/mo ($0.0437/mi) on $0.14/kWh standard residential power—saving $61.66 to $77.27/mo versus $2.95/gal Texas gas ($105.36/mo at 28 MPG). Apartment shared Level 2 ($0.26/kWh) costs $81.15/mo ($0.0811/mi), while un-discounted $0.46/kWh public DCFC climbs to $135.93/mo ($0.1359/mi), or $30.58/mo more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Warm late-afternoon Texas sunlight photograph of a metallic silver electric crossover parked in the driveway of a modern brick suburban home in Plano, Texas, plugged into a garage-wall Level 2 charger with manicured live oak trees and clear blue sky, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Metallic silver electric crossover charging in a brick suburban driveway in Plano, Texas"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Oncor Delivery Rates & Texas Electric Choice vs. $2.95/gal Plano Gas"
+    },
+    {
+      "type": "p",
+      "text": "In Collin County, **Oncor** maintains the poles and wires while Texas retail electric providers (**REPs**) sell competitive kWh plans—averaging **$0.14/kWh** on standard fixed plans and **$0.09/kWh** (or lower effective overnight rates on Free Nights schedules) for off-peak **TOU** EV charging. Because North Texas regular gasoline averages just **$2.95/gal**—putting a **28 MPG** ICE sedan at **$0.1054/mi ($105.36 per 1,000 miles)** and a **48 MPG** hybrid at **$0.0615/mi ($61.46/mo)**—staying off walk-up public stations is the key to real EV savings in Plano."
+    },
+    {
+      "type": "p",
+      "text": "Every cost calculation below applies real **wall-to-wheel conversion efficiency**: **85%** on 120V Level 1 (15% loss), **89%** on 240V Level 2 (11% loss), and **94%** on public DCFC (6% loss). For our benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles), you pull **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DC fast chargers."
+    },
+    {
+      "type": "h2",
+      "text": "Plano EV Charging Cost by Tier and 95°F+ North Texas Summer Load"
+    },
+    {
+      "type": "p",
+      "text": "Triple-digit and **95°F+** Dallas–Fort Worth summers add **10% to 14%** (`1.13x` Hot Summer A/C benchmark) to EV consumption for cabin cooling and battery thermal management along the Dallas North Tollway and US-75, whereas mild North Texas winters preserve most EPA range (`1.28x` freezing benchmark included for occasional cold snaps). Notice that at `$0.34/kWh`, even public curbside Level 2 (`$106.12/mo` mild) edges slightly above `$2.95/gal` gas (`$105.36/mo`)."
+    },
+    {
+      "type": "table",
+      "caption": "Plano, TX 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Oncor / Local)",
+        "Rate & Efficiency",
+        "Mild $/mi (Mo)",
+        "95°F+ Summer 1.13x",
+        "15°F–25°F Cold 1.28x",
+        "Mild vs. $2.95/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.14/kWh (85%)",
+          "$0.0458/mi ($45.75)",
+          "$0.0517/mi ($51.70)",
+          "$0.0586/mi ($58.56)",
+          "Saves $59.61/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Oncor REP)",
+          "$0.09/kWh (89%)",
+          "$0.0281/mi ($28.09)",
+          "$0.0317/mi ($31.74)",
+          "$0.0360/mi ($35.96)",
+          "Saves $77.27/mo"
+        ],
+        [
+          "Home L2 Standard Residential",
+          "$0.14/kWh (89%)",
+          "$0.0437/mi ($43.70)",
+          "$0.0494/mi ($49.38)",
+          "$0.0559/mi ($55.93)",
+          "Saves $61.66/mo"
+        ],
+        [
+          "Apartment Shared Level 2",
+          "$0.26/kWh (89%)",
+          "$0.0811/mi ($81.15)",
+          "$0.0917/mi ($91.70)",
+          "$0.1039/mi ($103.87)",
+          "Saves $24.21/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi ($106.12)",
+          "$0.1199/mi ($119.91)",
+          "$0.1358/mi ($135.83)",
+          "Costs $0.76/mo more"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.46/kWh (94%)",
+          "$0.1359/mi ($135.93)",
+          "$0.1536/mi ($153.61)",
+          "$0.1740/mi ($174.00)",
+          "Costs $30.58/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Plano Gas Break-Even: $0.338/kWh on L2 and $0.357/kWh on DCFC",
+      "text": "Cheap **$2.95/gal** Texas gas puts a 28 MPG sedan at **$105.36/mo**, creating one of the tightest public charging ceilings in the country: a 3.6 mi/kWh Model Y breaks even at **$0.338/kWh** on Level 2 and **$0.357/kWh** on DCFC. Walk-up **$0.46/kWh** Plano DC fast charging (`$135.93/mo` mild, **$153.61/mo** in 95°F+ traffic) runs **$30.58 to $48.25/mo more** than gas—whereas an Oncor-area `$0.09/kWh` TOU plan (`$28.09/mo`) beats even a 48 MPG hybrid (`$61.46/mo`) by **$33.37/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Economics in Plano"
+    },
+    {
+      "type": "p",
+      "text": "Because `$2.95/gal` gas sets a low bar in Collin County, vehicle efficiency and home access dictate monthly cash flow. On a `$0.09/kWh` TOU rate, a **Tesla Model 3 RWD** (`4.3 mi/kWh`) costs **$23.52/mo** and a **Chevy Equinox EV FWD** (`3.4 mi/kWh`) costs **$29.74/mo**, while a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) rises from **$45.97/mo** on TOU to **$132.79/mo** on apartment Level 2 and **$222.44/mo** on `$0.46/kWh` DCFC."
+    },
+    {
+      "type": "p",
+      "text": "For Plano **PHEV drivers**, `$2.95/gal` gas yields strict Level 2 break-evens of **$0.200/kWh** on a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = **$0.0776/mi**) and **$0.202/kWh** on a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = **$0.0567/mi**). Home Oncor-area rates (`$0.09–$0.14/kWh`) beat gas cleanly (`$0.0253–$0.0542/mi`), while **$0.26/kWh** apartment L2 (`$0.1007/mi` RAV4 Prime, `$0.0730/mi` Prius Prime) costs more per mile than gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "1,000-Mile Monthly Fueling Cost by Vehicle in Plano, TX (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Oncor TOU ($0.09)",
+        "Oncor Res ($0.14)",
+        "Apt L2 ($0.26)",
+        "Public DCFC ($0.46)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo ($0.024/mi)",
+          "$36.58/mo ($0.037/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$113.81/mo ($0.114/mi)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$24.66/mo ($0.025/mi)",
+          "$38.37/mo ($0.038/mi)",
+          "$71.25/mo ($0.071/mi)",
+          "$119.36/mo ($0.119/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$28.09/mo ($0.028/mi)",
+          "$43.70/mo ($0.044/mi)",
+          "$81.15/mo ($0.081/mi)",
+          "$135.93/mo ($0.136/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.030/mi)",
+          "$46.27/mo ($0.046/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$143.93/mo ($0.144/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.033/mi)",
+          "$50.74/mo ($0.051/mi)",
+          "$94.24/mo ($0.094/mi)",
+          "$157.86/mo ($0.158/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.046/mi)",
+          "$71.50/mo ($0.072/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$222.44/mo ($0.222/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.0776/mi)",
+          "$0.0349/mi EV",
+          "$0.0542/mi EV",
+          "$0.1007/mi EV (gas cheaper)",
+          "Gas cheaper above $0.200/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0567/mi)",
+          "$0.0253/mi EV",
+          "$0.0393/mi EV",
+          "$0.0730/mi EV (gas cheaper)",
+          "Gas cheaper above $0.202/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Texas Renters, Free Nights Plans & Garage Hardware Rules"
+    },
+    {
+      "type": "p",
+      "text": "Texas lacks a statewide tenant Right-to-Charge statute, so renters in Legacy West, Downtown Plano, and West Plano apartments rely on complexes with built-in garages or shared Level 2 stalls. However, individually metered renters and townhome residents in Oncor territory can use **Texas retail electric choice** to select off-peak or **Free Nights EV plans**—just be sure your overnight EV kWh savings outweigh the higher daytime A/C rates in July and August! Read our full math breakdown in [Free Nights Texas electric plan EV math](/home-vs-public-charging-comparisons/free-nights-texas-electric-plan-ev-math/), plus [Texas Right-to-Charge rules](/apartment-ev-charging-guides/texas-right-to-charge-law/) and [Texas EV registration fee and charging rebates](/ev-charging-rebates-and-incentives/texas-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Caps & Hot-Garage Hardware Specs",
+      "text": "Always follow **NEC 80% continuous-load limits** in Texas garages: **12A max** on a 15A 120V outlet, **24A max** on a 30A 240V dryer plug, and **40A max** on a 50A **NEMA 14-50** circuit. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** switches between **NEMA 5-15 and 14-50 plugs** and keeps charging reliable in hot summer garages. For road trips to Austin, Houston, or Oklahoma, CCS1 drivers can tap Tesla V3/V4 Superchargers with a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**, while NACS drivers using ChargePoint, Blink, or FLO stalls should pack an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54)** with a **security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How to Keep Plano EV Fueling Cheaper Than $2.95/gal Gas"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Shop Oncor-area REP TOU tariffs carefully:** Locking in `$0.09/kWh` off-peak drops Model Y bills to **$28.09/mo** (`$31.74/mo` in 95°F+ summer traffic)—saving **$15.61 to $17.64/mo** over `$0.14/kWh` fixed plans.",
+        "**Use a 25% DCFC membership pass above 61 wall kWh/mo:** At **$0.46/kWh**, a **$7/mo** pass saves **$0.115/kWh** down to **$0.345/kWh**, breaking even at **60.9 wall kWh/mo** (~**1.27 Model Y 20%–80% sessions** of `47.9 wall kWh`) and sliding just beneath the `$0.357/kWh` gas parity line.",
+        "**Even a 120V outlet beats apartment L2:** A `$0.14/kWh` 120V garage outlet (`$45.75/mo`) saves **$35.40/mo** over `$0.26/kWh` apartment Level 2 (`$81.15/mo`) and **$90.18/mo** over public DCFC.",
+        "**Pre-cool on wall power in August:** Running cabin A/C while plugged in offsets part of the **10%–14%** hot-summer range penalty."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare fixed $0.14/kWh vs. TOU / Free Nights REP plans on your meter",
+          "text": "Check daytime kWh markups before picking Free Nights; a clean $0.09/kWh off-peak TOU drops Model Y costs to $28.09/mo."
+        },
+        {
+          "name": "Move off $0.46/kWh public DCFC onto any $0.14–$0.26/kWh AC stall",
+          "text": "Switching to apartment L2 ($81.15/mo) or a 120V garage outlet ($45.75/mo) saves $55 to $90/mo."
+        },
+        {
+          "name": "Add a $7/mo 25%-off DCFC pass before Texas highway travel",
+          "text": "Crossing 60.9 wall kWh/month (~1.27 Model Y fast-charge stops) repays the fee and drops DCFC to $0.345/kWh."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your Oncor-area REP rate and North Texas summer A/C penalty in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or run pass math in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does home EV charging cost in Plano, TX?",
+      "a": "At 89% Level 2 efficiency for 1,000 Model Y miles/month, a $0.09/kWh off-peak Oncor-area TOU plan costs $28.09/mo ($0.0281/mi) and a $0.14/kWh fixed plan costs $43.70/mo ($0.0437/mi)—saving $61.66 to $77.27/mo vs. $2.95/gal gas ($105.36/mo)."
+    },
+    {
+      "q": "Why is public DC fast charging pricier than gas in Plano?",
+      "a": "With regular gasoline around $2.95/gal ($105.36/mo at 28 MPG), a Model Y breaks even at $0.357/kWh on DCFC (94% efficiency). Walk-up $0.46/kWh DCFC runs $135.93/mo mild and $153.61/mo in 95°F+ summers—$30.58 to $48.25/mo more than gas."
+    },
+    {
+      "q": "Are Texas Free Nights EV plans worth it for Plano renters?",
+      "a": "They can be if you have an individual electric meter, charge mostly after 9 PM, and run minimal daytime A/C—otherwise elevated daytime kWh rates during 95°F+ summers can erase overnight savings compared to a $0.09–$0.14/kWh plan."
+    },
+    {
+      "q": "Should Plano PHEV drivers pay $0.26/kWh at apartment Level 2 stalls?",
+      "a": "No. At $2.95/gal gas, a 38 MPG RAV4 Prime breaks even at $0.200/kWh on Level 2 and a 52 MPG Prius Prime breaks even at $0.202/kWh. Home rates ($0.09–$0.14/kWh) save money, while $0.26/kWh apartment L2 costs more per mile than burning gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/irvine-ev-charging-cost/",
+    "/city-ev-charging-costs/toledo-ev-charging-cost/",
+    "/city-ev-charging-costs/durham-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

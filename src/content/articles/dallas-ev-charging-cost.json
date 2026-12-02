@@ -1,0 +1,277 @@
+{
+  "slug": "dallas-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/dallas-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost dallas tx",
+  "title": "EV Charging Cost in Dallas, TX: Oncor & Reliant Rates vs. Gas",
+  "seoTitle": "Dallas, TX EV Charging Cost: Oncor & Reliant kWh vs. Gas (2026)",
+  "metaDescription": "Dallas, TX EV charging costs $0.09/kWh off-peak ($28/mo) to $0.46/kWh DCFC vs. $2.95/gal gas. Compare Oncor, apartment L2 & run our calculator.",
+  "excerpt": "Charging an EV in Dallas splits sharply between $0.09/kWh off-peak retail plans and $0.46/kWh highway DC fast plazas. Compare Oncor delivery rates, apartment Level 2 markups, summer air-conditioning losses, and $2.95/gal gas break-even math.",
+  "quickAnswer": "In Dallas, TX, driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $28.09/mo ($0.028/mi) on a $0.09/kWh Reliant off-peak Time-of-Use plan or $43.70/mo ($0.044/mi) at the $0.14/kWh residential average—saving $61.66 to $77.27/mo versus $2.95/gal regular gas ($105.36/mo at 28 MPG). Apartment shared Level 2 garages at $0.26/kWh run $81.15/mo, still beating gas, whereas relying solely on $0.46/kWh public DC fast charging climbs to $135.93/mo ($153.61/mo in 95°F+ summer traffic), costing $30.57 to $48.25/mo more than gasoline.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial twilight wide-angle photograph of an electric SUV plugged into a residential wall charger inside a sunlit brick townhome carport in Dallas Texas, warm amber dusk sky over live oak trees, clean asphalt driveway, realistic architectural photography, no text, no license plates, no logos, no watermarks.",
+    "alt": "Electric crossover charging at a residential Level 2 carport in Dallas, Texas at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Dallas Electricity Tariffs vs. $2.95/gal Texas Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Dallas sits inside the deregulated ERCOT market, where **Oncor** maintains the physical lines and meters while competitive Retail Electric Providers (REPs) like **Reliant** set your energy rate. Because residential power averages **$0.14/kWh**—and overnight Time-of-Use (TOU) or EV Free Nights plans drop effective off-peak rates to **$0.09/kWh**—homeowners and townhome renters with metered garage outlets unlock some of the lowest fueling bills in the country."
+    },
+    {
+      "type": "p",
+      "text": "However, Dallas also sits in a low-fuel-price metro. With regular unleaded hovering around **$2.95/gal**, an average **28 MPG** gas sedan spends just **$105.36 per 1,000 miles** ($0.105/mi), and a **48 MPG** hybrid spends **$61.46/mo** ($0.061/mi). That tight ceiling means public DC fast charging at **$0.46/kWh** ($135.93/mo) actually costs more per mile than buying gasoline, making residential or apartment Level 2 access critical for Dallas EV economics."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Dallas EV Charging Cost Breakdown (Mild vs. 95°F+ Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Every kilowatt-hour pumped into your car suffers conversion losses between the wall meter and the battery pack: **85% efficiency** on 120V Level 1 (`326.8` wall kWh per 1,000 mi for a `3.6 mi/kWh` Model Y Long Range AWD), **89% efficiency** on 240V Level 2 (`312.1` wall kWh), and **94% efficiency** on DC fast chargers (`295.5` wall kWh). During North Texas **95°F+ summers**, sustained cabin air conditioning along I-35E and the Dallas North Tollway adds a **13% consumption penalty** (`1.13x` multiplier, pushing L2 wall draw to `352.7 kWh/mo`)."
+    },
+    {
+      "type": "table",
+      "caption": "Dallas, TX Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild Weather $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $2.95/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Reliant / Oncor Off-Peak TOU ($0.09/kWh)",
+          "89% (L2)",
+          "$0.0281/mi",
+          "$28.09/mo",
+          "$31.74/mo",
+          "Saves $77.27/mo (mild)"
+        ],
+        [
+          "Dallas Residential Average L2 ($0.14/kWh)",
+          "89% (L2)",
+          "$0.0437/mi",
+          "$43.70/mo",
+          "$49.38/mo",
+          "Saves $61.66/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.14/kWh)",
+          "85% (L1)",
+          "$0.0458/mi",
+          "$45.75/mo",
+          "$51.70/mo",
+          "Saves $59.61/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.26/kWh)",
+          "89% (L2)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$91.70/mo",
+          "Saves $24.21/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.92/mo",
+          "+$0.76/mo vs. gas"
+        ],
+        [
+          "Public DC Fast Charging ($0.46/kWh)",
+          "94% (DCFC)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$30.57/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $2.95/gal)",
+          "Pump",
+          "$0.1054/mi",
+          "$105.36/mo",
+          "$105.36/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Dallas Gas-Parity Ceiling: $0.338/kWh on Level 2",
+      "text": "At **$2.95/gal** gas in Dallas, a `3.6 mi/kWh` crossover hits exact cost parity with a 28 MPG gas car at **$0.338/kWh on Level 2** (89% efficiency) and **$0.357/kWh on DC fast charging** (94% efficiency). Any apartment garage charging **$0.26/kWh or less** keeps you ahead of gasoline, whereas unsubsidized $0.46/kWh fast-charging corridors erase EV fuel savings unless discounted by a monthly network pass. Compare tiers inside our [home vs. public charging comparisons hub](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "h2",
+      "text": "Comparing Popular EVs and PHEVs on Dallas Utility Rates"
+    },
+    {
+      "type": "p",
+      "text": "Vehicle efficiency heavily shifts how much you feel Oncor and Reliant rate tiers—and plug-in hybrids (PHEVs) face a surprisingly sharp break-even threshold against $2.95/gal fuel:"
+    },
+    {
+      "type": "table",
+      "caption": "Dallas 1,000-Mile Monthly Cost Across Popular EVs and PHEVs (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "TOU L2 ($0.09/kWh)",
+        "Res L2 ($0.14/kWh)",
+        "Apt L2 ($0.26/kWh)",
+        "DCFC ($0.46/kWh)",
+        "PHEV Gas Mode ($2.95/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo ($0.024/mi)",
+          "$36.58/mo ($0.037/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.030/mi)",
+          "$46.27/mo ($0.046/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$143.93/mo ($0.144/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.033/mi)",
+          "$50.74/mo ($0.051/mi)",
+          "$94.24/mo ($0.094/mi)",
+          "$157.86/mo ($0.158/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.046/mi)",
+          "$71.50/mo ($0.072/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$222.44/mo ($0.222/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0349/mi EV",
+          "$0.0542/mi EV",
+          "$0.1007/mi EV",
+          "No DCFC port",
+          "$0.0776/mi gas ($0.200/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$0.0253/mi EV",
+          "$0.0393/mi EV",
+          "$0.0730/mi EV",
+          "No DCFC port",
+          "$0.0567/mi gas ($0.202/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the PHEV insight for Uptown and Oak Lawn renters: at **$0.14/kWh** residential power, a Toyota RAV4 Prime pays `$2.28` for a full `14.5 kWh` Level 2 charge (`$0.0542/mi`), easily beating its `$0.0776/mi` hybrid gas mode. But in a **$0.26/kWh** apartment garage (`$4.24` per full charge, or `$0.1007/mi`), running the RAV4 Prime on $2.95/gal gasoline is actually **23% cheaper** than paying shared apartment electricity. Run your exact PHEV split in our [PHEV electric vs. gas costs guide](/phev-electric-vs-gas-costs/)."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Charging Reality & Texas Retail Choice in Dallas"
+    },
+    {
+      "type": "p",
+      "text": "Texas does **not** have a statewide tenant Right-to-Charge statute forcing multifamily landlords to approve charger installations. Instead, Dallas drivers rely on two practical levers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Texas Retail Electric Choice (Free Nights & EV Plans):** Renters in townhomes, duplexes, or individually metered apartments with an assigned garage outlet can shop ERCOT plans via Power to Choose. Reliant and competing REPs offer overnight windows (commonly 8 PM–6 AM or 9 PM–6 AM) where energy charges drop sharply while Oncor TDU delivery fees still apply—yielding an effective **$0.09/kWh** overnight charging rate when scheduled in your car app.",
+        "**120V NEMA 5-15 Garage Outlets:** Many Dallas gated parking decks include standard 120V outlets near structural columns. Under the **NEC 80% continuous-load rule**, a 15A 120V circuit safely supports **12A continuous (`1.44 kW`)**, adding roughly 4–5 miles of range per hour (40–50 miles overnight—enough for most Dallas commutes).",
+        "**Public DCFC Memberships:** When apartment stalls lack outlets, pairing a **$7.00/mo EA Pass+** plan (cutting standard ~$0.56/kWh sessions down to ~$0.42/kWh) breaks even at just **50 kWh/month**—roughly one 20%–80% fast charge—while **Tesla Supercharger Membership ($12.99/mo)** breaks even around **93 kWh/month**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Hardware Specs for Dallas Garages & Public Plazas",
+      "text": "If you rent a Dallas townhome or have access to a 120V/240V garage receptacle, carry a **dual-voltage portable EVSE (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65)** so you can dial amperage down to 12A–16A on shared breakers or run 32A–40A on a 50A circuit. For CCS1 apartment drivers needing V3/V4 Tesla Superchargers along I-35E and LBJ Freeway, keep a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** in the trunk. NACS owners plugging into public ChargePoint or Blink L2 garages around Uptown benefit from an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a security lock ring** to stop passersby from disconnecting your session."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Lock In the Lowest EV Charging Rate in Dallas"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your ERCOT Electricity Facts Label (EFL)",
+          "text": "If you pay an individual electric bill, compare flat ~$0.14/kWh plans against Reliant or competing EV Time-of-Use plans, factoring in Oncor delivery charges and daytime kWh rates before switching."
+        },
+        {
+          "name": "Schedule charging after 9 PM or 10 PM",
+          "text": "Set your vehicle's departure timer so charging runs exclusively during off-peak overnight hours and pre-cools your cabin while still plugged in on 95°F+ afternoons."
+        },
+        {
+          "name": "Match amperage to your garage breaker",
+          "text": "Respect the 80% NEC continuous load cap: 12A max on a 15A 120V outlet, 16A on a 20A circuit, and 32A–40A on a dedicated 40A–50A NEMA 14-50 receptacle."
+        },
+        {
+          "name": "Check PHEV break-even before paying apartment L2 rates",
+          "text": "With $2.95/gal Dallas gas, RAV4 Prime and Prius Prime drivers save money plugging in at $0.09–$0.14/kWh home rates, but should stick to hybrid gas mode if an apartment garage bills $0.25–$0.30+/kWh."
+        },
+        {
+          "name": "Verify fast-charging passes before subscribing",
+          "text": "Use the Home vs. Public Charging Calculator and Membership Break-Even Calculator to confirm whether off-peak Superchargers or EA Pass+ beats your local apartment L2 rate."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug in your Dallas utility tariff, commute mileage, and summer A/C load inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare shared garage vs. fast-charging bills in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in Dallas, TX?",
+      "a": "At the Dallas residential average of $0.14/kWh under Oncor delivery and a typical REP plan, charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles costs $43.70/mo ($0.044/mi) on Level 2 (89% efficiency) or $45.75/mo on a 120V Level 1 outlet (85% efficiency). Switching to a $0.09/kWh off-peak EV Time-of-Use plan drops that monthly bill to $28.09/mo."
+    },
+    {
+      "q": "Is an EV cheaper than gas in Dallas when gasoline is $2.95/gallon?",
+      "a": "Yes—if you charge at home ($28.09–$43.70/mo) or at a $0.26/kWh apartment Level 2 station ($81.15/mo), which all undercut a 28 MPG gas car spending $105.36/mo at $2.95/gal. However, relying exclusively on $0.46/kWh public DC fast chargers runs $135.93/mo in mild weather ($153.61/mo in 95°F+ summer heat), costing more than gasoline."
+    },
+    {
+      "q": "Do Dallas apartment renters have a legal Right-to-Charge?",
+      "a": "No. Texas has no statewide tenant Right-to-Charge law requiring landlords to permit Level 2 charger installations. Dallas apartment renters without dedicated garages typically check for existing 120V NEMA 5-15 outlets, use shared ChargePoint or Blink L2 stations, or pair a UL 2252 NACS-to-CCS1 adapter with discounted off-peak DC fast charging."
+    },
+    {
+      "q": "How much does Dallas summer heat increase EV charging costs?",
+      "a": "Sustained 95°F+ North Texas temperatures increase cabin cooling demand and battery thermal management by roughly 10% to 14% (our 1.13x hot-summer benchmark). That adds about $3.65/mo on $0.09/kWh off-peak TOU ($31.74/mo total) or $17.68/mo on $0.46/kWh DC fast chargers ($153.61/mo total) per 1,000 miles driven."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/jacksonville-ev-charging-cost/",
+    "/city-ev-charging-costs/fort-worth-ev-charging-cost/",
+    "/city-ev-charging-costs/indianapolis-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

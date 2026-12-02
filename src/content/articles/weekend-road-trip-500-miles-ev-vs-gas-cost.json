@@ -1,0 +1,224 @@
+{
+  "slug": "weekend-road-trip-500-miles-ev-vs-gas-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/weekend-road-trip-500-miles-ev-vs-gas-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "500 mile weekend road trip ev vs gas cost",
+  "title": "500-Mile Weekend Road Trip: Public DCFC Cost vs. 30 MPG Gas",
+  "seoTitle": "500-Mile Weekend Road Trip: Public DCFC Cost vs. 30 MPG Gas",
+  "metaDescription": "A 500-mile EV weekend trip costs $42 with a Home TOU departure vs. $83 on 100% peak DCFC, compared to $57.50 for 30 MPG gas. Check yours in our EV Calculator.",
+  "excerpt": "Compare exact fuel spend on a 500-mile round-trip US weekend getaway between an electric SUV and a 30 MPG gasoline crossover. Model home-start blends, 100% public DC fast charging, 75 mph highway efficiency drops, and single-weekend pass break-even math.",
+  "quickAnswer": "On a 500-mile weekend trip in mild weather, a 30 MPG gas car burns 16.7 gallons for $57.50 ($0.115/mi at $3.45/gal). A 3.6 mi/kWh EV starting full at $0.12/kWh Home TOU (first 200 miles = $7.49) and adding 300 miles at $0.39/kWh off-peak DCFC totals $42.06 ($0.084/mi)—saving $15.44. Relying 100% on $0.56/kWh peak highway DCFC reaches $82.74 ($0.165/mi), or $96.09 at 75 mph (3.1 mi/kWh), costing $25–$39 more than 30 MPG gas.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic golden-hour photograph of a blue electric crossover SUV charging at a scenic US interstate rest-area DC fast-charging plaza with pine trees and open highway hills behind it, wide three-quarter side angle, warm afternoon sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Blue electric SUV fast charging at a US interstate travel plaza during a 500-mile weekend road trip"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "500-Mile Weekend Fuel Math: Departure Charge Changes Everything"
+    },
+    {
+      "type": "p",
+      "text": "Comparing a **500-mile round-trip weekend drive** (250 miles out, 250 miles back) as if every EV mile came from a **$0.56/kWh** highway dispenser misleads both ways. Most EV drivers depart with a **100% overnight battery**—covering the first **200 miles** on cheap **home or apartment Level 2** electricity before touching a single public DC fast charger."
+    },
+    {
+      "type": "p",
+      "text": "In our **3.6 mi/kWh** midsize EV SUV benchmark (mild 65°F–75°F weather), 500 miles stores **138.89 kWh total**. Split that cleanly: the initial **200-mile departure leg (55.56 kWh stored)** bills **62.42 kWh on Level 2 (89% eff.)**, while the remaining **300 miles (83.33 kWh stored)** bill **88.65 kWh on highway DCFC (94% eff.)**. Compare every realistic weekend mix against **30 MPG ($57.50)**, **28 MPG ($61.61)**, and **48 MPG hybrid ($35.94)** gasoline baselines at **$3.45/gallon**:"
+    },
+    {
+      "type": "table",
+      "caption": "500-Mile Weekend Road Trip Total Energy Cost (3.6 mi/kWh EV SUV vs. Gas & Hybrid, Mild Weather)",
+      "headers": [
+        "Trip Charging / Fuel Strategy",
+        "Departure Leg (200 mi)",
+        "En-Route Leg (300 mi)",
+        "Total 500-Mi Cost",
+        "Effective $/Mi",
+        "vs. 30 MPG Gas ($57.50)"
+      ],
+      "rows": [
+        [
+          "48 MPG Hybrid ($3.45/gal)",
+          "10.42 gal total",
+          "—",
+          "$35.94",
+          "$0.072/mi",
+          "Saves $21.56"
+        ],
+        [
+          "Home TOU ($0.12) + Off-Peak DCFC ($0.39)",
+          "$7.49 (62.4 kWh L2)",
+          "$34.57 (88.7 kWh DC)",
+          "$42.06",
+          "$0.084/mi",
+          "Saves $15.44"
+        ],
+        [
+          "Home Avg ($0.17) + Off-Peak DCFC ($0.39)",
+          "$10.61 (62.4 kWh L2)",
+          "$34.57 (88.7 kWh DC)",
+          "$45.18",
+          "$0.090/mi",
+          "Saves $12.32"
+        ],
+        [
+          "Home TOU ($0.12) + Peak DCFC ($0.56)",
+          "$7.49 (62.4 kWh L2)",
+          "$49.65 (88.7 kWh DC)",
+          "$57.14",
+          "$0.114/mi",
+          "Saves $0.36 (Exact Tie)"
+        ],
+        [
+          "30 MPG Gas Crossover ($3.45/gal)",
+          "16.67 gal total",
+          "—",
+          "$57.50",
+          "$0.115/mi",
+          "Baseline ($0.00 diff)"
+        ],
+        [
+          "100% Off-Peak Public DCFC ($0.39)",
+          "147.8 kWh DC total",
+          "—",
+          "$57.62",
+          "$0.115/mi",
+          "+$0.12 (Exact Tie)"
+        ],
+        [
+          "Home Avg ($0.17) + Peak DCFC ($0.56)",
+          "$10.61 (62.4 kWh L2)",
+          "$49.65 (88.7 kWh DC)",
+          "$60.26",
+          "$0.121/mi",
+          "+$2.76 over gas"
+        ],
+        [
+          "28 MPG Gas Benchmark ($3.45/gal)",
+          "17.86 gal total",
+          "—",
+          "$61.61",
+          "$0.123/mi",
+          "+$4.11 over 30 MPG"
+        ],
+        [
+          "Apt L2 ($0.29) + Peak DCFC ($0.56)",
+          "$18.10 (62.4 kWh L2)",
+          "$49.65 (88.7 kWh DC)",
+          "$67.75",
+          "$0.136/mi",
+          "+$10.25 over gas"
+        ],
+        [
+          "100% Peak Public DCFC ($0.56)",
+          "147.8 kWh DC total",
+          "—",
+          "$82.74",
+          "$0.165/mi",
+          "+$25.24 over gas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The 75 MPH Highway Speed Penalty: Why Interstate Cruises Use More kWh"
+    },
+    {
+      "type": "p",
+      "text": "EPA combined efficiency (**3.6 mi/kWh**) blends city regeneration with moderate speeds. Hold **75 mph** on an open US interstate and aerodynamic drag climbs sharply, pulling many midsize electric crossovers closer to **3.1 mi/kWh** (**161.29 kWh stored** over 500 miles, or **171.58 billed DCFC kWh** at 94% eff.). At 75 mph, **100% off-peak DCFC ($0.39/kWh)** rises from **$57.62 to $66.92**, **100% peak DCFC ($0.56/kWh)** climbs from **$82.74 to $96.09**, and even a Home `$0.12/kWh` departure (180 miles = `$7.83`) plus 320 miles on `$0.56` peak DCFC totals **$69.33**—about **$11.83 above** a 30 MPG gas car (which also drops slightly to ~27–28 MPG at 75 mph, ~$61.61–$63.89)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Is a $7/Month Fast-Charge Pass Worth Buying for One 500-Mile Weekend?",
+      "text": "At **$0.56/kWh vs. $0.42/kWh** (**$0.14/kWh discount**), **Electrify America Pass+ ($7.00/mo)** breaks even at exactly **50 billed DCFC kWh** (`$7.00 / $0.14 = 50 kWh`). If your 500-mile trip draws **88.7 billed DCFC kWh** on the road, Pass+ saves `$12.41 - $7.00` = **$5.41 net**—provided you remember to cancel before month two. On **Tesla Membership ($12.99/mo, $0.14/kWh savings)**, break-even is **92.8 kWh**, meaning a single 300-mile highway fast-charge leg falls just short unless you skip home charging."
+    },
+    {
+      "type": "h2",
+      "text": "Free Destination Level 2: Turning a $57 Trip Into a $15 Trip"
+    },
+    {
+      "type": "p",
+      "text": "Notice what happens if your weekend hotel, Airbnb, or cabin offers **free Level 2 destination charging** (or a 240V **NEMA 14-50** / 120V garage outlet) for Saturday night. Recovering **220 miles overnight** at your destination eliminates nearly all paid highway DCFC—dropping total 500-mile weekend energy cost to just **$7.49–$18.10** (your initial home or apartment departure top-off plus one tiny 15-minute splash-and-go)! Read our [hotel free L2 road-trip savings breakdown](/home-vs-public-charging-comparisons/overnight-hotel-free-l2-savings-on-trips/) and [2,500-mile cross-country comparison](/home-vs-public-charging-comparisons/cross-country-2500-mile-ev-vs-gas-cost/) for multi-night math."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Winter 500-Mile Trip (+28% Penalty):** In 15°F–25°F freezing cold, total 500-mile energy rises to **177.8 kWh stored**—pushing a Home `$0.12` + Off-Peak `$0.39` DCFC trip from **$42.06 to $53.84** (still beating 30 MPG gas at `$57.50`), whereas 100% peak winter DCFC hits **$105.91**.",
+        "**120V/240V Cabin & Airbnb Backup:** Packing a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets you capture free overnight kilowatt-hours from a vacation rental's exterior 120V outlet (~45 miles/night) or dryer-style 240V NEMA 14-50 receptacle (~250 miles/night).",
+        "**Everyday Utility Baseline:** Remember that weekend trips are only a fraction of annual mileage—most savings come from home overnight rates covered in our [flat-rate vs. EV TOU rider guide](/home-vs-public-charging-comparisons/flat-rate-utility-vs-ev-tou-rider-comparison/) and [winter hybrid comparison](/home-vs-public-charging-comparisons/winter-ev-vs-winter-hybrid-cost-per-mile/)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Apartment vs. Home Departures: Why Starting Rate Shifts Total Trip Cost"
+    },
+    {
+      "type": "p",
+      "text": "Notice the **$25.69 spread** in the comparison table between a **$0.12/kWh Home TOU** departure with off-peak DCFC (**$42.06**) and an **apartment renter** starting from **$0.29/kWh** garage L2 plus **$0.56/kWh** peak highway stalls (**$67.75**). Because the first **200 miles (62.4 billed L2 kWh)** represent 40% of the entire weekend distance, apartment renters who have no home L2 plug at all and leave with a **100% public DCFC** charge (**$57.62–$82.74**) benefit even more from timing highway stops outside peak afternoon windows."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Weekend EV Road-Trip Cost Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Charge to 100% overnight at home before departure",
+          "text": "Using a scheduled **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** on **$0.12/kWh** off-peak power buys your first 200 miles for **$7.49** instead of **$33+ at peak highway DCFC**."
+        },
+        {
+          "name": "Target 65–70 mph over 75–80 mph if fast-charge stops are pricey",
+          "text": "Trimming highway cruise speed by 7–10 mph preserves ~3.4–3.6 mi/kWh and frequently skips an entire **$0.56/kWh** splash-and-go stop."
+        },
+        {
+          "name": "Unplug at 75%–80% at DCFC and filter hotels by free Level 2",
+          "text": "Buy only enough DCFC kWh to reach your destination at 15%–20% so overnight free AC fills the pack while you sleep."
+        },
+        {
+          "name": "Bring a portable L1/L2 cord for rentals, friends' driveways, or RV pedestals",
+          "text": "A dual-voltage **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** turns almost any standard US outlet into free weekend range."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact trip distance, highway mi/kWh, home departure rate, and destination L2 availability into our **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a 500-mile road trip cheaper in an EV or a 30 MPG gas car?",
+      "a": "Starting full from $0.12/kWh Home TOU (200 miles for $7.49) and charging 300 miles at $0.39/kWh off-peak DCFC totals $42.06—saving $15.44 versus a 30 MPG gas car ($57.50 at $3.45/gal). However, relying 100% on $0.56/kWh peak DCFC costs $82.74, or $25.24 more than 30 MPG gas."
+    },
+    {
+      "q": "How much does driving 75 mph instead of 65 mph raise a 500-mile EV trip cost?",
+      "a": "Dropping from 3.6 mi/kWh to 3.1 mi/kWh at 75 mph increases 500-mile energy from 147.8 to 171.6 billed DCFC kWh—adding $9.30 on $0.39/kWh off-peak DCFC ($66.92 vs. $57.62) or $13.35 on $0.56/kWh peak DCFC ($96.09 vs. $82.74)."
+    },
+    {
+      "q": "Should I buy a fast-charging membership for a single 500-mile weekend trip?",
+      "a": "EA Pass+ ($7/month, saving $0.14/kWh) breaks even at 50 billed kWh (~169 highway miles), netting ~$5.41 on a 300-mile DCFC leg if you cancel afterward. Tesla Membership ($12.99/mo) needs ~93 kWh to break even, so it rarely pays for just one 500-mile trip."
+    },
+    {
+      "q": "Why does an apartment renter pay more for a 500-mile EV weekend trip?",
+      "a": "An apartment renter paying $0.29/kWh for the initial 200-mile departure charge ($18.10 vs. $7.49 Home TOU) plus $0.56/kWh peak highway DCFC ($49.65) spends $67.75 total—$10.25 above a 30 MPG gas car unless they capture free destination Level 2 or off-peak DCFC."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/grocery-dc-fast-vs-overnight-ac-cost/",
+    "/home-vs-public-charging-comparisons/ev-monthly-payment-plus-charging-vs-gas-car/",
+    "/home-vs-public-charging-comparisons/how-electricity-taxes-and-delivery-fees-raise-kwh-cost/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

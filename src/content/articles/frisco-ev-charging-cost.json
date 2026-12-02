@@ -1,0 +1,278 @@
+{
+  "slug": "frisco-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/frisco-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost frisco tx",
+  "title": "EV Charging Cost in Frisco, TX: CoServ vs. Oncor Rates & Public DCFC",
+  "seoTitle": "Frisco, TX EV Charging Cost: CoServ & Oncor vs. Gas (2026)",
+  "metaDescription": "Frisco, TX EV charging runs $0.028/mi ($28.09/mo) on CoServ/Oncor TOU vs. $0.136/mi DCFC and $2.95/gal gas. Try our EV cost-per-mile calculator.",
+  "excerpt": "Frisco drivers split between CoServ cooperative tariffs and Oncor's deregulated ERCOT market can lock in ~$0.09/kWh overnight charging for under $29 per 1,000 miles. With North Texas gasoline at $2.95/gal, avoiding $0.46/kWh highway DCFC is the key to keeping monthly fueling savings intact.",
+  "quickAnswer": "In Frisco, TX, driving 1,000 miles per month in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $28.09/mo ($0.028/mi) on a $0.09/kWh CoServ or Oncor Time-of-Use plan or $43.70/mo ($0.044/mi) at the $0.14/kWh residential average—saving $61.66 to $77.27/mo versus $2.95/gal regular gas ($105.36/mo at 28 MPG). Apartment shared Level 2 ($0.26/kWh) runs $81.15/mo ($0.081/mi), while un-discounted $0.46/kWh DC fast charging jumps to $135.93/mo mild ($153.61/mo in 95°F+ summer traffic).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Bright late-morning editorial photograph of a metallic gray electric sedan charging at a clean residential brick-home garage Level 2 wall station in Frisco Texas, trimmed live oak trees and suburban brick neighborhood street under clear North Texas sky, wide angle, realistic photography, no text, no words, no logos, no watermarks.",
+    "alt": "Electric sedan charging outside a brick home garage in Frisco, Texas"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Frisco's CoServ & Oncor Split Shapes EV Charging Rates"
+    },
+    {
+      "type": "p",
+      "text": "Frisco sits on one of North Texas's sharpest utility boundaries: large sections of the city are served by **CoServ** (a member-owned electric cooperative with direct co-op TOU schedules), while other neighborhoods fall inside **Oncor's** deregulated ERCOT delivery footprint, where homeowners and individually metered apartment renters can shop competing Retail Electric Provider (REP) \"Free Nights\" and EV TOU plans. Across both territories, standard residential electricity averages **$0.14/kWh** and effective overnight TOU rates drop near **$0.09/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Against **$2.95/gal North Texas gasoline**—which costs **$105.36/mo** (`$0.105/mi`) for a 28 MPG sedan and **$61.46/mo** (`$0.061/mi`) for a 48 MPG hybrid—accounting for **wall-to-wheel conversion efficiency** (**85%** Level 1, **89%** Level 2, **94%** DCFC) reveals a huge spread. A `3.6 mi/kWh` Model Y uses `326.8` L1 wall kWh, `312.1` L2 wall kWh, or `295.5` DCFC wall kWh per 1,000 miles, keeping home charging under **$44/mo** while pushing **$0.46/kWh** public DCFC **$30.57/mo above gas**."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Frisco EV Charging Costs: Mild vs. 95°F+ DFW Summer"
+    },
+    {
+      "type": "p",
+      "text": "Summer commuters crawling along the Dallas North Tollway, Sam Rayburn Tollway (SH 121), and US-380 face **95°F+ heat** that adds **10% to 14%** (`1.13x` Hot Summer A/C factor, raising Model Y Level 2 draw to `352.7` wall kWh per 1,000 miles). Mild spring, fall, and winter temperatures in Collin and Denton counties protect normal EPA efficiency."
+    },
+    {
+      "type": "table",
+      "caption": "Frisco, TX Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (CoServ / Oncor / Local)",
+        "Wall Efficiency",
+        "Mild $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $2.95/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "CoServ / Oncor Off-Peak TOU ($0.09/kWh)",
+          "89% (L2)",
+          "$0.0281/mi",
+          "$28.09/mo",
+          "$31.74/mo",
+          "Saves $77.27/mo (mild)"
+        ],
+        [
+          "Residential Standard L2 ($0.14/kWh)",
+          "89% (L2)",
+          "$0.0437/mi",
+          "$43.70/mo",
+          "$49.38/mo",
+          "Saves $61.66/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.14/kWh)",
+          "85% (L1)",
+          "$0.0458/mi",
+          "$45.75/mo",
+          "$51.70/mo",
+          "Saves $59.61/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.26/kWh)",
+          "89% (L2)",
+          "$0.0811/mi",
+          "$81.15/mo",
+          "$91.70/mo",
+          "Saves $24.21/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.91/mo",
+          "+$0.76/mo vs. gas"
+        ],
+        [
+          "Public DC Fast Charging ($0.46/kWh)",
+          "94% (DCFC)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$30.57/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $2.95/gal)",
+          "Pump",
+          "$0.1054/mi",
+          "$105.36/mo",
+          "$105.36/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.338/kWh on L2 vs. $0.357/kWh on DCFC",
+      "text": "Because **$2.95/gal** gas keeps a 28 MPG vehicle at **$105.36/mo**, a 3.6 mi/kWh Model Y breaks even at **$0.338/kWh** on Level 2 and **$0.357/kWh** on DC fast charging. Un-discounted **$0.46/kWh** Frisco DCFC (`$135.93/mo` mild, **$153.61/mo** in 95°F+ summer traffic) runs **$30.57 to $48.25/mo above gas**. Enrolling in a **$7/mo 25% DCFC membership** lowers `$0.46/kWh` to **$0.345/kWh**, breaking even at **60.9 wall kWh/mo** (~**1.27** Model Y 20%–80% sessions of 47.9 wall kWh) and undercutting gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Vehicle-by-Vehicle BEV & PHEV Fuel Costs in Frisco"
+    },
+    {
+      "type": "p",
+      "text": "From efficient Legacy West commuters to full-size electric pickups, Frisco's wide spread between `$0.09/kWh` overnight charging and `$0.46/kWh` highway DCFC changes monthly budgets dramatically:"
+    },
+    {
+      "type": "table",
+      "caption": "Frisco 1,000-Mile Monthly Cost by Vehicle & Powertrain (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "TOU L2 ($0.09)",
+        "Res L2 ($0.14)",
+        "Apt L2 ($0.26)",
+        "Public DCFC ($0.46)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$23.52/mo ($0.024/mi)",
+          "$36.58/mo ($0.037/mi)",
+          "$67.94/mo ($0.068/mi)",
+          "$113.81/mo ($0.114/mi)"
+        ],
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$24.66/mo ($0.025/mi)",
+          "$38.37/mo ($0.038/mi)",
+          "$71.25/mo ($0.071/mi)",
+          "$119.36/mo ($0.119/mi)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.030/mi)",
+          "$46.27/mo ($0.046/mi)",
+          "$85.92/mo ($0.086/mi)",
+          "$143.93/mo ($0.144/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.033/mi)",
+          "$50.74/mo ($0.051/mi)",
+          "$94.24/mo ($0.094/mi)",
+          "$157.86/mo ($0.158/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.046/mi)",
+          "$71.50/mo ($0.072/mi)",
+          "$132.79/mo ($0.133/mi)",
+          "$222.44/mo ($0.222/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.0776/mi)",
+          "$0.0349/mi EV",
+          "$0.0542/mi EV",
+          "$0.1007/mi EV (gas cheaper)",
+          "No DCFC port ($0.200/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0567/mi)",
+          "$0.0253/mi EV",
+          "$0.0393/mi EV",
+          "$0.0730/mi EV (gas cheaper)",
+          "No DCFC port ($0.202/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **$0.14/kWh** residential power, a Toyota RAV4 Prime pays **$2.28** (`16.29` wall kWh) to replenish its `14.5 kWh` usable battery (`$0.0542/mi`), comfortably beating `$0.0776/mi` hybrid gas mode. At **$0.26/kWh** in an apartment garage near Frisco Square or The Star (`$4.24` per full charge, `$0.1007/mi`), burning `$2.95/gal` gasoline is cheaper—so apartment PHEV drivers should avoid `$0.26/kWh` paid L2 pedestals."
+    },
+    {
+      "type": "h2",
+      "text": "Frisco Apartment Charging, Texas Choice Rules & NEC Safety"
+    },
+    {
+      "type": "p",
+      "text": "Texas does not mandate tenant Right-to-Charge retrofits in multifamily buildings, making your utility meter and lease setup the biggest cost lever in Frisco:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Oncor vs. CoServ Tenant Leverage:** Renters in individually metered Oncor townhomes or attached-garage apartments can choose ERCOT Free Nights or EV TOU plans (`~$0.09/kWh` effective overnight), while CoServ-territory renters with garage access enroll in CoServ's TOU rate.",
+        "**120V Garage Outlets Beat Public Stations:** Even a basic 120V outlet at `$0.14/kWh` costs **$45.75/mo** (`$0.0458/mi`) for 1,000 miles—saving **$90.18/mo** over un-discounted `$0.46/kWh` DCFC. Check more renter workarounds in our [apartment EV charging guides](/apartment-ev-charging-guides/).",
+        "**Utility & Hardware Rebates:** Verify current CoServ or Oncor EVSE rebates in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/).",
+        "**NEC 80% Continuous Load Caps:** Cap continuous amperage at **12A (`1.44 kW`)** on 15A 120V circuits, **24A (`5.76 kW`)** on 30A 240V dryer outlets, or **40A (`9.6 kW`)** on 50A NEMA 14-50 receptacles."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Gear for Frisco Renters & DFW Commuters",
+      "text": "To charge safely across townhome 120V plugs, 240V garage receptacles, and regional DFW stations, pack a **dual-voltage portable J1772 charger (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65 weatherproof rating)**. CCS1 EV owners running the Dallas North Tollway or I-35 corridors unlock Tesla V3/V4 Superchargers using a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers plugging into ChargePoint, Blink, or FLO stalls at Legacy West or Stonebriar should carry an **80A continuous / 250V AC J1772-to-NACS adapter (UL / IP54) with a public charger security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "4 Moves to Keep Frisco EV Charging Under $35/Month"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirm whether your Frisco address is Oncor or CoServ",
+          "text": "Oncor addresses can shop ERCOT Free Nights or EV TOU plans, while CoServ meters opt into cooperative TOU—both bringing overnight L2 down near $0.09/kWh ($28.09/mo)."
+        },
+        {
+          "name": "Use a 120V garage plug before paying $0.46/kWh DCFC",
+          "text": "Adding 35–45 miles overnight at 12A on a standard outlet cuts monthly EV fuel from $135.93/mo (DCFC) to $45.75/mo (Level 1)."
+        },
+        {
+          "name": "Activate a 25% DCFC membership if you fast charge 61+ kWh/mo",
+          "text": "A $7/mo discount pass drops $0.46/kWh to $0.345/kWh—breaking even at 1.27 Model Y sessions and returning below the $0.357/kWh gas parity line."
+        },
+        {
+          "name": "Compare Collin County & Texas benchmarks",
+          "text": "See how Frisco compares with Austin and other hubs in our [US city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Frisco EV Cost-Per-Mile Math"
+    },
+    {
+      "type": "cta",
+      "text": "Test your CoServ or Oncor kWh rate in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public charging in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check DCFC pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do Frisco EV drivers have different utility options depending on their address?",
+      "a": "Frisco is divided between CoServ (a member-owned electric cooperative) and Oncor (a deregulated ERCOT transmission utility). Oncor-metered homes and individually metered apartments can shop third-party REP Free Nights or EV plans, whereas CoServ customers enroll in CoServ's own TOU tariffs."
+    },
+    {
+      "q": "How much does 1,000 miles of EV charging cost in Frisco, TX?",
+      "a": "In a 3.6 mi/kWh Model Y Long Range AWD, 1,000 miles costs $28.09/mo ($0.028/mi) on a $0.09/kWh TOU rate, $43.70/mo at $0.14/kWh residential L2, $81.15/mo on $0.26/kWh apartment L2, and $135.93/mo on $0.46/kWh public DCFC."
+    },
+    {
+      "q": "Does Frisco's $0.46/kWh public fast charging beat $2.95/gal gas?",
+      "a": "No, not without a membership discount. At $2.95/gal gas ($105.36/mo for 28 MPG), a 3.6 mi/kWh Model Y breaks even at $0.357/kWh on DCFC (94% efficiency). Un-discounted $0.46/kWh costs $135.93/mo mild ($30.57/mo more than gas), while a $7/mo 25% discount pass lowers it to $0.345/kWh."
+    },
+    {
+      "q": "Can Frisco apartment renters require landlords to install an EV charger?",
+      "a": "No. Texas has no statewide tenant Right-to-Charge law. Renters without private garage outlets depend on complexes with shared Level 2 pedestals ($0.26/kWh average), workplace charging, or retail L2/DCFC networks."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/gilbert-ev-charging-cost/",
+    "/city-ev-charging-costs/henderson-ev-charging-cost/",
+    "/city-ev-charging-costs/naperville-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

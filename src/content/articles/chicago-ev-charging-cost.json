@@ -1,0 +1,308 @@
+{
+  "slug": "chicago-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/chicago-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost chicago il",
+  "title": "EV Charging Cost in Chicago, IL: ComEd Rates, Apartments & Public DCFC",
+  "seoTitle": "Chicago, IL EV Charging Cost: ComEd TOU, Apt L2 & DCFC",
+  "metaDescription": "Chicago, IL EV charging costs $0.025/mi on $0.08/kWh ComEd TOU ($24.97/mo) vs $150.71/mo DCFC and $3.65/gal gas. Run our calculator.",
+  "excerpt": "Chicago EV drivers with ComEd overnight Time-of-Use rates unlock some of the cheapest fueling in America at $0.025/mi—more than 5x cheaper than $3.65/gal gas. See exact apartment Level 2 costs, Illinois EV Charging Act rights, winter consumption math, and public DCFC tips.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Chicago, IL costs just **$24.97/mo ($0.025/mi)** on **$0.08/kWh ComEd overnight TOU**, **$49.94/mo ($0.050/mi)** on **$0.16/kWh standard residential**, and **$87.39/mo ($0.087/mi)** in **$0.28/kWh apartment shared Level 2 garages**. By contrast, relying on **$0.51/kWh public DC fast charging** costs **$150.71/mo ($0.151/mi)**—**$20.35/mo more** than a 28 MPG gas car at **$3.65/gal ($130.36/mo)**.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter morning street-level photograph in Lincoln Park Chicago showing a dark gray electric crossover parked in an alley brick courtyard garage beside a residential wall-mounted Level 2 charger, light snow dusting the pavement, soft overcast winter daylight, realistic photography, no text, no logos, no watermarks.",
+    "alt": "Electric crossover charging inside a Chicago brick apartment courtyard garage in light winter snow"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "ComEd Electricity Rates vs. Chicago Apartment and DCFC Pricing"
+    },
+    {
+      "type": "p",
+      "text": "Northern Illinois's nuclear-heavy grid gives **ComEd** customers some of the most favorable home EV charging economics in the United States. Standard ComEd residential power averages **$0.16/kWh**, while ComEd's **Hourly Pricing** or overnight **Time-of-Use (TOU)** schedule routinely delivers late-night EV charging at **$0.08/kWh**. However, Chicago renters who cannot tap residential meters face a steep jump: shared apartment garage Level 2 chargers average **$0.28/kWh**, and urban DC fast-charging plazas average **$0.51/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "All cost-per-mile numbers below include **wall-to-wheel charging losses**: **15% loss (85% efficiency)** on a 120V Level 1 outlet, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on public DCFC. For a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh` EPA) driven 1,000 miles per month (`277.8` battery kWh), a driver pays for **`312.1 wall kWh/mo`** on Level 2, **`326.8 wall kWh/mo`** on Level 1, and **`295.5 wall kWh/mo`** on DCFC in mild weather."
+    },
+    {
+      "type": "table",
+      "caption": "Chicago, IL EV Charging Cost Breakdown (1,000 Miles/Month, Tesla Model Y Long Range Benchmark)",
+      "headers": [
+        "Charging Tier / Scenario",
+        "Rate ($/kWh)",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Cost per Mile",
+        "Monthly Cost",
+        "Annual Cost"
+      ],
+      "rows": [
+        [
+          "ComEd Off-Peak TOU / Hourly (L2)",
+          "$0.08/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.025/mi",
+          "$24.97/mo",
+          "$299.63/yr"
+        ],
+        [
+          "ComEd Residential Standard (L2)",
+          "$0.16/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.050/mi",
+          "$49.94/mo",
+          "$599.25/yr"
+        ],
+        [
+          "Home / Garage 120V Outlet (L1)",
+          "$0.16/kWh",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.052/mi",
+          "$52.29/mo",
+          "$627.45/yr"
+        ],
+        [
+          "Chicago Apartment Shared L2",
+          "$0.28/kWh",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.087/mi",
+          "$87.39/mo",
+          "$1,048.69/yr"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.37/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.109/mi",
+          "$109.34/mo",
+          "$1,312.06/yr"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.51/kWh",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.151/mi",
+          "$150.71/mo",
+          "$1,808.51/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — Home TOU",
+          "$0.08/kWh",
+          "89% (L2)",
+          "399.5 kWh",
+          "$0.032/mi",
+          "$31.96/mo",
+          "$383.52/yr"
+        ],
+        [
+          "Winter Freezing (1.28x) — DCFC Peak",
+          "$0.51/kWh",
+          "94% (DCFC)",
+          "378.3 kWh",
+          "$0.193/mi",
+          "$192.91/mo",
+          "$2,314.89/yr"
+        ],
+        [
+          "Gas Baseline: 28 MPG ($3.65/gal)",
+          "N/A",
+          "ICE Pump",
+          "35.7 gal/mo",
+          "$0.130/mi",
+          "$130.36/mo",
+          "$1,564.29/yr"
+        ],
+        [
+          "Hybrid Baseline: 48 MPG ($3.65/gal)",
+          "N/A",
+          "HEV Pump",
+          "20.8 gal/mo",
+          "$0.076/mi",
+          "$76.04/mo",
+          "$912.50/yr"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "6x Spread: $24.97/mo ComEd TOU vs. $150.71/mo Public DCFC",
+      "text": "At **$3.65/gal regular gas**, a 28 MPG car burns **$130.36/mo** and a 48 MPG hybrid burns **$76.04/mo**. Chicago drivers charging on **$0.08/kWh ComEd TOU ($24.97/mo)** save **$105.39/mo ($1,264.66/yr)** against 28 MPG gas—and even **$0.28/kWh apartment L2 ($87.39/mo)** stays **$42.97/mo ahead** of 28 MPG gas. However, relying on **$0.51/kWh peak public DCFC ($150.71/mo, climbing to $192.91/mo in freezing winter)** costs significantly more than pumping gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "ComEd Hourly Pricing, Apartment Level 2, and DCFC Memberships"
+    },
+    {
+      "type": "p",
+      "text": "Drivers with a smart ComEd meter in a single-family home, two-flat, or condo garage can slash charging costs in half by enrolling in **ComEd Hourly Pricing** or overnight EV scheduling, where 12 AM–6 AM wholesale electricity routinely settles around **$0.08/kWh** (and occasionally turns near-zero during windy spring nights). For renters relying on Loop, West Loop, or North Side public garages, **ChargePoint** workplace or retail stalls and municipal Level 2 chargers typically cost **$0.25 to $0.32/kWh**—far below $0.51/kWh DCFC. Compare national metro benchmarks in our [city EV charging costs guide](/city-ev-charging-costs/) and [home vs. public comparisons](/home-vs-public-charging-comparisons/)."
+    },
+    {
+      "type": "p",
+      "text": "If winter road trips or apartment life force you onto DC fast chargers along I-90, I-94, or I-55, a monthly membership prevents full guest rates. On `45 kWh` sessions, **Electrify America Pass+** (`$7.00/mo`, cutting ~$0.14/kWh) breaks even at **`50 kWh/mo`**—just **2 sessions/month**. **EVgo PlusMAX** (`$12.99/mo`, dropping the $0.99 session fee and ~16¢/kWh) also turns net-positive at **2 sessions/month**, while **Tesla Supercharger Membership** (`$12.99/mo`) pays for itself at **3 sessions/month** (`93 kWh/mo`). Model your monthly visits in our [public charging networks guide](/public-charging-networks-and-memberships/)."
+    },
+    {
+      "type": "h2",
+      "text": "EV & PHEV Cost Comparison in Chicago (Plus PHEV Break-Even)"
+    },
+    {
+      "type": "p",
+      "text": "Low ComEd residential tariffs make even heavy three-row SUVs and electric pickups remarkably affordable to fuel at home in Chicago. A **Ford F-150 Lightning ER** (`2.2 mi/kWh`) costs just **$40.86/mo** on ComEd TOU and **$81.72/mo** on standard **$0.16/kWh** residential power—beating a 28 MPG sedan by nearly $50/month. Meanwhile, a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid) has a Level 2 gas break-even ceiling of **`$0.248/kWh`** (`$0.237/kWh` on Level 1) against **$3.65/gal** fuel: home TOU (**$30.99/mo**) and standard residential (**$61.99/mo**) crush hybrid gas (**$96.05/mo**), whereas **$0.28/kWh apartment L2 ($108.48/mo)** tips slightly in favor of gas mode."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Fueling Cost by Vehicle in Chicago, IL (1,000 Miles/Month, Mild Weather)",
+      "headers": [
+        "Vehicle Model (EPA Efficiency)",
+        "ComEd TOU ($0.08)",
+        "Residential ($0.16)",
+        "Apartment L2 ($0.28)",
+        "Public DCFC ($0.51)",
+        "PHEV Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$20.90/mo",
+          "$41.81/mo",
+          "$73.16/mo",
+          "$126.18/mo",
+          "BEV Only"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$24.97/mo",
+          "$49.94/mo",
+          "$87.39/mo",
+          "$150.71/mo",
+          "BEV Only"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo",
+          "$52.88/mo",
+          "$92.53/mo",
+          "$159.57/mo",
+          "BEV Only"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo",
+          "$57.99/mo",
+          "$101.49/mo",
+          "$175.02/mo",
+          "BEV Only"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo",
+          "$81.72/mo",
+          "$143.00/mo",
+          "$246.62/mo",
+          "BEV Only"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh / 38 MPG)",
+          "$31.00/mo (EV)",
+          "$61.99/mo (EV)",
+          "$108.49/mo (EV)",
+          "$96.05/mo (Gas)",
+          "$0.248/kWh (L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Illinois EV Charging Act (2024) and Chicago Garage Hardware"
+    },
+    {
+      "type": "p",
+      "text": "The **Illinois EV Charging Act (effective 2024)** gives both condo/HOA unit owners and many apartment tenants statutory **Right-to-Charge** protections, barring unreasonable landlord or association bans on tenant-funded EV chargers when electrical capacity and safety standards are met. It also requires EV-ready parking in qualifying new residential construction. Review Illinois utility incentives and ComEd Level 2 rebates in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/) and [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Chicago Alley Garages: NEC 80% Limits, Cold-Weather Seals & Adapters",
+      "text": "Unheated Chicago brick garages and outdoor courtyard stalls benefit from weather-sealed hardware like the **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`FCC & IP65` rated, swappable NEMA 5-15 and 14-50 plugs, `16A–40A` adjustable). Observe the **NEC 80% continuous-load limit**: set **12A** on a 15A 120V NEMA 5-15 outlet—avoiding tripped garage door opener breakers—or **40A** on a dedicated 50A 240V NEMA 14-50 circuit. For CCS1 vehicles needing Chicagoland V3/V4 Superchargers in winter, keep a **UL 2252 compliant** **Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC)** in the frunk, and carry a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring for public Loop garages."
+    },
+    {
+      "type": "h2",
+      "text": "Lakefront Winter Range Loss and How to Cut Your Chicago Bill"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Freezing Chicago winter penalty (15°F–25°F):** Sustained Midwest cold adds roughly **22% to 28%** (`1.28x` multiplier) to EV consumption for cabin heat and battery warming. On Level 2, a Model Y Long Range climbs from `312.1 kWh` to **`399.5 kWh/mo`**—moving ComEd TOU from **$24.97 to $31.96/mo** (barely $7 more!), apartment L2 from **$87.39 to $111.86/mo**, and $0.51/kWh DCFC from **$150.71 to $192.91/mo**.",
+        "**Slow DCFC speeds on cold packs:** Plugging directly into a fast charger with a 20°F battery throttles charge power and increases time spent on site; always navigate to the station via your vehicle's route planner to trigger automatic battery preconditioning.",
+        "**120V outlet caution below 15°F:** On a 12A 120V NEMA 5-15 cord (`1.44 kW`), extreme cold forces part of the power into pack heating first, slowing overnight range recovery to 1–2 miles per hour of plug-in time."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in ComEd Hourly Pricing or overnight TOU",
+          "text": "Lock in ~$0.08/kWh late-night charging on your home or condo meter and schedule departure preconditioning before leaving the garage."
+        },
+        {
+          "name": "Invoke the Illinois EV Charging Act for apartment stalls",
+          "text": "Submit a formal written installation request with UL-compliant EVSE specs and electrician verification if your building provides dedicated parking."
+        },
+        {
+          "name": "Precondition before winter DCFC stops",
+          "text": "Use in-car navigation toward EA, EVgo, or Supercharger hubs so your battery warms en route and pairs with an off-peak membership pass."
+        },
+        {
+          "name": "Model your winter vs. mild Chicago budget",
+          "text": "Plug your ComEd rate and commute miles into the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact ComEd rate, winter multiplier, and PHEV break-even in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV per mile in Chicago, IL?",
+      "a": "Using a 3.6 mi/kWh Model Y Long Range AWD at 89% Level 2 efficiency, Chicago charging costs $0.025/mi ($24.97 per 1,000 miles) on $0.08/kWh ComEd off-peak TOU, $0.050/mi ($49.94/mo) on $0.16/kWh standard residential, and $0.087/mi ($87.39/mo) on $0.28/kWh apartment shared Level 2. Peak $0.51/kWh public DC fast charging rises to $0.151/mi ($150.71/mo) at 94% efficiency."
+    },
+    {
+      "q": "Does the Illinois EV Charging Act give Chicago renters Right-to-Charge access?",
+      "a": "Yes. Effective in 2024, the Illinois EV Charging Act grants condo owners and qualifying apartment tenants with dedicated parking statutory Right-to-Charge protections, preventing landlords and HOA boards from unreasonably prohibiting tenant-funded EV charger installations that satisfy electrical codes and insurance terms."
+    },
+    {
+      "q": "How much does a Chicago winter increase EV charging costs?",
+      "a": "Freezing 15°F–25°F temperatures add roughly 22%–28% (1.28x) to kWh consumption per mile. On ComEd $0.08/kWh TOU, monthly spend for 1,000 miles only climbs from $24.97 to $31.96/mo (+$6.99), whereas on $0.51/kWh peak DC fast chargers it jumps from $150.71 to $192.91/mo (+$42.20)."
+    },
+    {
+      "q": "Is a 120V Level 1 outlet enough for Chicago apartments and PHEVs?",
+      "a": "A 120V NEMA 5-15 outlet capped at 12A continuous (NEC 80% rule) delivers 1.44 kW at 85% wall efficiency, easily refilling a PHEV battery overnight or adding ~30–40 miles to a BEV in mild weather. In sub-freezing Chicago winters, however, battery warming consumes part of that 1.44 kW trickle, making 240V Level 2 far more reliable."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/philadelphia-ev-charging-cost/",
+    "/city-ev-charging-costs/san-antonio-ev-charging-cost/",
+    "/city-ev-charging-costs/san-jose-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

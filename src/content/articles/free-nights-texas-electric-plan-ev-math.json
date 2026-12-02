@@ -1,0 +1,234 @@
+{
+  "slug": "free-nights-texas-electric-plan-ev-math",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/free-nights-texas-electric-plan-ev-math/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "texas free nights electric plan ev charging math",
+  "title": "Are 'Free Nights' Texas Electricity Plans Actually Cheaper for EVs?",
+  "seoTitle": "Texas Free Nights EV Charging Math: True Savings vs. Flat Rates",
+  "metaDescription": "Texas Free Nights EV charging math: $0.00/kWh nights vs. $0.26/kWh summer A/C and $0.048/kWh TDSP delivery fees ($0.015–$0.05/mi). Compare in our Calculator.",
+  "excerpt": "Run the real ERCOT math on Texas 'Free Nights' retail electric plans for EV drivers in Dallas, Houston, and deregulated metros. See how daytime $0.26/kWh summer air conditioning, hidden TDSP delivery fees, and 9-hour Level 1 limits decide whether Free Nights actually beats a $0.14/kWh flat plan.",
+  "quickAnswer": "On a true all-in $0.00/kWh Texas Free Nights plan (with $0.26/kWh daytime power), charging a 3.6 mi/kWh EV 1,000 miles/month in mild weather saves $17.60/month over a flat $0.14/kWh ERCOT plan ($152.10 vs. $169.70 total home+EV bill). However, during 95°F+ Texas summers with 1,400 kWh of daytime-heavy A/C, Free Nights loses $9.42/month ($254.80 vs. $245.38)—and if the plan still bills $0.048/kWh TDSP delivery fees at night ($0.015/mi EV), it loses $12.51 to $46.51/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic dusk US photograph of a modern Texas suburban home and townhome garage with a brick facade, a wall-mounted Level 2 EV charger plugged into a crossover SUV, warm twilight sky over live oak trees, 35mm architectural perspective, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric SUV charging in a Texas home driveway at dusk with a wall-mounted Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Texas ERCOT Free Nights Plans Work—and Where the Math Breaks"
+    },
+    {
+      "type": "p",
+      "text": "Across deregulated ERCOT territories in Texas—including Houston (CenterPoint Energy), Dallas–Fort Worth (Oncor), and West/South Texas (AEP Texas)—Retail Electric Providers (REPs) heavily market **Free Nights EV plans** promising **$0.00/kWh electricity from 9:00 PM to 6:00 AM** (or 8:00 PM to 6:00 AM). For an EV driver burning **312.11 wall kWh/month** at 1,000 miles/month (3.6 mi/kWh SUV, 89% Level 2 efficiency), free overnight power sounds like an instant **$43.70/month** windfall."
+    },
+    {
+      "type": "p",
+      "text": "The catch sits inside the **Electricity Facts Label (EFL)**. To fund zero-cost overnight power, Free Nights plans double daytime energy rates from a typical **$0.14/kWh** fixed Texas plan up to **$0.24–$0.28/kWh** (**$0.26/kWh** average) during the 15 daytime hours when Texas homes run HVAC compressors, pool pumps, and appliances. Worse, some plans waive only the REP energy charge at night while still passing through **$0.045–$0.052/kWh** in regulated **TDSP transmission and distribution delivery fees** (**$0.048/kWh**, which equals **$0.015/mi** on Level 2)."
+    },
+    {
+      "type": "h2",
+      "text": "Total Monthly Household + EV Bill: Free Nights vs. $0.14/kWh Flat ERCOT Plan"
+    },
+    {
+      "type": "p",
+      "text": "Never evaluate a Texas EV plan by looking at the car alone—you must model **whole-home daytime kWh plus overnight EV kWh** together. Below is the exact monthly math comparing a **$0.14/kWh** flat ERCOT plan against a **True All-In $0.00/kWh Free Nights plan ($0.26/kWh day)** and an **Energy-Only Free Nights plan ($0.048/kWh TDSP night / $0.26/kWh day)**:"
+    },
+    {
+      "type": "table",
+      "caption": "Texas Home + EV Monthly Electric Bill (3.6 mi/kWh SUV, 89% L2, 100% Night EV Charging)",
+      "headers": [
+        "Texas Household & Driving Scenario",
+        "Total Monthly kWh",
+        "Flat $0.14/kWh Plan",
+        "True Free Nights ($0.00 / $0.26)",
+        "Free Nights + TDSP ($0.048 / $0.26)",
+        "Best Plan Winner"
+      ],
+      "rows": [
+        [
+          "Mild + 600 Mi EV (900 kWh Home, 65% Day)",
+          "1,087.3 kWh",
+          "$152.22",
+          "$152.10 (-$0.12)",
+          "$176.21 (+$23.99)",
+          "Tie (True FN saves $0.12)"
+        ],
+        [
+          "Mild + 1,000 Mi EV (900 kWh Home, 65% Day)",
+          "1,212.1 kWh",
+          "$169.70",
+          "$152.10 (-$17.60)",
+          "$182.20 (+$12.51)",
+          "True Free Nights (-$17.60)"
+        ],
+        [
+          "Mild + 1,500 Mi EV (900 kWh Home, 65% Day)",
+          "1,368.2 kWh",
+          "$191.54",
+          "$152.10 (-$39.44)",
+          "$189.69 (-$1.85)",
+          "True Free Nights (-$39.44)"
+        ],
+        [
+          "95°F+ Summer + 1,000 Mi EV (1,400 kWh Home, 70% Day)",
+          "1,752.7 kWh",
+          "$245.38",
+          "$254.80 (+$9.42)",
+          "$291.89 (+$46.51)",
+          "Flat $0.14 Plan (-$9.42)"
+        ],
+        [
+          "95°F+ Summer + 1,500 Mi EV (1,400 kWh Home, 70% Day)",
+          "1,929.0 kWh",
+          "$270.06",
+          "$254.80 (-$15.26)",
+          "$300.35 (+$30.29)",
+          "True Free Nights (-$15.26)"
+        ],
+        [
+          "Apt Renter + 1,000 Mi EV (650 kWh Apt, 65% Day)",
+          "962.1 kWh",
+          "$134.70",
+          "$109.85 (-$24.85)",
+          "$135.75 (+$1.06)",
+          "True Free Nights (-$24.85)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the **600 miles/month** mild row: a homeowner with **900 kWh** of non-EV usage (65% daytime) breaks almost identically even (**$152.10** vs. **$152.22**). Add **95°F+ Texas summer heat**—which pushes EV energy draw up **+13%** (352.68 wall kWh for 1,000 miles) and swells daytime A/C to **980 kWh**—and Free Nights flips to **$9.42/month MORE expensive** (**$254.80 vs. $245.38**). Meanwhile, an **energy-only Free Nights plan** that still charges **$0.048/kWh** TDSP delivery at night loses against a **$0.14/kWh** flat plan in almost every scenario under 1,500 miles/month."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Read the EFL Line for TDSP Delivery Charges Before Signing",
+      "text": "On Power to Choose and REP brochures, check whether the **$0.00/kWh** night credit waives **both** the REP energy charge and the Oncor/CenterPoint **TDSP pass-through (~$0.045–$0.052/kWh)**. If TDSP still bills overnight, your 'free' EV miles cost **$0.015/mile ($14.98/month)** while daytime A/C runs **$0.26+/kWh**—making a straightforward flat **$0.13–$0.14/kWh** plan or dedicated EV off-peak rider cheaper year-round."
+    },
+    {
+      "type": "h2",
+      "text": "Why Apartment Renters & Level 1 Outlets Have Different Texas Math"
+    },
+    {
+      "type": "p",
+      "text": "Ironically, **Texas apartment and townhome renters** with small **650 kWh/month** HVAC loads and access to a unit-metered garage outlet benefit MORE from true **$0.00/kWh** Free Nights than large single-family homeowners (**$24.85/month saved** at 1,000 EV miles in mild weather). That is because a smaller apartment has fewer daytime A/C kilowatt-hours getting penalized at **$0.26/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "However, if your Texas apartment carport only gives you a **120V NEMA 5-15 outlet**, the **9-hour window (9 PM–6 AM)** caps your nightly Level 1 charge at **12.96 wall kWh** (11.02 battery kWh at 85% efficiency)—roughly **39.7 miles per night** in mild weather, or **35.1 miles** in 95°F+ summer heat. Plugging in 30 nights a month delivers up to **1,050–1,190 miles**, so weekend catch-up charging during daytime hours will bill at **$0.26/kWh ($0.085/mi on 120V)**."
+    },
+    {
+      "type": "table",
+      "caption": "Texas Free Nights Charging Speed & Cost Inside a 9-Hour (9 PM–6 AM) Window",
+      "headers": [
+        "Charger Type & Circuit",
+        "Continuous Power",
+        "Max Wall kWh / 9 Hrs",
+        "Miles Restored (3.6 mi/kWh)",
+        "Daytime Spillover Rate",
+        "Apt / Home Fit"
+      ],
+      "rows": [
+        [
+          "120V Level 1 (15A / 12A)",
+          "1.44 kW @ 85%",
+          "12.96 kWh",
+          "39.7 miles/night",
+          "$0.26/kWh ($0.085/mi)",
+          "Fits <=35 mi daily commutes"
+        ],
+        [
+          "240V Level 2 (30A / 24A)",
+          "5.76 kW @ 89%",
+          "51.84 kWh",
+          "166.1 miles/night",
+          "$0.26/kWh ($0.081/mi)",
+          "Fits dryer-splitter renters"
+        ],
+        [
+          "240V Level 2 (50A / 40A)",
+          "9.60 kW @ 89%",
+          "86.40 kWh",
+          "276.8 miles/night",
+          "$0.26/kWh ($0.081/mi)",
+          "Refills 0–100% inside free window"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Thermostat Habits Needed to Make Free Nights Win"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Automated Smart L2 Wallbox:** The **ChargePoint Home Flex Level 2 EV Charger (16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** keeps charging locked cleanly inside your **9:00 PM–6:00 AM** window so zero kilowatt-hours bleed into 6:05 AM daytime billing.",
+        "**Dual-Voltage Portable Cord for Townhomes & Rentals:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets Texas renters run **12A on 120V** or **24A–40A on 240V** receptacles while relying on the vehicle's scheduled charge timer.",
+        "**Public Fallback Benchmark:** Even if you skip Free Nights and stay on a flat **$0.14/kWh** plan (**$49.10/month** for 1,000 EV miles), home charging still beats **$0.39/kWh** off-peak Texas DC fast charging (**$115.25/month**) by **$66.15/month** and **$0.56/kWh** peak DCFC (**$165.48/month**) by **$116.38/month**."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step ERCOT EFL Audit Before Switching to Free Nights"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pull 12 months of Smart Meter Texas interval data",
+          "text": "Export your exact daytime vs. 9 PM–6 AM kWh split at SmartMeterTexas.com; if over **68%** of your non-EV usage occurs during the day in July–August, Free Nights loses unless you drive 1,400+ miles/month."
+        },
+        {
+          "name": "Verify whether TDSP delivery is included in the $0.00 night credit",
+          "text": "Check the EFL's Average Price per kWh table at 1,000 and 2,000 kWh and read the fine print for TDSP pass-through fees during free hours."
+        },
+        {
+          "name": "Pre-cool the house to 68°F overnight and shift laundry/dishwashing past 9 PM",
+          "text": "Shifting just **15% of household HVAC and appliance load** into the free window turns a borderline **$9.42/month** summer loss into a **$25–$40/month** net win."
+        },
+        {
+          "name": "Compare against fixed $0.13–$0.14/kWh plans or TX EV-only overnight riders",
+          "text": "Sometimes a fixed 12-month flat rate plus an off-peak utility EV telematics rebate delivers lower 12-month total spend with zero daytime thermostat stress."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your daytime vs. overnight kWh rate, monthly miles, and Texas summer A/C penalty in our **EV Cost-Per-Mile Calculator** or **Home vs. Public Charging Comparator** before picking your next ERCOT plan."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are Texas Free Nights electric plans actually free for EV charging?",
+      "a": "Only on plans that waive both the retail energy rate and TDSP delivery fees overnight. Many Texas Free Nights plans only waive the REP energy portion while still charging roughly $0.045–$0.052/kWh in Oncor or CenterPoint TDSP delivery fees ($0.015/mi on Level 2) plus $0.25–$0.28/kWh during the day."
+    },
+    {
+      "q": "How many miles per month do I need to drive for Free Nights to beat a $0.14/kWh flat plan?",
+      "a": "In mild weather with 900 kWh/month of non-EV home consumption (65% daytime), a true all-in $0.00/$0.26 Free Nights plan breaks even around 600 EV miles/month ($152.10 vs. $152.22). During hot 95°F+ Texas summers with 1,400 kWh of daytime-heavy A/C (70% daytime), you need roughly 1,180+ EV miles/month just to break even."
+    },
+    {
+      "q": "Does Texas have a Right-to-Charge law for apartment EV renters?",
+      "a": "Texas does not currently grant statewide renter mandates forcing landlords to install chargers, though Texas HOA rules protect homeowners from unreasonable restrictions on installing chargers in deeded parking. Apartment renters can still ask property managers for access to a dedicated 120V or 240V circuit on their own meter, or compare shared garage L2 against off-peak DCFC."
+    },
+    {
+      "q": "Can a plug-in hybrid (PHEV) benefit from a Texas Free Nights electric plan?",
+      "a": "Rarely. Because most PHEVs add only 10 to 16 kWh per night (roughly 300–450 kWh/month if charged daily), saving $0.14/kWh overnight only yields $42–$63/month in gross EV savings—which is quickly erased by $0.26/kWh daytime Texas air conditioning unless you shift substantial home loads past 9 PM."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/cost-of-0-to-100-percent-charge-by-battery-size/",
+    "/home-vs-public-charging-comparisons/cost-to-add-100-miles-of-range-home-vs-public/",
+    "/home-vs-public-charging-comparisons/submetered-apartment-garage-vs-public-fast-charger/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "tesla-model-s-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/tesla-model-s-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla model s awd tesla supercharger and nacs compatibility",
+  "title": "Tesla Model S AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Tesla Model S AWD Charging Port, NACS & Supercharger Guide",
+  "metaDescription": "Tesla Model S AWD packs 95.0 kWh with native NACS (11.5 kW AC, 250 kW DC), $0.0375/mi home TOU, and $23.65–$33.96 DC stops. Run our EV calculator.",
+  "excerpt": "Understand exact NACS charging limits (11.5 kW AC, 250 kW DC), native Supercharger access, and CCS1 retrofit compatibility for the 95.0 kWh Tesla Model S AWD. Calculate NEMA outlet recovery times and real $/mile costs across home, apartment, and DCFC tiers.",
+  "quickAnswer": "The Tesla Model S AWD uses a native NACS (SAE J3400) charge port supporting 11.5 kW AC (48A) and 250 kW DC fast charging with direct native access to all US V2, V3, and V4 Tesla Superchargers. Rated at 3.6 mi/kWh (27.8 kWh/100 mi) with a large 95.0 kWh pack, it costs $0.0375/mi ($37.45 per 1,000 mild miles) on $0.12/kWh home TOU power and $23.65–$33.96 per 20%–80% DC fast-charge stop (60.64 wall kWh).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear view of a sleek dark midnight silver luxury electric sedan plugged into a public V4 Supercharger stall along a US interstate corridor at golden hour, neat concrete curb, crisp reflections, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Tesla Model S AWD luxury electric sedan charging at a US V4 Supercharger stall"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Model S AWD NACS Port Specs & Native Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "Combining a **95.0 kWh usable battery pack** with long-distance aerodynamics (**3.6 mi/kWh**, **27.8 kWh/100 mi**), the **Tesla Model S AWD** is engineered for rapid interstate travel. Its **native NACS (SAE J3400)** port—concealed behind the rear-left taillight trim—supports **11.5 kW AC** (48A @ 240V) through the onboard charger and up to **250 kW DC** on V3 and V4 Tesla Superchargers."
+    },
+    {
+      "type": "p",
+      "text": "Like every Tesla sedan and SUV, the Model S AWD enjoys **native Supercharger access** across all V2, V3, and V4 stations with automatic Plug & Charge authentication and owner-tier pricing—no $12.99/month non-Tesla membership required. Its rear-left port placement lines up cleanly with V3 pedestals without blocking neighboring stalls, while V4 dispensers add longer cables and credit-card terminals without affecting native Tesla speed."
+    },
+    {
+      "type": "h2",
+      "text": "95.0 kWh Pack Sizing & NEMA Outlet Recovery Times (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Because **95.0 kWh** is 20 kWh larger than a Model 3 or Model Y pack, a 20%–80% refill stores **57.0 kWh** (**64.04 wall kWh** on Level 2 at 89% efficiency), and a full 0%–100% recharge pulls **106.74 wall kWh**. That makes circuit amperage much more noticeable for apartment renters or garage users relying on portable units such as the **Lectron Portable Level 1 & Level 2 NACS Charger (NEMA 5-15 + 14-50)** (12A–40A, UL 2231 / FCC). Under NEC Article 625's **80% continuous load rule**, a 120V NEMA 5-15 outlet adds just 4.4 mi/hr—meaning a 240V NEMA 14-30 dryer outlet or NEMA 14-50 receptacle is strongly recommended for regular commuting."
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Model S AWD AC Charging Speeds & 95.0 kWh Pack Recovery Times",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Max 80% Amps",
+        "Wall Power",
+        "Stored Battery Power",
+        "Mild Range Added",
+        "20%–80% Time (57.0 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A)",
+          "12A",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.4 mi/hr",
+          "46.6 hours"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A)",
+          "16A",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.9 mi/hr",
+          "34.9 hours"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A)",
+          "16A",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "12.3 mi/hr",
+          "16.7 hours"
+        ],
+        [
+          "NEMA 14-30 Dryer (240V / 30A)",
+          "24A",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "18.5 mi/hr",
+          "11.1 hours"
+        ],
+        [
+          "NEMA 14-50 Residential (240V / 50A)",
+          "40A",
+          "9.60 kW",
+          "8.54 kW (89% eff.)",
+          "30.8 mi/hr",
+          "6.7 hours"
+        ],
+        [
+          "NEMA 14-50 Apartment (208V / 50A)",
+          "40A",
+          "8.32 kW",
+          "7.40 kW (89% eff.)",
+          "26.7 mi/hr",
+          "7.7 hours"
+        ],
+        [
+          "Hardwired Wall Connector (240V / 60A)",
+          "48A",
+          "11.52 kW",
+          "10.25 kW (89% eff.)",
+          "36.9 mi/hr",
+          "5.6 hours"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Legacy Model S CCS1 Software Check & 208V Apartment Derate",
+      "text": "Modern Palladium-refresh Model S AWD sedans include factory CCS1 fast-charge communication hardware, whereas **pre-2021 legacy Model S** builds require checking *Controls > Software > Additional Vehicle Information* and may need a Tesla Service PLC ECU retrofit before a CCS1-to-NACS adapter will initiate DC sessions. At multi-family buildings wired at **208V three-phase**, a 40A NEMA 14-50 drops to **8.32 kW (13.3% slower)**, turning a 6.7-hour 20%–80% residential top-up into **7.7 hours**."
+    },
+    {
+      "type": "h2",
+      "text": "Essential J1772, CCS1 & Emergency Accessories for Model S Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Adding two compact adapters lets Model S AWD drivers exploit lower municipal, hotel, and CCS1 corridor pricing whenever Supercharger stations are crowded or on peak tariffs:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Public & Apartment J1772 Pedestals:** The **J1772 to NACS Adapter (80A) with Public Charger Security Lock Ring** (250V AC, UL / IP54) delivers the full **11.5 kW (48A)** AC ceiling at ChargePoint, Blink, and FLO stations while locking the J1772 latch against tampering.",
+        "**Non-Tesla CCS1 Fast Chargers:** The **Lectron CCS1 to Tesla/NACS Adapter (250 kW DC Fast Charging)** (500A max, 1000V DC, CE / FCC / IP55) unlocks Electrify America, EVgo, and IONNA 350 kW dispensers up to 250 kW peak.",
+        "**12V/16V Lockout & Tire Protection:** Carry a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter** (UL 2743) in case a depleted auxiliary battery prevents charge-port actuation, alongside a **Fanttik X8 Apex Portable Digital Tire Inflator** (150 PSI cordless) to prevent 4%–8% rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Model S AWD Cost Per Mile & 20%–80% DCFC Session Math"
+    },
+    {
+      "type": "p",
+      "text": "At **3.6 mi/kWh**, driving 1,000 mild miles draws **326.8 wall kWh** on Level 1 (85% eff.), **312.1 wall kWh** on Level 2 (89% eff.), and **295.5 wall kWh** on DCFC (94% eff.). A single **20%–80% DC fast-charge stop (57.0 kWh stored)** bills **60.64 wall kWh** at the dispenser. Against US gasoline luxury sedans burning $4.15/gal premium at 28 mpg (**$0.1482/mi** or $148.21 per 1,000 miles) and a 28-mpg regular benchmark ($0.1232/mi), Model S charging remains dramatically cheaper on every AC tier and off-peak DCFC:"
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Model S AWD Cost Per Mile, 1,000-Mile Monthly Bills & 20%–80% Stops",
+      "headers": [
+        "Charging Tier & Rate",
+        "Eff.",
+        "Mild (65°F–75°F)",
+        "Hot Summer (+13%)",
+        "Freezing Winter (+28%)",
+        "20%–80% Stop (60.64 kWh DC)"
+      ],
+      "rows": [
+        [
+          "Home L2 Off-Peak TOU ($0.12/kWh)",
+          "89%",
+          "**$0.0375/mi** ($37.45/mo)",
+          "$0.0423/mi ($42.32/mo)",
+          "$0.0479/mi ($47.94/mo)",
+          "—"
+        ],
+        [
+          "Home L2 US Average ($0.17/kWh)",
+          "89%",
+          "**$0.0531/mi** ($53.06/mo)",
+          "$0.0600/mi ($59.96/mo)",
+          "$0.0679/mi ($67.91/mo)",
+          "—"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "89%",
+          "**$0.0905/mi** ($90.51/mo)",
+          "$0.1023/mi ($102.28/mo)",
+          "$0.1159/mi ($115.86/mo)",
+          "—"
+        ],
+        [
+          "Public Curbside L2 ($0.34/kWh)",
+          "89%",
+          "**$0.1061/mi** ($106.12/mo)",
+          "$0.1199/mi ($119.91/mo)",
+          "$0.1358/mi ($135.83/mo)",
+          "—"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "94%",
+          "**$0.1152/mi** ($115.25/mo)",
+          "$0.1302/mi ($130.23/mo)",
+          "$0.1475/mi ($147.52/mo)",
+          "$23.65 per stop"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "94%",
+          "**$0.1655/mi** ($165.48/mo)",
+          "$0.1870/mi ($187.00/mo)",
+          "$0.2118/mi ($211.82/mo)",
+          "$33.96 per stop"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Charging Checklist for Model S AWD Owners & Renters"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify CCS1 adapter support in vehicle software",
+          "text": "Confirm CCS adapter support reads Enabled in Controls > Software > Additional Vehicle Information before relying on non-Tesla DC networks."
+        },
+        {
+          "name": "Upgrade past 120V if commuting over 35 miles/day",
+          "text": "At 4.4 mi/hr on NEMA 5-15, a 95.0 kWh Model S requires a 240V NEMA 14-30 (18.5 mi/hr) or NEMA 14-50 (30.8 mi/hr) for effortless overnight refills."
+        },
+        {
+          "name": "Shift DC fast charging to off-peak hours",
+          "text": "Charging 20%–80% (60.64 wall kWh) at $0.39/kWh off-peak instead of $0.56/kWh peak saves $10.31 per stop and $50.23 per 1,000 miles."
+        },
+        {
+          "name": "Keep the security lock ring and tire inflator ready",
+          "text": "Lock public J1772 sessions overnight and check cold PSI monthly to preserve 3.6 mi/kWh highway range."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model exact Model S AWD electricity bills across your home TOU tariff, apartment L2 rate, and road-trip Supercharging in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does every Tesla Model S work with a CCS1-to-NACS DC fast-charging adapter?",
+      "a": "All newer Palladium-generation Model S AWD cars support CCS1-to-NACS adapters out of the box, but pre-2021 Model S vehicles may require a Tesla Service hardware retrofit. Check Controls > Software > Additional Vehicle Information first."
+    },
+    {
+      "q": "How long does a Tesla Model S AWD take to charge on a NEMA 14-50 outlet?",
+      "a": "At the NEC 80% continuous cap of 40A on 240V (9.60 kW wall, 8.54 kW stored at 89% efficiency), a Model S recovers 30.8 miles per hour—taking roughly 6.7 hours for a 20%–80% charge (57.0 kWh) or 11.1 hours for 0%–100%."
+    },
+    {
+      "q": "Can I use a Tesla Supercharger without an adapter or membership on a Model S AWD?",
+      "a": "Yes. The Model S AWD has a native NACS port with automatic Plug & Charge across all US V2, V3, and V4 Superchargers at owner-tier pricing, requiring neither adapters nor a monthly fee."
+    },
+    {
+      "q": "How much does a 20%–80% Supercharger or DCFC stop cost on a Model S AWD?",
+      "a": "Adding 57.0 kWh to the 95.0 kWh pack draws 60.64 wall kWh after 6% DCFC conversion loss, costing $23.65 at $0.39/kWh off-peak or $33.96 at $0.56/kWh peak."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-nacs",
+    "j1772-to-nacs-lock-combo",
+    "tesla-ccs1-to-nacs-adapter",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-equinox-ev-fwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/chevy-blazer-ev-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/gmc-sierra-ev-denali-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

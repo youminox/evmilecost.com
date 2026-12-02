@@ -1,0 +1,285 @@
+{
+  "slug": "nissan-ariya-engage-fwd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/nissan-ariya-engage-fwd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "nissan ariya engage fwd tesla supercharger and nacs compatibility",
+  "title": "Nissan Ariya Engage FWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Nissan Ariya Engage FWD Supercharger & 7.2 kW AC Compatibility",
+  "metaDescription": "Nissan Ariya Engage FWD Supercharger & charger compatibility: CCS1 vs. Leaf CHAdeMO, 130 kW DC, 7.2 kW AC limit & $0.1263/mi cost calculator.",
+  "excerpt": "Understand how the 63.0 kWh Nissan Ariya Engage FWD connects to Tesla V3/V4 Superchargers, CCS1 fast chargers, and apartment Level 2 outlets. See why its CCS1 port replaces CHAdeMO, how its 7.2 kW AC limit affects 208V/240V speed, and exact $/mile costs.",
+  "quickAnswer": "Unlike the CHAdeMO-equipped Nissan Leaf, the Nissan Ariya Engage FWD uses a native CCS1 port on the front passenger-side fender rated for 7.2 kW AC (30A max) and 130 kW DC, and unlocks Tesla V3/V4 Superchargers with a UL 2252 NACS-to-CCS1 adapter. Its 7.2 kW onboard AC charger caps 240V outlets at 30A (5.9 hrs 20%–80%, or 6.8 hrs at 208V apartment power), while Tesla's $0.38/kWh member plan delivers 20%–80% (37.8 kWh) for $15.28 metered ($0.1263/mi).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Front passenger-side three-quarter view of a gunmetal gray compact electric SUV parked at a sunlit American suburban charging plaza with a matte black NACS-to-CCS1 adapter locked into its open front-right fender charge port, clean asphalt bays and trees, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Nissan Ariya Engage FWD electric SUV fast charging via its front passenger-side CCS1 port and NACS adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Nissan Ariya Engage FWD Port Specs: CCS1 Replaces CHAdeMO"
+    },
+    {
+      "type": "p",
+      "text": "Shoppers upgrading from a Nissan Leaf should verify one huge hardware change immediately: the **Nissan Ariya Engage FWD** drops legacy CHAdeMO completely in favor of a native **CCS1 (SAE J1772 + dual DC pins)** charge port on the **front passenger-side (right-front) fender**. That means full access to Electrify America, EVgo, IONNA, and—crucially for **nissan ariya engage fwd tesla supercharger and nacs compatibility**—nationwide **Tesla V3 and V4 Superchargers** using a **UL 2252 compliant NACS-to-CCS1 DC adapter**."
+    },
+    {
+      "type": "p",
+      "text": "For AC Level 2 Tesla Wall Connectors at apartments or hotels, carry a separate **48A Tesla-to-J1772 AC adapter** (though the Ariya's 7.2 kW onboard charger draws 30A max). Older **150 kW V2 Tesla Superchargers** (with silver collars at the cable base) lack CCS1 PLC communication and never authenticate non-Tesla vehicles."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 130 kW Flat-Curve DCFC & 350A Stalls Favor the Ariya",
+      "text": "While **130 kW peak DC power** looks modest on spec sheets, the 63.0 kWh Ariya maintains a **remarkably flat curve** (holding 90–125 kW deep past 55%–60% SOC) and only needs **325A–370A** on a ~350V–400V pack. That means it suffers far less throttling on older 350A CCS1 pedestals than 500A-hungry SUVs, while reaching full speed on V3 and V4 Superchargers (~28–32 min 20%–80%)."
+    },
+    {
+      "type": "h2",
+      "text": "Front-Right Fender Alignment at V3 vs. V4 Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "Because the Ariya Engage FWD puts its CCS1 port on the **front passenger-side fender**, pulling nose-in to the **left** of a short-cable Tesla V3 pedestal (or picking a **right-end bay** so you do not block a neighboring stall's cable) aligns the port directly beside the V3 post. At **V4 Superchargers**, longer centered cables reach the front-right corner cleanly from any bay."
+    },
+    {
+      "type": "p",
+      "text": "In freezing **15°F–25°F winters**, remember Nissan's manual **Battery Heater toggle** inside the **EV Settings** menu. Activating it **25–30 minutes before** reaching a fast charger prevents cold-soaked cells from throttling below 45–60 kW."
+    },
+    {
+      "type": "h2",
+      "text": "The 7.2 kW AC Onboard Charger Limit & 208V Apartment Reality"
+    },
+    {
+      "type": "p",
+      "text": "Here is the most misunderstood spec on the **Nissan Ariya Engage FWD**: its onboard AC charger caps out at **7.2 kW (30A at 240V)** rather than 11.0–11.5 kW. That means plugging into a **40A NEMA 14-50** portable EVSE (9.60 kW) or a **48A hardwired Tesla Wall Connector** (11.52 kW) will still charge the Ariya at **7.20 kW max** at 240V—and on **208V commercial apartment pedestals**, that 30A vehicle ceiling drops 13.3% to **6.24 kW** (`208V * 30A`)."
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625 80% continuous load limits**, you still respect breaker caps (**12A / 1.44 kW** on 15A 120V, **24A / 5.76 kW** on 30A NEMA 14-30), while 40A–60A circuits simply run below capacity at the car's 30A limit. Factoring in **85% L1 / 89% L2** conversion efficiency, restoring **37.8 kWh (20%–80%, or 121.0 mild miles at 3.2 mi/kWh)** pulls **44.47 kWh** on 120V Level 1 (**30.9 hours**) or **42.47 kWh** on Level 2 AC (**5.9 hours** at 240V, **6.8 hours** on 208V apartment wiring)."
+    },
+    {
+      "type": "table",
+      "caption": "Nissan Ariya Engage FWD AC Outlet Speeds & 20%–80% Costs (37.8 kWh / 121.0 Mi Mild)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Effective Amps (Car/NEC)",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A (NEC 80%)",
+          "1.44 kW",
+          "30.9 hrs",
+          "~3.9 mi/hr",
+          "$7.56 ($0.0625/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A (NEC 80%)",
+          "3.84 kW",
+          "11.1 hrs",
+          "~10.9 mi/hr",
+          "$7.22 ($0.0597/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A (NEC 80%)",
+          "5.76 kW",
+          "7.4 hrs",
+          "~16.4 mi/hr",
+          "$7.22 ($0.0597/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (30A Car Limit, 89% eff.)",
+          "30A (Ariya cap)",
+          "6.24 kW",
+          "6.8 hrs",
+          "~17.8 mi/hr",
+          "$12.32 ($0.1018/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "30A (Ariya cap)",
+          "7.20 kW",
+          "5.9 hrs",
+          "~20.5 mi/hr",
+          "$5.10 ($0.0421/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "30A (Ariya cap)",
+          "7.20 kW",
+          "5.9 hrs",
+          "~20.5 mi/hr",
+          "$14.44 ($0.1194/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DCFC Network Compatibility, Membership Break-Even & Seasonal $/Mile"
+    },
+    {
+      "type": "p",
+      "text": "Applying **94% DCFC efficiency (6% conversion and cooling overhead)**, a **37.8 kWh** 20%–80% stop meters **40.21 kWh** at the dispenser. In **95°F+ summer heat (1.13x, 2.83 mi/kWh)**, range restored dips to **107.0 miles**; in **15°F–25°F winter cold (1.28x, 2.50 mi/kWh)**, it restores **94.5 miles**. Because **40.21 kWh** is a compact session, **EA Pass+ ($7.00/mo)** takes **2 stops/month** (`1.24 metered`), and **Tesla Non-Tesla ($12.99/mo)** requires **3 stops/month** (`2.31 metered`) to beat walk-up rates."
+    },
+    {
+      "type": "table",
+      "caption": "Nissan Ariya Engage FWD Public DCFC & Supercharger Cost Table (37.8 kWh Pack / 40.21 kWh Metered)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Typical Ariya Peak",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (3.2)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "130 kW",
+          "$14.36 / $15.28",
+          "$0.1263/mi",
+          "$0.1617/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1 (150–350 kW)",
+          "130 kW",
+          "$14.74 / $15.68",
+          "$0.1297/mi",
+          "$0.1660/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1 (150–350 kW)",
+          "130 kW",
+          "$15.88 / $16.89",
+          "$0.1396/mi",
+          "$0.1787/mi"
+        ],
+        [
+          "IONNA Rechargery Standard ($0.44)",
+          "Native CCS1 (400 kW)",
+          "130 kW",
+          "$16.63 / $17.69",
+          "$0.1462/mi",
+          "$0.1872/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "130 kW",
+          "$19.66 / $20.91",
+          "$0.1729/mi",
+          "$0.2213/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1 (150–350 kW)",
+          "130 kW",
+          "$21.17 / $22.52",
+          "$0.1862/mi",
+          "$0.2383/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Against a **$3.45/gallon** 28 MPG gas crossover (**$0.1232/mile**), **$0.38/kWh** Tesla Member Supercharging (**$0.1263/mi**) nearly matches regular gas while **$0.29/kWh** apartment Level 2 (**$0.1018/mi**) and **$0.17/kWh** home AC (**$0.0597/mi**) beat gas easily. Avoid post-charge idle penalties too: Tesla bills **$1.00/minute** and EA bills **$0.40/minute**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & Right-to-Charge Apartment Rights",
+      "text": "Even at 130 kW (~350A), only connect a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** featuring thermal sensors and dual mechanical latches so pins stay cool and locked under load. Renters in Right-to-Charge states (CA, CO, FL, NY, VA, WA) can pursue dedicated 240V outlets—note that the Ariya's 7.2 kW (30A) AC ceiling actually pairs cleanly with lower-cost **30A or 40A circuits** without paying for 60A upgrades."
+    },
+    {
+      "type": "h2",
+      "text": "Essential Adapter & Portable Gear for Ariya Engage FWD Drivers"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Supercharger V3/V4 DC adapter:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) unlocks Tesla V3 and V4 Superchargers safely at the Ariya's full 130 kW DC ceiling.",
+        "**Tesla Destination AC adapter:** Keep a **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) to access apartment and hotel Tesla Wall Connectors at the Ariya's full **7.2 kW (30A)** AC speed.",
+        "**Dual-voltage apartment & dryer cordset:** The **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) handles 120V NEMA 5-15 outlets (~3.9 mi/hr) or 240V NEMA 14-50 receptacles (~20.5 mi/hr).",
+        "**Shared-garage reach:** A **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) spans from rear-mounted apartment pedestals to the front passenger-side fender when backed into a spot.",
+        "**Tire PSI range insurance:** Maintain exact cold pressure with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**) to preserve 3.2 mi/kWh efficiency."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Nissan Ariya Engage FWD Charging Compatibility Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip expensive 60A wallbox installs—30A–40A circuits max out the Ariya",
+          "text": "Because the Engage FWD caps AC charging at 7.2 kW (30A), a 40A NEMA 14-50 or 30A dryer circuit delivers near-maximum AC speed."
+        },
+        {
+          "name": "Pull left of V3 pedestals or pick V4 Superchargers",
+          "text": "Give the front passenger-side CCS1 port clean cable reach without straddling adjacent V3 spaces."
+        },
+        {
+          "name": "Toggle the manual Battery Heater 25–30 min before winter DCFC",
+          "text": "Preheating inside EV Settings keeps freezing 15°F–25°F fast charges from dropping to 45–60 kW."
+        },
+        {
+          "name": "Hold off on $12.99 Tesla Membership unless hitting 3+ monthly stops",
+          "text": "On a 40.21 kWh fill, EA Pass+ breaks even at 2 stops/month and Tesla Non-Tesla needs 3 stops/month."
+        },
+        {
+          "name": "Unplug around 80% before taper and idle timers",
+          "text": "Above 80% the Ariya tapers sharply; wrap up around ~30 minutes to dodge $0.40–$1.00/minute idle fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Nissan Ariya Engage FWD home Level 2 vs. Supercharger and EA Pass+ costs inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Nissan Ariya Engage FWD use CHAdeMO or CCS1 for Tesla Superchargers?",
+      "a": "Unlike the older Nissan Leaf (CHAdeMO), the US Nissan Ariya uses a native CCS1 port on the front passenger-side fender—so it works on Tesla V3 and V4 Superchargers with a UL 2252 compliant NACS-to-CCS1 adapter."
+    },
+    {
+      "q": "Why does my Nissan Ariya Engage FWD only pull 7.2 kW on a 48A home charger?",
+      "a": "The Ariya Engage FWD's onboard AC charger is capped at 7.2 kW (30A at 240V). Even on a 40A NEMA 14-50 or 48A hardwired wallbox, it draws 7.2 kW max (5.9 hours for 20%–80%), or 6.24 kW on 208V commercial apartment power (6.8 hours)."
+    },
+    {
+      "q": "How many stops per month does a Tesla Supercharger membership take to pay off for an Ariya?",
+      "a": "Because a 20%–80% fill meters 40.21 kWh, Tesla Non-Tesla ($12.99/mo, $0.14/kWh savings) breaks even at 3 sessions per month (2.31 exact), whereas Electrify America Pass+ ($7.00/mo) breaks even at 2 sessions per month (1.24 exact)."
+    },
+    {
+      "q": "How do I prevent slow winter fast charging on a Nissan Ariya?",
+      "a": "Turn on Nissan's manual Battery Heater toggle inside EV Settings 25–30 minutes before arriving at a highway DC fast charger so the 63.0 kWh pack warms up before plugging in."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/subaru-solterra-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/lexus-rz-450e-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/bmw-ix-xdrive50-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

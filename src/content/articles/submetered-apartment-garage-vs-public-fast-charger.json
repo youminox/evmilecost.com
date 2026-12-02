@@ -1,0 +1,257 @@
+{
+  "slug": "submetered-apartment-garage-vs-public-fast-charger",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/submetered-apartment-garage-vs-public-fast-charger/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "apartment garage charging vs public fast charger",
+  "title": "Submetered Apartment $0.29–$0.30/kWh Garage L2 vs. Public DC Fast Chargers",
+  "seoTitle": "Apartment Garage $0.29–$0.30 L2 vs. Public Fast Chargers ($0.39–$0.56)",
+  "metaDescription": "Submetered apartment L2 at $0.29–$0.30/kWh runs $0.091–$0.094/mi vs. $0.115–$0.165/mi at DCFC. Compare break-even parking fees in our EV Cost Calculator.",
+  "excerpt": "Compare a $0.29–$0.30/kWh submetered apartment garage Level 2 stall against $0.39–$0.42/kWh off-peak and $0.56/kWh peak public DC fast charging across 600 to 1,500 miles per month. Factor in 89% vs. 94% wall-to-wheel efficiency, freezing winter energy penalties, and maximum monthly EV parking-spot surcharges.",
+  "quickAnswer": "At 1,000 miles/month in a 3.6 mi/kWh electric SUV (277.8 stored kWh), a submetered apartment garage Level 2 charger at $0.29–$0.30/kWh bills 312.1 kWh (89% efficiency) and costs $90.51–$93.63/month ($0.091–$0.094/mi). Off-peak public DC fast charging at $0.39/kWh bills 295.5 kWh (94% efficiency) at $115.25/month ($0.115/mi), while peak $0.56/kWh DCFC reaches $165.48/month ($0.165/mi)—giving apartment L2 a $21.62–$74.97/month edge before counting time saved.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic eye-level photograph inside a modern concrete US apartment parking garage showing a silver electric crossover plugged into a wall-mounted Level 2 charger with a digital submeter beside an assigned parking stall, soft overhead warm LED lighting, crisp architectural shadows, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric SUV charging at a submetered Level 2 stall inside a modern US apartment parking garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Real Math: Submetered Apartment Level 2 vs. Public DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Many apartment renters assume that a **$0.29–$0.30/kWh** submetered garage rate offers minimal savings compared to public fast chargers because residential utility averages sit closer to **$0.17/kWh**. However, when you compare **apartment garage charging vs public fast charger** economics side by side with real wall-to-wheel efficiency included, a sub-$0.31/kWh residential garage pedestal beats both off-peak and peak DC fast charging every single month."
+    },
+    {
+      "type": "p",
+      "text": "Using the canonical US benchmark of a **3.6 mi/kWh** electric crossover driven **1,000 miles per month**, your battery pack requires **277.8 stored kWh**. On a **240V Level 2** apartment charger running at **89% charging efficiency (11% loss)**, the submeter bills **312.1 kWh**. On a **DC fast charger (DCFC)** running at **94% efficiency (6% loss)**, the station dispenser bills **295.5 kWh**. Even after accounting for that 5-percentage-point AC conversion difference, lower per-kWh garage pricing dominates the final monthly bill."
+    },
+    {
+      "type": "table",
+      "caption": "Submetered Apartment L2 vs. Public DCFC Monthly & Annual Cost (3.6 mi/kWh SUV, Mild 65°F–75°F Weather)",
+      "headers": [
+        "Charging Scenario",
+        "Rate & Efficiency",
+        "Cost / Mile",
+        "600 Mi / Mo",
+        "1,000 Mi / Mo",
+        "1,500 Mi / Mo",
+        "Annual (12,000 Mi)"
+      ],
+      "rows": [
+        [
+          "Apartment Submetered L2 (Baseline)",
+          "$0.29/kWh @ 89%",
+          "$0.091/mi",
+          "$54.31",
+          "$90.51",
+          "$135.77",
+          "$1,086.14"
+        ],
+        [
+          "Apartment Submetered L2 (Utility Markup)",
+          "$0.30/kWh @ 89%",
+          "$0.094/mi",
+          "$56.18",
+          "$93.63",
+          "$140.45",
+          "$1,123.60"
+        ],
+        [
+          "Public DCFC Off-Peak (No Plan)",
+          "$0.39/kWh @ 94%",
+          "$0.115/mi",
+          "$69.15",
+          "$115.25",
+          "$172.87",
+          "$1,382.98"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.42/kWh Tier)",
+          "$0.42/kWh @ 94%",
+          "$0.124/mi",
+          "$74.47",
+          "$124.11",
+          "$186.17",
+          "$1,489.36"
+        ],
+        [
+          "EA Pass+ Member ($0.42 + $7.00/mo)",
+          "$0.42/kWh @ 94%",
+          "$0.131/mi",
+          "$81.47",
+          "$131.11",
+          "$193.17",
+          "$1,573.36"
+        ],
+        [
+          "Public DCFC Peak (Pay-As-You-Go)",
+          "$0.56/kWh @ 94%",
+          "$0.165/mi",
+          "$99.29",
+          "$165.48",
+          "$248.23",
+          "$1,985.82"
+        ],
+        [
+          "28 MPG Gas Car Benchmark ($3.45/gal)",
+          "28 MPG Regular",
+          "$0.123/mi",
+          "$73.93",
+          "$123.21",
+          "$184.82",
+          "$1,478.57"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why Apartment Submetering Costs More Than Single-Family Home Power"
+    },
+    {
+      "type": "p",
+      "text": "If residential electricity averages **$0.17/kWh** across the United States, why do multifamily submeters and garage pedestals typically bill **$0.28–$0.32/kWh**? Three billing layers stack on top of wholesale power:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Commercial Common-Area Utility Tariffs:** Apartment garages frequently draw from a commercial house meter rather than a residential apartment meter, exposing the property owner to peak demand charges (kW spikes) during evening arrival hours from 5 PM to 9 PM.",
+        "**Submetering & Software Processing Fees:** Third-party billing platforms (such as ChargePoint, Blink, or dedicated EV submetering vendors) retain **5% to 15%** of gross session revenue plus cellular connectivity fees to administer tenant billing and automated credit-card payouts.",
+        "**Make-Ready Electrical Amortization:** Landlords recovering panel upgrades, conduit runs, or load-management hardware across 10 to 30 parking bays often add **$0.04–$0.10/kWh** above base utility pass-through tariffs."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Math on Reserved EV Parking Spot Surcharges"
+    },
+    {
+      "type": "p",
+      "text": "Electricity price per kWh is only half of a renter's financial decision. Many US apartment buildings charge a **monthly parking premium** of **$25 to $100/month** on top of standard garage rent for an assigned EV-ready stall. Subtracting your apartment electricity bill from your public DCFC alternative gives you the exact **maximum break-even parking fee** you can pay without spending more total cash."
+    },
+    {
+      "type": "table",
+      "caption": "Maximum Break-Even Monthly EV Parking Surcharge at 1,000 Miles/Month (3.6 mi/kWh SUV)",
+      "headers": [
+        "Alternative Charging Baseline",
+        "Alt Monthly Spend",
+        "Break-Even vs. $0.29 Apt L2 ($90.51)",
+        "Break-Even vs. $0.30 Apt L2 ($93.63)",
+        "Monthly Time Reclaimed"
+      ],
+      "rows": [
+        [
+          "Public DCFC Off-Peak ($0.39/kWh)",
+          "$115.25/mo",
+          "Up to $24.74/mo",
+          "Up to $21.62/mo",
+          "~2.0 to 3.0 hrs/mo"
+        ],
+        [
+          "Public DCFC Member ($0.42 + $7 fee)",
+          "$131.11/mo",
+          "Up to $40.60/mo",
+          "Up to $37.48/mo",
+          "~2.0 to 3.0 hrs/mo"
+        ],
+        [
+          "28 MPG Gas Car ($3.45/gal)",
+          "$123.21/mo",
+          "Up to $32.70/mo",
+          "Up to $29.58/mo",
+          "~0.5 hrs/mo at pumps"
+        ],
+        [
+          "Public DCFC Peak ($0.56/kWh)",
+          "$165.48/mo",
+          "Up to $74.97/mo",
+          "Up to $71.85/mo",
+          "~2.5 to 4.0 hrs/mo"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The $35/Month Reserved Stall Rule of Thumb",
+      "text": "At **1,000 miles/month**, paying a **$35/month** premium for a dedicated **$0.30/kWh** submetered stall totals **$128.63/month**—essentially matching **$0.42/kWh EA Pass+ ($131.11/mo)** while saving **$36.85/month** against **$0.56/kWh Peak DCFC ($165.48/mo)** and eliminating weekly 35-minute fast-charger trips. Above **$75/month** in extra parking rent, off-peak public charging becomes strictly cheaper on pure cash flow."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Climate Penalties & Battery Preconditioning Losses"
+    },
+    {
+      "type": "p",
+      "text": "Seasonal weather widens the gap between indoor apartment L2 and exposed public fast chargers. Under our **freezing winter benchmark (15°F–25°F, 1.28x energy multiplier)**, a 3.6 mi/kWh SUV driving 1,000 miles/month needs **355.6 stored kWh**, which scales billed energy to **399.5 kWh** on Level 2 and **378.3 kWh** on DCFC."
+    },
+    {
+      "type": "p",
+      "text": "On a **$0.29/kWh** garage pedestal, winter electricity rises from **$90.51** to **$115.86/month ($0.116/mi)**. By contrast, **$0.39/kWh** off-peak DCFC climbs to **$147.52/month**, and **$0.56/kWh** peak DCFC jumps to **$211.82/month ($0.212/mi)**. Even worse, cold-soaked batteries arriving at an outdoor DC fast charger consume extra grid kWh heating the pack before charging speed ramps up—and indoor parking garages frequently stay 15°F–25°F warmer than outdoor ambient air, reducing overnight cabin preheating draw."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware & Lease Strategies for Submetered Garage Tenants"
+    },
+    {
+      "type": "p",
+      "text": "Depending on whether your apartment offers a shared networked pedestal or an assigned NEMA 14-50 / 120V outlet governed by state **Right-to-Charge** laws (such as California Civil Code § 1947.6, Colorado HB23-1236, or Illinois EV Charging Act), smart EVSE hardware gives you billing transparency and off-peak control:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Submeter Tariff vs. Commercial Markup Before Signing",
+          "text": "Ask leasing management for the exact $/kWh formula, session fees, and idle fees ($0.25–$0.50/min after completion). Confirm whether your lease grants a direct residential utility pass-through or a third-party network rate."
+        },
+        {
+          "name": "Pair Assigned 240V Outlets With Metered Hardware",
+          "text": "If your assigned bay has a dedicated NEMA 14-50 receptacle, the **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR)** tracks exact monthly kWh delivered and automatically aligns sessions with utility Time-of-Use windows."
+        },
+        {
+          "name": "Keep Dual-Voltage Portability for Lease Transfers",
+          "text": "If you switch apartments every 12 to 24 months or split charging between a 120V garage wall outlet and occasional 240V receptacles, the **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** prevents you from leaving hardwired capital behind."
+        },
+        {
+          "name": "Reserve Public DCFC Strictly for Road Trips or Overflow Miles",
+          "text": "Even shifting 80% of your monthly miles onto a **$0.29–$0.30/kWh** apartment charger and buying only 20% on **$0.56/kWh** DCFC keeps blended fuel near **$105.50–$108.00/month**—beating a 28 MPG gas vehicle year-round."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your apartment's exact $/kWh rate, monthly EV parking fee, and local public DC fast-charging rate into our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator** to verify your personal break-even."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a $0.30/kWh apartment garage charger actually cheaper than $0.39/kWh off-peak DC fast charging?",
+      "a": "Yes. Even though DC fast charging has slightly lower conversion loss (94% efficiency vs. 89% on Level 2), the 9-cent rate gap dominates. At 1,000 miles/month in a 3.6 mi/kWh EV, $0.30/kWh apartment L2 costs $93.63/month ($0.094/mi) compared to $115.25/month ($0.115/mi) on $0.39/kWh off-peak DCFC—saving $21.62/month plus several hours of station waiting."
+    },
+    {
+      "q": "How much extra monthly rent is worth paying for an EV-ready apartment parking space?",
+      "a": "Compare the parking surcharge against your savings versus public fast charging. At 1,000 miles/month on $0.30/kWh L2 ($93.63/mo), a surcharge of $20 to $35/month keeps total spend near off-peak or member DCFC ($115.25–$131.11/mo) while reclaiming overnight convenience. Paying $75+/month extra pushes total spend above peak $0.56/kWh DCFC ($165.48/mo)."
+    },
+    {
+      "q": "Can landlords legally mark up electricity on submetered apartment EV chargers?",
+      "a": "Rules vary by state utility commission. Some states restrict non-utility resale of electricity per kWh while allowing flat monthly amenity fees, parking charges, or third-party network service fees. Always ask whether the station bills pure kWh pass-through or includes time-based/session fees."
+    },
+    {
+      "q": "Do plug-in hybrids (PHEVs) save money on a $0.30/kWh submetered apartment charger?",
+      "a": "Usually no, unless local gas is above $4.00/gallon. A 2.9 mi/kWh PHEV SUV billed at $0.30/kWh with 89% Level 2 efficiency pays $0.116/mile on electricity—more than burning $3.45/gal regular gasoline at 38 MPG hybrid efficiency ($0.091/mi). Full battery EVs (3.5–4.1 mi/kWh) benefit far more from $0.29–$0.30/kWh L2."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/low-electricity-states-ev-vs-gas-cost/",
+    "/home-vs-public-charging-comparisons/50-percent-home-50-percent-public-charging-budget/",
+    "/home-vs-public-charging-comparisons/100-percent-public-level-2-cost-vs-gas/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

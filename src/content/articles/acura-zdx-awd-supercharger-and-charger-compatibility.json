@@ -1,0 +1,285 @@
+{
+  "slug": "acura-zdx-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/acura-zdx-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "acura zdx a-spec awd tesla supercharger and nacs compatibility",
+  "title": "Acura ZDX A-Spec AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Acura ZDX A-Spec AWD Supercharger & NACS Adapter Compatibility",
+  "metaDescription": "Acura ZDX A-Spec AWD Supercharger & charger compatibility: 190 kW 500A Ultium speed, front-left V3/V4 reach, 11.5 kW AC & $0.1444/mi calculator.",
+  "excerpt": "Review exact Tesla Supercharger, 350 kW CCS1, and apartment Level 2 compatibility for the 102.0 kWh Acura ZDX A-Spec AWD. Learn why its 12-module pack pulls ~500A at 190 kW, how to position at V3/V4 stalls, NEC 80% outlet limits, and real $/mile costs.",
+  "quickAnswer": "The Acura ZDX A-Spec AWD features a native CCS1 port on the front driver-side fender rated for 11.5 kW AC (48A) and 190 kW DC fast charging, and unlocks Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 adapter. Its 12-module 400V-class Ultium pack demands ~475A–500A to hit 190 kW on V3/V4 Superchargers or 350 kW CCS1 stalls—restoring 20%–80% (61.2 kWh) for $24.74 metered ($0.1444/mi) on Tesla's $0.38/kWh member tier.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Front-left three-quarter view of a deep pearl white luxury electric SUV parked under an American highway fast-charging canopy at dusk with a NACS-to-CCS1 adapter locked into the front driver-side fender charge port, warm station overhead lighting, crisp asphalt reflections, photorealistic editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Acura ZDX A-Spec AWD luxury SUV fast charging via a NACS-to-CCS1 adapter on its front driver-side fender"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Acura ZDX A-Spec AWD Port Specs & Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "The **Acura ZDX A-Spec AWD** positions a motorized **CCS1 (SAE J1772 + dual DC pins)** charge port on the **front driver-side (left-front) fender**. Its onboard AC charger supports up to **11.5 kW (48A at 240V)**, while the larger **102.0 kWh usable 12-module Ultium pack** reaches **190 kW peak DC fast charging**. Assessing **acura zdx a-spec awd tesla supercharger and nacs compatibility** is straightforward: like GM's Ultium lineup and the Honda Prologue, the ZDX accesses **Tesla V3 and V4 Superchargers** with a **UL 2252 compliant NACS-to-CCS1 adapter**, and uses a **48A Tesla-to-J1772 AC adapter** at Tesla Wall Connectors."
+    },
+    {
+      "type": "p",
+      "text": "Remember to filter out older **150 kW V2 Superchargers** (marked by silver cable-base collars): V2 hardware cannot authenticate CCS1 vehicles regardless of adapter. Only **V3 and V4 Superchargers** communicate with the ZDX over PLC."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "190 kW 12-Module Ultium Peak Requires Full 500A Dispensers",
+      "text": "Unlike the 10-module ~300V Honda Prologue (150 kW max), the ZDX A-Spec AWD's **12-module 102.0 kWh pack** operates closer to **~400V nominal** and peaks at **190 kW**—still pulling **475A–500A** from the dispenser. **Tesla V3/V4 Superchargers (500A+)**, **350 kW Electrify America**, and **IONNA 400 kW** sites deliver full 190 kW (~35–42 min 20%–80%), whereas 350A-limited 150 kW CCS1 cabinets plateau around **130–150 kW**."
+    },
+    {
+      "type": "h2",
+      "text": "Front-Left Fender Port Reach at V3 vs. V4 Superchargers"
+    },
+    {
+      "type": "p",
+      "text": "At short-cord **Tesla V3 Superchargers**, the ZDX's **front driver-side fender** sits opposite the standard Tesla cable holster when parked nose-in. Look for **long-cable V4 Superchargers** (which reach front-left ports from any bay), or pull into the **rightmost end stall** at V3 plazas so your NACS-to-CCS1 adapter locks cleanly without side tension or blocking a neighbor's bay."
+    },
+    {
+      "type": "p",
+      "text": "Cold-weather routing matters just as much on a 102.0 kWh pack. In **15°F–25°F winters**, always set the DC fast charger as your destination in the ZDX's built-in **Google Maps** system so battery preconditioning warms the cells before plugging in."
+    },
+    {
+      "type": "h2",
+      "text": "11.5 kW AC Charging, NEC 80% Rules & 208V Apartment Voltage"
+    },
+    {
+      "type": "p",
+      "text": "Rated at **2.8 mi/kWh (35.7 kWh/100 mi)**, the luxury ZDX A-Spec AWD moves significant daily energy—making **240V/208V Level 2 AC** far more practical than 120V trickle outlets. Following **NEC Article 625 80% continuous load limits**, cap continuous draw at **12A (1.44 kW)** on a 15A 120V outlet, **24A (5.76 kW)** on a 30A NEMA 14-30 dryer plug, **40A (9.60 kW)** on a 50A NEMA 14-50 receptacle, and **48A (11.5 kW)** on a hardwired 60A wallbox."
+    },
+    {
+      "type": "p",
+      "text": "Accounting for standardized wall-to-wheel conversion efficiency (**85% L1 / 89% L2**), refilling **61.2 kWh (20%–80%, or 171.4 mild miles)** consumes **72.00 kWh** on 120V Level 1 or **68.76 kWh** on Level 2 AC. At commercial apartment buildings running **208V three-phase power**, a 40A pedestal outputs **8.32 kW instead of 9.60 kW (-13.3%)**, turning a **7.2-hour** 240V NEMA 14-50 charge into **8.3 hours**—still easily completed overnight."
+    },
+    {
+      "type": "table",
+      "caption": "Acura ZDX A-Spec AWD AC Outlet Speeds & 20%–80% Costs (61.2 kWh / 171.4 Mi Mild)",
+      "headers": [
+        "Outlet / Circuit Type",
+        "80% NEC Amps",
+        "Wall Power",
+        "20%–80% Time",
+        "Added Speed (Mild)",
+        "20%–80% Cost & $/Mi"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A Outlet, 85% eff.)",
+          "12A",
+          "1.44 kW",
+          "50.0 hrs",
+          "~3.4 mi/hr",
+          "$12.24 ($0.0714/mi @ $0.17)"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A Garage, 89% eff.)",
+          "16A",
+          "3.84 kW",
+          "17.9 hrs",
+          "~9.5 mi/hr",
+          "$11.69 ($0.0682/mi @ $0.17)"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A Dryer, 89% eff.)",
+          "24A",
+          "5.76 kW",
+          "11.9 hrs",
+          "~14.3 mi/hr",
+          "$11.69 ($0.0682/mi @ $0.17)"
+        ],
+        [
+          "Apartment 208V L2 (40A Pedestal, 89% eff.)",
+          "40A",
+          "8.32 kW",
+          "8.3 hrs",
+          "~20.7 mi/hr",
+          "$19.94 ($0.1164/mi @ $0.29)"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A Home, 89% eff.)",
+          "40A",
+          "9.60 kW",
+          "7.2 hrs",
+          "~23.9 mi/hr",
+          "$8.25 ($0.0482/mi @ $0.12 TOU)"
+        ],
+        [
+          "Hardwired / Tesla Wall Conn. (240V / 60A)",
+          "48A (11.5 kW car cap)",
+          "11.50 kW",
+          "6.0 hrs",
+          "~28.7 mi/hr",
+          "$23.38 ($0.1364/mi @ $0.34 Public)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "DCFC Network Compatibility, Membership Break-Even & Seasonal $/Mile"
+    },
+    {
+      "type": "p",
+      "text": "At **94% DCFC efficiency (6% conversion and cooling overhead)**, a **61.2 kWh** 20%–80% stop bills **65.11 kWh** at the meter. In **95°F+ summer heat (1.13x, 2.48 mi/kWh)**, range restored drops to **151.6 miles**; in **15°F–25°F winter cold (1.28x, 2.19 mi/kWh)**, that session adds **133.9 miles**. Because each 20%–80% fill meters **65.11 kWh**, **EA Pass+ ($7.00/mo)** saves **$9.11 immediately** (breaking even on **1 stop/month**), and **Tesla Non-Tesla ($12.99/mo)** breaks even at **2 stops/month**."
+    },
+    {
+      "type": "table",
+      "caption": "Acura ZDX A-Spec AWD Public DCFC & Supercharger Cost Table (61.2 kWh Pack / 65.11 kWh Metered)",
+      "headers": [
+        "Network & Plan",
+        "Connector / Adapter",
+        "Typical ZDX Peak",
+        "20%–80% Dispensed / Wall",
+        "Mild $/Mi (2.8)",
+        "Winter $/Mi (1.28x)"
+      ],
+      "rows": [
+        [
+          "Tesla Supercharger Member ($12.99/mo, $0.38)",
+          "V3/V4 + NACS-to-CCS1",
+          "190 kW",
+          "$23.26 / $24.74",
+          "$0.1444/mi",
+          "$0.1848/mi"
+        ],
+        [
+          "Public DCFC Off-Peak / EVgo PlusMAX ($0.39)",
+          "Native CCS1 (350 kW)",
+          "190 kW",
+          "$23.87 / $25.39",
+          "$0.1482/mi",
+          "$0.1897/mi"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo, $0.42)",
+          "Native CCS1 (350 kW)",
+          "190 kW",
+          "$25.70 / $27.35",
+          "$0.1596/mi",
+          "$0.2043/mi"
+        ],
+        [
+          "IONNA Rechargery Standard ($0.44)",
+          "Native CCS1 (400 kW)",
+          "190 kW",
+          "$26.93 / $28.65",
+          "$0.1672/mi",
+          "$0.2140/mi"
+        ],
+        [
+          "Tesla Supercharger Non-Member ($0.52)",
+          "V3/V4 + NACS-to-CCS1",
+          "190 kW",
+          "$31.82 / $33.85",
+          "$0.1976/mi",
+          "$0.2529/mi"
+        ],
+        [
+          "EA Standard / Peak DCFC ($0.56)",
+          "Native CCS1 (350 kW)",
+          "190 kW",
+          "$34.27 / $36.46",
+          "$0.2128/mi",
+          "$0.2723/mi"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how **$0.38/kWh** Tesla Member Supercharging (**$0.1444/mi**) and **$0.39/kWh** off-peak DCFC (**$0.1482/mi**) match or undercut a 28 MPG luxury SUV burning **$4.15/gal** premium gas (**$0.1482/mi**)—whereas **$0.56/kWh** peak DCFC (**$0.2128/mi**) costs 44% more than premium gasoline. Watch post-session idle fees too: Tesla bills **$1.00/minute**, EVgo bills **$0.50/minute**, and EA bills **$0.40/minute**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 High-Current Protection & Condo Right-to-Charge Rules",
+      "text": "Pushing **475A–500A DC** into a 102.0 kWh pack demands certified hardware: use only a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** with thermal shutoffs and dual latch locks. Condo and apartment residents in Right-to-Charge states (CA, CO, FL, NY, VA, WA) can pursue dedicated 240V parking circuits to drop fuel spend from **$0.2128/mi** peak DCFC down to **$0.0682/mi** residential AC."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging & Adapter Gear for the Acura ZDX"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**500A Supercharger DC adapter:** The **Lectron Vortex Plug NACS to CCS1 Adapter** (**500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant**) safely carries the ZDX's near-500A DC current across Tesla V3 and V4 stalls.",
+        "**48A Tesla Wall Connector AC adapter:** A **Lectron Tesla to J1772 Charging Adapter** (**48A Continuous, 250V AC, NACS to J1772 (AC), UL 2251 / IP65**) unlocks full **11.5 kW** AC charging at hotel and apartment Tesla Destination Chargers.",
+        "**Dual-voltage portable charger:** Store the **Lectron Portable Level 1 & Level 2 EV Charger** (**16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65**) for NEMA 5-15 120V outlets or 240V NEMA 14-50 receptacles with breaker-safe amperage selection.",
+        "**Shared-garage extension reach:** A **Lectron 20ft J1772 EV Extension Cable** (**40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66**) connects rear-wall apartment pedestals to the ZDX's front driver-side port after backing into tight spaces.",
+        "**Luxury tire PSI control:** Keep exact cold pressure with the **Fanttik X8 Apex Portable Digital Tire Inflator** (**150 PSI Max, USB-C Cordless, All EVs & PHEVs, Auto Shutoff ±1 PSI**) to avoid 4%–8% rolling-resistance range losses."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Acura ZDX Charging Compatibility Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Select 500A Superchargers or 350 kW CCS1 stalls",
+          "text": "Choose V3/V4 Superchargers, IONNA, or 350 kW EA cabinets for full 190 kW speed rather than 350A-limited 150 kW CCS1 stations."
+        },
+        {
+          "name": "Park at V4 stalls or rightmost V3 bays",
+          "text": "Give the front driver-side fender port plenty of slack on V3 stations by picking end bays or longer-cable V4 posts."
+        },
+        {
+          "name": "Activate Google Maps preconditioning before winter stops",
+          "text": "Routing to the DC fast charger in native Google Maps warms the 102.0 kWh battery so cold-weather starts stay fast."
+        },
+        {
+          "name": "Toggle EA Pass+ for 1+ stop or Tesla Member for 2+ stops",
+          "text": "A single 65.11 kWh EA Pass+ fill saves $9.11 against its $7.00 fee; Tesla's $12.99 plan pays off at 2 stops/month."
+        },
+        {
+          "name": "Keep everyday miles on overnight Level 2 AC",
+          "text": "Charging 20%–80% overnight on 240V/208V Level 2 ($0.0482–$0.1164/mi) cuts daily costs by 45%–77% versus peak DCFC ($0.2128/mi)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Acura ZDX home Level 2 vs. Supercharger and EA Pass+ costs in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), and [EV Charging Membership Break-Even Tool](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Acura ZDX A-Spec AWD work with Tesla Superchargers?",
+      "a": "Yes. Using a UL 2252 compliant NACS-to-CCS1 adapter (500A / 1000V DC), the Acura ZDX A-Spec AWD charges on V3 and V4 Tesla Superchargers at up to 190 kW."
+    },
+    {
+      "q": "Where is the Acura ZDX charge port, and how does it fit V3 Superchargers?",
+      "a": "The ZDX's CCS1 port is on the front driver-side fender. Because older V3 Superchargers have short cords oriented for rear-left ports, choose V4 long-cable sites or rightmost end stalls at V3 locations."
+    },
+    {
+      "q": "Why does my Acura ZDX peak at 140 kW on some 150 kW CCS1 chargers?",
+      "a": "Reaching 190 kW on the 12-module 400V-class Ultium pack requires ~475A–500A. Older 150 kW CCS1 dispensers limited to 350A plateau around 130–150 kW, whereas V3/V4 Superchargers and 350 kW CCS1 stations supply 500A."
+    },
+    {
+      "q": "Can I charge an Acura ZDX on a 30A apartment dryer outlet?",
+      "a": "Yes, if your portable EVSE is capped at 24A under the NEC 80% continuous load rule (5.76 kW wall power). That restores 20%–80% (61.2 kWh, 171.4 mild miles) in 11.9 hours—making a 30A NEMA 14-30 outlet very practical overnight."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/nissan-ariya-engage-fwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/nissan-leaf-sv-plus-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/lexus-rz-450e-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

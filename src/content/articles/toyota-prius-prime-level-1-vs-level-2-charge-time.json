@@ -1,0 +1,190 @@
+{
+  "slug": "toyota-prius-prime-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/toyota-prius-prime-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "toyota prius prime phev level 1 vs level 2 charge time",
+  "title": "Toyota Prius Prime PHEV Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Toyota Prius Prime Level 1 vs. Level 2 Charge Time & Cost (10.9 kWh)",
+  "metaDescription": "Toyota Prius Prime charges in 8.9 hrs on 120V Level 1 vs. 3.7 hrs on 3.3 kW Level 2—just $2.25/mo difference per 1,000 EV mi. Run our calculator.",
+  "excerpt": "Compare 120V standard wall outlet charging losses against 3.3 kW Level 2 speed for the 10.9 kWh Toyota Prius Prime PHEV. Learn why an overnight NEMA 5-15 cord delivers nearly identical monthly fuel savings without an expensive 240V garage remodel.",
+  "quickAnswer": "A 2023–2026 Toyota Prius Prime PHEV (10.9 kWh usable battery, 44-mile EV range) charges 0%–100% in 8.9 hours on a standard 120V/12A Level 1 outlet (12.82 kWh wall draw at 85% efficiency) versus 3.7 hours at its 3.3 kW Level 2 ceiling (12.25 kWh wall draw at 89% efficiency). At the $0.17/kWh US residential average, that 4-point efficiency gap saves just $0.10 per full charge—or $2.25 per 1,000 electric miles ($50.00 L1 vs. $47.75 L2).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-three-quarter view of a sleek silver plug-in hybrid hatchback parked inside a clean US townhouse carport at dusk, plugged into a weatherproof 120V outdoor wall outlet with a coiled J1772 portable charging cord, warm interior garage light, crisp asphalt texture, zero text, words, logos, or watermarks",
+    "alt": "Toyota Prius Prime style plug-in hybrid hatchback charging on a 120V townhouse carport outlet"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Speed & Conversion Loss: 120V Level 1 vs. 3.3 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Because the **Toyota Prius Prime PHEV** carries a compact **10.9 kWh usable battery** (delivering **44 EPA electric miles** at **4.0 mi/kWh** or **25.0 kWh/100 mi**), its charging calculus looks completely different from a 75 kWh battery electric vehicle. Where a big BEV needs 55+ hours on a 120V household receptacle, the Prius Prime fills from empty to full overnight before your morning coffee."
+    },
+    {
+      "type": "p",
+      "text": "Two hardware realities govern every charging session on the Prius Prime: it uses an **SAE J1772 AC-only charge port** (`maxDcKw: 0`, meaning zero DC fast charging capability), and its **onboard AC charger caps out at 3.3 kW** (~13.8A at 240V or ~16A at 208V). Under US wall-to-wheel benchmarks—**85% efficiency** (15% loss) on 120V Level 1 versus **89% efficiency** (11% loss) on 240V Level 2—here is how time, wall energy, and cost stack up."
+    },
+    {
+      "type": "table",
+      "caption": "Toyota Prius Prime PHEV 0%–100% Charge Time & Cost (10.9 kWh Usable Pack)",
+      "headers": [
+        "Charging Setup",
+        "Wall Power",
+        "Eff. (%)",
+        "Wall kWh / Full",
+        "0%–100% Time",
+        "Cost / Charge ($0.17)",
+        "Cost / 1,000 EV Mi"
+      ],
+      "rows": [
+        ["Level 1 Fallback (120V / 8A)", "0.96 kW", "85%", "12.82 kWh", "13.4 hrs", "$2.18", "$50.00 ($0.0500/mi)"],
+        ["Level 1 Standard (120V / 12A)", "1.44 kW", "85%", "12.82 kWh", "8.9 hrs", "$2.18", "$50.00 ($0.0500/mi)"],
+        ["Level 2 Portable (240V / 16A max 3.3 kW)", "3.30 kW", "89%", "12.25 kWh", "3.7 hrs", "$2.08", "$47.75 ($0.0478/mi)"],
+        ["Level 2 Home Off-Peak TOU ($0.12/kWh)", "3.30 kW", "89%", "12.25 kWh", "3.7 hrs", "$1.47", "$33.71 ($0.0337/mi)"],
+        ["Apartment Shared Level 2 ($0.29/kWh)", "3.30 kW", "89%", "12.25 kWh", "3.7 hrs", "$3.55", "$81.46 ($0.0815/mi)"],
+        ["Public Retail Level 2 ($0.34/kWh)", "3.30 kW", "89%", "12.25 kWh", "3.7 hrs", "$4.16", "$95.51 ($0.0955/mi)"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why a 48A Wallbox Will Not Charge a Prius Prime Faster"
+    },
+    {
+      "type": "p",
+      "text": "Many new Prius Prime owners assume buying a 40A or 48A hardwired wallbox will cut charging down to 90 minutes. That never happens because the **vehicle's onboard charger—not the wall cord—sets the 3.3 kW speed ceiling**. Whether you plug into an **11.5 kW** residential wallbox or a **16A / 240V** portable cord pulling up to 3.84 kW, the Prius Prime negotiates 3.3 kW (~2.94 kW net into the cells at 89% efficiency) and takes **3 hours 43 minutes**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The $2.25-Per-Month Level 1 vs. Level 2 Efficiency Reality",
+      "text": "Switching from 85%-efficient 120V Level 1 (`12.82 wall kWh`) to 89%-efficient Level 2 (`12.25 wall kWh`) saves **0.57 kWh per full recharge**. At `$0.17/kWh`, that is just **$0.10 per charge** or **$2.25 per 1,000 electric miles** (`$27/year`). Installing a dedicated 240V circuit solely for conversion efficiency takes decades to pay back—unless Level 2 unlocks an overnight **$0.12/kWh TOU tariff** (saving `$16.29` per 1,000 EV mi) or midday 3.7-hour turnarounds."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Dollar Impact vs. 52 MPG Gasoline Operation"
+    },
+    {
+      "type": "p",
+      "text": "The Prius Prime's other financial quirk is its ultra-frugal **52 MPG charge-sustaining hybrid powertrain**. At the **$3.45/gal US regular gasoline benchmark**, burning gas costs just **$0.0663 per mile** (**$66.35 per 1,000 miles**). Plugging that benchmark into the PHEV break-even equation `(Gas $/gal ÷ 52 MPG) × 4.0 mi/kWh × Efficiency` yields a sharp ceiling:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Level 2 break-even rate (89% eff.):** **$0.236/kWh** at `$3.45/gal` regular gas (`$0.284/kWh` if gas reaches `$4.15/gal`).",
+        "**Level 1 break-even rate (85% eff.):** **$0.226/kWh** at `$3.45/gal` regular gas (`$0.271/kWh` at `$4.15/gal`).",
+        "**Home Off-Peak TOU (`$0.12/kWh` L2):** **$0.0337/mi** (`$33.71` per 1,000 EV mi)—cuts fuel spend **49% below 52 MPG gasoline**.",
+        "**Apartment Shared L2 (`$0.29/kWh`):** **$0.0815/mi** (`$81.46` per 1,000 EV mi)—costs **`$15.11` MORE per 1,000 miles** than running pure 52 MPG hybrid mode."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Summer Heat & Freezing Winters Shift Charge Costs"
+    },
+    {
+      "type": "p",
+      "text": "Ambient temperatures change real-world mi/kWh faster than L1-vs-L2 conversion losses. Under **95°F+ summer A/C loads** (`1.13x` consumption multiplier), Prius Prime EV efficiency eases from `4.00` to **`3.54 mi/kWh`**, nudging Level 1 costs from `$0.0500/mi` to **`$0.0565/mi`** and Level 2 break-even down to **`$0.209/kWh`**."
+    },
+    {
+      "type": "p",
+      "text": "During **15°F–25°F freezing winters** (`1.28x` multiplier), cabin heating and battery impedance reduce efficiency to **`3.13 mi/kWh`**. Level 1 at `$0.17/kWh` reaches **`$0.0640/mi`** (`$64.00` per 1,000 EV mi)—almost dead even with `$0.0663/mi` gasoline—while Level 2's winter break-even falls to **`$0.185/kWh`**. Keep in mind that below roughly 14°F or when front defroster demand spikes, the Prius Prime also briefly fires its gas engine for cabin heat."
+    },
+    {
+      "type": "table",
+      "caption": "Toyota Prius Prime Seasonal Cost Per Mile & Break-Even Ceiling ($3.45/gal Gas)",
+      "headers": [
+        "Climate Scenario",
+        "Real EV Eff.",
+        "Home L1 ($0.17)",
+        "Home TOU L2 ($0.12)",
+        "Home Avg L2 ($0.17)",
+        "Break-Even L2 Rate"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F, 1.00x)", "4.00 mi/kWh", "$0.0500/mi", "$0.0337/mi", "$0.0478/mi", "$0.236/kWh"],
+        ["Hot Summer (95°F+, 1.13x)", "3.54 mi/kWh", "$0.0565/mi", "$0.0381/mi", "$0.0540/mi", "$0.209/kWh"],
+        ["Freezing Winter (15°F–25°F, 1.28x)", "3.13 mi/kWh", "$0.0640/mi", "$0.0431/mi", "$0.0611/mi", "$0.185/kWh"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Smart Hardware Choices for Apartment Outlets & Home Garages"
+    },
+    {
+      "type": "p",
+      "text": "Instead of overspending on a 48A hardwired station, match your cord to your parking spot. For townhouse driveways or apartment garages where the 120V NEMA 5-15 receptacle sits several bays away, a **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, SAE J1772, ETL Listed)** spans long distances and already delivers the full `3.3 kW` ceiling if you plug into a 240V NEMA 6-20 outlet. For compact trunk storage on dedicated 120V outlets, a **Lectron Level 1 EV Charger (12A–15A, 120V AC, NEMA 5-15, SAE J1772, FCC / IP65)** handles daily 8.9-hour overnight top-ups cleanly."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rule & Apartment Extension Cautions",
+      "text": "Under National Electrical Code (NEC) continuous load rules, never exceed **80% of a breaker's rating** for multi-hour EV charging: **12A max on a 15A 120V circuit** (`1.44 kW`) and **16A max on a 20A circuit** (`1.92 kW` at 120V or `3.84 kW` at 240V). Never daisy-chain standard hardware-store orange extension cords, which overheat under 9-hour continuous loads; if you must bridge space at an apartment Level 2 pedestal, use a purpose-built **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** on the vehicle-side cord."
+    },
+    {
+      "type": "h2",
+      "text": "When Level 2 Actually Pays Off for Prius Prime Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your overnight parking window and TOU tariff",
+          "text": "If you park at home for 9+ hours nightly and pay flat residential electricity, 120V Level 1 captures 95% of possible electric savings for zero installation cost."
+        },
+        {
+          "name": "Upgrade to 240V only for narrow off-peak windows or double-shifts",
+          "text": "If your utility limits `$0.10–$0.12/kWh` EV TOU rates to a 5-to-6-hour overnight window (e.g., midnight–6 AM), 3.7-hour Level 2 finishes inside the cheap window while 8.9-hour Level 1 spills into peak pricing."
+        },
+        {
+          "name": "Carry a NACS-to-J1772 AC adapter for free apartment or hotel chargers",
+          "text": "A **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65)** lets your Prius Prime use complimentary Tesla Wall Connectors and Destination Chargers (AC only; never DC Superchargers)."
+        },
+        {
+          "name": "Compare Level 1, Level 2, and 52 MPG gas in our calculator",
+          "text": "Check whether your apartment or public Level 2 tariff beats `$0.236/kWh` using the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your local `$/kWh` utility tariff, `$/gal` regular gas price, and daily commute miles into our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test apartment vs. home charging inside the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Toyota Prius Prime on a standard 120V outlet?",
+      "a": "At 12A continuous on a 120V NEMA 5-15 outlet (1.44 kW wall draw, 1.224 kW net after 15% Level 1 conversion loss), a depleted 10.9 kWh Toyota Prius Prime takes 8.9 hours (about 8 hours 55 minutes) to reach 100%, restoring roughly 4.9 miles of EV range per hour."
+    },
+    {
+      "q": "Does a 40A or 48A Level 2 charger charge the Prius Prime faster than a 16A Level 2 charger?",
+      "a": "No. The Toyota Prius Prime has a 3.3 kW onboard AC charger, so it draws at most roughly 13.8A at 240V (or ~16A at 208V) regardless of whether the wall station is rated for 16A, 32A, or 48A. A full 0%–100% Level 2 session always takes about 3.7 hours."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 on a Toyota Prius Prime?",
+      "a": "Moving from 85% Level 1 efficiency to 89% Level 2 efficiency reduces wall draw from 12.82 kWh to 12.25 kWh per full charge—saving 0.57 kWh, or just $0.10 per charge ($2.25 per 1,000 electric miles) at the $0.17/kWh US residential average. Level 2 only saves big money if it unlocks a cheaper $0.12/kWh utility TOU window."
+    },
+    {
+      "q": "Can a Toyota Prius Prime use public DC fast chargers or Tesla Superchargers?",
+      "a": "No. The Prius Prime uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware, so CCS1 and Tesla V3/V4 DC Superchargers will not work. However, you can plug into AC Tesla Destination Chargers and Wall Connectors using a UL 2251 NACS-to-J1772 AC adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/jeep-wrangler-4xe-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/jeep-wrangler-4xe-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/jeep-grand-cherokee-4xe-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

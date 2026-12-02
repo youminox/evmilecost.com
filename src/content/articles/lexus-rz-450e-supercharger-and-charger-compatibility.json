@@ -1,0 +1,305 @@
+{
+  "slug": "lexus-rz-450e-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/lexus-rz-450e-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "lexus rz 450e awd tesla supercharger and nacs compatibility",
+  "title": "Lexus RZ 450e AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Lexus RZ 450e AWD Supercharger, CCS1 & Adapter Compatibility",
+  "metaDescription": "Lexus RZ 450e AWD pairs CCS1 (7.6 kW AC, 150 kW DC) with destination-only Tesla access. Check 20%–80% times, $0.109–$0.199/mi rates, and EV calculator.",
+  "excerpt": "Examine Lexus RZ 450e AWD charging specifications—7.6 kW AC, 150 kW CCS1 DC fast charging, and destination-only Tesla Supercharger access. Compare 80% NEC NEMA outlet speeds, $0.045–$0.254/mi costs, and premium gasoline break-even math.",
+  "quickAnswer": "The Lexus RZ 450e AWD uses a native CCS1 port supporting 7.6 kW AC (32A at 240V) and 150 kW DC fast charging, with destination-only Tesla access spanning Magic Dock CCS1 pedestals and AC Destination Chargers via a 48A/250V NACS-to-J1772 adapter. Standard NACS-only V3/V4 Superchargers remain unavailable without OEM enrollment. A 20%–80% charge stores 38.0 kWh (42.70 kWh L2 metered, $12.38 at $0.29/kWh apartment L2 or $0.109/mi) to restore 114.0 mild miles.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic front three-quarter view of a pearl white luxury electric crossover SUV parked inside an upscale US urban apartment parking garage with clean concrete columns, plugged into a wall-mounted Level 2 charger via a J1772 cable and compact NACS AC adapter, warm overhead LED garage lighting, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Lexus RZ 450e AWD luxury SUV charging inside an urban apartment garage on Level 2 AC power"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Lexus RZ 450e AWD Port Architecture & Tesla Access Status"
+    },
+    {
+      "type": "p",
+      "text": "Built on the shared e-TNGA luxury platform, the **Lexus RZ 450e AWD** positions its **CCS1 (Combo 1)** charging port on the driver-side front fender. Its upper **SAE J1772** pins accept up to **7.6 kW AC** (32A continuous at 240V), while its lower DC pins unlock up to **150 kW DC fast charging**—matching the FWD bZ4X's higher peak rate rather than the slower 100 kW AWD curve."
+    },
+    {
+      "type": "p",
+      "text": "At Tesla locations, the RZ 450e AWD holds **destination-only** access status. That means luxury apartment and hotel drivers can tap **Tesla Wall Connectors and Destination Chargers** anywhere using a **48A/250V NACS-to-J1772 AC adapter**, and can fast charge at **Tesla Magic Dock Superchargers** featuring integrated CCS1 pedestal couplers. Standard NACS-only V3 and V4 Supercharger stalls do not authorize the RZ 450e under current destination-only status."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Separate AC and DC Rules at Tesla Properties",
+      "text": "Do not confuse luxury hotel **Tesla Destination Chargers** (AC Level 2) with highway **Superchargers** (DC). With a **UL 2251 / IP65 NACS-to-J1772 AC adapter**, every non-locked Tesla Wall Connector works seamlessly at up to 7.6 kW—whereas standard V3/V4 DC pedestals remain inaccessible without Magic Dock hardware."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Speeds, 80% NEC Rule & 208V Apartment Garages"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EVSE loads cannot surpass **80% of the breaker rating**. Although a 50A **NEMA 14-50** receptacle allows 40A continuous (9.60 kW), the RZ 450e's **7.6 kW** onboard AC charger draws **32A max** at 240V—delivering **6.76 kW** to the **63.4 kWh** battery after **11% Level 2 loss** (**89% efficiency**) and completing a **20%–80% charge (38.0 kWh)** in **5.6 hours**."
+    },
+    {
+      "type": "p",
+      "text": "In high-rise condo and apartment garages fed by **208V three-phase panels**, that 32A current ceiling drops power by 13.3% to **6.66 kW wall draw** (**5.92 kW stored**), lengthening a 20%–80% fill to **6.4 hours**. Meanwhile, a 120V/15A **NEMA 5-15** outlet (**1.22 kW stored** at **85% efficiency**) needs **31.0 hours** for 20%–80%, adding ~3.7 miles per plugged-in hour."
+    },
+    {
+      "type": "table",
+      "caption": "Lexus RZ 450e AWD Charging Speeds & 20%–80% Recovery Times (38.0 kWh Stored / 114.0 Mild Miles)",
+      "headers": [
+        "Outlet / Charger Setup",
+        "Circuit & 80% NEC Amps",
+        "Wall Power Drawn",
+        "Battery Power (Eff.)",
+        "20%–80% Time (38.0 kWh)",
+        "Miles Added / Hour (3.0 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "120V / 15A (12A max)",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "31.0 hours",
+          "~3.7 mi/hr"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "120V / 20A (16A max)",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "23.3 hours",
+          "~4.9 mi/hr"
+        ],
+        [
+          "NEMA 6-20 (Garage 240V)",
+          "240V / 20A (16A max)",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "11.1 hours",
+          "~10.3 mi/hr"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "240V / 30A (24A max)",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "7.4 hours",
+          "~15.4 mi/hr"
+        ],
+        [
+          "Apartment Shared L2 (208V)",
+          "208V / 50A (32A car cap)",
+          "6.66 kW",
+          "5.92 kW (89% L2)",
+          "6.4 hours",
+          "~17.8 mi/hr"
+        ],
+        [
+          "NEMA 14-50 / Wallbox (240V)",
+          "240V / 50A (32A car cap)",
+          "7.60 kW",
+          "6.76 kW (89% L2)",
+          "5.6 hours",
+          "~20.3 mi/hr"
+        ],
+        [
+          "CCS1 / Magic Dock DCFC (150 kW Peak)",
+          "400V DC / 375A+",
+          "Up to 150 kW",
+          "Tapered curve (94%)",
+          "~30–35 minutes",
+          "~195–228 mi/hr avg"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile Breakdown vs. $4.15/Gal Premium Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "With **3.0 mi/kWh** EPA efficiency (**33.3 kWh/100 mi**), a **20%–80% fill (38.0 kWh stored)** delivers **114.0 miles** in mild 65°F–75°F weather, **100.9 miles** in **95°F+ summer heat** (+13% -> 2.65 mi/kWh), and **89.1 miles** in **15°F–25°F winters** (+28% -> 2.34 mi/kWh)."
+    },
+    {
+      "type": "p",
+      "text": "Compared against a 28-MPG luxury crossover burning **$4.15/gal premium gasoline ($0.148/mile)**, the RZ 450e AWD beats gas cleanly on **$0.29/kWh apartment Level 2 ($0.109/mile)**, **$0.34/kWh public Level 2 ($0.127/mile)**, **Magic Dock Member ($0.135/mile)**, and **$0.39/kWh off-peak DCFC ($0.138/mile)**, and essentially ties premium gas on **EA Pass+ ($0.149/mile)**. Paying **$0.56/kWh peak DCFC** flips the math to **$0.199/mile** mild (**$0.254/mile** winter)."
+    },
+    {
+      "type": "table",
+      "caption": "Lexus RZ 450e AWD 20%–80% Cost & Seasonal $/Mile (3.0 mi/kWh EPA)",
+      "headers": [
+        "Charging Tier / Network",
+        "Posted Rate",
+        "20%–80% Session Cost",
+        "Mild $/mi (3.00 mi/kWh)",
+        "Hot Summer +13% (2.65 mi/kWh)",
+        "Freezing Winter +28% (2.34 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (89% L2)",
+          "$0.12/kWh",
+          "$5.12 (42.70 kWh)",
+          "$0.045/mi",
+          "$0.051/mi",
+          "$0.058/mi"
+        ],
+        [
+          "US Residential Avg (89% L2)",
+          "$0.17/kWh",
+          "$7.26 (42.70 kWh)",
+          "$0.064/mi",
+          "$0.072/mi",
+          "$0.082/mi"
+        ],
+        [
+          "Apartment Shared L2 (89% L2)",
+          "$0.29/kWh",
+          "$12.38 (42.70 kWh)",
+          "$0.109/mi",
+          "$0.123/mi",
+          "$0.139/mi"
+        ],
+        [
+          "Public Curbside L2 (89% L2)",
+          "$0.34/kWh",
+          "$14.52 (42.70 kWh)",
+          "$0.127/mi",
+          "$0.144/mi",
+          "$0.163/mi"
+        ],
+        [
+          "Magic Dock Member ($12.99/mo, 94%)",
+          "$0.38/kWh",
+          "$15.36 (40.43 kWh)",
+          "$0.135/mi",
+          "$0.152/mi",
+          "$0.172/mi"
+        ],
+        [
+          "Public DCFC Off-Peak (94% DC)",
+          "$0.39/kWh",
+          "$15.77 (40.43 kWh)",
+          "$0.138/mi",
+          "$0.156/mi",
+          "$0.177/mi"
+        ],
+        [
+          "EA Pass+ ($7.00/mo, 94% DC)",
+          "$0.42/kWh",
+          "$16.98 (40.43 kWh)",
+          "$0.149/mi",
+          "$0.168/mi",
+          "$0.191/mi"
+        ],
+        [
+          "Magic Dock Non-Member (94% DC)",
+          "$0.52/kWh",
+          "$21.02 (40.43 kWh)",
+          "$0.184/mi",
+          "$0.208/mi",
+          "$0.236/mi"
+        ],
+        [
+          "Public DCFC Peak (94% DC)",
+          "$0.56/kWh",
+          "$22.64 (40.43 kWh)",
+          "$0.199/mi",
+          "$0.224/mi",
+          "$0.254/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why Apartment L2 Beats Peak DCFC by $10.26 Per Stop",
+      "text": "At **42.70 kWh L2** vs. **40.43 kWh DCFC** wall draw per 20%–80% fill, **$0.29/kWh apartment L2 ($12.38)** saves **$10.26 per cycle** over **$0.56/kWh peak DCFC ($22.64)**—or **$90/month** for a 1,000-mile/month urban commuter."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging & Road-Trip Gear for the Lexus RZ 450e"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65):** Enables full 7.6 kW AC charging at valet hotel Tesla Destination Chargers and apartment Tesla Wall Connectors.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Dual NEMA 5-15 and 14-50 cords deliver portable 12A 120V or 32A 240V charging anywhere.",
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Reaches shared garage J1772 pedestals when adjacent EV bays are full.",
+        "**NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (1000A Peak, 12V Lithium, UL 2743):** Prevents stranded 12V lockouts that block DC fast-charging contactors in cold weather.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI):** Keeps heavy luxury crossover tires at exact PSI to protect your 3.0 mi/kWh efficiency."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Strategy for Lexus RZ 450e Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prioritize 7.6 kW AC Level 2 at home, work, or hotels",
+          "text": "Using a UL 2251 Tesla-to-J1772 adapter at hotel Destination Chargers or $0.29/kWh apartment L2 keeps fuel costs near $0.109/mile—nearly 27% below premium gasoline."
+        },
+        {
+          "name": "Filter highway maps to CCS1 150+ kW and Magic Dock hubs",
+          "text": "Avoid standard V3/V4 NACS-only Superchargers; target EA, EVgo, IONNA, and Magic Dock towers to utilize your 150 kW peak."
+        },
+        {
+          "name": "Subscribe to EA Pass+ ($7/mo) on road-trip months",
+          "text": "Because each 20%–80% fill meters 40.43 kWh, two monthly EA sessions save $11.32 gross ($4.32 net after the $7 fee)."
+        },
+        {
+          "name": "Limit daily back-to-back DC fast charges on multi-state drives",
+          "text": "Lexus BMS software throttles consecutive rapid sessions in 24 hours; finish each travel day on overnight Destination Level 2."
+        },
+        {
+          "name": "Disconnect before 80% SoC to avoid steep taper and idle penalties",
+          "text": "Moving off the stall at 80% avoids slow top-off minutes and $0.50–$1.00/min idle fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Lexus RZ 450e cost per mile against $4.15/gal premium gas in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Lexus RZ 450e AWD charge at Tesla Superchargers?",
+      "a": "Under its destination-only Tesla access status, the CCS1 RZ 450e can fast charge only at Tesla Magic Dock Supercharger sites equipped with built-in CCS1 adapters, plus Level 2 Tesla Wall Connectors via a 48A/250V NACS-to-J1772 AC adapter. Standard V3/V4 NACS-only stalls are not supported."
+    },
+    {
+      "q": "What is the maximum home Level 2 charging speed for a Lexus RZ 450e?",
+      "a": "The RZ 450e onboard AC charger caps out at 7.6 kW (32A at 240V), delivering 6.76 kW into the battery after 11% Level 2 conversion loss and completing a 20%–80% charge (38.0 kWh) in 5.6 hours."
+    },
+    {
+      "q": "Does the Lexus RZ 450e beat premium gasoline on public fast chargers?",
+      "a": "In mild weather, Magic Dock Member ($0.135/mi), off-peak DCFC ($0.138/mi), and EA Pass+ ($0.149/mi) roughly match or beat a 28-MPG luxury SUV burning $4.15/gal premium fuel ($0.148/mi), while $0.56/kWh peak DCFC ($0.199/mi) costs more."
+    },
+    {
+      "q": "Why does a 20%–80% DC fast charge cost more kWh than 38.0 kWh on my receipt?",
+      "a": "Public DC fast chargers bill wall-side dispenser energy. At 94% DCFC efficiency (6% conversion and thermal cooling loss), depositing 38.0 kWh into the battery draws 40.43 kWh from the pedestal."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/bmw-ix-xdrive50-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/mercedes-eqb-300-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/audi-q4-e-tron-55-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "slug": "kia-ev6-wind-rwd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/kia-ev6-wind-rwd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia ev6 long range rwd tesla supercharger and nacs compatibility",
+  "title": "Kia EV6 Long Range RWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Kia EV6 Long Range RWD Supercharger, NACS & 235 kW 800V Guide",
+  "metaDescription": "Kia EV6 Long Range RWD (CCS1, 77.4 kWh) Supercharger adapter, 800V 235 kW DC & 11 kW AC guide: $0.039/mi home TOU vs. $0.170/mi DCFC. Run our EV calculator.",
+  "excerpt": "Verify exact CCS1 connector specs, Tesla Supercharger adapter speed differences (800V vs. 400V V3), and 11.0 kW AC versus 235 kW DC charging speeds for the 77.4 kWh Kia EV6 Long Range RWD. Compare 120V/208V apartment stalls and real $/mile costs.",
+  "quickAnswer": "The Kia EV6 Long Range RWD uses a native CCS1 port, accepts up to 11.0 kW AC and 235 kW DC fast charging on its 800V E-GMP platform, and unlocks Tesla V3/V4 Superchargers via a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC). Rated at 3.5 mi/kWh (28.6 kWh/100 mi), mild-weather charging costs $0.039/mile on $0.12/kWh home TOU, $0.093/mile on $0.29/kWh apartment Level 2, and $0.170/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic low three-quarter rear view of a glacier white Kia EV6 Long Range RWD electric crossover parked at a US highway DC fast charging station, passenger-side rear CCS1 charge port open with a black NACS-to-CCS1 adapter attached, warm golden afternoon sunlight, crisp concrete bay markings, zero text, zero words, zero logos, zero watermarks",
+    "alt": "White Kia EV6 Long Range RWD fast charging at a public station with a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 11.0 kW Onboard AC & 235 kW 800V DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "The **Kia EV6 Long Range RWD** houses a North American **CCS1** port behind a flush flap on the passenger-side rear quarter panel. Its upper **SAE J1772** connector feeds an **11.0 kW onboard AC charger** (46A at 240V on a 60A hardwired breaker), putting **9.79 kW net** into the **77.4 kWh usable battery** after 11% Level 2 conversion losses—adding **34.3 miles per hour** at **3.5 mi/kWh (28.6 kWh/100 mi)**."
+    },
+    {
+      "type": "p",
+      "text": "On 800V-native **350 kW CCS1 dispensers**, the lower DC pins accept up to **235 kW**, replenishing **20% to 80% (46.4 kWh stored, 49.36 kWh billed at 94% DCFC efficiency)**—good for **162.4 mild-weather miles**—in roughly **18 minutes**. That rapid 800V charge curve makes network selection far more consequential for time-conscious EV6 road-trippers than on 400V crossovers."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access: 400V V3 Step-Up vs. 800V CCS1 Cabinets"
+    },
+    {
+      "type": "p",
+      "text": "Kia EV6 Long Range RWD models have authorized access to open **Tesla V3 and V4 Superchargers** when fitted with a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 Superchargers (150 kW, marked by silver collars on the cable base) do not speak CCS1 protocols and cannot charge the EV6."
+    },
+    {
+      "type": "p",
+      "text": "Just like its E-GMP sibling the Ioniq 6, the EV6 RWD experiences a speed trade-off on **400V Tesla V3 Superchargers**: because the car's rear motor inverter must step 400V input up to ~600V–800V pack voltage, V3 sessions generally cap near **~97–100 kW** (~32 minutes for 20%–80%), compared with **235 kW (~18 minutes)** on 800V 350 kW CCS1 cabinets (Electrify America, EVgo, IONNA). Also check bay orientation at short-cord V3 stalls: backing into a far-right end stall positions the passenger-side rear port cleanly beside the pedestal, whereas **V4 Superchargers** provide long cables that reach easily."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 DC Adapter Safety & Separate AC Destination Adapter",
+      "text": "Always use a **UL 2252-compliant NACS-to-CCS1 DC adapter** rated **500A / 1,000V DC** with thermal cutoffs and dual mechanical interlocks at Tesla Superchargers. Never try to use a DC NACS-to-CCS1 adapter on an AC Tesla Wall Connector or apartment Destination Charger—the DC adapter leaves the top AC pins unlinked. Carry a separate **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65) for Level 2 Tesla stalls."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Speed Matrix (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging cannot exceed **80% of breaker capacity**. At **3.5 mi/kWh**, the EV6 Long Range RWD pairs well with both residential 240V circuits and **208V three-phase apartment pedestals**—keeping in mind that commercial 208V garages run **13.3% slower** than single-family 240V garages (`208V ÷ 240V = 0.867`)."
+    },
+    {
+      "type": "table",
+      "caption": "Kia EV6 Long Range RWD Charging Speeds Across Outlets & DC Networks (3.5 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (46.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "4.3 mi/hr",
+          "37.9 hrs (~42.8 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "5.7 mi/hr",
+          "28.4 hrs (~57.1 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "12.0 mi/hr",
+          "13.6 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "17.9 mi/hr",
+          "9.1 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "25.9 mi/hr",
+          "6.3 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "29.9 mi/hr",
+          "5.4 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 46A (60A breaker)",
+          "11.00 kW",
+          "9.79 kW",
+          "34.3 mi/hr",
+          "4.7 hrs"
+        ],
+        [
+          "Tesla V3 Supercharger w/ Adapter (94% eff.)",
+          "400V DC (~97–100 kW)",
+          "~100 kW",
+          "~94 kW",
+          "~290–330 mi/hr avg",
+          "~32 min"
+        ],
+        [
+          "350 kW 800V CCS1 Cabinet (94% eff.)",
+          "800V DC (up to 235 kW)",
+          "Up to 235 kW",
+          "Up to 221 kW",
+          "~510–550 mi/hr avg",
+          "~18 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Avoid Winter Cold-Gate Slowdowns & 80%–100% Taper",
+      "text": "In **15°F–25°F freezing winter weather**, a cold-soaked 77.4 kWh pack can throttle initial DC intake under 60 kW unless you trigger battery preconditioning via Kia navigation 20–30 minutes before arrival. Also unplug at 80% state of charge so you avoid slow top-end tapering and $0.40–$1.00/minute station idle penalties."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Spend Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "At **28.6 kWh/100 mi**, wall draw equals **33.6 wall kWh per 100 miles on Level 1 (85%)**, **32.1 wall kWh on Level 2 (89%)**, and **30.4 wall kWh on DC fast charging (94%)**. A **20%–80% DCFC fill (46.4 kWh stored, 49.36 kWh billed)** restores **162.4 mild miles** for **$18.76** on Tesla Membership ($0.38/kWh), **$19.25** off-peak ($0.39/kWh), **$20.73** on Electrify America Pass+ ($0.42/kWh), **$25.67** at non-member Superchargers ($0.52/kWh), or **$27.64** at $0.56/kWh peak DCFC."
+    },
+    {
+      "type": "table",
+      "caption": "Kia EV6 Long Range RWD Cost Per Mile & 1,000-Mile Monthly Spend by Season",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.039/mi",
+          "$0.044/mi",
+          "$0.049/mi",
+          "$38.56"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.055/mi",
+          "$0.062/mi",
+          "$0.070/mi",
+          "$54.63"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.093/mi",
+          "$0.105/mi",
+          "$0.119/mi",
+          "$93.19"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.109/mi",
+          "$0.123/mi",
+          "$0.140/mi",
+          "$109.26"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.119/mi",
+          "$0.134/mi",
+          "$0.152/mi",
+          "$118.66"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.170/mi",
+          "$0.193/mi",
+          "$0.218/mi",
+          "$170.38"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Benchmarked against our **28 MPG regular-gas baseline ($3.45/gal = $0.123/mi)**, the EV6 Long Range RWD beats gasoline across every Level 2 rate—plus **$0.38/kWh Tesla Member ($0.116/mi)** and **$0.39/kWh off-peak DCFC ($0.119/mi)**. Both **EA Pass+ ($7.00/mo)** and **Tesla Membership ($12.99/mo)** pay off at **2 sessions per month** (49.36 kWh billed per fill, saving $6.91 per session)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Hardware & 4-Step Compatibility Checklist"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks Tesla V3/V4 Superchargers when 800V CCS1 hubs are unavailable or priced higher.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Enables up to 11.0 kW AC charging on Tesla Wall Connectors and hotel Destination Chargers.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs adjust safely to rental circuits.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Bridges blocked adjacent bays at shared apartment Level 2 pedestals.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Maintains cold PSI to prevent 4%–8% efficiency losses."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target 350 kW 800V Stalls When Time Is Tight",
+          "text": "Choose 350 kW CCS1 cabinets for ~18-minute 20%–80% fills at 235 kW, or use Tesla V3/V4 Superchargers (~32 min on V3) when $0.38/kWh member rates beat CCS1 pricing."
+        },
+        {
+          "name": "Match Portable Charger Amperage to Breaker Size",
+          "text": "Apply NEC 80% limits (12A on 15A 120V, 24A on 30A NEMA 14-30, 40A on 50A NEMA 14-50) on any rental receptacle."
+        },
+        {
+          "name": "Precondition En Route in Cold Temperatures",
+          "text": "Navigate to your fast charger via Kia's built-in map 20–30 minutes before arrival in winter."
+        },
+        {
+          "name": "Start Sessions in the Network App & Unplug at 80%",
+          "text": "Ensure membership discounts apply before plugging in, and leave by 80% to skip slow tapering and $0.40–$1.00/minute idle fees."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your Kia EV6 Long Range RWD charging rates across home TOU, apartment 208V Level 2, and DC fast-charging memberships in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Kia EV6 Long Range RWD charge at Tesla Superchargers?",
+      "a": "Yes. The CCS1-equipped Kia EV6 Long Range RWD works at compatible Tesla V3 and V4 Superchargers using a UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC). Older V2 Superchargers are incompatible."
+    },
+    {
+      "q": "Why does my Kia EV6 charge slower at a V3 Supercharger than at a 350 kW Electrify America station?",
+      "a": "The EV6's 800V-class E-GMP battery accepts up to 235 kW (~18 minutes for 20%–80%) on 800V 350 kW CCS1 stations. On 400V Tesla V3 Superchargers, the rear motor inverter must boost voltage upward, capping charging around ~97–100 kW (~32 minutes for 20%–80%)."
+    },
+    {
+      "q": "How many miles does a 120V apartment outlet add overnight to the Kia EV6 Long Range RWD?",
+      "a": "A 120V / 15A NEMA 5-15 outlet capped at 12A continuous (1.22 kW net after 15% Level 1 conversion loss) adds 4.3 miles per hour—roughly 42.8 miles over a 10-hour overnight plug-in in mild weather."
+    },
+    {
+      "q": "Can I use a NACS-to-CCS1 adapter at a Tesla Destination Charger?",
+      "a": "No. A DC NACS-to-CCS1 adapter bridges only the lower DC fast-charging pins and will not pass AC power. You need a separate 48A / 250V AC Tesla-to-J1772 adapter for AC Tesla Wall Connectors."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/genesis-gv60-awd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/genesis-electrified-gv70-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/honda-prologue-awd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

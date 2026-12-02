@@ -1,0 +1,284 @@
+{
+  "slug": "volvo-xc40-recharge-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/volvo-xc40-recharge-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "volvo ex40 / xc40 recharge tesla supercharger and nacs compatibility",
+  "title": "Volvo EX40 / XC40 Recharge Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Volvo EX40 / XC40 Recharge Charging Port, Supercharger & Adapter",
+  "metaDescription": "Volvo EX40 / XC40 Recharge unlocks V3/V4 Tesla Superchargers with a UL 2252 NACS-to-CCS1 adapter (200 kW DC). Costs $0.045–$0.199/mi. Run our tool.",
+  "excerpt": "Confirm exact CCS1 specs (11.0 kW AC, 200 kW DC), driver-rear port placement, and UL 2252 NACS-to-CCS1 Supercharger access for the 79.0 kWh Volvo EX40 / XC40 Recharge. Compare apartment 208V Level 2 refill times and mild vs. winter cost per mile.",
+  "quickAnswer": "The Volvo EX40 / XC40 Recharge uses a CCS1 port (11.0 kW AC max, 200 kW DC max) with adapter-based Tesla Supercharger access—allowing DC fast charging at V3 and V4 Superchargers via a UL 2252-compliant 500A/1000V NACS-to-CCS1 adapter, plus AC Tesla Wall Connectors using a UL 2251 Tesla-to-J1772 adapter. A 20%–80% fill (47.4 kWh stored, 53.26 kWh L2 wall-metered) takes 5.5 hours on a 240V 40A NEMA 14-50 outlet and costs $0.045/mi at $0.12/kWh home off-peak, $0.109/mi at $0.29/kWh apartment L2, or $0.199/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear side view of a sage-green compact electric SUV backed neatly into a US highway Tesla V3 Supercharger parking bay in crisp morning daylight, NACS cable plugged through a compact NACS-to-CCS1 adapter into the driver-side rear quarter port, clean concrete curb and painted stall lines, sharp detail, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Volvo EX40 / XC40 Recharge backed into a V3 Supercharger bay using a NACS-to-CCS1 fast-charging adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Volvo EX40 / XC40 Recharge Port Specs & 200 kW DC Capability"
+    },
+    {
+      "type": "p",
+      "text": "The **Volvo EX40 / XC40 Recharge** (updated 79.0 kWh usable pack) features a North American **CCS1** charging inlet positioned on the **driver-side rear quarter panel**. Its onboard AC charger tops out at **11.0 kW** (~46A at 240V), while DC fast charging peaks at **200 kW** on high-amperage 400V-class cabinets—delivering 20% to 80% (**47.4 kWh** stored) in roughly 28 minutes when the battery is preconditioned."
+    },
+    {
+      "type": "p",
+      "text": "Because the EX40 / XC40 Recharge runs a 400V battery system, hitting **200 kW** requires a **500A-capable** dispenser—either a 350 kW CCS1 station on **Electrify America**, **EVgo**, **IONNA Rechargery**, or **Rivian Adventure Network**, or a V3/V4 **Tesla Supercharger** paired with a 500A NACS-to-CCS1 adapter. At **3.0 mi/kWh** EPA (`33.3 kWh/100 mi`), a 20%–80% fill adds **142.2 miles** in mild 65°F–75°F driving or **111.1 miles** in freezing 15°F–25°F winter cold."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access: Driver-Rear Port & Dual-Adapter Rules"
+    },
+    {
+      "type": "p",
+      "text": "Volvo's **adapter-based Supercharger access** unlocks thousands of V3 (250 kW) and V4 (250–325+ kW) Tesla Superchargers for EX40 and XC40 Recharge drivers. Even better, because Volvo located the charge port on the **driver-side rear**, backing into older V3 stalls puts the port right beside the short cable—avoiding the two-stall straddling headache common to front-fender CCS1 SUVs."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Two Adapters Required: UL 2252 DC vs. UL 2251 AC",
+      "text": "To cover both Tesla Superchargers and apartment/hotel Tesla Wall Connectors, carry two distinct adapters: 1) A **UL 2252-compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC)** for V3/V4 Superchargers (note that older 150 kW **V2 Superchargers** with silver cable collars do not support CCS1 adapters—see our [V2 vs. V3 vs. V4 Supercharger compatibility guide](/ev-connector-standards-and-compatibility/v2-vs-v3-vs-v4-tesla-supercharger-compatibility/)). 2) A **UL 2251 / IP65 Tesla-to-J1772 AC adapter (48A / 250V AC)** for AC Destination Chargers, since [DC NACS-to-CCS1 adapters omit J1772 AC pins](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Charging Speeds (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Applying the **NEC Article 625 80% continuous load limit** (`12A` on 15A, `16A` on 20A, `24A` on 30A, `40A` on 50A), wall-to-wheel conversion efficiency (`85%` on 120V Level 1, `89%` on 240V/208V Level 2), and the **13.3% voltage drop** common on **208V** commercial apartment garages yields exact refill times for the EX40 / XC40 Recharge's **47.4 kWh** 20%–80% window:"
+    },
+    {
+      "type": "table",
+      "caption": "Volvo EX40 / XC40 Recharge Charging Speeds by NEMA Outlet & Hardwired Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (47.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "3.7 mi/hr",
+          "38.7 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "4.9 mi/hr",
+          "29.0 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "10.3 mi/hr",
+          "13.9 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "15.4 mi/hr",
+          "9.2 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "22.2 mi/hr",
+          "6.4 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "25.6 mi/hr",
+          "5.5 hours"
+        ],
+        [
+          "Hardwired EVSE (Max 11.0 kW)",
+          "60A breaker / 48A max (capped 45.8A)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "29.4 mi/hr",
+          "4.8 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a standard 120V **NEMA 5-15** garage outlet, the EX40 / XC40 Recharge gains **3.7 mi/hr** (**38.7 hours** 20%–80%), enough for 37–44 miles of daily commuting in a 10–12 hour plug-in. Upgrading to a 24A **NEMA 14-30** dryer outlet cuts 20%–80% to **9.2 hours** overnight, while a 40A **NEMA 14-50** pedestal wraps up in **5.5 hours** at home or **6.4 hours** on [208V apartment power](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Home, Apartment & Supercharger Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Meters bill wall energy rather than stored battery kWh. At **89% Level 2 efficiency**, adding `47.4 kWh` draws **53.26 kWh** from an apartment or residential wallbox; on a **94% DC fast charger**, the dispenser meters **50.43 kWh**. Freezing 15°F–25°F winter driving applies a **28% climate penalty**, dropping real-world economy from `3.00 mi/kWh` to `2.34 mi/kWh` (**111.1 miles** per 20%–80% fill)."
+    },
+    {
+      "type": "table",
+      "caption": "Volvo EX40 / XC40 Recharge Wall-to-Wheel Cost Per Mile & 20%–80% Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "53.26 kWh",
+          "$6.39",
+          "$0.045/mi",
+          "$0.058/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "53.26 kWh",
+          "$9.05",
+          "$0.064/mi",
+          "$0.081/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "53.26 kWh",
+          "$15.44",
+          "$0.109/mi",
+          "$0.139/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "53.26 kWh",
+          "$18.11",
+          "$0.127/mi",
+          "$0.163/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "50.43 kWh",
+          "$19.67",
+          "$0.138/mi",
+          "$0.177/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "50.43 kWh",
+          "$28.24",
+          "$0.199/mi",
+          "$0.254/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Gas Break-Even & Single-Fill Membership Threshold",
+      "text": "Compared to a 28 MPG compact luxury SUV running on **$4.15/gal premium gasoline ($0.148/mi)**, the EX40 / XC40 Recharge remains cheaper up to **$0.396/kWh** on Level 2 and **$0.418/kWh** on DCFC in mild conditions. Because each 20%–80% DCFC stop meters **50.43 kWh**, a single monthly fill exceeds Electrify America Pass+'s 50.0 kWh break-even mark (`$7.06` saved vs. `$7.00` fee), while two monthly stops turn Tesla's **$12.99/mo** Supercharger pass (`92.8 kWh` break-even) solidly profitable."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging Adapters, Cables & Trunk Gear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Unlocks V3/V4 Tesla Superchargers up to the EX40's 200 kW DC rating with dual-latch locking safety.",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V AC, IP65):** Enables up to 11.0 kW AC charging on apartment, workplace, and hotel Tesla Wall Connectors.",
+        "**16A–40A Portable Level 1/Level 2 EVSE (NEMA 5-15 & 14-50, FCC & IP65):** Covers 12A 120V apartment outlets and 40A 240V receptacles safely.",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66) & 150 PSI Cordless Tire Inflator:** Reaches tight shared apartment pedestals and prevents 4%–8% rolling-resistance range loss from underinflated tires."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Strategy for Volvo EX40 / XC40 Recharge Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair UL 2252 DC and UL 2251 AC adapters in the sub-trunk",
+          "text": "Use the 500A/1000V DC adapter exclusively at V3/V4 Tesla Superchargers and the 48A/250V AC adapter at Tesla Destination Chargers."
+        },
+        {
+          "name": "Back into V3 Supercharger stalls",
+          "text": "Take advantage of the driver-side rear port placement so short V3 cables reach cleanly without straddling an adjacent bay."
+        },
+        {
+          "name": "Precondition via Google built-in navigation",
+          "text": "Set your Supercharger or 350 kW CCS1 stop as the destination in the native Google Maps route planner so the 79.0 kWh pack warms before arrival."
+        },
+        {
+          "name": "Follow NEC 80% limits on NEMA outlets",
+          "text": "Dial portable chargers to 12A on 15A 120V outlets, 24A on 30A dryer circuits, or 40A on 50A NEMA 14-50 plugs."
+        },
+        {
+          "name": "Optimize Supercharger & EA subscriptions",
+          "text": "With 50.43 kWh metered per 20%–80% fill, review [Volvo EX40 / XC40 fast charging costs](/ev-cost-per-mile-by-model/volvo-xc40-recharge-fast-charging-cost/) and [EX40 cost per mile](/ev-cost-per-mile-by-model/volvo-xc40-recharge-cost-per-mile/) before long trips."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your Volvo EX40 / XC40 Recharge utility rate, apartment 208V Level 2 speed, and Supercharger membership break-even in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Volvo EX40 / XC40 Recharge use Tesla Superchargers?",
+      "a": "Yes. With adapter-based Tesla Supercharger access, the Volvo EX40 / XC40 Recharge can fast charge at V3 and V4 Superchargers using a UL 2252-compliant 500A / 1,000V NACS-to-CCS1 DC adapter. Older 150 kW V2 Superchargers do not support CCS1 adapters."
+    },
+    {
+      "q": "Does the Volvo EX40 / XC40 Recharge port align cleanly with V3 Supercharger cords?",
+      "a": "Yes. Because Volvo placed the CCS1 port on the driver-side rear quarter panel—matching Tesla vehicles—backing straight into a V3 stall lets the cable reach without blocking a second charging bay."
+    },
+    {
+      "q": "Why do I need a second adapter for Tesla Destination Chargers at hotels or apartments?",
+      "a": "A DC NACS-to-CCS1 adapter leaves the upper J1772 AC pins disconnected and cannot pass Level 2 AC electricity. To charge at Tesla Wall Connectors up to 11.0 kW, you need a separate UL 2251 Tesla-to-J1772 AC adapter (48A / 250V)."
+    },
+    {
+      "q": "How long does a 20%–80% charge take on a NEMA 14-50 outlet for the EX40 / XC40 Recharge?",
+      "a": "Storing 47.4 kWh (53.26 kWh wall-metered at 89% Level 2 efficiency) takes 5.5 hours on a 240V 40A residential NEMA 14-50 outlet (25.6 mi/hr) or 6.4 hours on a 208V commercial apartment NEMA 14-50 pedestal (22.2 mi/hr)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/lucid-air-pure-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/fiat-500e-us-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/dodge-charger-daytona-ev-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

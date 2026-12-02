@@ -1,0 +1,329 @@
+{
+  "slug": "public-charging-networks-and-memberships",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/",
+  "isPillar": true,
+  "isTransactional": false,
+  "primaryKeyword": "public charging networks & memberships",
+  "title": "Public Charging Networks & Memberships: US Rates & Break-Even Guide",
+  "seoTitle": "Public Charging Networks & Memberships: US Rates & Break-Even",
+  "metaDescription": "Public charging networks & memberships compared: EA Pass+, Tesla & EVgo $/kWh rates, 20%–80% break-even math, plus our Membership Break-Even Calculator.",
+  "excerpt": "Compare 2026 per-kWh pricing, session fees, idle penalties, and off-peak hours across Electrify America Pass+, Tesla Supercharger Membership, EVgo PlusMAX, IONNA, ChargePoint, and FLO. See exact break-even kWh and monthly 20%–80% session thresholds so you never pay for an unprofitable subscription.",
+  "quickAnswer": "Electrify America Pass+ ($7.00/month, cutting $0.56 to $0.42/kWh) breaks even at 50.0 kWh per month—just 2 fast-charge sessions for a 75 kWh SUV—saving $18.20/month at 4 sessions. Tesla's Non-Tesla Supercharger Membership ($12.99/month, $0.52 to $0.38/kWh) requires 92.8 kWh (3 sessions) to break even, while EVgo PlusMAX ($12.99/month, waiving the $0.99 session fee and dropping $0.55 to $0.39/kWh) hits profitability in 2 sessions (81.2 kWh pure energy or 1.59 sessions with session fees waived).",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US public EV fast charging plaza at golden hour along an interstate retail center, sleek dark blue electric crossover connected via NACS-to-CCS1 DC fast charging adapter to a high-power stall next to open charging bays under a modern canopy, crisp architectural lighting, 24mm wide perspective, zero text, zero words, zero network logos, zero watermarks.",
+    "alt": "Electric crossover plugged into a US public DC fast charging canopy station at golden hour"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How US Public EV Charging Networks Price Electricity in 2026"
+    },
+    {
+      "type": "p",
+      "text": "Across the United States, public EV charging has shifted decisively from legacy per-minute billing to **per-kWh energy pricing**, layered with three variables that determine your actual cost per mile: **time-of-day (TOU) station rates, fixed per-session connection fees, and post-charge idle fees**. For apartment renters without home plugs and frequent highway travelers, choosing between guest pay-as-you-go rates (**$0.48–$0.56/kWh**) and a paid monthly membership (**$0.38–$0.42/kWh**) can swing monthly charging bills by **$20–$45/month**."
+    },
+    {
+      "type": "p",
+      "text": "Unlike Level 1 (85% efficiency) or Level 2 AC charging (89% efficiency), public **DC fast charging (DCFC) averages 94% wall-to-wheel efficiency (6% loss)** because AC-to-DC conversion happens inside the station cabinet rather than your car's onboard charger. However, DC fast-charging meters still bill for every kilowatt-hour leaving the dispenser—meaning delivering **45.0 kWh** into a 75 kWh battery (a typical **20%–80% session**) bills approximately **47.9 kWh** at the dispenser in mild 65°F–75°F weather, and more if aggressive battery preconditioning runs at the stall."
+    },
+    {
+      "type": "table",
+      "caption": "2026 US Public EV Charging Network Rate Cards, Fees & Connectors",
+      "headers": [
+        "Network & Plan",
+        "Monthly Fee",
+        "Standard Rate",
+        "Member Rate",
+        "Session Fee",
+        "Idle Fee",
+        "Connectors Supported"
+      ],
+      "rows": [
+        [
+          "Electrify America Pass+",
+          "$7.00",
+          "$0.56/kWh",
+          "$0.42/kWh",
+          "$0.00",
+          "$0.40/min",
+          "CCS1 / NACS"
+        ],
+        [
+          "Tesla Supercharger (Non-Tesla)",
+          "$12.99",
+          "$0.52/kWh",
+          "$0.38/kWh",
+          "$0.00",
+          "$1.00/min",
+          "NACS (V3/V4)"
+        ],
+        [
+          "EVgo PlusMAX",
+          "$12.99",
+          "$0.55/kWh",
+          "$0.39/kWh",
+          "$0.99 std / $0 mem",
+          "$0.50/min",
+          "CCS1 / NACS / CHAdeMO"
+        ],
+        [
+          "EVgo Plus",
+          "$6.99",
+          "$0.55/kWh",
+          "$0.47/kWh",
+          "$0.99 std / $0 mem",
+          "$0.50/min",
+          "CCS1 / NACS / CHAdeMO"
+        ],
+        [
+          "IONNA Rechargery",
+          "$0.00",
+          "$0.44/kWh",
+          "$0.42/kWh",
+          "$0.00",
+          "$0.50/min",
+          "NACS + CCS1 Native"
+        ],
+        [
+          "Rivian Adventure Network (All EVs)",
+          "$0.00",
+          "$0.48/kWh",
+          "$0.40/kWh",
+          "$0.00",
+          "$0.50/min",
+          "CCS1 / NACS"
+        ],
+        [
+          "Blink Charging Plus (L2/DC)",
+          "$0.00",
+          "$0.49/kWh",
+          "$0.39/kWh",
+          "$0.00",
+          "$0.35/min",
+          "J1772 / CCS1"
+        ],
+        [
+          "Shell Recharge / Volta",
+          "$0.00",
+          "$0.48/kWh",
+          "$0.44/kWh",
+          "$0.00",
+          "$0.40/min",
+          "J1772 / CCS1"
+        ],
+        [
+          "ChargePoint Public L2 (Host-Set)",
+          "$0.00",
+          "$0.32/kWh",
+          "$0.28/kWh",
+          "$0.00",
+          "$0.25/min",
+          "J1772 / CCS1 / NACS"
+        ],
+        [
+          "FLO Curbside & Urban L2",
+          "$0.00",
+          "$0.28/kWh",
+          "$0.25/kWh",
+          "$0.00",
+          "$0.00",
+          "J1772 / CCS1"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Exact Membership Break-Even Math by Battery Size & Monthly Sessions"
+    },
+    {
+      "type": "p",
+      "text": "Drivers frequently buy a **$12.99/month** subscription before a road trip and forget to cancel—or skip a **$7.00/month** plan that would pay for itself on their second urban top-up. The break-even formula is pure arithmetic: divide the monthly subscription fee by the per-kWh discount (plus any waived per-session fee). Using a standard **20%–80% DCFC session (60% of usable battery capacity)** across three popular US EV pack sizes reveals exactly when each paid plan turns cash-positive:"
+    },
+    {
+      "type": "table",
+      "caption": "Paid Membership Break-Even Thresholds (60% Battery Sessions: 20% → 80% SoC)",
+      "headers": [
+        "Paid Membership",
+        "Monthly Fee",
+        "Per-kWh Discount",
+        "Break-Even kWh/Mo",
+        "Compact EV (57.5 kWh / 34.5 kWh Sess)",
+        "Midsize SUV (75.0 kWh / 45.0 kWh Sess)",
+        "Large Truck/SUV (109.4 kWh / 65.6 kWh Sess)"
+      ],
+      "rows": [
+        [
+          "Electrify America Pass+",
+          "$7.00",
+          "$0.14/kWh",
+          "50.0 kWh",
+          "1.45 sessions (2/mo)",
+          "1.11 sessions (2/mo)",
+          "0.76 sessions (1/mo)"
+        ],
+        [
+          "Tesla Non-Tesla Membership",
+          "$12.99",
+          "$0.14/kWh",
+          "92.8 kWh",
+          "2.69 sessions (3/mo)",
+          "2.06 sessions (3/mo)",
+          "1.41 sessions (2/mo)"
+        ],
+        [
+          "EVgo PlusMAX ($0.99 fee waived)",
+          "$12.99",
+          "$0.16/kWh + $0.99/sess",
+          "81.2 kWh (no fee)",
+          "2.00 sessions (2/mo)",
+          "1.59 sessions (2/mo)",
+          "1.13 sessions (2/mo)"
+        ],
+        [
+          "EVgo Plus ($0.99 fee waived)",
+          "$6.99",
+          "$0.08/kWh + $0.99/sess",
+          "87.4 kWh (no fee)",
+          "1.86 sessions (2/mo)",
+          "1.52 sessions (2/mo)",
+          "1.12 sessions (2/mo)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At **4 full 45 kWh sessions per month (180 kWh)** for a 75 kWh apartment EV driver, **Electrify America Pass+** drops monthly charging spend from **$100.80** to **$82.60** (net savings of **$18.20/month**, or **$218.40/year**—check our [EA Pass+ membership break-even analysis](/public-charging-networks-and-memberships/electrify-america-pass-plus-membership-break-even/)). Under the same 180 kWh load, **EVgo PlusMAX** cuts standard pay-as-you-go bills from **$102.96** (including four $0.99 session fees) down to **$83.19** (net savings of **$19.77/month**), while **Tesla's Non-Tesla Membership** reduces 180 kWh from **$93.60** to **$81.39** (net savings of **$12.21/month**)."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why EVgo PlusMAX Beats EVgo Plus Above 2 Sessions/Month",
+      "text": "Although **EVgo Plus ($6.99/month)** costs $6.00 less upfront than **EVgo PlusMAX ($12.99/month)**, PlusMAX doubles your per-kWh discount from **$0.08/kWh to $0.16/kWh**. Once you draw more than **75 kWh/month** (under two 45 kWh charges), PlusMAX saves more total dollars every month—explore [EVgo PlusMAX cost-per-kWh and fees](/public-charging-networks-and-memberships/evgo-plusmax-cost-per-kwh-and-fees/) vs. [EVgo Plus fees](/public-charging-networks-and-memberships/evgo-plus-cost-per-kwh-and-fees/)."
+    },
+    {
+      "type": "h2",
+      "text": "Off-Peak Charging Windows, Idle Fees & Free $0/Month Networks"
+    },
+    {
+      "type": "p",
+      "text": "Sticking strictly to one paid membership is rarely optimal if a **$0/month free-account network** sits closer to your commute. **IONNA Rechargery** delivers **$0.42–$0.44/kWh** across 400 kW native NACS and CCS1 canopies without requiring a monthly subscription, while **FLO** municipal street poles (**$0.25/kWh** member rate) and host-priced **ChargePoint** grocery stations (**$0.28/kWh** average member rate) require only a free app account to bypass guest markups."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Time-of-Use (TOU) DCFC Windows:** Both **Tesla Superchargers (typically 10 PM–8 AM)** and **EVgo Early Bird (12 AM–8 AM) / Off-Peak (8 AM–4 PM)** slash urban kWh pricing by **$0.10–$0.22/kWh** compared to 4 PM–9 PM evening peaks. Select **Electrify America** stations also run discounted overnight rates (12 AM–6 AM or 9 PM–6 AM)—see our [EA Pass+ off-peak hours guide](/public-charging-networks-and-memberships/electrify-america-pass-plus-off-peak-hours-guide/) and [Tesla Supercharger off-peak hours guide](/public-charging-networks-and-memberships/tesla-supercharger-membership-off-peak-hours-guide/).",
+        "**Idle Fee Traps After 80%–100% SoC:** Leaving a plugged-in car unattended after charging finishes triggers steep per-minute fines after a short grace period: **$0.40/min at Electrify America ($24/hour)**, **$0.50/min at EVgo, IONNA, and Rivian ($30/hour)**, and up to **$1.00/min at busy Tesla Superchargers ($60/hour)**.",
+        "**Plug & Charge vs. App Activation:** Never plug in blindly at a dual-protocol station before choosing how you want to bill. If your automaker account uses factory Plug & Charge at full retail rate while you hold an active **Pass+** or **Tesla Membership** inside the network app, initiate the stall inside the network app **before** inserting the cable so the member discount applies cleanly."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for EVgo Reservation & Congestion Fees",
+      "text": "Paid fast-charging memberships do not waive congestion fees at 100% full stations or EVgo stall reservation surcharges. Furthermore, charging past **80% state of charge** on DCFC slows power below 35–50 kW and risks tipping into per-minute idle or high-occupancy fees while adding minimal range."
+    },
+    {
+      "type": "h2",
+      "text": "NACS (SAE J3400), CCS1 & J1772 Adapters: Choosing UL 2252 Hardware"
+    },
+    {
+      "type": "p",
+      "text": "The single biggest cost-lowering upgrade for non-Tesla CCS1 apartment drivers is unlocking **Tesla V3/V4 Superchargers**—especially where Tesla off-peak rates (**$0.31–$0.38/kWh**) undercut nearby CCS1-only stations (**$0.55–$0.59/kWh**). Because DC fast charging pushes up to **500 amps at 400V–800V**, adapter build quality and thermal cutoff safety are critical."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Built for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs using Tesla V3/V4 Superchargers. Dual mechanical interlocks ensure the DC pins cannot be exposed while energized.",
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Features a single-button release latch and dual internal temperature cutoff sensors calibrated to derate or pause charging if handle contacts overheat during sustained 200+ kW summer sessions.",
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring:** Essential for native-NACS drivers (Tesla and 2025–2026 NACS models) using **ChargePoint, Blink, or FLO** curbside and apartment Level 2 stations; the lock ring stops unauthorized unplugging in shared garages."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Safety Standard & Adapter Rules",
+      "text": "Never use AC-only Tesla-to-J1772 adapters on a DC Supercharger—and never buy uncertified NACS-to-CCS1 adapters lacking **UL 2252 thermal cutoff compliance**. Note also that older **Tesla V2 (150 kW)** Superchargers do not communicate over CCS1 protocols; verify V3/V4 partner eligibility in the Tesla app before routing."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Framework to Build a Low-Cost Public Charging Stack"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit your 5-mile radius for off-peak L2 and DCFC hubs",
+          "text": "Filter PlugShare and network apps for **ChargePoint ($0.28–$0.32/kWh)**, **FLO curbside ($0.25–$0.28/kWh)**, **IONNA ($0.42–$0.44/kWh)**, and **Tesla V3/V4 or EA stations** near your grocery store, gym, or commute."
+        },
+        {
+          "name": "Calculate your monthly kWh demand first",
+          "text": "Multiply your monthly miles by **0.28–0.32 kWh/mi** (for compact/midsize EVs) and divide by **0.94** for DCFC wall losses. For 800 miles/month in a 3.6 mi/kWh SUV, that equals roughly **237 kWh/month**."
+        },
+        {
+          "name": "Pick exactly ONE primary paid membership if volume exceeds break-even",
+          "text": "If you pull **50+ kWh/month** on Electrify America, buy **EA Pass+ ($7.00)**. If you pull **85+ kWh/month** on Tesla or EVgo, subscribe to **Tesla ($12.99)** or **EVgo PlusMAX ($12.99)**—and pause the plan during months when workplace or vacation charging covers your miles."
+        },
+        {
+          "name": "Schedule sessions inside off-peak hours and stop at 80% SoC",
+          "text": "Charging between **20% and 80%** keeps DC power curves near peak speed and avoids sitting in an idle-fee window. Pair preconditioning 15–20 minutes prior in winter so cold packs accept full kW immediately."
+        },
+        {
+          "name": "Keep a UL 2252 NACS-to-CCS1 and J1772 lock adapter in the trunk",
+          "text": "Carrying both AC and DC adapters lets you choose the cheapest rate card across every US corridor instead of paying **$0.56/kWh** at the only matching plug nearby."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Compare Specific Network Plans & Apartment Reviews"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "[Electrify America Pass+ Cost Per kWh & Fees](/public-charging-networks-and-memberships/electrify-america-pass-plus-cost-per-kwh-and-fees/) — station pricing tiers, idle rules, and plug-and-charge conflicts.",
+        "[Electrify America Pass+ Apartment Driver Cost Review](/public-charging-networks-and-memberships/electrify-america-pass-plus-apartment-driver-cost-review/) — real 600, 1,000, and 1,500 mi/mo renter scenarios.",
+        "[Tesla Supercharger Non-Tesla Membership Cost & Fees](/public-charging-networks-and-memberships/tesla-supercharger-membership-cost-per-kwh-and-fees/) — V3/V4 adapter access, congestion pricing, and $1.00/min idle fees.",
+        "[Tesla Supercharger Membership Break-Even Guide](/public-charging-networks-and-memberships/tesla-supercharger-membership-membership-break-even/) — exact kWh thresholds by vehicle pack size.",
+        "[EVgo PlusMAX Membership Break-Even Analysis](/public-charging-networks-and-memberships/evgo-plusmax-membership-break-even/) — how waiving the $0.99 session fee speeds payback."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test Electrify America Pass+, Tesla Supercharger Membership, EVgo PlusMAX, and EVgo Plus against your exact battery size and monthly session count in our **EV Charging Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many charges per month does it take to break even on Electrify America Pass+?",
+      "a": "At $7.00/month with a typical $0.14/kWh member discount ($0.56 standard vs. $0.42 Pass+), Electrify America Pass+ breaks even at exactly 50.0 kWh per month. For a 75 kWh EV charging from 20% to 80% (45 kWh per session), you break even on your second charge of the month (1.11 sessions)—and save $18.20/month at 4 sessions."
+    },
+    {
+      "q": "Is the Tesla Supercharger Membership worth it for non-Tesla EVs?",
+      "a": "Yes, if you charge more than 92.8 kWh per month at Tesla V3/V4 Superchargers—which equals 3 sessions per month of 45 kWh each on a midsize SUV, or 2 sessions per month on a large 109 kWh truck/SUV. Below 93 kWh/month, paying the $0.52/kWh non-member rate or using $0/month networks like IONNA ($0.44/kWh) costs less than paying the $12.99 monthly subscription."
+    },
+    {
+      "q": "Can I use a NACS-to-CCS1 adapter at every Tesla Supercharger in the US?",
+      "a": "No. Non-Tesla CCS1 vehicles with a UL 2252 NACS-to-CCS1 adapter can only charge at Tesla V3 and V4 Superchargers (250 kW+ cabinets) that Tesla has enabled for partner automakers, plus Magic Dock locations. Older V2 150 kW Superchargers use proprietary Tesla communication protocols and will not initiate a CCS1 session even with an adapter."
+    },
+    {
+      "q": "Do public EV charging networks charge more in winter or charge for energy lost during charging?",
+      "a": "Public DC fast chargers bill per kilowatt-hour dispensed at the cable, which includes roughly 6% dispenser-to-battery DCFC conversion loss (94% efficiency) plus any cabin heating or battery preconditioning power drawn while plugged in. Because 15°F–25°F winter driving also increases vehicle consumption by 28%, your monthly public DCFC spend rises roughly 28% in winter even if the per-kWh station rate stays constant."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "a2z-typhoon-pro-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/electrify-america-pass-plus-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/electrify-america-pass-plus-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/electrify-america-pass-plus-membership-break-even/",
+    "/public-charging-networks-and-memberships/electrify-america-pass-plus-apartment-driver-cost-review/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "kia-sportage-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/kia-sportage-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia sportage plug-in hybrid level 1 vs level 2 charge time",
+  "title": "Kia Sportage Plug-In Hybrid Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Kia Sportage PHEV Level 1 vs. Level 2 Charge Time & Monthly Cost",
+  "metaDescription": "Kia Sportage PHEV fills 11.6 kWh in 9.5 hrs on 120V L1 ($2.32) vs. 1.8 hrs on 7.2 kW L2 ($2.22). Compare wall losses in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare 120V wall outlet charging times and 15% conversion losses against 7.2 kW Level 2 speed and 11% losses for the Kia Sportage Plug-In Hybrid. Discover why skipping a $1,200 240V panel upgrade saves money for most overnight commuters.",
+  "quickAnswer": "A Kia Sportage Plug-In Hybrid (11.6 kWh usable battery) charges from 0% to 100% in 9.48 hours on a standard 120V 12A Level 1 outlet (13.65 kWh wall energy at 85% efficiency) versus 1.81 hours on a 32A/240V Level 2 station at its 7.2 kW AC limit (13.03 kWh wall energy at 89% efficiency). At $0.17/kWh residential electricity, a full charge costs $2.32 on Level 1 versus $2.22 on Level 2—meaning Level 2 saves just $3.10 per 1,000 electric miles.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-by-side US residential garage photograph showing a white plug-in hybrid SUV plugged into a standard 120V duplex wall outlet with a portable J1772 cord next to a 240V garage subpanel, warm indoor LED garage lighting, realistic concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Kia Sportage Plug-In Hybrid charging in a US residential garage comparing 120V and 240V outlets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Sportage PHEV Onboard Charger Limits and Wall-to-Wheel Efficiency"
+    },
+    {
+      "type": "p",
+      "text": "Before paying an electrician to install a dedicated 240V wallbox, examine the electrical bottleneck inside the Kia Sportage Plug-In Hybrid. The SUV carries an **11.6 kWh usable battery pack** (`34 miles` EPA electric range) and an onboard AC-to-DC inverter capped at **7.2 kW maximum AC acceptance** (`~30A` at `240V`), with **zero DC fast-charging hardware** (`maxDcKw: 0`). Buying a high-amperage 48A (`11.5 kW`) or 80A (`19.2 kW`) wall charger will never charge a Sportage PHEV any faster than a 32A (`7.68 kW`) Level 2 unit."
+    },
+    {
+      "type": "p",
+      "text": "Charging speed also determines how much electricity vanishes as inverter and thermal management overhead before reaching the lithium cells. Under US charging benchmarks, **120V Level 1 runs at 85% efficiency** (15% loss, or `2.05 kWh` lost per full 11.6 kWh refill), while **240V Level 2 averages 89% efficiency** (11% loss, or `1.43 kWh` lost). In other words, refilling the Sportage from empty to 100% pulls **13.65 kWh from a 120V wall outlet** versus **13.03 kWh from a 240V Level 2 circuit**."
+    },
+    {
+      "type": "h2",
+      "text": "0%–100% Charge Time & Hourly Range Recovery Across Circuit Sizes"
+    },
+    {
+      "type": "p",
+      "text": "Because the National Electrical Code (NEC Article 625) restricts continuous EV charging loads to **80% of a circuit breaker's amperage rating**, a standard `15A / 120V` NEMA 5-15 garage outlet caps continuous draw at **12A** (`1.44 kW` from the wall, `1.224 kW` net into the battery). Moving up to a `20A / 120V` NEMA 5-20 outlet, a portable `16A / 240V` NEMA 6-20 cord, or a `40A`-breaker (`32A` continuous) 240V wallbox trims recharge duration from an overnight sleep to less than two hours."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Sportage PHEV (11.6 kWh Usable) 0%–100% Charge Time, Wall Energy & Cost Comparison",
+      "headers": [
+        "Circuit & Charger Amperage",
+        "Wall Power / Net Battery kW",
+        "Eff. & Wall kWh",
+        "0%–100% Time",
+        "Miles Added / Hr",
+        "Full Fill ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "120V Level 1 · 12A Continuous (15A NEMA 5-15)",
+          "1.44 kW / 1.22 kW",
+          "85% · 13.65 kWh",
+          "9.48 hrs (~9h 29m)",
+          "3.6 mi/hr",
+          "$2.32"
+        ],
+        [
+          "120V Level 1 · 16A Continuous (20A NEMA 5-20)",
+          "1.92 kW / 1.63 kW",
+          "85% · 13.65 kWh",
+          "7.11 hrs (~7h 07m)",
+          "4.8 mi/hr",
+          "$2.32"
+        ],
+        [
+          "240V Level 2 · 16A Continuous (20A NEMA 6-20)",
+          "3.84 kW / 3.42 kW",
+          "89% · 13.03 kWh",
+          "3.39 hrs (~3h 24m)",
+          "10.0 mi/hr",
+          "$2.22"
+        ],
+        [
+          "240V Level 2 · 30A–32A (40A Breaker, 7.2 kW Cap)",
+          "7.20 kW / 6.41 kW",
+          "89% · 13.03 kWh",
+          "1.81 hrs (~1h 49m)",
+          "18.8 mi/hr",
+          "$2.22"
+        ],
+        [
+          "240V Level 2 · 48A Wallbox (Capped by Vehicle)",
+          "7.20 kW / 6.41 kW",
+          "89% · 13.03 kWh",
+          "1.81 hrs (~1h 49m)",
+          "18.8 mi/hr",
+          "$2.22"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In real-world garage use, the final 10% of charging tapers down to balance cell voltages, adding roughly 10 to 20 minutes to the mathematical bulk-rate estimates above (`~1.9–2.0 hours` on 7.2 kW Level 2 and `~9.8–10.2 hours` on 12A Level 1). Still, for any commuter who parks at home by 8:30 PM and leaves at 7:00 AM (`10.5 hours` plugged in), **120V Level 1 hits 100% every morning without installing a single breaker**."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Electricity Cost: Level 1 vs. Level 2 Across 1,000 Electric Miles"
+    },
+    {
+      "type": "p",
+      "text": "The 4-percentage-point efficiency gap between `85%` Level 1 and `89%` Level 2 looks noticeable on paper, yet on an `11.6 kWh` plug-in hybrid pack the dollar spread is tiny. Across **1,000 electric miles per month** (`344.8 kWh` battery energy at `2.9 mi/kWh`), Level 1 pulls `405.7 kWh` from the wall while Level 2 pulls `387.4 kWh`—a difference of just **18.3 kWh per month**."
+    },
+    {
+      "type": "table",
+      "caption": "Sportage PHEV Monthly Electricity Spend: Level 1 (85%) vs. Level 2 (89%) at 1,000 EV Miles",
+      "headers": [
+        "Electricity Rate Tier",
+        "Level 1 Monthly (405.7 kWh)",
+        "Level 2 Monthly (387.4 kWh)",
+        "L2 Monthly Savings",
+        "L2 Annual Savings"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh)",
+          "$48.68/mo ($0.049/mi)",
+          "$46.49/mo ($0.046/mi)",
+          "$2.19/mo",
+          "$26.28/yr"
+        ],
+        [
+          "US Residential Average ($0.17/kWh)",
+          "$68.97/mo ($0.069/mi)",
+          "$65.87/mo ($0.066/mi)",
+          "$3.10/mo",
+          "$37.20/yr"
+        ],
+        [
+          "Higher-Rate Residential ($0.24/kWh)",
+          "$97.37/mo ($0.097/mi)",
+          "$92.98/mo ($0.093/mi)",
+          "$4.39/mo",
+          "$52.68/yr"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "N/A (Usually 120V metered)",
+          "$112.36/mo ($0.112/mi)",
+          "Loses vs. $98.57 gas",
+          "Skip Paid L2"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The 32-Year Electrical Upgrade Payback Reality",
+      "text": "At the US residential average of `$0.17/kWh`, upgrading from a free existing 120V outlet to a hardwired 240V Level 2 charger saves only **$3.10 per month** (`$37.20/year`) in conversion losses. If an electrician quotes `$1,200` for a 240V circuit and wallbox, efficiency savings alone would take **32 years** to pay back—so only install 240V if you need fast midday turnarounds or must finish inside a narrow utility TOU window."
+    },
+    {
+      "type": "h2",
+      "text": "When Upgrading to 240V Level 2 Actually Pays Off for Sportage Owners"
+    },
+    {
+      "type": "p",
+      "text": "Even though efficiency savings are modest, three practical scenarios justify 240V Level 2 charging—either at home or via an existing garage dryer/welder receptacle:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Narrow 5- to 7-hour super-off-peak TOU windows:** If your electric utility drops rates to `$0.08–$0.12/kWh` only between midnight and 6:00 AM—and triples rates to `$0.36/kWh` after 6 AM—a `9.5-hour` Level 1 charge spills into expensive morning hours, whereas a `1.8-hour` or `3.4-hour` Level 2 session stays 100% inside the cheap window.",
+        "**Twice-daily commuters:** Parents or delivery/errand drivers returning home at noon with an empty battery can restore all 34 electric miles before 2:00 PM on `7.2 kW` Level 2, replacing `$3.35` afternoon gasoline trips with `$1.56–$2.22` electric runs.",
+        "**Freezing winter preconditioning (`15°F–25°F`):** Pre-warming the cabin and defrosting glass on a `1.44 kW` 120V outlet actually drains net energy from the battery during peak heater draw, whereas a `7.2 kW` Level 2 plug supplies full cabin heat from the wall while leaving the pack at 100%.",
+        "**Dual-voltage flexibility without hardwiring:** Using an `ETL-listed` `16A Max` `120V / 240V` portable SAE J1772 cord with a **28-foot cable** lets you charge on standard 120V outlets today (`~9.5 hrs`) and jump to `3.84 kW` (`~3.4 hrs`) if you later access a `240V` NEMA 6-20 or dryer outlet—while a `12A–15A` `120V AC` NEMA 5-15 cord (`FCC / IP65`) handles tight budgets, and a `UL 2251` `48A` NACS-to-J1772 AC adapter plus `40A` `20ft` J1772 extension cable unlock shared pedestals."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four-Step Decision Plan for Your Sportage Charging Setup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Test your overnight parking duration for two weeks",
+          "text": "If the Sportage sits plugged in 9.5+ hours nightly on a dedicated 15A 120V circuit, Level 1 delivers 100% of your 34-mile electric range every morning."
+        },
+        {
+          "name": "Check your utility's Time-of-Use schedule hours",
+          "text": "If cheap off-peak electricity lasts fewer than 8 hours, step up to 16A/240V (3.4 hrs) or 32A/240V (1.8 hrs) so zero kWh spill into peak billing."
+        },
+        {
+          "name": "Size any 240V circuit to 40A breaker (32A continuous) max",
+          "text": "Because the Sportage caps AC intake at 7.2 kW, a 40A circuit (32A continuous under NEC 80% rule) maximizes charging speed without paying for 60A copper wiring."
+        },
+        {
+          "name": "Verify monthly break-even before investing in hardware",
+          "text": "Plug your local kWh rate and pump gas price into the EV Cost-Per-Mile Calculator to confirm annual savings justify any outlet work."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 120V Level 1 vs. 240V Level 2 monthly costs, TOU savings, and winter penalties for your Kia Sportage Plug-In Hybrid inside our **EV Cost-Per-Mile Calculator** or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Kia Sportage Plug-In Hybrid on a regular 120V outlet?",
+      "a": "On a standard 120V NEMA 5-15 outlet running at the NEC 80% continuous load limit of 12A (1.44 kW wall draw, ~1.22 kW net into the battery at 85% efficiency), the Sportage PHEV's 11.6 kWh usable pack charges from 0% to 100% in roughly 9.5 hours (9 hours 29 minutes mathematically, or ~10 hours including end-of-charge cell balancing)."
+    },
+    {
+      "q": "How fast does a Kia Sportage Plug-In Hybrid charge on Level 2 (240V)?",
+      "a": "At its 7.2 kW maximum AC onboard charger rate (achieved on a 30A–32A Level 2 station), the Sportage PHEV pulls 13.03 kWh from the wall at 89% efficiency and finishes a 0%–100% charge in roughly 1.81 hours (about 1 hour 50 minutes to 2 hours real-world). Using a 16A/240V portable cord (3.84 kW) finishes in 3.39 hours."
+    },
+    {
+      "q": "Does installing a 48A Level 2 charger charge the Sportage PHEV faster than a 32A charger?",
+      "a": "No. The Sportage Plug-In Hybrid's onboard AC-to-DC inverter is capped at 7.2 kW (~30A at 240V). A 48A (11.5 kW) wallbox automatically throttles down to 7.2 kW, delivering the exact same 1.8-hour charge time as a 32A unit—though a 40A/48A unit still future-proofs your garage if you later add a full BEV."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 on a Sportage Plug-In Hybrid?",
+      "a": "Because Level 2 is 89% efficient compared to 85% for 120V Level 1, Level 2 uses 4% less wall electricity (13.03 kWh vs. 13.65 kWh per full fill). At $0.17/kWh US average residential rates, that saves $0.10 per full charge—or $3.10 per 1,000 electric miles ($37.20/year)."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/kia-niro-phev-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/kia-niro-phev-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/kia-sorento-phev-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

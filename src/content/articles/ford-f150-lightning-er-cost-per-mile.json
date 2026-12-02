@@ -1,0 +1,203 @@
+{
+  "slug": "ford-f150-lightning-er-cost-per-mile",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/ford-f150-lightning-er-cost-per-mile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ford f-150 lightning extended range cost per mile",
+  "title": "Ford F-150 Lightning Extended Range Cost Per Mile & Monthly Charging Spend",
+  "seoTitle": "Ford F-150 Lightning ER Cost Per Mile & Monthly Charging Spend (2026)",
+  "metaDescription": "Ford F-150 Lightning Extended Range (131 kWh, 2.2 mi/kWh) runs $0.061–$0.271/mi across home TOU, apartment L2, and DCFC. Calculate your exact monthly spend.",
+  "excerpt": "See what the 131.0 kWh Ford F-150 Lightning Extended Range actually costs per mile after wall-to-wheel charging losses across home off-peak, apartment Level 2, and public fast chargers. Compare 1,000-mile monthly budgets, seasonal winter penalties, and hardware requirements for apartment or garage setups.",
+  "quickAnswer": "In mild 65°F–75°F weather, the Ford F-150 Lightning Extended Range (2.2 mi/kWh EPA) costs $0.061 per mile ($61.29 per 1,000 miles) on a $0.12/kWh home off-peak TOU plan, $0.087 per mile ($86.82 per month) at the $0.17/kWh US residential average, and $0.148 per mile ($148.11 per month) at a $0.29/kWh apartment shared Level 2 pedestal. Relying on $0.56/kWh peak public DC fast charging pushes costs to $0.271 per mile ($270.79 per 1,000 miles), more than double a 28 MPG gas vehicle at $3.45/gal.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a matte metallic blue electric full-size pickup truck parked in an American apartment covered carport at golden hour, plugged into a wall-mounted Level 2 J1772 charging cable, clean concrete stall, natural warm dusk lighting, crisp depth of field, zero text or logos",
+    "alt": "Electric full-size pickup truck plugged into an apartment carport Level 2 charger at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Real Wall-to-Wheel Math for the 131.0 kWh Extended Range Pack"
+    },
+    {
+      "type": "p",
+      "text": "Evaluating the **Ford F-150 Lightning Extended Range** strictly by its window-sticker **2.2 mi/kWh** (**45.5 kWh/100 mi**) understates what your electric meter actually bills. Every kilowatt-hour that enters the 131.0 kWh usable lithium-ion pack loses energy to onboard rectifier conversion, cable resistance, and battery thermal management before moving the wheels."
+    },
+    {
+      "type": "p",
+      "text": "Under our US benchmark charging efficiency model—**85% on Level 1 (120V)**, **89% on Level 2 (240V)**, and **94% on DC fast charging**—driving 100 mild-weather miles requires **45.45 kWh** at the battery, which pulls **51.07 kWh** from a Level 2 wall circuit or **53.48 kWh** from a standard 120V garage receptacle. At 48.36 wall kWh per 100 miles on DCFC, small differences in per-kWh tariffs compound quickly on a 6,500-pound truck."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Comparison: 28 MPG Sedan vs. Full-Size Pickup Reality",
+      "text": "Using the US benchmark of **$3.45/gal** regular gas, a **28 MPG** passenger car costs **$0.123/mi** (**$123.21 per 1,000 miles**), and a **48 MPG** hybrid costs **$0.072/mi** (**$71.88**). The Lightning ER beats the 28 MPG baseline on Home TOU (**$0.061/mi**) and US Residential Average (**$0.087/mi**), whereas a ~20 MPG gas F-150 at **$0.173/mi** (**$172.50/1,000 mi**) still costs more to fuel than an apartment shared Level 2 pedestal (**$0.148/mi**)."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile & Monthly Charging Spend Across All 6 US Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Because the Extended Range pack consumes roughly **45% to 59% more electricity per mile** than a compact crossover, your electricity tier dictates whether this truck saves money over gasoline or runs like a V8 work truck. The table below breaks down mild-weather (65°F–75°F) wall consumption, per-mile cost, and 1,000-mile and 1,200-mile monthly bills."
+    },
+    {
+      "type": "table",
+      "caption": "Ford F-150 Lightning Extended Range Cost Per Mile (Mild 65°F–75°F, 2.2 mi/kWh)",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff.",
+        "Wall kWh / 100 mi",
+        "Cost / Mile",
+        "1,000 mi / mo",
+        "1,200 mi / mo"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU (L2)", "$0.12", "89%", "51.07 kWh", "$0.061", "$61.29", "$73.54"],
+        ["US Residential Avg (L2)", "$0.17", "89%", "51.07 kWh", "$0.087", "$86.82", "$104.19"],
+        ["Home 120V Outlet (L1)", "$0.17", "85%", "53.48 kWh", "$0.091", "$90.91", "$109.09"],
+        ["Apartment Shared L2", "$0.29", "89%", "51.07 kWh", "$0.148", "$148.11", "$177.73"],
+        ["Public Curbside L2", "$0.34", "89%", "51.07 kWh", "$0.174", "$173.65", "$208.38"],
+        ["Public DCFC Off-Peak", "$0.39", "94%", "48.36 kWh", "$0.189", "$188.59", "$226.31"],
+        ["Public DCFC Peak", "$0.56", "94%", "48.36 kWh", "$0.271", "$270.79", "$324.95"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice the spread between **Home Off-Peak TOU ($61.29/month)** and **Public DCFC Peak ($270.79/month)** at 1,000 miles per month—a **$209.50 monthly swing** (**$2,514 annually**) for identical driving. Even dropping from peak DCFC ($0.56/kWh) to off-peak DCFC ($0.39/kWh) cuts **$82.20 per month** at 1,000 miles."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Climate Penalties: 95°F+ Summer Heat vs. 15°F–25°F Winter"
+    },
+    {
+      "type": "p",
+      "text": "Full-size pickup aerodynamics amplify seasonal energy penalties. In **hot summer A/C conditions (95°F+)**, a **13% efficiency penalty** (1.13x multiplier) drops real-world economy from 2.20 mi/kWh to **1.95 mi/kWh** (**57.71 wall kWh/100 mi** on Level 2). In **freezing winter conditions (15°F–25°F)**, cabin resistive/heat-pump heating, denser cold air, and battery thermal conditioning impose a **28% penalty** (1.28x multiplier), cutting real efficiency to **1.72 mi/kWh** (**65.37 wall kWh/100 mi** on Level 2)."
+    },
+    {
+      "type": "table",
+      "caption": "Seasonal Cost-Per-Mile & 1,000-Mile Monthly Bill Comparison (Lightning ER)",
+      "headers": [
+        "Charging Tier",
+        "Mild (2.20 mi/kWh)",
+        "Hot Summer 95°F+ (1.95 mi/kWh)",
+        "Freezing Winter 15°F–25°F (1.72 mi/kWh)"
+      ],
+      "rows": [
+        ["Home Off-Peak TOU ($0.12)", "$0.061/mi ($61.29/mo)", "$0.069/mi ($69.25/mo)", "$0.078/mi ($78.45/mo)"],
+        ["US Residential Avg ($0.17)", "$0.087/mi ($86.82/mo)", "$0.098/mi ($98.11/mo)", "$0.111/mi ($111.13/mo)"],
+        ["Apartment Shared L2 ($0.29)", "$0.148/mi ($148.11/mo)", "$0.167/mi ($167.36/mo)", "$0.190/mi ($189.58/mo)"],
+        ["Public DCFC Off-Peak ($0.39)", "$0.189/mi ($188.59/mo)", "$0.213/mi ($213.10/mo)", "$0.241/mi ($241.39/mo)"],
+        ["Public DCFC Peak ($0.56)", "$0.271/mi ($270.79/mo)", "$0.306/mi ($306.00/mo)", "$0.347/mi ($346.62/mo)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "During January cold snaps in northern states, relying exclusively on peak DCFC pushes a 1,000-mile month to **$346.62** (**$0.347/mi**). Preconditioning the cabin and battery while still plugged into Level 2 AC shifts that initial warm-up draw onto residential or apartment kilowatt-hours rather than highway DCFC rates."
+    },
+    {
+      "type": "h2",
+      "text": "Why 120V Level 1 Struggles With a 131.0 kWh Battery Pack"
+    },
+    {
+      "type": "p",
+      "text": "While the Lightning Extended Range supports up to **19.2 kW** AC charging on an 80-amp hardwired circuit (on dual-onboard-charger configurations) or **9.6 kW** on a standard 40A portable NEMA 14-50 setup, many apartment renters only see a standard **120V NEMA 5-15** wall outlet. On 120V at 12 amps continuous (**1.44 kW** input, **85% efficiency**), the truck nets roughly **1.22 kW** into the pack—delivering only **~2.7 miles of range per hour**."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Overnight L1 recovery cap:** A 10-hour overnight plug-in at 1.44 kW adds roughly **27 miles** of mild-weather range—barely enough for a 30-mile commute and insufficient in freezing winter.",
+        "**Full 20%–80% L1 timeline:** Replenishing **78.6 kWh** (20%–80%) on 120V requires approximately **64 hours** of continuous wall connection, leaving zero buffer for weekend trips.",
+        "**Shared apartment pedestal reach:** If your complex has shared J1772 pedestals blocked by adjacent spaces, a **40A heavy-duty 20-ft J1772 extension cable** (UL cable, IP66) lets you reach the pedestal without double-parking.",
+        "**Tire pressure leverage:** Heavy 3-ton electric pickups lose **4% to 8%** of range from underinflated tires; checking cold PSI weekly with a digital cordless inflator preserves up to 15–25 miles per full charge."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rule & Apartment 240V Outlets",
+      "text": "Under National Electrical Code (NEC) continuous-load rules, an EVSE cannot draw more than **80% of a circuit's breaker rating**. A **50A NEMA 14-50** dryer/garage outlet safely supports **40A continuous (9.6 kW)**, whereas an **80A** circuit is required for **19.2 kW** charging. When plugging a portable dual-voltage charger (16A–40A adjustable) into older apartment garage receptacles, dial amperage down to **24A or 32A** if the breaker rating is unverified, and confirm any Tesla Destination Charger adapter is rated for **48A / 250V AC (UL 2251)**."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment & Home Hardware Setup Steps to Cut Per-Mile Cost"
+    },
+    {
+      "type": "p",
+      "text": "Optimizing your Lightning ER charging bill comes down to locking in sub-$0.20/kWh Level 2 access wherever possible and keeping a UL-certified adapter kit in the Mega Power Frunk for occasional road corridors. Follow this sequence to minimize your monthly spend:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit utility TOU & apartment sub-metering",
+          "text": "Check whether your electric utility offers an EV time-of-use schedule near $0.12/kWh overnight, or ask property management about Right-to-Charge dedicated sub-metering instead of $0.34+/kWh public L2."
+        },
+        {
+          "name": "Deploy a dual-voltage 16A–40A portable J1772 EVSE",
+          "text": "Carry a dual-voltage portable charger with swappable NEMA 5-15 (120V) and NEMA 14-50 (240V) plugs so you can take advantage of any 240V outlet without over-drawing shared circuits."
+        },
+        {
+          "name": "Add NACS-to-J1772 and NACS-to-CCS1 adapters",
+          "text": "Keep a 48A UL 2251 Tesla-to-J1772 AC adapter for apartment Destination Chargers and a UL 2252 NACS-to-CCS1 DC adapter (500A / 1000V) to access lower off-peak Tesla V3/V4 Supercharger tariffs."
+        },
+        {
+          "name": "Program departure preconditioning on AC power",
+          "text": "Set FordPass departure times while plugged into AC so cabin and battery heating draw from $0.12–$0.29/kWh wall power rather than eating into highway range."
+        },
+        {
+          "name": "Maintain exact door-jamb tire PSI",
+          "text": "Check cold tire pressure monthly with a digital cordless inflator rated up to 150 PSI to avoid the 4%–8% rolling-resistance penalty common on heavy pickup tires."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should You Pair Apartment L2 With a Public DCFC Plan?"
+    },
+    {
+      "type": "p",
+      "text": "If your apartment complex lacks 240V garage outlets and your nearest curbside Level 2 costs $0.34/kWh, combining free workplace Level 2 or off-peak DCFC ($0.38–$0.42/kWh with a network membership) can beat retail curbside L2 on both time and total cost. Before committing to a paid charging pass or installing hardware, run your commute mileage and local utility tariff through our [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact local $/kWh rate, climate zone, and monthly truck mileage into our **EV Cost-Per-Mile Calculator** or compare apartment L2 against public fast charging in seconds."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge a Ford F-150 Lightning Extended Range from 0% to 100% at home?",
+      "a": "Charging the full 131.0 kWh usable battery on a Level 2 home charger (89% charging efficiency) draws 147.19 kWh from your utility meter. At the $0.17/kWh US residential average, a full 0%–100% charge costs $25.02; on a $0.12/kWh overnight off-peak TOU plan, that same full charge drops to $17.66."
+    },
+    {
+      "q": "Can an apartment renter rely on a 120V Level 1 outlet for a Lightning Extended Range?",
+      "a": "Only for very short daily commutes under 25 miles. Because a 120V 12A outlet delivers 1.44 kW at 85% efficiency (~1.22 kW to the battery), it adds roughly 2.7 miles of mild-weather range per hour and requires about 64 hours for a 20%–80% fill—meaning you will still need apartment Level 2 or weekly DC fast charging for longer drives."
+    },
+    {
+      "q": "Why does my Ford F-150 Lightning Extended Range cost more per mile in freezing winter weather?",
+      "a": "At 15°F–25°F, dense cold air, battery thermal conditioning, and cabin heating impose an estimated 28% energy penalty (1.28x multiplier), lowering real-world economy from 2.20 mi/kWh to 1.72 mi/kWh. At $0.17/kWh residential power, your cost rises from $0.087/mi in mild weather to $0.111/mi in winter."
+    },
+    {
+      "q": "What adapters does a Lightning Extended Range need for Tesla Superchargers and apartment Destination Chargers?",
+      "a": "Because the Lightning uses a native CCS1/J1772 port, you need two separate adapters: a UL 2252-compliant NACS-to-CCS1 DC adapter (rated up to 500A / 1000V DC) for V3/V4 Tesla Superchargers, and a NACS-to-J1772 AC adapter (48A / 250V AC) for Tesla Wall Connectors at apartments or hotels."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/ford-f150-lightning-sr-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/hyundai-ioniq-5-lr-rwd-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/hyundai-ioniq-5-awd-fast-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

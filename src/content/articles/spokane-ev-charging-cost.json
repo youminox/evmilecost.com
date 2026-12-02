@@ -1,0 +1,278 @@
+{
+  "slug": "spokane-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/spokane-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost spokane wa",
+  "title": "EV Charging Cost in Spokane, WA: Home vs. Public",
+  "seoTitle": "Spokane, WA EV Charging Cost: Avista Rates vs. Public DCFC",
+  "metaDescription": "Spokane EV charging drops to $0.025/mi ($24.97/mo) on Avista TOU vs. $0.136/mi DCFC and $4.25/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Avista Utilities' hydro-powered $0.08/kWh TOU and $0.11/kWh residential tariffs pair with steep $4.25/gal Washington gas to give Spokane EV and PHEV drivers massive savings. Review winter cold impacts, Washington Right-to-Charge laws, and I-90 fast-charging math.",
+  "quickAnswer": "Powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Spokane, WA costs just $24.97/mo ($0.0250/mi) on Avista Utilities' $0.08/kWh off-peak TOU rate or $34.33/mo ($0.0343/mi) on $0.11/kWh standard residential Level 2—saving $117.46 to $126.82/mo versus $4.25/gal Washington gasoline ($151.79/mo at 28 MPG). Apartment shared Level 2 ($0.23/kWh) costs $71.79/mo, and even $0.46/kWh public DCFC ($135.93/mo) beats gas in mild weather before winter cold (+28%) lifts it to $173.99/mo.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Clear morning photograph of a silver electric SUV charging at a Level 2 pedestal outside a modern Pacific Northwest brick-and-timber apartment building in Spokane, Washington, frosted pine trees and light snow along the curb, crisp winter sunlight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric SUV charging at a Level 2 pedestal outside a Spokane, Washington apartment building"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Avista Utilities Rates vs. $4.25/gal Spokane Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Spokane combines one of the widest electricity-to-gasoline spreads in the United States. **Avista Utilities** supplies hydro-dominant residential electricity at **$0.11/kWh** standard and **$0.08/kWh** overnight off-peak Time-of-Use (TOU), while Inland Northwest regular gasoline averages **$4.25/gal**—putting a **28 MPG gas car at $0.1518/mi ($151.79 per 1,000 miles)** and a **48 MPG hybrid at $0.0885/mi ($88.54/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "After applying real **wall-to-wheel charging efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DC fast chargers), a benchmark **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** (L1), **312.1 wall kWh** (L2), or **295.5 wall kWh** (DCFC). Plugging in overnight on Avista TOU costs **$24.97/mo**—under 17% of local 28 MPG gasoline costs."
+    },
+    {
+      "type": "h2",
+      "text": "Spokane EV Charging Cost by Tier and Freezing Winter Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Spokane's **15°F–25°F** winter stretches add **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) for cabin heating and cold battery conditioning. Because local gas sits at `$4.25/gal`, all AC tiers—and even mild-weather `$0.46/kWh` public DCFC—beat gasoline, though freezing winter weather flips walk-up DCFC to **$173.99/mo** (`$22.20/mo` above gas)."
+    },
+    {
+      "type": "table",
+      "caption": "Spokane, WA 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Avista / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "Freezing Winter 1.28x ($/mi | $/mo)",
+        "Mild Savings vs. $4.25/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.11/kWh (85%)",
+          "326.8 kWh",
+          "$0.0360/mi | $35.95/mo",
+          "$0.0460/mi | $46.02/mo",
+          "Saves $115.84/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Avista)",
+          "$0.08/kWh (89%)",
+          "312.1 kWh",
+          "$0.0250/mi | $24.97/mo",
+          "$0.0320/mi | $31.96/mo",
+          "Saves $126.82/mo"
+        ],
+        [
+          "Home L2 Standard Res",
+          "$0.11/kWh (89%)",
+          "312.1 kWh",
+          "$0.0343/mi | $34.33/mo",
+          "$0.0439/mi | $43.94/mo",
+          "Saves $117.46/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.23/kWh (89%)",
+          "312.1 kWh",
+          "$0.0718/mi | $71.79/mo",
+          "$0.0919/mi | $91.89/mo",
+          "Saves $80.00/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.1061/mi | $106.12/mo",
+          "$0.1358/mi | $135.83/mo",
+          "Saves $45.67/mo"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.1153/mi | $115.25/mo",
+          "$0.1475/mi | $147.52/mo",
+          "Saves $36.54/mo"
+        ],
+        [
+          "Local Public DC Fast Charging",
+          "$0.46/kWh (94%)",
+          "295.5 kWh",
+          "$0.1359/mi | $135.93/mo",
+          "$0.1740/mi | $173.99/mo",
+          "Saves $15.86/mo (Costs +$22.20 winter)"
+        ],
+        [
+          "28 MPG Gas / 48 MPG Hybrid ($4.25/gal)",
+          "—",
+          "—",
+          "$0.1518/mi | $151.79/mo (Hybrid $88.54)",
+          "$151.79/mo (Hybrid $88.54)",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "High Gas Parity Cushion: $0.486/kWh L2 vs. $0.514/kWh DCFC",
+      "text": "With **$4.25/gal** gas putting a 28 MPG sedan at **$151.79/mo**, a Model Y Long Range breaks even at **$0.486/kWh** on Level 2 and **$0.514/kWh** on DC fast charging. In mild weather, even **$0.46/kWh** public DCFC (`$135.93/mo`) saves **$15.86/mo** over gas—though **1.28x freezing winter** weather flips walk-up DCFC to **$173.99/mo** (`$22.20/mo` over gas), while Avista TOU stays at **$31.96/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Economics in Spokane"
+    },
+    {
+      "type": "p",
+      "text": "On Avista's `$0.08/kWh` TOU tariff, a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) costs **$21.92/mo** (`$0.0219/mi`) and a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) runs **$40.86/mo**—saving over **$110/mo** against gasoline. Unlike lower-gas cities, Spokane's `$4.25/gal` pump price gives PHEV drivers an unusually high Level 2 electric break-even: **$0.289/kWh** for a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = `$0.1118/mi`) and **$0.291/kWh** for a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.0817/mi`). That means **$0.23/kWh** apartment Level 2 stays cheaper than burning gasoline for both PHEVs."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular EVs & PHEVs in Spokane (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Avista TOU ($0.08)",
+        "Residential ($0.11)",
+        "Apartment L2 ($0.23)",
+        "Public DCFC ($0.46)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$21.92/mo ($0.0219/mi)",
+          "$30.15/mo ($0.0301/mi)",
+          "$63.03/mo ($0.0630/mi)",
+          "$119.36/mo ($0.1194/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$24.97/mo ($0.0250/mi)",
+          "$34.33/mo ($0.0343/mi)",
+          "$71.79/mo ($0.0718/mi)",
+          "$135.93/mo ($0.1359/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$26.44/mo ($0.0264/mi)",
+          "$36.35/mo ($0.0364/mi)",
+          "$76.01/mo ($0.0760/mi)",
+          "$143.93/mo ($0.1439/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$29.00/mo ($0.0290/mi)",
+          "$39.87/mo ($0.0399/mi)",
+          "$83.36/mo ($0.0834/mi)",
+          "$157.86/mo ($0.1579/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$40.86/mo ($0.0409/mi)",
+          "$56.18/mo ($0.0562/mi)",
+          "$117.47/mo ($0.1175/mi)",
+          "$222.44/mo ($0.2224/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.1118/mi)",
+          "$31.00/mo ($0.0310/mi)",
+          "$42.62/mo ($0.0426/mi)",
+          "$89.11/mo (beats gas)",
+          "Gas ($111.84/mo) cheaper above $0.289/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0817/mi)",
+          "$22.47/mo ($0.0225/mi)",
+          "$30.90/mo ($0.0309/mi)",
+          "$64.61/mo (beats gas)",
+          "Gas ($81.73/mo) cheaper above $0.291/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Washington Right-to-Charge Laws, Apartment Renters & Winter Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Condo and HOA homeowners in Kendall Yards, South Hill, and Spokane Valley are backed by **Washington RCW 64.34.395 and RCW 64.90.513**, which establish Right-to-Charge rules prohibiting associations from unreasonably blocking EV charger installations. Apartment renters who switch from `$0.46/kWh` fast stations to `$0.23/kWh` shared garage Level 2 save **$64.14/mo** (`$82.10/mo` in winter)—and even a 120V garage outlet at `$0.11/kWh` costs only **$35.95/mo**. Review statewide EV fees and incentives in our [Washington EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/washington-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Caps & Winter-Grade Hardware Specs",
+      "text": "Cold garages amplify voltage-drop risks, so strictly observe **NEC 80% continuous load limits**: **12A max** on a 15A 120V circuit, **24A max** on a 30A 240V dryer outlet, and **40A max** on a 50A NEMA 14-50 receptacle. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** with swappable **NEMA 5-15 and 14-50 plugs** handles icy driveways cleanly. For I-90 corridor travel across Snoqualmie Pass or east into Idaho, CCS1 vehicles should pack a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** for Tesla V3/V4 Superchargers, while NACS drivers using downtown ChargePoint, Blink, or FLO stalls should carry an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**. See our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "4 Moves to Maximize Spokane EV Fuel Savings"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lock in Avista $0.08/kWh TOU:** Dropping from `$0.11/kWh` flat residential (`$34.33/mo`) to overnight TOU (`$24.97/mo`) saves `$9.36/mo` (`$112/yr`) with zero hardware changes.",
+        "**Grab a 25% DCFC pass for winter highway drives:** On `$0.46/kWh` DCFC, a **$7/mo** pass saves **$0.115/kWh** (`~$0.345/kWh` net), breaking even at **60.9 wall kWh/mo** (~**1.27 Model Y 20%–80% sessions** of 47.9 wall kWh) and keeping winter fast charging below `$4.25/gal` gas.",
+        "**Plug in PHEVs at $0.23/kWh apartment L2:** Unlike low-gas states, Spokane's `$4.25/gal` gas means both RAV4 Prime (`$0.0891/mi`) and Prius Prime (`$0.0646/mi`) still save money on apartment Level 2.",
+        "**Compare Northwest markets:** See Puget Sound and West Coast rates in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Avista off-peak TOU or confirm apartment L2 metering",
+          "text": "Schedule charging overnight to pay $0.08/kWh at home or verify $0.23/kWh shared pedestal rates before using public DCFC."
+        },
+        {
+          "name": "Use Washington RCW 64.34.395 / 64.90.513 for HOA charger approval",
+          "text": "Provide NEC 80%-compliant circuit calculations and UL/IP65 equipment specs when requesting a deeded-space outlet."
+        },
+        {
+          "name": "Precondition on wall power before freezing winter trips",
+          "text": "Warming the pack while plugged in reduces the 22%–28% cold penalty along I-90 and US-2."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Spokane EV or PHEV Numbers"
+    },
+    {
+      "type": "cta",
+      "text": "Enter your Avista rate tier and winter mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Avista home EV charging cost in Spokane?",
+      "a": "At 89% Level 2 efficiency (312.1 wall kWh per 1,000 miles), a 3.6 mi/kWh Model Y Long Range costs $24.97/mo ($0.0250/mi) on Avista's $0.08/kWh TOU plan and $34.33/mo ($0.0343/mi) on $0.11/kWh standard residential—saving $117 to $127/mo versus $4.25/gal gas."
+    },
+    {
+      "q": "Does Washington's Right-to-Charge law apply in Spokane?",
+      "a": "Yes. Washington RCW 64.34.395 and RCW 64.90.513 protect condominium and HOA homeowners in Spokane from unreasonable association bans on installing Level 1 or Level 2 chargers in dedicated parking spots."
+    },
+    {
+      "q": "Is public DC fast charging still cheaper than gas in Spokane?",
+      "a": "In mild weather, yes: $0.46/kWh public DCFC costs $135.93/mo, saving $15.86/mo compared to $4.25/gal gas ($151.79/mo at 28 MPG). However, a 1.28x freezing winter penalty lifts walk-up DCFC to $173.99/mo unless you use a 25% discount pass."
+    },
+    {
+      "q": "Should Spokane PHEV drivers charge at a $0.23/kWh apartment charger?",
+      "a": "Yes. Because local gasoline costs $4.25/gal, L2 break-even sits at $0.289/kWh for a 38 MPG RAV4 Prime and $0.291/kWh for a 52 MPG Prius Prime—making $0.23/kWh apartment L2 cheaper per mile than gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/tacoma-ev-charging-cost/",
+    "/city-ev-charging-costs/shreveport-ev-charging-cost/",
+    "/city-ev-charging-costs/huntsville-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

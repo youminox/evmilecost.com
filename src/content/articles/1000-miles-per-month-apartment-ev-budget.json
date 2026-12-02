@@ -1,0 +1,260 @@
+{
+  "slug": "1000-miles-per-month-apartment-ev-budget",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/1000-miles-per-month-apartment-ev-budget/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "1000 miles per month ev charging cost apartment",
+  "title": "1,000 Miles/Month EV Charging Budget Without a Home Charger",
+  "seoTitle": "1,000 Miles/Month Apartment EV Budget: Monthly Fuel & Winter Math",
+  "metaDescription": "1,000 miles/month in a US apartment EV runs $53–$165/mo ($0.053–$0.165/mi) vs. $123 gas. Test your charging mix in our Home vs. Public Charging Comparator.",
+  "excerpt": "Build a line-by-line monthly EV charging budget for the US average of 1,000 miles per month without a private driveway wallbox. Account for charging losses, DCFC membership fees, winter climate reserves, idle penalties, and apartment spot surcharges.",
+  "quickAnswer": "At the US average of 1,000 miles/month (~231 miles/week), a 3.6 mi/kWh electric SUV stores 277.8 kWh—billing 312.1 kWh on Level 2 (89% eff.) or 295.5 kWh on DCFC (94% eff.). Monthly fuel costs span $53.06 ($0.053/mi) at residential $0.17/kWh L2, $90.51 ($0.091/mi) at a $0.29/kWh apartment garage pedestal, $115.25 ($0.115/mi) on off-peak $0.39/kWh DCFC, and $165.48 ($0.165/mi) on peak $0.56/kWh DCFC—versus $123.21/month for a 28 MPG gas car.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic twilight photograph of a sleek silver electric SUV parked inside an open-air multi-family US apartment carport beside a wall-mounted Level 2 charging station with soft warm architectural lighting on painted concrete stalls, eye-level wide shot, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Silver electric SUV parked at a wall-mounted Level 2 charger inside a US apartment carport at twilight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Line-Item Monthly Fuel Budget at 1,000 Miles/Month"
+    },
+    {
+      "type": "p",
+      "text": "Driving **1,000 miles per month** (~33 miles/day, or ~231 miles/week) mirrors the typical US passenger vehicle average—and serves as the baseline for comparing apartment EV costs against a **28 MPG gas car ($123.21/mo at $3.45/gal)** and a **48 MPG hybrid ($71.88/mo)**. In a **3.6 mi/kWh** electric crossover, 1,000 miles demands **277.8 kWh stored** inside the battery pack."
+    },
+    {
+      "type": "p",
+      "text": "Real apartment budgets fail when drivers multiply miles by utility rates without adding **wall-to-wheel charging losses** (**326.8 billed kWh** at 85% L1, **312.1 billed kWh** at 89% L2, **295.5 billed kWh** at 94% DCFC), **membership fees**, or **seasonal climate buffers**. Below is your complete mild-weather budget across every common renter tier."
+    },
+    {
+      "type": "table",
+      "caption": "1,000 Miles/Month Apartment EV Line-Item Budget (3.6 mi/kWh SUV, Mild 65°F–75°F Weather)",
+      "headers": [
+        "Charging Plan / Routine",
+        "Base Rate",
+        "Monthly Fee",
+        "Billed kWh (Eff.)",
+        "Total Monthly Spend",
+        "Effective $/Mi",
+        "Max EV Spot Rent Break-Even*"
+      ],
+      "rows": [
+        [
+          "Home Residential Avg L2 (Benchmark)",
+          "$0.17/kWh",
+          "$0.00",
+          "312.1 (89%)",
+          "$53.06/mo",
+          "$0.053/mi",
+          "Saves $70.15/mo vs. gas"
+        ],
+        [
+          "50% Free Work L2 + 50% Off-Peak DCFC",
+          "$0.00 / $0.39",
+          "$0.00",
+          "147.8 paid (94%)",
+          "$57.62/mo",
+          "$0.058/mi",
+          "Saves $65.59/mo vs. gas"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh",
+          "$0.00",
+          "312.1 (89%)",
+          "$90.51/mo",
+          "$0.091/mi",
+          "Up to $32.70/mo vs. gas"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34/kWh",
+          "$0.00",
+          "312.1 (89%)",
+          "$106.12/mo",
+          "$0.106/mi",
+          "Saves $17.09/mo vs. gas"
+        ],
+        [
+          "Public DCFC Off-Peak (No Fee)",
+          "$0.39/kWh",
+          "$0.00",
+          "295.5 (94%)",
+          "$115.25/mo",
+          "$0.115/mi",
+          "Saves $7.96/mo vs. gas"
+        ],
+        [
+          "Tesla Membership (Non-Tesla)",
+          "$0.38/kWh",
+          "$12.99",
+          "295.5 (94%)",
+          "$125.28/mo",
+          "$0.125/mi",
+          "Costs $2.07/mo over gas"
+        ],
+        [
+          "EVgo PlusMAX (6 Sessions)",
+          "$0.39/kWh",
+          "$12.99",
+          "295.5 (94%)",
+          "$128.24/mo",
+          "$0.128/mi",
+          "Costs $5.03/mo over gas"
+        ],
+        [
+          "Electrify America Pass+",
+          "$0.42/kWh",
+          "$7.00",
+          "295.5 (94%)",
+          "$131.11/mo",
+          "$0.131/mi",
+          "Costs $7.90/mo over gas"
+        ],
+        [
+          "Public DCFC Peak (Pay-As-You-Go)",
+          "$0.56/kWh",
+          "$0.00",
+          "295.5 (94%)",
+          "$165.48/mo",
+          "$0.165/mi",
+          "Costs $42.27/mo over gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "*Note: If an apartment complex charges a monthly surcharge for a dedicated EV-ready parking bay billed at **$0.29/kWh**, paying more than **$32.70/month** in extra parking rent pushes your total above a **$123.21/month** 28 MPG gas budget (though convenience versus sitting at DCFC stalls still holds real value)."
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Reserve: Summer A/C & Winter Heating Multipliers"
+    },
+    {
+      "type": "p",
+      "text": "If you budget a flat **$115/month** all year based on April mild weather, July heat waves and January freezes will blow up your transportation category. Under our US climate benchmarks, **95°F+ summer A/C (1.13x)** and **15°F–25°F freezing winter heat (1.28x)** directly scale billed kWh:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Hot Summer (95°F+, 1.13x):** Off-peak DCFC ($0.39/kWh) increases from **$115.25** to **$130.24/month** (334.0 billed kWh), while peak DCFC ($0.56/kWh) jumps from **$165.48** to **$187.01/month**. Apartment L2 ($0.29/kWh) rises modestly to **$102.28/month**.",
+        "**Freezing Winter (15°F–25°F, 1.28x):** Off-peak DCFC climbs to **$147.52/month** (378.3 billed kWh), while peak DCFC reaches **$211.82/month ($0.212/mi)**. Apartment L2 ($0.29/kWh) rises to **$115.86/month**—making covered garage charging **$95.96/month cheaper** than peak winter DCFC."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Vehicle Efficiency Shifts Your 1,000-Mile Budget"
+    },
+    {
+      "type": "p",
+      "text": "Picking an aerodynamic sedan over a boxy three-row SUV or truck lowers every public charging bill by 25%–30% without changing your routine:"
+    },
+    {
+      "type": "table",
+      "caption": "1,000 Miles/Month Cost by Vehicle Efficiency Class (Mild Weather)",
+      "headers": [
+        "Vehicle Efficiency Class",
+        "Stored kWh / 1,000 Mi",
+        "Apt Garage L2 ($0.29, 89%)",
+        "DCFC Off-Peak ($0.39, 94%)",
+        "DCFC Peak ($0.56, 94%)"
+      ],
+      "rows": [
+        [
+          "Compact EV Sedan (4.1 mi/kWh)",
+          "243.9 kWh",
+          "$79.48/mo ($0.079/mi)",
+          "$101.20/mo ($0.101/mi)",
+          "$145.30/mo ($0.145/mi)"
+        ],
+        [
+          "Benchmark Crossover SUV (3.6 mi/kWh)",
+          "277.8 kWh",
+          "$90.51/mo ($0.091/mi)",
+          "$115.25/mo ($0.115/mi)",
+          "$165.48/mo ($0.165/mi)"
+        ],
+        [
+          "Heavy AWD SUV / EV Truck (3.0 mi/kWh)",
+          "333.3 kWh",
+          "$108.61/mo ($0.109/mi)",
+          "$138.30/mo ($0.138/mi)",
+          "$198.58/mo ($0.199/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Budget a $15–$25 Idle-Fee & Session-Fee Guardrail",
+      "text": "Public networks commonly assess **$0.25–$1.00/minute** idle penalties 5 to 10 minutes after charging finishes. Just two 20-minute dining delays per month at a **$0.50/min** urban pedestal add **$20.00/month**—erasing the entire savings of a fast-charging membership or pushing a **$90.51/mo** apartment L2 budget past **$110/mo**. Review [shared garage fee structures](/apartment-ev-charging-guides/apartment-shared-garage-ev-charging-etiquette-and-fees/) before leaving your car unattended."
+    },
+    {
+      "type": "h2",
+      "text": "EV-Ready Parking Spot Premiums: Maximum Break-Even Rent"
+    },
+    {
+      "type": "p",
+      "text": "Property managers increasingly market reserved EV-ready stalls for an extra **$35 to $100/month** on top of base garage rent. At **1,000 miles/month**, compare that fee against your actual alternative. If the stall bills **$0.29/kWh ($90.51/mo)**, adding a **$35/month** parking premium totals **$125.51/month**—matching a 28 MPG gas car (**$123.21/mo**) while costing **$40/month less** than **$0.56/kWh** peak DC fast charging (**$165.48/mo**) and reclaiming roughly three hours of monthly waiting time. Paying **$75–$100/month** extra for the spot, however, pushes total spend to **$165.51–$190.51/month**, erasing your fuel advantage over off-peak DCFC (**$115.25/mo**)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Structure a Sub-$100/Month 1,000-Mile Renter Budget"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Target a 50/50 Level 2 and Off-Peak DCFC Split",
+          "text": "Covering half your miles on grocery, gym, or [curbside Level 2 poles](/apartment-ev-charging-guides/curbside-street-ev-charging-cost-guide/) ($0.25–$0.34/kWh) and half on **$0.39/kWh** off-peak DCFC keeps mild-weather spend around **$96–$110/month**—or **$57.62/month** if you capture free workplace L2."
+        },
+        {
+          "name": "Audit Membership Break-Even Before Subscribing",
+          "text": "At 295.5 billed DCFC kWh/month, **EA Pass+ ($7/mo)** saves **$34.37/month** vs. $0.56/kWh peak, and **EVgo PlusMAX ($12.99/mo)** saves **$40.23/month** vs. $0.55/kWh + $0.99/session—but cancel the pass during months when road trips or workplace L2 drop your DCFC usage below ~100 kWh."
+        },
+        {
+          "name": "Carry Backup AC Hardware for Shared or Basement Outlets",
+          "text": "Keep a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)**, a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66)**, and a **Public J1772-to-NACS Charger Lock Ring (2-Pack, Mechanical Lock, Reinforced Polymer)** in your trunk so blocked stalls or garage outlets stay usable."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Dial in your exact vehicle mi/kWh, seasonal climate mix, and apartment garage rate inside our **Home vs. Public Charging Comparator** or **EV Cost-Per-Mile Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the realistic monthly EV charging budget for 1,000 miles/month in an apartment?",
+      "a": "Expect $90.51/month ($0.091/mi) on a $0.29/kWh apartment garage L2 pedestal, $106.12/month ($0.106/mi) on $0.34/kWh public L2, or $115.25/month ($0.115/mi) on off-peak $0.39/kWh DCFC in a 3.6 mi/kWh SUV. Using peak $0.56/kWh DCFC without a plan raises spend to $165.48/month."
+    },
+    {
+      "q": "How much extra should I budget for winter EV charging at 1,000 miles/month?",
+      "a": "In 15°F–25°F freezing weather (1.28x energy multiplier), billed DCFC energy jumps from 295.5 kWh to 378.3 kWh—adding $32.27/month on off-peak $0.39/kWh DCFC ($147.52/mo total) or $25.35/month on $0.29/kWh apartment L2 ($115.86/mo total)."
+    },
+    {
+      "q": "Is a $40/month EV-ready apartment parking fee worth paying for 1,000 miles/month?",
+      "a": "Compare total cost plus time saved: $0.29/kWh electricity ($90.51/mo) plus a $40/mo parking premium equals $130.51/month—about $15.26/mo more than off-peak DCFC ($115.25/mo), yet $34.97/mo cheaper than peak DCFC ($165.48/mo) while saving 2+ hours of station waiting each month."
+    },
+    {
+      "q": "Why does a PHEV struggle to save money at 1,000 miles/month on apartment L2 pedestals?",
+      "a": "At $0.29/kWh and 89% efficiency, a 2.9 mi/kWh PHEV SUV pays $0.112/mile for electricity—more than the $0.091/mile cost of burning $3.45/gal regular gasoline in hybrid mode, so PHEV renters only save with free or sub-$0.22/kWh outlets."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "nacs-charger-lock-ring-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/apartment-basement-parking-wifi-and-cell-signal-issues/",
+    "/apartment-ev-charging-guides/stopping-ev-charger-theft-in-shared-apartments/",
+    "/apartment-ev-charging-guides/should-you-pay-extra-for-an-ev-ready-apartment-spot/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

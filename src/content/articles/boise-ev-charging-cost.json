@@ -1,0 +1,278 @@
+{
+  "slug": "boise-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/boise-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost boise id",
+  "title": "EV Charging Cost in Boise, ID: Home vs. Public",
+  "seoTitle": "Boise, ID EV Charging Cost: Idaho Power Rates vs. Public",
+  "metaDescription": "Boise EV charging drops to $0.028/mi ($28.09/mo) on Idaho Power TOU vs. $0.133/mi DCFC & $3.55/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Hydro-backed Idaho Power tariffs keep Boise home EV charging at $0.09/kWh off-peak and $0.11/kWh standard residential—under a quarter of $3.55/gal Treasure Valley gasoline. Compare apartment Level 2 rates, freezing winter heating loads, and I-84 fast-charging costs.",
+  "quickAnswer": "Driving 1,000 miles per month in Boise, ID in a 3.6 mi/kWh Tesla Model Y Long Range AWD costs $28.09/mo ($0.0281/mi) on Idaho Power's $0.09/kWh off-peak Time-of-Use schedule or $34.33/mo ($0.0343/mi) on $0.11/kWh standard residential Level 2—saving $92.46 to $98.70/mo over $3.55/gal local gas ($126.79/mo at 28 MPG). Apartment shared Level 2 ($0.23/kWh) runs $71.79/mo ($0.0718/mi), whereas $0.45/kWh public DCFC climbs to $132.98/mo mild and $170.21/mo in freezing winter cold.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Crisp winter afternoon photograph of a blue electric crossover plugged into a residential Level 2 garage wall charger in Boise, Idaho, snow-dusted Boise Foothills visible down a quiet suburban street, clear high-desert sky, natural daylight, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Blue electric crossover charging at a residential garage in Boise, Idaho with snow-dusted foothills behind"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Idaho Power Electricity Rates vs. $3.55/gal Boise Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "Thanks to heavy Snake River hydroelectric generation, **Idaho Power** delivers some of the lowest residential electricity rates in the Mountain West: **$0.11/kWh** on standard residential service and **$0.09/kWh** during overnight off-peak Time-of-Use (TOU) windows. Meanwhile, Treasure Valley regular unleaded hovers around **$3.55/gal**, putting a **28 MPG gas sedan at $0.1268/mi ($126.79 per 1,000 miles)** and a **48 MPG hybrid at $0.0740/mi ($73.96/mo)**."
+    },
+    {
+      "type": "p",
+      "text": "Every kilowatt-hour pulled from a Boise outlet loses energy between the meter and battery cells: **15% loss (85% efficiency)** on a 120V Level 1 plug, **11% loss (89% efficiency)** on 240V Level 2, and **6% loss (94% efficiency)** on DC fast chargers. For a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles), you actually purchase **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, or **295.5 wall kWh** on DCFC. Even after those losses, Idaho Power overnight TOU fuels 1,000 miles for **$28.09/mo**—78% cheaper than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Boise EV Charging Cost by Tier and Freezing Winter Penalty"
+    },
+    {
+      "type": "p",
+      "text": "Winter inversions and **15°F–25°F** mornings across Boise, Meridian, and Eagle force battery packs and cabin heat pumps to work harder, adding **22% to 28%** (`1.28x` Freezing Winter Heat benchmark) to monthly energy draw. Even with a full 28% winter hit, residential and apartment Level 2 charging in Boise stays comfortably below `$3.55/gal` gasoline, while un-discounted `$0.45/kWh` DC fast charging jumps to **$170.21/mo**—**$43.42/mo pricier than gas**."
+    },
+    {
+      "type": "table",
+      "caption": "Boise, ID 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (Idaho Power / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "Freezing Winter 1.28x ($/mi | $/mo)",
+        "Mild Savings vs. $3.55/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.11/kWh (85%)",
+          "326.8 kWh",
+          "$0.0360/mi | $35.95/mo",
+          "$0.0460/mi | $46.02/mo",
+          "Saves $90.84/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU (Idaho Power)",
+          "$0.09/kWh (89%)",
+          "312.1 kWh",
+          "$0.0281/mi | $28.09/mo",
+          "$0.0360/mi | $35.96/mo",
+          "Saves $98.70/mo"
+        ],
+        [
+          "Home L2 Standard Res",
+          "$0.11/kWh (89%)",
+          "312.1 kWh",
+          "$0.0343/mi | $34.33/mo",
+          "$0.0439/mi | $43.94/mo",
+          "Saves $92.46/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.23/kWh (89%)",
+          "312.1 kWh",
+          "$0.0718/mi | $71.79/mo",
+          "$0.0919/mi | $91.89/mo",
+          "Saves $55.00/mo"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89%)",
+          "312.1 kWh",
+          "$0.1061/mi | $106.12/mo",
+          "$0.1358/mi | $135.83/mo",
+          "Saves $20.67/mo"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94%)",
+          "295.5 kWh",
+          "$0.1153/mi | $115.25/mo",
+          "$0.1475/mi | $147.52/mo",
+          "Saves $11.54/mo"
+        ],
+        [
+          "Local Public DC Fast Charging",
+          "$0.45/kWh (94%)",
+          "295.5 kWh",
+          "$0.1330/mi | $132.98/mo",
+          "$0.1702/mi | $170.21/mo",
+          "Costs $6.19/mo more"
+        ],
+        [
+          "28 MPG Gas / 48 MPG Hybrid ($3.55/gal)",
+          "—",
+          "—",
+          "$0.1268/mi | $126.79/mo (Hybrid $73.96)",
+          "$126.79/mo (Hybrid $73.96)",
+          "Baseline"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Boise Gas Parity Threshold: $0.406/kWh on L2 vs. $0.429/kWh on DCFC",
+      "text": "Against **$3.55/gal** regular gas (`$126.79/mo` at 28 MPG), a 3.6 mi/kWh Model Y breaks even at **$0.406/kWh** on Level 2 and **$0.429/kWh** on DC fast charging. Un-discounted **$0.45/kWh** public DCFC (`$132.98/mo` mild, **$170.21/mo** in freezing winter) sits **$6.19 to $43.42/mo above gasoline**—whereas Idaho Power `$0.09/kWh` TOU stays at **$28.09–$35.96/mo** all year."
+    },
+    {
+      "type": "h2",
+      "text": "Multi-Vehicle BEV & PHEV Economics Across Boise"
+    },
+    {
+      "type": "p",
+      "text": "Efficiency spreads matter most when you rely on **$0.23/kWh** apartment garages or **$0.45/kWh** I-84 corridor fast chargers. On Idaho Power TOU, a **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) runs **$24.66/mo**, while a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) still costs only **$45.97/mo**—versus **$217.60/mo** on `$0.45/kWh` public DCFC. For plug-in hybrids, `$3.55/gal` gas sets an L2 break-even of **$0.241/kWh** for a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = `$0.0934/mi`) and **$0.243/kWh** for a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.0683/mi`). That makes both home power and **$0.23/kWh** Boise apartment Level 2 marginally cheaper per mile than burning gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular EVs & PHEVs in Boise (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "Idaho Power TOU ($0.09)",
+        "Residential ($0.11)",
+        "Apartment L2 ($0.23)",
+        "Public DCFC ($0.45)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$24.66/mo ($0.0247/mi)",
+          "$30.15/mo ($0.0301/mi)",
+          "$63.03/mo ($0.0630/mi)",
+          "$116.76/mo ($0.1168/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$28.09/mo ($0.0281/mi)",
+          "$34.33/mo ($0.0343/mi)",
+          "$71.79/mo ($0.0718/mi)",
+          "$132.98/mo ($0.1330/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$29.74/mo ($0.0297/mi)",
+          "$36.35/mo ($0.0364/mi)",
+          "$76.01/mo ($0.0760/mi)",
+          "$140.80/mo ($0.1408/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$32.62/mo ($0.0326/mi)",
+          "$39.87/mo ($0.0399/mi)",
+          "$83.36/mo ($0.0834/mi)",
+          "$154.43/mo ($0.1544/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$45.97/mo ($0.0460/mi)",
+          "$56.18/mo ($0.0562/mi)",
+          "$117.47/mo ($0.1175/mi)",
+          "$217.60/mo ($0.2176/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.0934/mi)",
+          "$34.87/mo ($0.0349/mi)",
+          "$42.62/mo ($0.0426/mi)",
+          "$89.11/mo ($0.0891/mi)",
+          "Gas ($93.42/mo) cheaper above $0.241/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.0683/mi)",
+          "$25.28/mo ($0.0253/mi)",
+          "$30.90/mo ($0.0309/mi)",
+          "$64.61/mo ($0.0646/mi)",
+          "Gas ($68.27/mo) cheaper above $0.243/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Boise Renters, NEC 80% Outlet Limits & Winter-Ready Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Although Idaho does not yet enforce a statewide tenant Right-to-Charge statute, low hydro-backed Idaho Power rates mean even a standard 120V garage outlet in the Boise Bench, North End, or Downtown complexes costs only **$35.95/mo** (`$0.0360/mi`)—saving **$97.03/mo** against `$0.45/kWh` public DCFC. If you park in an apartment garage with shared `$0.23/kWh` Level 2 pedestals, you still bank **$55.00/mo** over gasoline in mild weather and **$34.90/mo** in January. Review how Idaho's annual EV registration fee interacts with these savings in our [Idaho EV registration fee and charging rebates guide](/ev-charging-rebates-and-incentives/idaho-ev-registration-fee-and-charging-rebates/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Circuit Caps & Verified Adapter Specs for Idaho Winters",
+      "text": "Never exceed **NEC 80% continuous load limits** on older carport or duplex wiring: **12A max** on a 15A 120V outlet, **24A max** on a 30A 240V dryer plug, and **40A max** on a 50A NEMA 14-50 receptacle. A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** with swappable **NEMA 5-15 and 14-50 plugs** lets you dial amperage down safely in freezing weather. Along I-84 toward Twin Falls or Ontario, CCS1 drivers should carry a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant)** for Tesla V3/V4 Superchargers, while NACS drivers tapping downtown ChargePoint or FLO stalls benefit from an **80A Continuous / 250V AC J1772 to NACS Adapter (UL / IP54) with a security lock ring**. See cord-management checklists in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "4 Ways to Keep Boise Charging Under $36/Month Year-Round"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Switch to Idaho Power's TOU window:** Moving Level 2 sessions off-peak trims standard `$0.11/kWh` residential bills (`$34.33/mo`) down to **$28.09/mo** (`$0.09/kWh`) in mild months and **$35.96/mo** in winter.",
+        "**Buy a 25% DCFC pass before long highway months:** On `$0.45/kWh` fast chargers, a **$7/mo** 25%-discount plan drops rates to **~$0.338/kWh** (`$0.1125/kWh` saved), breaking even at **62.2 wall kWh/mo** (~**1.30 Model Y 20%–80% sessions** of 47.9 wall kWh) and dipping cleanly below Boise's `$0.429/kWh` gas ceiling.",
+        "**Precondition on wall power in January:** Heating the cabin and pack from your garage circuit before unplugging stops the 22%–28% cold penalty from eroding commute range.",
+        "**Benchmark regional rates:** Compare Boise hydro savings against nearby Mountain and Pacific Northwest markets in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll your meter in Idaho Power off-peak TOU",
+          "text": "Set your vehicle's scheduled departure timer to finish charging overnight at $0.09/kWh before morning peak tiers start."
+        },
+        {
+          "name": "Match portable EVSE amperage to 80% of the outlet breaker",
+          "text": "Lock in 12A on 15A 120V garage receptacles or 24A–40A on verified 240V circuits for safe unattended overnight charging."
+        },
+        {
+          "name": "Activate a DCFC pass for months with 63+ wall kWh of fast charging",
+          "text": "Two highway top-ups between Boise and Sun Valley or Twin Falls immediately pay back a $7/mo discount membership."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calculate Your Exact Boise EV or PHEV Cost"
+    },
+    {
+      "type": "cta",
+      "text": "Model your Idaho Power tariff and winter mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public plazas in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass thresholds in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How cheap is home EV charging in Boise with Idaho Power?",
+      "a": "At Idaho Power's $0.09/kWh off-peak TOU rate and 89% Level 2 efficiency (312.1 wall kWh per 1,000 miles), a 3.6 mi/kWh Tesla Model Y Long Range costs $28.09/mo ($0.0281/mi) in mild weather and $35.96/mo in freezing winter—saving over $90/mo versus $3.55/gal gas."
+    },
+    {
+      "q": "Does Boise winter cold erase EV charging savings?",
+      "a": "No on AC charging, yes on un-discounted DCFC. A 1.28x freezing winter heating load lifts Idaho Power TOU to $35.96/mo and $0.23/kWh apartment L2 to $91.89/mo (both well under $126.79/mo gas), whereas $0.45/kWh public DCFC jumps to $170.21/mo—$43.42/mo more than gasoline."
+    },
+    {
+      "q": "Is a plug-in hybrid cheaper on electricity or gas at a Boise apartment?",
+      "a": "With $3.55/gal gas putting a 38 MPG RAV4 Prime at $0.0934/mi and a 52 MPG Prius Prime at $0.0683/mi, Level 2 electricity breaks even at $0.241–$0.243/kWh. Both home Idaho Power rates ($0.09–$0.11/kWh) and $0.23/kWh Boise apartment Level 2 beat burning gasoline."
+    },
+    {
+      "q": "How many fast-charge sessions break even on a 25% DCFC membership in Boise?",
+      "a": "Saving 25% off Boise's $0.45/kWh public DCFC rate cuts $0.1125/kWh (down to ~$0.338/kWh). A $7/mo pass breaks even at 62.2 wall kWh/month—roughly 1.30 Model Y 20%–80% fast-charge sessions of 47.9 wall kWh."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/des-moines-ev-charging-cost/",
+    "/city-ev-charging-costs/montgomery-ev-charging-cost/",
+    "/city-ev-charging-costs/fremont-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

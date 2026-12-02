@@ -1,0 +1,292 @@
+{
+  "slug": "genesis-gv60-awd-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/genesis-gv60-awd-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "genesis gv60 advanced awd fast charging cost",
+  "title": "Genesis GV60 Advanced AWD 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Genesis GV60 AWD Fast Charging Cost (20%–80% DCFC & Plans)",
+  "metaDescription": "Genesis GV60 Advanced AWD 20%–80% DC fast charging adds 46.4 kWh for $17.63–$26.51 dispensed ($0.1348–$0.2021/mi). Compare EA vs. Tesla & break-even stops.",
+  "excerpt": "See exact 20%–80% DC fast charging costs, 235 kW 800V charging times, and membership break-even math for the 77.4 kWh Genesis GV60 Advanced AWD. Learn how Supercharger V3 boost limits, winter range penalties, and UL 2252 adapters shape real road-trip spend.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Genesis GV60 Advanced AWD adds 46.4 kWh to the battery (49.36 kWh wall-adjusted at 94% DCFC efficiency) for $25.98 dispensed ($27.64 wall-adjusted, or $0.1986/mile) at $0.56/kWh Electrify America peak pricing. Enrolling in EA Pass+ ($7.00/mo, $0.42/kWh) cuts the bill to $19.49 dispensed ($0.1489/mile), while Tesla Non-Tesla Membership ($12.99/mo, $0.38/kWh) drops it to $17.63 dispensed ($0.1348/mile)—both breaking even at 2 sessions per month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Three-quarter rear angle of a metallic pearl blue luxury electric crossover charging at a sleek 350 kW DC fast charging canopy along a US coastal highway at sunset, warm amber sky reflections on sculpted bodywork, photorealistic editorial photography, zero text, zero logos, zero watermarks",
+    "alt": "Genesis GV60 Advanced AWD luxury electric crossover fast charging at a 350 kW highway canopy"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Genesis GV60 Advanced AWD 20%–80% Fast Charging Math"
+    },
+    {
+      "type": "p",
+      "text": "With a **77.4 kWh usable battery pack**, **3.0 mi/kWh** efficiency (**33.3 kWh/100 mi**), and **235 kW peak DC fast-charging power**, the Genesis GV60 Advanced AWD is the fastest-charging vehicle in this peer group. Topping up across the road-trip sweet spot from **20% to 80%** adds **46.4 kWh** inside the battery—good for **139.2 miles** of mild-weather driving in roughly **18 minutes** on an 800V 350 kW dispenser."
+    },
+    {
+      "type": "p",
+      "text": "Under our standardized **94% DCFC efficiency benchmark** (accounting for 6% thermal conditioning and pack-side losses), storing **46.4 kWh** pulls **49.36 kWh** at the supply line. Even though charging speed is elite, public DCFC rates still determine whether a 139.2-mile refill undercuts or exceeds fueling a comparable luxury SUV on **$4.15/gal** premium gasoline (**$0.1482/mile** at 28 MPG)."
+    },
+    {
+      "type": "table",
+      "caption": "Genesis GV60 Advanced AWD 20%–80% Session Cost by US DCFC Network (46.4 kWh / 49.36 kWh Wall)",
+      "headers": [
+        "Network & Plan Tier",
+        "Rate ($/kWh)",
+        "Session Fee",
+        "Dispensed (46.4 kWh)",
+        "Wall-Adj (94%)",
+        "Cost / Mile (Mild)"
+      ],
+      "rows": [
+        [
+          "Tesla Non-Tesla Member ($12.99/mo)",
+          "$0.38",
+          "$0.00",
+          "**$17.63**",
+          "$18.76",
+          "$0.1348"
+        ],
+        [
+          "Public DCFC Off-Peak Benchmark",
+          "$0.39",
+          "$0.00",
+          "$18.10",
+          "$19.25",
+          "$0.1383"
+        ],
+        [
+          "EVgo PlusMAX ($12.99/mo)",
+          "$0.39",
+          "$0.00",
+          "$18.10",
+          "$19.25",
+          "$0.1383"
+        ],
+        [
+          "Electrify America Pass+ ($7.00/mo)",
+          "$0.42",
+          "$0.00",
+          "**$19.49**",
+          "$20.73",
+          "$0.1489"
+        ],
+        [
+          "IONNA Rechargery (Standard)",
+          "$0.44",
+          "$0.00",
+          "$20.42",
+          "$21.72",
+          "$0.1560"
+        ],
+        [
+          "EVgo Plus ($6.99/mo)",
+          "$0.47",
+          "$0.00",
+          "$21.81",
+          "$23.20",
+          "$0.1667"
+        ],
+        [
+          "Rivian Adventure Network (Non-Member)",
+          "$0.48",
+          "$0.00",
+          "$22.27",
+          "$23.69",
+          "$0.1702"
+        ],
+        [
+          "Tesla Non-Tesla Standard (Pay-as-you-go)",
+          "$0.52",
+          "$0.00",
+          "$24.13",
+          "$25.67",
+          "$0.1844"
+        ],
+        [
+          "Electrify America Standard / Peak",
+          "$0.56",
+          "$0.00",
+          "**$25.98**",
+          "$27.64",
+          "$0.1986"
+        ],
+        [
+          "EVgo Standard (Pay-as-you-go)",
+          "$0.55",
+          "$0.99",
+          "$26.51",
+          "$28.14",
+          "$0.2021"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "800V 235 kW Peak vs. 400V Tesla V3 Supercharger Boost Limit",
+      "text": "The GV60 Advanced AWD hits its headline **235 kW** peak (18-minute 20%–80% stop) only on 800V-capable **350 kW CCS1 dispensers** (Electrify America, IONNA, EVgo 350 kW) or V4 Superchargers. On **400V Tesla V3 Superchargers** using a NACS-to-CCS1 adapter, the GV60's rear inverter boost-converts incoming power and tops out near ~95–105 kW, stretching a 20%–80% session to roughly 30–35 minutes."
+    },
+    {
+      "type": "h2",
+      "text": "Membership Break-Even Math for GV60 Advanced AWD"
+    },
+    {
+      "type": "p",
+      "text": "Each 20%–80% charge on the 77.4 kWh pack adds **46.44 kWh** (`77.4 kWh * 60%`), putting nearly every major US fast-charging subscription at a clean **2-session monthly break-even**. **Electrify America Pass+** ($7.00/mo) saves **$6.50 per session** ($0.14/kWh discount) and reaches break-even at `1.08` sessions (**2 sessions/month**, `50.0 kWh`)—nearly paying for itself on a single stop while preserving full 235 kW 800V charging."
+    },
+    {
+      "type": "p",
+      "text": "**Tesla Non-Tesla Membership** ($12.99/mo) also saves **$6.50 per stop** ($0.52 vs. $0.38/kWh) and breaks even at exactly **2.00 sessions/month** (`92.8 kWh`). On **EVgo PlusMAX** ($12.99/mo), eliminating the $0.99 session fee alongside the $0.16/kWh rate reduction saves **$8.42 per session**, breaking even at **2 sessions/month** (`1.54` exact, `81.2 kWh`)."
+    },
+    {
+      "type": "table",
+      "caption": "Genesis GV60 Advanced AWD DCFC Membership Break-Even Schedule (46.44 kWh / Session)",
+      "headers": [
+        "Membership Plan",
+        "Monthly Fee",
+        "Discount vs. Standard",
+        "Savings / 20%–80% Stop",
+        "Break-Even kWh",
+        "Break-Even Stops / Mo",
+        "Net Savings at 4 Stops"
+      ],
+      "rows": [
+        [
+          "Electrify America Pass+",
+          "$7.00",
+          "$0.14/kWh",
+          "$6.50",
+          "50.0 kWh",
+          "**2 sessions** (1.08)",
+          "+$19.01 / mo"
+        ],
+        [
+          "EVgo Plus",
+          "$6.99",
+          "$0.08/kWh + $0.99 fee",
+          "$4.71",
+          "87.4 kWh",
+          "**2 sessions** (1.49)",
+          "+$11.83 / mo"
+        ],
+        [
+          "EVgo PlusMAX",
+          "$12.99",
+          "$0.16/kWh + $0.99 fee",
+          "$8.42",
+          "81.2 kWh",
+          "**2 sessions** (1.54)",
+          "+$20.69 / mo"
+        ],
+        [
+          "Tesla Non-Tesla Membership",
+          "$12.99",
+          "$0.14/kWh",
+          "$6.50",
+          "92.8 kWh",
+          "**2 sessions** (2.00)",
+          "+$13.02 / mo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seasonal Range & Winter Cost-Per-Mile Shifts on Highway Trips"
+    },
+    {
+      "type": "p",
+      "text": "While the GV60's 46.4 kWh session price stays identical year-round, ambient temperatures determine how far each stop carries you. In **mild 65°F–75°F driving** (`3.00 mi/kWh`), 20%–80% delivers **139.2 miles**. In **95°F+ summer heat** (`2.65 mi/kWh`, 1.13x multiplier), range added drops to **123.2 miles** (`$0.2244/mi` on $0.56/kWh wall-adjusted DCFC). In **15°F–25°F freezing winter weather** (`2.34 mi/kWh`, 1.28x penalty), that same 46.4 kWh buys **108.8 miles**, raising peak wall-adjusted DCFC cost to **$0.2542/mile**."
+    },
+    {
+      "type": "p",
+      "text": "Using Genesis's built-in EV route planner to trigger **battery preconditioning** before winter highway stops is vital: warming the 77.4 kWh pack en route keeps initial charge acceptance near 200+ kW rather than throttling down to 70 kW in sub-freezing air."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety & Rapid Idle-Fee Accumulation",
+      "text": "To fast-charge a CCS1 Genesis GV60 Advanced AWD on Tesla V3/V4 Superchargers, use only a **UL 2252 compliant 500A / 1000V DC NACS-to-CCS1 adapter** rated for sustained thermal performance. Because a 350 kW CCS1 stop finishes 20%–80% in ~18 minutes, stay close to the stall: **Tesla levies up to $1.00/min idle fees**, **EVgo charges $0.50/min**, and **Electrify America charges $0.40/min** after the grace period."
+    },
+    {
+      "type": "h2",
+      "text": "Four Habits That Cut Genesis GV60 Fast-Charging Spend"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Favor 350 kW EA Pass+ on trips, off-peak Tesla/EVgo in town",
+          "text": "Choose **EA Pass+ ($0.42/kWh)** for rapid 18-minute interstate turns, and use **$0.38/kWh Tesla Member** or **$0.39/kWh EVgo PlusMAX** windows when charging near apartment errands."
+        },
+        {
+          "name": "Shift baseline commute miles to AC Level 2",
+          "text": "Remember that **139.2 miles** costs **$19.49** on EA Pass+ versus just **$6.26** at $0.12/kWh overnight home TOU (detailed in our [Genesis GV60 Advanced AWD cost-per-mile guide](/ev-cost-per-mile-by-model/genesis-gv60-awd-cost-per-mile/))."
+        },
+        {
+          "name": "Carry both NACS adapters plus portable AC backup",
+          "text": "Pack a **500A / 1000V DC NACS-to-CCS1 adapter** for Superchargers, a **48A / 250V AC NACS-to-J1772 adapter** for upscale hotel Tesla Destination Chargers, and a **16A–40A portable J1772 EVSE** with **20ft 40A J1772 extension cable** for 120V/240V garage outlets."
+        },
+        {
+          "name": "Verify cold tire PSI before winter road trips",
+          "text": "Maintaining exact cold PSI with a **150 PSI cordless digital tire inflator** preserves the GV60's 3.00 mi/kWh rating and avoids 4%–8% rolling-resistance range loss."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Genesis GV60 Fast Charging vs. Rivian R1S & EV9"
+    },
+    {
+      "type": "p",
+      "text": "Compared with full-size three-row SUVs like the [Rivian R1S Dual Large](/ev-cost-per-mile-by-model/rivian-r1s-dual-large-fast-charging-cost/) or [Kia EV9 GT-Line AWD](/ev-cost-per-mile-by-model/kia-ev9-gt-line-fast-charging-cost/), the GV60 Advanced AWD delivers the best combination of low session cost (**$17.63–$19.49** with memberships) and ultra-short 18-minute 20%–80% dwell times. Even at **$0.42/kWh EA Pass+** (**$0.1489/mi** wall-adjusted), its road-trip fuel cost essentially matches a 28 MPG luxury crossover on **$4.15/gal** premium gas (**$0.1482/mi**)—while home charging slashes everyday commuting costs by more than half."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Fastest 800V stop in this lineup**: **~18 minutes** (20%–80%, 46.4 kWh) on 350 kW CCS1 dispensers.",
+        "**2-session subscription rule**: **EA Pass+**, **Tesla Non-Tesla**, **EVgo PlusMAX**, and **EVgo Plus** all turn profitable at **2 sessions/month**.",
+        "**Premium gas match on highway**: **$0.1348–$0.1489/mi** with Tesla/EA memberships matches $4.15/gal 28 MPG premium fuel."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact monthly fast-charging break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/), compare condo vs. DCFC costs in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/), or run total ownership spend in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20% to 80% fast charge cost on a Genesis GV60 Advanced AWD?",
+      "a": "Adding 46.4 kWh (20% to 80% of the 77.4 kWh pack) costs $25.98 dispensed ($27.64 wall-adjusted at 94% DCFC efficiency) at $0.56/kWh Electrify America standard pricing, or $19.49 dispensed with EA Pass+ ($0.42/kWh). At $0.38/kWh Tesla Non-Tesla Member rates, the same session drops to $17.63 dispensed."
+    },
+    {
+      "q": "When do EA Pass+ or Tesla memberships pay off for Genesis GV60 drivers?",
+      "a": "At 46.44 kWh per 20%–80% session, Electrify America Pass+ ($7.00/mo, saving $6.50/stop) breaks even at 2 sessions per month (1.08 exact, 50.0 kWh). Tesla Non-Tesla Membership ($12.99/mo, saving $6.50/stop) breaks even at exactly 2 sessions per month (92.8 kWh), and EVgo PlusMAX ($12.99/mo, saving $8.42/stop) also breaks even at 2 sessions per month (1.54 exact)."
+    },
+    {
+      "q": "Why does the Genesis GV60 charge faster at 350 kW CCS1 stations than Tesla V3 Superchargers?",
+      "a": "The GV60 Advanced AWD runs on an 800V E-GMP architecture capable of 235 kW peak power on 800V 350 kW CCS1 chargers (like Electrify America and IONNA) or V4 Superchargers, finishing 20%–80% in about 18 minutes. On 400V Tesla V3 Superchargers using a NACS-to-CCS1 adapter, onboard boost conversion limits speed to roughly 95–105 kW."
+    },
+    {
+      "q": "How many miles does a 20%–80% charge add to a Genesis GV60 in winter?",
+      "a": "In mild 65°F–75°F weather (3.00 mi/kWh), 46.4 kWh adds 139.2 miles of range. In 95°F+ summer heat (2.65 mi/kWh), it adds 123.2 miles, and in 15°F–25°F freezing winter driving (2.34 mi/kWh, 1.28x penalty), that same 20%–80% charge yields 108.8 miles and raises wall-adjusted peak DCFC cost to $0.2542 per mile."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "fanttik-x8-apex-tire-inflator",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/rivian-r1s-dual-large-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/rivian-r1s-dual-large-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/rivian-r1t-dual-large-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

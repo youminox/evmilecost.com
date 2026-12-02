@@ -1,0 +1,179 @@
+{
+  "slug": "volvo-xc60-recharge-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/volvo-xc60-recharge-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "volvo xc60 recharge phev level 1 vs level 2 charge time",
+  "title": "Volvo XC60 Recharge PHEV Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Volvo XC60 Recharge Level 1 vs. Level 2 Charge Time & Cost",
+  "metaDescription": "Volvo XC60 Recharge (14.9 kWh) charges in 12.2 hrs on 120V L1 (85% eff.) vs. 4.7 hrs on 3.6 kW L2 (89% eff.). Compare times & bills in our calculator.",
+  "excerpt": "Compare exact 0%–100% charge speeds, wall-to-wheel conversion losses, and monthly electricity bills between 120V Level 1 and 3.6 kW Level 2 charging on a Volvo XC60 Recharge PHEV. Discover why a $1,200 48A garage wallbox delivers zero extra speed.",
+  "quickAnswer": "A Volvo XC60 Recharge PHEV (14.9 kWh usable) recharges from 0% to 100% in 12.17 hours on a 120V/12A Level 1 outlet (85% efficiency, 17.53 wall kWh) versus 4.65 hours on a 240V Level 2 station capped by the vehicle's 3.6 kW onboard charger (89% efficiency, 16.74 wall kWh). Because that 4% efficiency difference costs just $0.13 per full fill at $0.17/kWh ($3.91/month over 1,000 EV miles), overnight 120V charging saves money unless you need midday top-ups or short TOU billing windows.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up editorial shot of an open SAE J1772 charge port on a pearl white Volvo XC60 style midsize plug-in hybrid SUV parked inside a neat American townhouse garage next to both a standard 120V duplex wall outlet and a compact 240V Level 2 portable charger, natural side daylight from open garage door, zero text, zero words, zero logos, zero watermarks",
+    "alt": "White midsize plug-in hybrid SUV charge port beside residential 120V and 240V chargers in a US garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Time Breakdown: 120V Level 1 vs. 3.6 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "The **Volvo XC60 Recharge PHEV** pairs **14.9 kWh of usable battery capacity** (**35 EPA electric miles** at **2.3 mi/kWh**) with a **3.6 kW max AC onboard charger** (`SAE J1772`, `maxDcKw: 0`). That 3.6 kW hardware ceiling shapes every Level 1 versus Level 2 buying decision. On a standard **120V / 15A wall receptacle** running at **12A continuous** (`1.44 kW wall draw`, `1.224 kW net` into the cells at **85% efficiency**), a 0%–100% recharge takes **12.17 hours**—adding **2.88 electric miles per hour**."
+    },
+    {
+      "type": "p",
+      "text": "Stepping up to **240V Level 2** boosts charging efficiency to **89%** (trimming standby pump and computer draw from 15% down to 11%) and hits the Volvo's **3.60 kW wall maximum** (`3.204 kW net`), completing a full 0%–100% fill in **4.65 hours** (**7.53 electric miles per hour**). Crucially, because **3.6 kW at 240V draws only 15A**, a simple **16A 240V portable cord** already maxes out the car—meaning a hardwired 40A or 48A garage wallbox charges **no faster** than a 20A/240V NEMA 6-20 circuit."
+    },
+    {
+      "type": "table",
+      "caption": "Volvo XC60 Recharge Charge Speed, Wall Energy & Full-Fill Cost (14.9 kWh Usable Pack)",
+      "headers": [
+        "Charger Voltage & Amperage",
+        "Wall kW / Net kW",
+        "Wall Eff.",
+        "0%–100% Time (EV mi/hr)",
+        "Wall kWh Drawn",
+        "Full Fill ($0.12 / $0.17 / $0.29)"
+      ],
+      "rows": [
+        ["Level 1 · 120V at 8A (Shared Circuit)", "0.96 kW / 0.816 kW", "85%", "18.26 hrs (1.92 mi/hr)", "17.53 kWh", "$2.10 / $2.98 / $5.08"],
+        ["Level 1 · 120V at 12A (Standard 15A)", "1.44 kW / 1.224 kW", "85%", "12.17 hrs (2.88 mi/hr)", "17.53 kWh", "$2.10 / $2.98 / $5.08"],
+        ["Level 2 · 240V at 16A (NEMA 6-20)", "3.60 kW* / 3.204 kW", "89%", "4.65 hrs (7.53 mi/hr)", "16.74 kWh", "$2.01 / $2.85 / $4.86"],
+        ["Level 2 · 240V at 32A–48A Wallbox", "3.60 kW* / 3.204 kW", "89%", "4.65 hrs (7.53 mi/hr)", "16.74 kWh", "$2.01 / $2.85 / $4.86"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Math: How Much Does 85% vs. 89% Efficiency Actually Cost?"
+    },
+    {
+      "type": "p",
+      "text": "Keeping the battery management system and coolant pumps awake for 12 hours instead of 4.65 hours wastes **15% of wall power on Level 1** versus **11% on Level 2**. Yet on a 14.9 kWh pack, that 4-percentage-point efficiency gap adds only **0.79 kWh per full recharge** (`17.53 wall kWh` vs. `16.74 wall kWh`)."
+    },
+    {
+      "type": "p",
+      "text": "At the **$0.17/kWh US residential average**, mild-weather driving costs **$0.0870/mi** on 120V Level 1 (`51.15 wall kWh/100 mi`) versus **$0.0830/mi** on 240V Level 2 (`48.85 wall kWh/100 mi`)—just **$0.0040/mi**, or **$0.13 per full 35-mile fill**. Across **1,000 pure electric miles per month**, Level 1 adds **$3.91/month** (`$86.96` vs. `$83.05`), and at **$0.12/kWh overnight TOU**, the monthly difference shrinks to **$2.76/month**."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Payback Reality: A $1,200 Hardwired Wallbox Never Pays Back on Efficiency",
+      "text": "Saving **$3.91/month** ($46.92/year) in Level 1 conversion losses would take **25.6 years** to pay back a $1,200 electrician bill for a 50A NEMA 14-50 circuit—and the XC60's 3.6 kW charger cannot even use the extra amperage. Only install 240V if you need **4.65-hour midday turnarounds**, **short off-peak TOU windows**, or already have an existing 240V dryer/garage receptacle."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Cost Comparison Across Climate Bands (900 EV Miles/Month)"
+    },
+    {
+      "type": "p",
+      "text": "Using a realistic 90% electric share (**900 EV miles/month**), the table below shows how small the Level 1 vs. Level 2 gap remains even during **95°F+ summer A/C** (`1.13x`, `2.04 mi/kWh`) and **15°F–25°F freezing winters** (`1.28x`, `1.80 mi/kWh`)."
+    },
+    {
+      "type": "table",
+      "caption": "Volvo XC60 Recharge Level 1 vs. Level 2 Spend for 900 EV Miles/Month ($0.17/kWh Avg)",
+      "headers": [
+        "Climate Scenario",
+        "Real EV Eff.",
+        "L1 Wall kWh / Mo",
+        "L1 Monthly Cost",
+        "L2 Wall kWh / Mo",
+        "L2 Monthly Cost",
+        "L2 Savings / Mo"
+      ],
+      "rows": [
+        ["Mild (65°F–75°F, 1.00x)", "2.30 mi/kWh", "460.4 kWh", "$78.26", "439.7 kWh", "$74.74", "$3.52/mo"],
+        ["Hot Summer A/C (95°F+, 1.13x)", "2.04 mi/kWh", "520.2 kWh", "$88.43", "496.8 kWh", "$84.46", "$3.97/mo"],
+        ["Freezing Winter (15°F–25°F, 1.28x)", "1.80 mi/kWh", "589.3 kWh", "$100.17", "562.8 kWh", "$95.67", "$4.50/mo"]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three Real-World Cases Where 3.6 kW Level 2 Beats 120V Level 1"
+    },
+    {
+      "type": "p",
+      "text": "Although efficiency gains alone are tiny, cutting charge duration from **12.17 hours to 4.65 hours** unlocks extra electric mileage and cheaper utility pricing in three specific scenarios:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Short overnight Time-of-Use (TOU) windows:** Many utilities discount **$0.12/kWh** power only between midnight and 6:00 AM (6 hours). A 12.17-hour Level 1 session spills over 6 hours into **$0.28–$0.40/kWh** daytime rates, whereas a 4.65-hour Level 2 fill finishes 100% inside the cheap window.",
+        "**Midday remote-work or lunch top-ups:** Driving 30 miles in the morning and plugging in for 3 hours at midday recovers only **8.6 miles on 120V Level 1** versus **22.6 miles on 3.6 kW Level 2**—displacing nearly **$3.35/day in $4.15/gal premium gasoline**.",
+        "**Freezing winter cabin preconditioning:** At 15°F–25°F (`$0.1063/mi` L2 vs. `$0.1113/mi` L1 at `$0.17/kWh`), a 240V connection supplies full climate preheating power directly from the grid so cabin defrosting never steals battery range before departure."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Follow NEC 80% Continuous Load Limits on Every Outlet",
+      "text": "Under National Electrical Code (NEC) rules, limit sustained charging to **80% of breaker capacity**: **12A** on a 15A/120V receptacle (`1.44 kW`), **16A** on a 20A/240V NEMA 6-20 circuit (`3.84 kW` circuit capacity, `3.60 kW` car draw), and **32A** on a 40A/240V breaker. Never plug into a loose, warm, or daisy-chained garage outlet."
+    },
+    {
+      "type": "h2",
+      "text": "Matching Chargers & Adapters to the XC60 Recharge's 3.6 kW Cap"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Use a 16A dual-voltage cord for maximum value",
+          "text": "A Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V/240V, 28 ft, SAE J1772, ETL Listed) handles 120V apartment outlets today and delivers full 3.6 kW (4.65-hour) speed on any 20A/240V outlet without buying a 48A wallbox."
+        },
+        {
+          "name": "Keep a compact 120V backup cord for travel",
+          "text": "A Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, FCC / IP65) fits neatly in the trunk for overnight visits at family driveways."
+        },
+        {
+          "name": "Bridge Tesla Destination plugs and tight bays",
+          "text": "Pair a Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, UL 2251 / IP65) with a Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66) for hotel Wall Connectors or shared Level 2 stalls."
+        },
+        {
+          "name": "Keep cold-weather 12V jump protection onboard",
+          "text": "Carry a NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743) so a weak 12V starter battery never prevents your J1772 charge port from latching in sub-freezing temperatures."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test 120V Level 1 versus 240V Level 2 monthly electricity bills under your utility's exact kWh and TOU schedule in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare home vs. public stations in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Volvo XC60 Recharge on 110V/120V vs. 240V?",
+      "a": "From 0% to 100% (14.9 kWh usable), a standard 120V/12A Level 1 outlet (85% efficiency, 1.224 kW net) takes 12.17 hours (2.88 EV miles/hour), or 18.26 hours if limited to 8A. On 240V Level 2, the XC60's 3.6 kW max AC charger (89% efficiency, 3.204 kW net) finishes in 4.65 hours (7.53 EV miles/hour)."
+    },
+    {
+      "q": "Will a 40A or 48A Level 2 home charger charge a Volvo XC60 Recharge faster?",
+      "a": "No. The Volvo XC60 Recharge PHEV caps AC charging at 3.6 kW (15A at 240V). Whether you plug into a 16A NEMA 6-20 portable cord or a 48A hardwired wallbox, 0%–100% charging still takes 4.65 hours."
+    },
+    {
+      "q": "How much more does Level 1 charging cost per month than Level 2 at $0.17/kWh?",
+      "a": "Because Level 1 runs at 85% efficiency versus 89% on Level 2, a full 14.9 kWh charge draws 17.53 kWh instead of 16.74 kWh—an extra 0.79 kWh ($0.13 per fill). Across 900 mild EV miles/month, Level 1 costs $78.26/month vs. $74.74/month on Level 2, a difference of just $3.52/month."
+    },
+    {
+      "q": "Can I use a 20A household extension cord with a 120V Level 1 EV charger?",
+      "a": "Only use a purpose-built, UL-listed heavy-gauge cord or avoid 120V extension cords altogether by choosing a 28-foot portable charger. On 240V J1772 pedestals, use a dedicated UL-rated 40A J1772 extension cable rather than an AC outlet cord."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/volvo-xc90-recharge-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/volvo-xc90-recharge-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/bmw-x5-xdrive50e-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

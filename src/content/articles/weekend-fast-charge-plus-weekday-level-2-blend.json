@@ -1,0 +1,201 @@
+{
+  "slug": "weekend-fast-charge-plus-weekday-level-2-blend",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/weekend-fast-charge-plus-weekday-level-2-blend/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "weekend fast charge weekday level 2 blend",
+  "title": "The 70/30 Apartment Blend: Cutting Public EV Spend by 38%",
+  "seoTitle": "70/30 Weekend Fast Charge + Weekday L2 Blend: Cut Spend ~38%",
+  "metaDescription": "Swap 100% $0.56/kWh DCFC ($165.48/mo) for a 70/30 weekday L2 + weekend fast-charge blend at $97.93–$104.27/mo ($0.098/mi)—test in our Charging Comparator.",
+  "excerpt": "Apartment EV renters who rely 100% on $0.56/kWh peak DC fast chargers spend more per mile than driving a 28 MPG gas car. Shifting 70% of your monthly miles onto weekday workplace, curbside, or garage Level 2 while keeping one weekend fast charge cuts your bill by 37% to 41%.",
+  "quickAnswer": "Replacing a 100% $0.56/kWh peak DC fast-charging habit ($165.48/month for 1,000 miles in a 3.6 mi/kWh EV) with a 70/30 blend—700 miles on $0.25/kWh curbside or $0.29/kWh apartment Level 2 plus 300 miles on weekend DCFC—drops monthly spend to $104.27/month ($0.104/mi, -37.0%) at peak DCFC or $97.93/month ($0.098/mi, -40.8%) at $0.39/kWh off-peak DCFC. That beats 28 MPG gasoline ($123.21/mo) by $18.94–$25.28/month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic split-atmosphere afternoon photograph of a suburban US apartment commuter parking a metallic dark green electric crossover beside a sleek public Level 2 workplace pedestal in clear daylight, suggesting an easy weekday top-up routine before weekend travel, clean architectural composition, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark green electric crossover charging at a weekday Level 2 pedestal outside an office and apartment complex"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why 100% Public Fast Charging Breaks Apartment EV Budgets"
+    },
+    {
+      "type": "p",
+      "text": "Many new apartment EV owners assume fast charging works just like a weekly gas station trip. On paper, one 25-minute weekend stop sounds effortless—until the utility math lands. Driving **1,000 miles per month** in a **3.6 mi/kWh** electric SUV (**277.78 battery kWh**) at **$0.56/kWh** peak public DC fast charging (**94% efficiency**, **295.51 wall kWh**) costs **$165.48/month ($0.165/mi)**."
+    },
+    {
+      "type": "p",
+      "text": "Against a **28 MPG** gasoline vehicle burning **$3.45/gal regular gas ($123.21/month, $0.123/mi)**, a 100% peak DCFC habit leaves the EV renter paying **$42.27/month more** than gas. Conversely, relying *only* on slow Level 2 public plugs every single week creates schedule friction. The **70/30 Apartment Blend**—covering **70% (700 miles)** on weekday workplace, curbside, or garage Level 2 (**89% efficiency**) and **30% (300 miles)** via one crisp weekend DCFC top-up—captures roughly **38% savings (37%–41%)** without changing where you live."
+    },
+    {
+      "type": "h2",
+      "text": "The 70/30 Blend Math Across 7 Real Apartment Scenarios"
+    },
+    {
+      "type": "p",
+      "text": "Because **70% Level 2** draws `0.70 × 312.11 = 218.48 wall kWh` and **30% DCFC** draws `0.30 × 295.51 = 88.65 wall kWh`, every tier shift on your weekday L2 anchor immediately drops your blended **$/mile** well below **$3.45/gal** gasoline:"
+    },
+    {
+      "type": "table",
+      "caption": "Weekday Level 2 + Weekend DCFC Blend Cost Matrix (3.6 mi/kWh EV, 1,000 Miles/Month)",
+      "headers": [
+        "Monthly Charging Mix",
+        "L2 Cost (70% / 50%)",
+        "DCFC Cost (30% / 50%)",
+        "Total Monthly Spend",
+        "Blended $/Mile",
+        "Savings vs. 100% Peak DCFC ($165.48)"
+      ],
+      "rows": [
+        [
+          "100% Peak DCFC ($0.56/kWh)",
+          "$0.00",
+          "$165.48",
+          "$165.48/mo",
+          "$0.165/mi",
+          "Baseline (+$42.27 vs. gas)"
+        ],
+        [
+          "100% Off-Peak DCFC ($0.39/kWh)",
+          "$0.00",
+          "$115.25",
+          "$115.25/mo",
+          "$0.115/mi",
+          "Saves $50.23/mo (-30.4%)"
+        ],
+        [
+          "50% Apt L2 ($0.29) + 50% Peak DCFC ($0.56)",
+          "$45.26",
+          "$82.74",
+          "$128.00/mo",
+          "$0.128/mi",
+          "Saves $37.48/mo (-22.7%)"
+        ],
+        [
+          "70% Apt L2 ($0.29) + 30% Peak DCFC ($0.56)",
+          "$63.36",
+          "$49.64",
+          "$113.00/mo",
+          "$0.113/mi",
+          "Saves $52.48/mo (-31.7%)"
+        ],
+        [
+          "70% Curbside L2 ($0.25) + 30% Peak DCFC ($0.56)",
+          "$54.62",
+          "$49.64",
+          "$104.26/mo",
+          "$0.104/mi",
+          "Saves $61.22/mo (-37.0%)"
+        ],
+        [
+          "70% Apt L2 ($0.29) + 30% Off-Peak DCFC ($0.39)",
+          "$63.36",
+          "$34.57",
+          "$97.93/mo",
+          "$0.098/mi",
+          "Saves $67.55/mo (-40.8%)"
+        ],
+        [
+          "70% Work/120V L2 ($0.17) + 30% Off-Peak DCFC ($0.39)",
+          "$37.14",
+          "$34.57",
+          "$71.71/mo",
+          "$0.072/mi",
+          "Saves $93.77/mo (-56.7%)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How a Realistic Monday-to-Sunday 70/30 Schedule Works"
+    },
+    {
+      "type": "p",
+      "text": "The biggest mistake renters make is hunting for chargers every evening. A structured 70/30 cadence requires only **two weekday Level 2 plugs** (or one overnight street pole plus one office session) and **one quick weekend DC fast charge**:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Weekday Anchor #1 (Tuesday): 8-hour work or overnight curbside L2 (+175 miles)",
+          "text": "Plug into a **6.6 kW** [workplace Level 2 charger](/apartment-ev-charging-guides/charging-an-ev-at-work-cost-and-etiquette/) or **$0.25/kWh** municipal street pole for roughly 8 hours (`~47 battery kWh` = `170–175 miles`)."
+        },
+        {
+          "name": "Weekday Anchor #2 (Thursday): Repeat 8-hour L2 or two 120V trickle nights (+175 miles)",
+          "text": "A second **8-hour** weekday L2 session finishes your **~350 miles/fortnight** L2 quota—giving **700 monthly L2 miles** across just eight sessions per month without touching weekend errands."
+        },
+        {
+          "name": "Weekend Top-Up (Saturday/Sunday before 10 AM): Preconditioned 20%–80% DCFC (+150 miles/2 weeks)",
+          "text": "Run **one 20-minute off-peak DCFC stop** (`~44 wall kWh`, `$17.29` at `$0.39/kWh`) every other weekend while grabbing coffee. Preconditioning the pack en route keeps charge speed high and prevents slow cold-battery taper."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fast-Charging Membership Break-Even Inside a 70/30 Blend"
+    },
+    {
+      "type": "p",
+      "text": "Once you move 70% of your miles onto weekday Level 2, re-evaluate any **$12.99/month** fast-charging membership (such as Electrify America Pass+ or Tesla non-Tesla Supercharger membership). On a **30% DCFC share (300 miles/month)**, you buy only **88.65 wall kWh** at fast chargers."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "The 93 kWh Break-Even Rule for Paid DCFC Memberships",
+      "text": "If a **$12.99/month** membership cuts peak DCFC by **25%** (`$0.14/kWh` saved, dropping `$0.56/kWh` to `$0.42/kWh`), you need **`$12.99 / $0.14 = 92.8 kWh/month`** (**~314 DCFC miles**) just to break even. On a 70/30 blend (`88.65 kWh` DCFC), paying `$12.99/mo` actually costs **$0.58/month more** (`$12.99` fee vs. `$12.41` saved)—so skip the subscription and use **$0.39/kWh off-peak DCFC** windows instead unless a road trip pushes you past 100 DCFC kWh."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Resilience, Vehicle Efficiency & Essential Blend Gear"
+    },
+    {
+      "type": "p",
+      "text": "In **15°F–25°F** freezing weather (**+28% consumption**), a **70/30 Apt L2 ($0.29) + Off-Peak DCFC ($0.39)** routine rises from **$97.93/month** to **$125.35/month**—still saving **$86.47/month** compared with **100% Peak DCFC** winter rates (**$211.82/month**). Aerodynamic **4.0 mi/kWh** sedans push that same 70/30 blend down to **$88.14/month** in mild weather, while **2.5 mi/kWh** pickups pay **$141.02/month** (versus **$238.30/month** on peak DCFC)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Turns any approved weekday **120V** or **240V** outlet at work, a friend's driveway, or a rental carport into cheap Level 1/2 miles.",
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Ensures your weekday Level 2 anchor remains reachable even when an adjacent bay holds an ICE car or finished EV.",
+        "**Public J1772-to-NACS Charger Lock Ring (2-Pack, Mechanical Lock, Reinforced Polymer):** Protects NACS adapters during 8-hour weekday curbside or office J1772 sessions so nobody interrupts your 70% weekday L2 anchor."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Dial in your exact weekday Level 2 vs. weekend fast-charging split—and test whether a DCFC membership breaks even—using our **Home vs. Public Charging Comparator** and **Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh per month does a 70/30 weekday L2 and weekend DCFC blend use?",
+      "a": "At 1,000 miles/month in a 3.6 mi/kWh SUV (277.78 battery kWh), 700 Level 2 miles at 89% efficiency require 218.48 wall kWh, and 300 DCFC miles at 94% efficiency require 88.65 wall kWh—totaling 307.13 billed kWh per month."
+    },
+    {
+      "q": "Should I keep a $12.99/month fast-charging membership on a 70/30 blend?",
+      "a": "Usually no at 1,000 total miles/month. Because 30% fast charging equals ~88.7 kWh/month, a $12.99/mo pass saving $0.14/kWh yields only $12.41 in discounts—losing $0.58/month. Only subscribe in months where road trips push your DCFC usage past ~95–100 kWh, or if your network drops rates by $0.16+/kWh."
+    },
+    {
+      "q": "Is a 70/30 blend cheaper than paying $125/month extra for an EV-ready apartment spot?",
+      "a": "Yes. A 70/30 blend on $0.29/kWh apartment/curbside L2 and $0.39/kWh off-peak DCFC totals $97.93/month ($0.098/mi), whereas paying $125/month extra for an EV spot plus $0.17/kWh power totals $178.06/month—meaning the 70/30 blend saves $80.13/month."
+    },
+    {
+      "q": "What adapter safety standard matters for weekend DC fast charging on non-Tesla EVs?",
+      "a": "If you drive a CCS1 EV and use weekend Tesla V3/V4 Superchargers for your 30% DCFC top-ups, use a UL 2252-certified NACS-to-CCS1 DC adapter with built-in dual-temperature cutoff sensors, and precondition your battery 20–30 minutes before arriving to maximize charging speed."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "nacs-charger-lock-ring-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/california-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/california-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/new-york-city-garden-apartment-charging/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

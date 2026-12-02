@@ -1,0 +1,253 @@
+{
+  "slug": "ev-vs-18-mpg-pickup-truck-energy-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/ev-vs-18-mpg-pickup-truck-energy-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "electric truck vs gas truck cost per mile",
+  "title": "Electric Pickup (2.2 mi/kWh) vs. 18 MPG Gas Truck: Fuel Cost Math",
+  "seoTitle": "Electric Pickup (2.2 mi/kWh) vs. 18 MPG Gas Truck Cost Math",
+  "metaDescription": "Electric truck (2.2 mi/kWh) runs $0.061–$0.087/mi at home vs. $0.192/mi for 18 MPG gas ($3.45/gal), saving $1,258–$1,565/yr. Run our EV Cost Calculator.",
+  "excerpt": "Compare real-world fuel math for a 2.2 mi/kWh electric pickup truck against an 18 MPG gas truck across home, apartment, and public fast charging. Covers 120V Level 1 limits on 131 kWh packs, winter losses, towing penalties, and exact $/kWh break-even lines.",
+  "quickAnswer": "A 2.2 mi/kWh electric pickup truck (45.5 kWh/100 mi, such as a Ford F-150 Lightning ER) costs $0.061/mile ($735.44/yr at 12,000 mi) on $0.12/kWh Home TOU and $0.087/mile ($1,041.88/yr) at the $0.17/kWh US residential average—saving $1,258 to $1,565/year versus an 18 MPG gas truck at $3.45/gal ($0.192/mi, $2,300/yr). However, an electric truck breaks even at $0.375/kWh L2 ($0.396/kWh DCFC), meaning $0.39/kWh off-peak DCFC ties gas ($2,263/yr) and $0.56/kWh peak DCFC ($0.271/mi, $3,250/yr) costs $950/year more.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon exterior photograph of a full-size dark-gray electric pickup truck plugged into a wall-mounted Level 2 charger outside a suburban American workshop garage with crisp driveway shadows, wide 28mm perspective, natural golden-hour light, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Full-size dark-gray electric pickup truck charging at a home Level 2 wallbox outside a US garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Electric Trucks Have Massive Home Savings—and Steep Public Penalties"
+    },
+    {
+      "type": "p",
+      "text": "Analyzing **electric truck vs gas truck cost per mile** reveals an extreme split between home charging and highway fast charging. Full-size electric pickups carry large frontal areas and heavy curb weights, averaging **2.1 to 2.5 mi/kWh**—anchored by **2.2 mi/kWh (45.5 kWh/100 mi)** on the **131.0 kWh** Ford F-150 Lightning Extended Range, compared to **2.5 mi/kWh** on a Rivian R1T Dual Large (**109.4 kWh**) and **2.1 mi/kWh** on a Chevrolet Silverado EV RST (**200.0 kWh**)."
+    },
+    {
+      "type": "p",
+      "text": "Because an **18 MPG gas pickup** burns **$0.192/mile ($191.67/month, or $2,300.00/year)** at **$3.45/gal** regular gas (or **$0.231/mile / $2,766.67/year** on $4.15 premium), home charging produces huge annual savings of **$1,258 to $1,565/year**. Yet that same **2.2 mi/kWh** efficiency draws **48.4 billed kWh/100 miles** on public DCFC (94% eff.), causing **$0.56/kWh peak fast charging** to hit **$0.271/mile ($3,249.52/year)**—nearly **$950/year more** than burning gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "12,000-Mile Annual Cost: 2.2 mi/kWh Electric Pickup vs. 18 MPG Gas Truck"
+    },
+    {
+      "type": "p",
+      "text": "The table below maps exact wall-to-wheel electricity costs (**85% L1, 89% L2, 94% DCFC**) across all seven US charging tiers versus **$3.45/gal regular** and **$4.15/gal premium** fuel in an 18 MPG truck over **12,000 miles/year**:"
+    },
+    {
+      "type": "table",
+      "caption": "2.2 mi/kWh Electric Pickup vs. 18 MPG Gas Truck (1,000 Mi/Mo & 12,000 Mi/Yr, Mild Weather)",
+      "headers": [
+        "Charging / Fuel Tier",
+        "Cost / Mile",
+        "1,000 Mi/Mo Spend",
+        "12,000 Mi/Yr Spend",
+        "Annual Gap vs. $3.45 Gas ($2,300/yr)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2 @ 89%)",
+          "$0.061/mi",
+          "$61.29/mo",
+          "$735.44/yr",
+          "EV saves $1,564.56/yr"
+        ],
+        [
+          "Home Residential Avg ($0.17 L2 @ 89%)",
+          "$0.087/mi",
+          "$86.82/mo",
+          "$1,041.88/yr",
+          "EV saves $1,258.12/yr"
+        ],
+        [
+          "Home 120V Outlet ($0.17 L1 @ 85%)",
+          "$0.091/mi",
+          "$90.91/mo",
+          "$1,090.91/yr",
+          "EV saves $1,209.09/yr"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2 @ 89%)",
+          "$0.148/mi",
+          "$148.11/mo",
+          "$1,777.32/yr",
+          "EV saves $522.68/yr"
+        ],
+        [
+          "Public Curbside L2 ($0.34 L2 @ 89%)",
+          "$0.174/mi",
+          "$173.65/mo",
+          "$2,083.76/yr",
+          "EV saves $216.24/yr"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39 @ 94%)",
+          "$0.189/mi",
+          "$188.59/mo",
+          "$2,263.06/yr",
+          "EV saves $36.94/yr (tie)"
+        ],
+        [
+          "18 MPG Gas Truck ($3.45/gal Reg)",
+          "$0.192/mi",
+          "$191.67/mo",
+          "$2,300.00/yr",
+          "Baseline ($0)"
+        ],
+        [
+          "18 MPG Gas Truck ($4.15/gal Prem)",
+          "$0.231/mi",
+          "$230.56/mo",
+          "$2,766.67/yr",
+          "Gas costs +$466.67/yr"
+        ],
+        [
+          "Public DCFC Peak ($0.56 @ 94%)",
+          "$0.271/mi",
+          "$270.79/mo",
+          "$3,249.52/yr",
+          "EV costs +$949.52/yr"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at the **break-even $/kWh ceilings** for a 2.2 mi/kWh pickup: against **$3.45/gal** gas (**$0.192/mi**), an electric truck breaks even at **$0.375/kWh on Level 2 (89% eff.)** and **$0.396/kWh on DCFC (94% eff.)**. If your gas truck burns **$4.15/gal** or **$4.50/gal**, those ceilings move up to **$0.451–$0.490/kWh L2** and **$0.477–$0.517/kWh DCFC**."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Cold (1.28x) and Trailer Towing (~1.1 mi/kWh) Impact"
+    },
+    {
+      "type": "p",
+      "text": "Pickup owners face two heavy-load penalties that smaller EV sedans rarely experience: freezing winter cold and trailer towing."
+    },
+    {
+      "type": "table",
+      "caption": "2.2 mi/kWh Electric Pickup Cost Under Winter Cold (1.28x) & Heavy Towing (~1.1 mi/kWh)",
+      "headers": [
+        "Charging Tier",
+        "Mild Unloaded (2.2 mi/kWh)",
+        "Freezing Winter 15°F–25°F (1.28x)",
+        "Heavy Trailer Towing (~1.1 mi/kWh)",
+        "Gas Comparison Reference"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12 L2)",
+          "$0.061/mi ($735/yr)",
+          "$0.078/mi ($941/yr)",
+          "$0.123/mi",
+          "9 MPG gas tow @ $3.45 = $0.383/mi"
+        ],
+        [
+          "Home Residential Avg ($0.17 L2)",
+          "$0.087/mi ($1,042/yr)",
+          "$0.111/mi ($1,334/yr)",
+          "$0.174/mi",
+          "Beats 18 MPG unloaded & 9 MPG tow"
+        ],
+        [
+          "Apartment Shared L2 ($0.29 L2)",
+          "$0.148/mi ($1,777/yr)",
+          "$0.190/mi ($2,275/yr)",
+          "$0.296/mi",
+          "Winter ties $3.45/gal 18 MPG gas"
+        ],
+        [
+          "Public DCFC Off-Peak ($0.39 DC)",
+          "$0.189/mi ($2,263/yr)",
+          "$0.241/mi ($2,897/yr)",
+          "$0.377/mi",
+          "Towing matches 9 MPG gas ($0.383/mi)"
+        ],
+        [
+          "Public DCFC Peak ($0.56 DC)",
+          "$0.271/mi ($3,250/yr)",
+          "$0.347/mi ($4,159/yr)",
+          "$0.542/mi",
+          "$0.159/mi MORE than 9 MPG towing"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 120V Level 1 Fails Most Electric Pickup Commuters",
+      "text": "Although **120V Level 1 ($0.17/kWh)** looks cheap on paper (**$0.091/mi**), a 1.44 kW outlet transfers only **1.22 net kW** (85% eff.)—recovering just **~2.7 miles of range per hour** on a 2.2 mi/kWh truck, or **~21 miles in an 8-hour night**. Full 20%–80% refills on a 131 kWh F-150 Lightning pack (78.6 kWh) take **64+ hours** on Level 1, forcing daily truck drivers onto Level 2."
+    },
+    {
+      "type": "h2",
+      "text": "UL 2252 NACS-to-CCS1 Adapters & DCFC Memberships for Truck Road Trips"
+    },
+    {
+      "type": "p",
+      "text": "Because full-size electric trucks consume **48.4 billed kWh per 100 highway miles** at DCFC, a **1,000-mile/month** public-reliant truck driver pulls **483.6 billed kWh/month**—making DCFC memberships far more valuable than on a compact EV. Paying **$12.99/month** for **Tesla Non-Tesla ($0.38/kWh)** cuts 1,000-mile fast-charging spend from **$270.79/month** ($0.56 peak) down to **$196.76/month** (saving **$74.03/month, or $888/year**), while **EA Pass+ ($7/mo + $0.42/kWh)** drops it to **$210.11/month** (saving **$60.68/month**). Using a **UL 2252 compliant NACS-to-CCS1 adapter** gives CCS1 trucks like the F-150 Lightning and Silverado EV access to those lower Supercharger rates."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended 40A–50A Level 2 Hardware for Large Truck Batteries"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ChargePoint Home Flex Level 2 EV Charger (16A–50A, 240V AC, SAE J1772, UL Listed / ENERGY STAR):** Delivers 9.6 kW (40A on a 50A NEMA 14-50 outlet per NEC Article 625's 80% rule) or up to 12 kW hardwired (50A on 65A/70A circuit), replenishing a 20%–80% 78.6 kWh Lightning session overnight inside utility TOU windows.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Fits behind the rear seat or inside the frunk with NEMA 5-15 and 14-50 plugs for RV-park 240V pedestals or worksite 120V outlets."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install 240V 40A–48A Level 2 before taking delivery of an EV truck",
+          "text": "Level 2 captures **$1,258–$1,565/year** in fuel savings vs. 18 MPG gas and adds ~19–25 miles/hour instead of 2.7 miles/hour on 120V."
+        },
+        {
+          "name": "Enroll in overnight utility TOU ($0.12/kWh) to save $306/year over flat rates",
+          "text": "With a 2.2 mi/kWh truck pulling ~5,455 stored kWh/year at 12,000 miles, every **$0.05/kWh** utility discount saves **$306.44/year**."
+        },
+        {
+          "name": "Run a DCFC membership on every 400+ mile towing or road-trip month",
+          "text": "Dropping DCFC rates from **$0.56** to **$0.38–$0.42/kWh** recovers membership fees within a single 20%–80% (**78.6 stored kWh**) truck charge."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your exact truck efficiency (2.1–2.5 mi/kWh), towing mileage, and local electric rate into our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much cheaper is an electric pickup truck per mile than an 18 MPG gas truck?",
+      "a": "At $3.45/gallon gas, an 18 MPG truck costs $0.192/mile ($2,300/yr for 12,000 miles). A 2.2 mi/kWh electric pickup costs $0.061/mile ($735.44/yr) on $0.12/kWh Home TOU and $0.087/mile ($1,041.88/yr) at $0.17/kWh US residential average—saving $1,258 to $1,565/year."
+    },
+    {
+      "q": "Is a 2.2 mi/kWh electric truck still cheaper than gas if I use public fast chargers?",
+      "a": "Only below $0.396/kWh DCFC at $3.45/gal gas. Off-peak $0.39/kWh DCFC ($0.189/mi, $2,263/yr) essentially ties an 18 MPG gas truck ($2,300/yr), whereas peak $0.56/kWh DCFC ($0.271/mi, $3,250/yr) costs $949.52/year more than gasoline."
+    },
+    {
+      "q": "Can I charge an electric pickup truck on a standard 120V Level 1 outlet?",
+      "a": "Only for very short daily trips under 20 miles. A 1.44 kW 120V outlet delivers ~1.22 net kW (85% eff.), adding roughly 2.7 miles of range per hour on a 2.2 mi/kWh truck and requiring over 64 hours for a 20%–80% refill on a 131 kWh battery."
+    },
+    {
+      "q": "How much does towing a trailer raise an electric truck's cost per mile?",
+      "a": "Towing commonly halves truck efficiency from 2.2 mi/kWh to ~1.1 mi/kWh. At $0.12/kWh Home TOU, towing still costs just $0.123/mile—much cheaper than 9 MPG gas towing at $3.45/gal ($0.383/mi)—whereas $0.56/kWh peak DCFC jumps to $0.542/mile."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/time-of-use-overnight-vs-peak-residential-rates/",
+    "/home-vs-public-charging-comparisons/free-nights-texas-electric-plan-ev-math/",
+    "/home-vs-public-charging-comparisons/cost-of-0-to-100-percent-charge-by-battery-size/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

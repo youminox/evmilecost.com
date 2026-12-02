@@ -1,0 +1,214 @@
+{
+  "slug": "credit-card-tap-vs-network-app-pricing",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/credit-card-tap-vs-network-app-pricing/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "credit card reader vs app ev charging price",
+  "title": "Credit Card Tap-to-Pay vs. Network App: Hidden Guest Surcharges",
+  "seoTitle": "Credit Card Tap vs. Network App Pricing: Hidden EV Guest Markups",
+  "metaDescription": "Credit card tap-to-pay skips $0.14-$0.16/kWh member discounts and $0.99 fee waivers, costing $21-$31/mo extra. Compare in our Membership Calculator.",
+  "excerpt": "Tapping a physical credit card at a public EV charger saves 20 seconds—but silently forfeits $0.14–$0.16/kWh paid membership rates, free-account tier discounts, and $0.99 session fee waivers. See the exact monthly dollar cost across Electrify America, EVgo, Blink, ChargePoint, and IONNA.",
+  "quickAnswer": "Paying at the dispenser with a physical credit or debit card tap bills the highest guest rate on almost every US network—skipping both free-account discounts ($0.02–$0.10/kWh on IONNA, ChargePoint, and Blink) and paid membership savings ($0.14–$0.16/kWh plus EVgo's $0.99 session fee waiver). Across four 45.0 kWh sessions per month (191.49 billed kWh at 94% DCFC efficiency), credit card tap-to-pay costs $19.80/month extra at Electrify America ($107.23 vs. $87.43 with Pass+) and $21.61/month extra at EVgo ($109.28 vs. $87.67 with PlusMAX)—plus temporary $25–$75 card pre-authorization holds.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up of a driver holding a contactless credit card near a dark public EV fast charger dispenser pedestal beside a white electric crossover in a US retail parking lot, natural morning light, shallow depth of field, 50mm lens, zero readable text, zero numbers, zero logos, zero watermarks.",
+    "alt": "Driver tapping a contactless payment card at a public US EV fast charger pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why Physical Card Readers Often Bill the Highest Rate on the Lot"
+    },
+    {
+      "type": "p",
+      "text": "Thanks to federal **NEVI (National Electric Vehicle Infrastructure)** rules and California CTEP metering laws, newly deployed US fast chargers are required to include **physical EMV/NFC credit card readers** so drivers are never stranded without a smartphone app. While card tap-to-pay is a huge win for reliability and emergency access, **it does not link to your network account, free member tier, or paid monthly subscription**."
+    },
+    {
+      "type": "p",
+      "text": "When you tap a physical Visa, Mastercard, or Apple Pay card straight onto the kiosk terminal, the station treats you as an **anonymous guest**. Even if you actively pay **$7.00/month for Electrify America Pass+** or **$12.99/month for EVgo PlusMAX**, tapping an unlinked bank card at the reader forces the dispenser to bill **full guest pricing ($0.55–$0.56/kWh)**—and at EVgo, adds the **$0.99 per-session connection fee** on top."
+    },
+    {
+      "type": "table",
+      "caption": "Credit Card Tap (Guest) vs. Network App Pricing (4 × 45.0 kWh Stored Sessions/Mo = 191.49 Billed DCFC kWh / 202.25 Billed L2 kWh)",
+      "headers": [
+        "US Charging Network",
+        "Card Tap (Guest Rate)",
+        "Network App Rate",
+        "Card Tap Monthly Bill",
+        "App Account Monthly Bill",
+        "Extra Guest Cost / Month"
+      ],
+      "rows": [
+        [
+          "EVgo (PlusMAX $12.99/mo)",
+          "$0.55/kWh + $0.99/sess",
+          "$0.39/kWh ($0 sess)",
+          "$109.28/mo",
+          "$87.67/mo (incl. $12.99)",
+          "+$21.61/mo ($259.32/yr)"
+        ],
+        [
+          "Electrify America (Pass+ $7/mo)",
+          "$0.56/kWh",
+          "$0.42/kWh",
+          "$107.23/mo",
+          "$87.43/mo (incl. $7.00)",
+          "+$19.80/mo ($237.60/yr)"
+        ],
+        [
+          "Blink Charging ($0/mo Free App)",
+          "$0.49/kWh",
+          "$0.39/kWh",
+          "$93.83/mo",
+          "$74.68/mo",
+          "+$19.15/mo ($229.80/yr)"
+        ],
+        [
+          "EVgo (Plus $6.99/mo)",
+          "$0.55/kWh + $0.99/sess",
+          "$0.47/kWh ($0 sess)",
+          "$109.28/mo",
+          "$96.99/mo (incl. $6.99)",
+          "+$12.29/mo ($147.48/yr)"
+        ],
+        [
+          "ChargePoint L2 ($0/mo Free App, 89%)",
+          "$0.32/kWh",
+          "$0.28/kWh",
+          "$64.72/mo",
+          "$56.63/mo",
+          "+$8.09/mo ($97.08/yr)"
+        ],
+        [
+          "IONNA Rechargery ($0/mo Free App)",
+          "$0.44/kWh",
+          "$0.42/kWh",
+          "$84.25/mo",
+          "$80.43/mo",
+          "+$3.82/mo ($45.84/yr)"
+        ],
+        [
+          "FLO Curbside L2 ($0/mo Free App, 89%)",
+          "$0.28/kWh",
+          "$0.25/kWh",
+          "$56.63/mo",
+          "$50.56/mo",
+          "+$6.07/mo ($72.84/yr)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The $0/Month Free-Account Gap: Blink, ChargePoint, FLO & IONNA"
+    },
+    {
+      "type": "p",
+      "text": "Many apartment renters assume guest card tap only matters if you pay a monthly subscription fee. In reality, four major US networks charge **$0.00/month** for a basic app account yet still penalize physical card-reader guests significantly. At **Blink** stations, creating a free Blink member account drops benchmark energy pricing from **$0.49/kWh to $0.39/kWh**—saving **$19.15/month** at 4 charges with zero monthly dues. Similarly, free accounts at **ChargePoint ($0.28 vs. $0.32/kWh)**, **FLO ($0.25 vs. $0.28/kWh)**, and **IONNA ($0.42 vs. $0.44/kWh)** trim another **$46 to $97/year** simply by authenticating via app or network RFID card."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch Out for $25–$75 Card Pre-Authorization Holds",
+      "text": "Just like gas pumps, physical EV credit/debit card readers place an instant **$25 to $75 temporary authorization hold** before dispensing power, which can take **2 to 5 business days** to release back to a debit or low-limit checking account. If you fail to initiate a stall twice and switch pedestals, three back-to-back holds can temporarily freeze **$150–$225** in checking funds."
+    },
+    {
+      "type": "h2",
+      "text": "Hidden App Wallet Drawbacks vs. Physical RFID Cards"
+    },
+    {
+      "type": "p",
+      "text": "Network apps are not flawless. Many apps require loading a **$10 to $25 prepaid balance** with auto-reload enabled—locking $20 of your cash inside an app you only visit twice a year. Furthermore, in **underground apartment garages, concrete mall decks, and rural highway stops**, weak 1-bar cellular signals frequently cause app-start commands to time out."
+    },
+    {
+      "type": "p",
+      "text": "The pro solution is carrying **free physical RFID member cards** (or adding network NFC passes to Apple Wallet / Google Wallet) from ChargePoint, EVgo, Blink, and FLO. Tapping a **network-issued NFC/RFID pass** authenticates your **member discount rate locally over NFC** in under 2 seconds—even with zero phone signal—and avoids guest card markups."
+    },
+    {
+      "type": "h2",
+      "text": "How Cross-Port Adapters Pair With App Pricing Savings"
+    },
+    {
+      "type": "p",
+      "text": "Choosing the right payment channel pairs directly with having the right connector in your trunk. **Tesla V3/V4 Superchargers** do not use general physical Visa readers (except select V4 Magic Dock stalls) and instead bill seamlessly through the **Tesla app ($0.38/kWh member vs. $0.52/kWh guest)**, while municipal **J1772 Level 2 poles** routinely give their cheapest member pricing via app/RFID."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Lets CCS1 drivers skip $0.56/kWh guest kiosks and tap into Tesla app billing ($0.38/kWh with membership) with zero physical credit card pre-authorization holds.",
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, UL / IP54) with Public Charger Security Lock Ring:** Enables NACS cars to unlock **$0.25/kWh FLO** and **$0.28/kWh ChargePoint** app/RFID member pricing at curbside and grocery L2 stations instead of fast-charging at guest rates.",
+        "**Receipt & Tax Tracking Advantage:** Network apps generate itemized PDF/email receipts showing exact **kWh dispensed (94% DCFC / 89% L2), idle fees, and TOU window rates**, whereas physical terminal taps frequently give abbreviated merchant slips."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Use a Dedicated 5% EV Credit Card Behind the Network App—Not at the Kiosk",
+      "text": "Linking a **3%–5% EV-category credit card** as the payment method inside your **EA Pass+, Tesla, EVgo, or ChargePoint app** gives you **both** the member rate ($0.28–$0.42/kWh) and **3%–5% cashback**, without triggering guest markups or $50 kiosk holds."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Protocol to Avoid Guest Surcharges at Every Public Charger"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install and create free accounts on ChargePoint, Blink, FLO, and IONNA",
+          "text": "These four **$0.00/month** accounts immediately drop guest rates by **$0.02 to $0.10/kWh** with zero ongoing subscription risk."
+        },
+        {
+          "name": "Enable NFC phone wallet passes or order free physical RFID cards",
+          "text": "Add ChargePoint and EVgo passes to Apple/Google Wallet or your physical wallet so dead cellular bars in underground garages never force a guest card tap."
+        },
+        {
+          "name": "Start paid-membership sessions inside the network app before plugging in",
+          "text": "Open the EA, EVgo, or Tesla app and select the stall number first—never tap your physical Visa card if you hold Pass+ or PlusMAX."
+        },
+        {
+          "name": "Set minimum auto-reload amounts ($10) on occasional apps",
+          "text": "Keep wallet tie-ups tiny on secondary networks, or use pay-per-session billing where offered (Tesla, IONNA, and select ChargePoint hosts)."
+        },
+        {
+          "name": "Reserve physical credit card tap-to-pay strictly for emergencies",
+          "text": "Use the kiosk EMV reader only when an app crashes or cellular service is completely down—treat the $0.14–$0.16/kWh markup as a backup fee, not your routine rate."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "See how much guest card markups add to your annual driving budget—and test paid vs. free network memberships—in our **EV Charging Membership Break-Even Calculator**."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I get my Electrify America Pass+ or EVgo PlusMAX discount by tapping my credit card at the charger?",
+      "a": "No. Tapping a physical credit or debit card on the charger's EMV/NFC reader processes you as an anonymous guest at full standard pricing ($0.56/kWh at EA; $0.55/kWh plus $0.99 session fee at EVgo). To receive your member discount, you must initiate the charge via the network app, an enrolled network RFID card, or EVgo Autocharge+."
+    },
+    {
+      "q": "Why did a public charger hold $50 on my debit card for a $15 charge?",
+      "a": "Physical card readers on EV dispensers authorize a $25–$75 hold upfront because the station does not know how many kilowatt-hours you will draw before unplugging. The final settled charge adjusts to your actual kWh total, though banks often take 2 to 5 business days to release the remaining hold."
+    },
+    {
+      "q": "Do free network accounts really charge less than tapping a credit card?",
+      "a": "Yes on several major networks. For example, Blink benchmarks $0.39/kWh for free account holders versus $0.49/kWh for guests, ChargePoint averages $0.28/kWh vs. $0.32/kWh, FLO is $0.25/kWh vs. $0.28/kWh, and IONNA is $0.42/kWh vs. $0.44/kWh—none of which require a monthly subscription fee."
+    },
+    {
+      "q": "How do I get member pricing in an underground apartment or mall garage with no cell signal?",
+      "a": "Order a physical RFID card from ChargePoint, EVgo, or Blink (or enable their NFC Wallet card on your phone) and link it to your member account. Tapping that RFID card or NFC wallet pass applies your member discount locally without needing active LTE/5G data at the moment you plug in."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/evgo-autocharge-plus-setup-and-pricing/",
+    "/public-charging-networks-and-memberships/tesla-magic-dock-pricing-for-non-teslas/",
+    "/public-charging-networks-and-memberships/whole-foods-and-trader-joes-ev-charging/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

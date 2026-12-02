@@ -1,0 +1,221 @@
+{
+  "slug": "south-carolina-high-rise-condo-charging",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/south-carolina-high-rise-condo-charging/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "south carolina high rise condo charging ev",
+  "title": "South Carolina: High-Rise Condo & Tower Garage EV Charging Costs",
+  "seoTitle": "South Carolina High-Rise Condo EV Charging: HOA Submeters vs. DCFC",
+  "metaDescription": "South Carolina high-rise condo EV charging costs $0.044–$0.078/mi on Dominion/Duke vs. $0.136/mi DCFC & $2.98/gal gas. Try our Home vs. Public Calculator.",
+  "excerpt": "Compare HOA submetering, load-sharing pedestals, and public DC fast-charging alternatives for high-rise condominium residents in Charleston, Myrtle Beach, Columbia, and Greenville, South Carolina. Analyze 95°F+ summer cooling losses, commercial demand-charge markups, and salt-air enclosure durability.",
+  "quickAnswer": "High-rise condo EV charging in South Carolina costs $43.70/mo ($0.044/mi) on a $0.14/kWh Dominion Energy SC or Duke unit-meter tap ($31.21/mo on $0.10/kWh TOU) versus $78.03/mo ($0.078/mi) on $0.25/kWh shared HOA pedestals and $135.93/mo ($153.61/mo in 95°F+ summer heat) at $0.46/kWh public DC fast chargers. Because SC gasoline averages just $2.98/gal ($106.43/mo at 28 MPG), unit-metered or $0.25/kWh HOA Level 2 saves $28 to $75/mo, whereas public DCFC costs $30 to $47/mo more than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon architectural photograph inside a bright semi-open coastal concrete condominium parking structure in South Carolina showing a white electric SUV plugged into a column-mounted charger inside a weatherproof steel lockbox, glimpses of coastal live oaks and blue sky between garage louvers, eye-level wide shot, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric SUV charging from a column-mounted steel lockbox inside a coastal South Carolina condo parking structure"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "High-Rise Condo Garage Pricing Across Charleston, Myrtle Beach, Columbia & Greenville"
+    },
+    {
+      "type": "p",
+      "text": "Tower condominiums along Charleston's peninsula, Myrtle Beach's oceanfront, Columbia's Vista, and downtown Greenville share two defining constraints: **South Carolina has no Right-to-Charge law**, and local regular gasoline averages just **$2.98/gal**. Without a state mandate forcing condo boards to approve individual stall wiring, residents typically navigate three paths—direct meter taps onto **Dominion Energy SC** or **Duke Energy**, commercial **HOA load-sharing pedestals**, or off-site **public DC fast charging (DCFC)**."
+    },
+    {
+      "type": "p",
+      "text": "Comparing those options accurately requires applying **wall-to-wheel charging efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DCFC) plus South Carolina's **95°F+ humid summer A/C multiplier (1.13x, or +13%)**. For 1,000 miles per month in a **3.6 mi/kWh** SUV (`277.8` battery kWh), Level 2 draws **312.1 wall kWh** mild (`352.7 kWh` in hot summer), while DCFC draws **295.5 wall kWh** mild (`333.9 kWh` in hot summer)."
+    },
+    {
+      "type": "table",
+      "caption": "South Carolina High-Rise Condo Monthly Charging Costs (3.6 mi/kWh EV, 1,000 Miles/Month)",
+      "headers": [
+        "Condo / Public Tier",
+        "Rate & Wall Eff.",
+        "Mild $/Mile",
+        "Mild 1,000 Mi/Mo",
+        "95°F+ Summer (+13%)",
+        "vs. $2.98/gal Gas (28 MPG = $106.43)"
+      ],
+      "rows": [
+        [
+          "Dominion / Duke TOU (Unit Meter L2)",
+          "$0.10/kWh (89%)",
+          "$0.0312/mi",
+          "$31.21/mo",
+          "$35.27/mo",
+          "Saves $75.22/mo mild"
+        ],
+        [
+          "Dominion / Duke Standard (Unit Meter L2)",
+          "$0.14/kWh (89%)",
+          "$0.0437/mi",
+          "$43.70/mo",
+          "$49.38/mo",
+          "Saves $62.73/mo mild"
+        ],
+        [
+          "Tower Garage 120V Outlet (Unit Meter L1)",
+          "$0.14/kWh (85%)",
+          "$0.0458/mi",
+          "$45.75/mo",
+          "$51.70/mo",
+          "Saves $60.68/mo mild"
+        ],
+        [
+          "SC HOA Submetered / Shared Garage L2",
+          "$0.25/kWh (89%)",
+          "$0.0780/mi",
+          "$78.03/mo",
+          "$88.17/mo",
+          "Saves $28.40/mo mild"
+        ],
+        [
+          "Managed Commercial Pedestal (US Benchmark)",
+          "$0.29/kWh (89%)",
+          "$0.0905/mi",
+          "$90.51/mo",
+          "$102.28/mo",
+          "Saves $15.92/mo mild"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.91/mo",
+          "Saves $0.31/mo mild"
+        ],
+        [
+          "Public DCFC Off-Peak Tier",
+          "$0.39/kWh (94%)",
+          "$0.1152/mi",
+          "$115.25/mo",
+          "$130.23/mo",
+          "+$8.82/mo vs. gas"
+        ],
+        [
+          "SC Public DC Fast Charging (Charleston/Upstate)",
+          "$0.46/kWh (94%)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$29.50/mo mild (+$47.18 summer)"
+        ],
+        [
+          "National Peak Public DCFC",
+          "$0.56/kWh (94%)",
+          "$0.1655/mi",
+          "$165.48/mo",
+          "$186.99/mo",
+          "+$59.05/mo mild (+$80.56 summer)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "HOA Submetering vs. Load-Sharing Pedestals & Commercial Demand Charges"
+    },
+    {
+      "type": "p",
+      "text": "Why do shared South Carolina condo pedestals charge **$0.25–$0.29/kWh** when residential electricity is **$0.14/kWh**? The answer lies in **commercial house-meter tariffs**. When an HOA wires shared chargers into the building's common-area meter rather than individual condo meters, Dominion Energy SC or Duke Energy often bills a **peak kW demand charge** based on the highest 15-to-30-minute power spike of the month—meaning four residents plugging in 40A chargers together at 6:00 p.m. can trigger hundreds of dollars in monthly utility demand penalties."
+    },
+    {
+      "type": "p",
+      "text": "Boards solve demand spikes in two ways: (1) approving **individual unit-meter taps** that stay on residential tariffs (`$0.10–$0.14/kWh`) with zero HOA billing overhead, or (2) deploying **NEC 625.42 load-sharing pedestals** that throttle total garage draw dynamically across active cars and recover network SaaS fees via a **$0.25/kWh** user rate (`$78.03/mo`). In Duke Energy Carolinas/Progress territory, condo boards should also explore **Duke Energy's Charger Prep Credit** to offset electrical panel and conduit make-ready upgrades."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Unsubsidized SC Public DCFC Trails $2.98/Gal Gas & PHEV Parity",
+      "text": "With South Carolina regular gas at **$2.98/gal**, a 28 MPG gas car costs **$106.43/mo ($0.106/mi)** and a 48 MPG hybrid costs **$62.08/mo**. Paying **$0.46/kWh** at local DCFC stations costs **$135.93/mo mild** and **$153.61/mo in 95°F+ summer traffic**—making walk-up DCFC up to **$47.18/mo pricier than gas** before factoring SC's **$120 biennial BEV road fee**. Meanwhile, a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh`, `38 MPG` = `$0.0784/mi`) breaks even at **$0.202/kWh** on Level 2, so **$0.14/kWh** unit meters (`$0.0542/mi`) beat gas while **$0.25/kWh** HOA pedestals (`$0.0969/mi`) do not."
+    },
+    {
+      "type": "h2",
+      "text": "Coastal Salt Air, Tower Concrete Decks & Garage Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "High-rise garages along the Atlantic coast from Hilton Head to Charleston and Myrtle Beach are typically open-air or louvered concrete decks exposed to salt spray and summer humidity. Standard indoor residential boxes corrode quickly in coastal parking structures, while narrow structural columns invite cord snagging and neighbor tampering."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs plus adjustable amperage let you honor HOA panel caps (e.g., 16A on 20A circuits or 24A on 30A circuits) and seal out IP65 moisture.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, Cold-Rolled Steel / IP65):** Essential for coastal open-deck condo pillars to shield your portable EVSE brick from salt mist and prevent non-residents from unplugging or stealing your unit.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope / Rubber):** Protects cables crossing tower garage pedestrian walkways without violating HOA trip-hazard rules."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Lower Your South Carolina Condo Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pitch a 16A NEMA 6-20 or unit-meter tap to your condo board",
+          "text": "Present a licensed SC electrician's NEC Article 220 load calculation showing a **16A (3.84 kW)** or load-managed tap tied to your unit meter—cutting your monthly bill from $78–$136 down to $43.70/mo."
+        },
+        {
+          "name": "Schedule overnight sessions on residential TOU",
+          "text": "Where your unit meter connects to your stall on Dominion Energy SC TOU, overnight charging drops to **$0.10/kWh ($31.21/mo mild)** and avoids peak afternoon heat penalties."
+        },
+        {
+          "name": "Avoid commercial demand spikes on shared HOA pedestals",
+          "text": "If your tower uses shared networked Level 2 pedestals, coordinate with neighbors to charge overnight after 9:00 p.m. so HOA demand charges stay low and rates remain near $0.25/kWh."
+        },
+        {
+          "name": "Use DCFC memberships if relying on public corridors",
+          "text": "Where condo approvals stall, cut $0.46–$0.56/kWh public DCFC bills via **EA Pass+ ($7.00/mo, breaks even at 50 kWh/mo)** or **Tesla Supercharger Membership ($12.99/mo, breaks even at 93 kWh/mo)** with a **UL 2252** NACS-to-CCS1 adapter."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Bottom Line for SC Tower Condo Residents"
+    },
+    {
+      "type": "p",
+      "text": "Because South Carolina lacks a Right-to-Charge statute, your strongest bargaining chip is proving that a **unit-metered Level 2 tie-in ($43.70/mo)** or **load-managed HOA pedestal ($78.03/mo)** costs neighbors zero dollars while shielding you from **$135.93–$153.61/mo** public fast charging. Pair your proposal with the payback template in our [HOA condo request guide](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/) and run your exact numbers before your next board meeting."
+    },
+    {
+      "type": "cta",
+      "text": "Compare SC unit-meter wiring against HOA pedestals and public fast charging in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), check vehicle-specific rates in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), or verify pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do South Carolina high-rise condo pedestals charge $0.25/kWh when home power is $0.14/kWh?",
+      "a": "Common-area garage meters are billed on commercial tariffs that often include peak kW demand charges plus third-party network software and maintenance fees. Setting shared Level 2 stations at $0.25/kWh ($78.03/mo for 1,000 miles) prevents non-EV condo owners from subsidizing those commercial demand costs."
+    },
+    {
+      "q": "How much does 95°F+ South Carolina summer heat raise condo EV charging bills?",
+      "a": "Humid 95°F+ Lowcountry and Midlands summers add roughly 13% (1.13x) energy consumption for cabin A/C and battery cooling. For 1,000 miles/month in a 3.6 mi/kWh SUV, $0.14/kWh unit-meter charging rises from $43.70/mo to $49.38/mo, while $0.46/kWh public DCFC climbs from $135.93/mo to $153.61/mo."
+    },
+    {
+      "q": "What NEMA enclosure rating should I use in a Charleston or Myrtle Beach condo parking deck?",
+      "a": "Semi-open coastal concrete decks expose hardware to humid salt air and wind-driven rain. Look for a Weatherproof Steel EV Charger Lockbox rated at least NEMA 3R / IP65 paired with an IP65-rated portable charger so salt moisture cannot corrode electronics or internal contacts."
+    },
+    {
+      "q": "When does a public fast-charging pass make sense for SC condo owners without garage charging?",
+      "a": "At $0.14/kWh typical pass discounts, Electrify America Pass+ ($7.00/mo) breaks even at 50 kWh/month (about one 20%–80% session) and Tesla Supercharger Membership ($12.99/mo) breaks even at 93 kWh/month—helping pull public fast charging closer to South Carolina's $0.360/kWh DCFC gas-parity limit."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/alabama-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/alabama-garden-apartment-charging/",
+    "/apartment-ev-charging-guides/how-to-ask-apartment-landlord-for-ev-outlet/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

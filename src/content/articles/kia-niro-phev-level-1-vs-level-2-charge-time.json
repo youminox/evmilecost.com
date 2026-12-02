@@ -1,0 +1,263 @@
+{
+  "slug": "kia-niro-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/kia-niro-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "kia niro plug-in hybrid level 1 vs level 2 charge time",
+  "title": "Kia Niro Plug-In Hybrid Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Kia Niro PHEV Level 1 vs. Level 2 Charge Time & Cost (9.6 kWh)",
+  "metaDescription": "Kia Niro PHEV takes 7.8 hrs on 120V Level 1 vs. 3.3 hrs on 3.3 kW Level 2—just a $2.64/mo energy gap. Compare 85% vs. 89% losses in our EV calculator.",
+  "excerpt": "With a 9.6 kWh usable battery and a 3.3 kW onboard charger cap, the Kia Niro Plug-In Hybrid behaves very differently from full EVs on 120V vs. 240V circuits. Compare exact 12A and 8A Level 1 recharge times, 85% vs. 89% wall-to-wheel losses, and whether installing a 240V outlet ever pays back.",
+  "quickAnswer": "A Kia Niro Plug-In Hybrid (9.6 kWh usable, 3.3 kW max AC) recharges from 0% to 100% in 7.84 hours on a 12A 120V Level 1 outlet (1.224 kW net at 85% efficiency) versus 2.91 to 3.27 hours on a 240V Level 2 station (89% efficiency). Over 1,000 electric miles per month at $0.17/kWh, Level 1's extra 4% conversion loss adds just $2.64/month ($31.68/year)—meaning a $900 residential 240V installation would take over 28 years to pay back on efficiency savings alone.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Side profile close-up photograph of a silver compact plug-in hybrid crossover SUV inside a tidy residential US suburban garage with its front-fender J1772 charge port connected to a portable EVSE cord plugged into a standard 120V duplex wall receptacle next to a 240V NEMA outlet box, crisp natural garage daylight, photorealistic editorial style, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Kia Niro Plug-In Hybrid plugged into a garage wall outlet comparing Level 1 and Level 2 hardware"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Charge Time Comparison: 120V Level 1 vs. 3.3 kW Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Drivers upgrading from gasoline cars often assume every plug-in vehicle needs a dedicated 240-volt Level 2 wallbox. In reality, the **Kia Niro Plug-In Hybrid** pairs a compact **9.6 kWh usable battery** (**33 EPA electric miles** at **3.4 mi/kWh**) with a **3.3 kW max onboard AC charger** and **0 kW DC fast-charging capability**."
+    },
+    {
+      "type": "p",
+      "text": "That 3.3 kW ceiling means plugging your Niro PHEV into a heavy-duty 48A (11.5 kW) or 80A (19.2 kW) Level 2 station will never charge it faster than a modest 16A (3.3–3.8 kW) circuit. Meanwhile, a regular **120V NEMA 5-15 wall outlet** running at the **NEC 80% continuous load limit of 12 amps** pulls **1.44 kW from the wall** and delivers **1.224 kW net into the pack** after **15% Level 1 conversion losses**—filling the entire 9.6 kWh battery in **7.84 hours (about 4.2 miles of range per hour)**."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Niro PHEV Charge Time, Wall Draw & Cost by Circuit Type (9.6 kWh Usable Battery)",
+      "headers": [
+        "Circuit & Amperage",
+        "Wall Power",
+        "Net to Pack (Eff.)",
+        "0%–100% Time",
+        "Miles Added / Hr",
+        "Wall kWh Drawn",
+        "Cost / Full Fill ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "120V Level 1 @ 8A (Derated Shared Circuit)",
+          "0.96 kW",
+          "0.816 kW (85%)",
+          "11.76 hrs",
+          "~2.8 mi/hr",
+          "11.29 kWh",
+          "$1.92"
+        ],
+        [
+          "120V Level 1 @ 12A (Standard NEMA 5-15)",
+          "1.44 kW",
+          "1.224 kW (85%)",
+          "**7.84 hrs**",
+          "**~4.2 mi/hr**",
+          "11.29 kWh",
+          "**$1.92**"
+        ],
+        [
+          "120V Level 1 @ 16A (20A NEMA 5-20 Only)",
+          "1.92 kW",
+          "1.632 kW (85%)",
+          "5.88 hrs",
+          "~5.6 mi/hr",
+          "11.29 kWh",
+          "$1.92"
+        ],
+        [
+          "208V/240V Level 2 (3.3 kW AC Input Cap)",
+          "3.30 kW",
+          "2.937 kW (89%)",
+          "**3.27 hrs**",
+          "**~10.1 mi/hr**",
+          "10.79 kWh",
+          "**$1.83**"
+        ],
+        [
+          "240V Level 2 (3.3 kW Net Output Spec)",
+          "3.71 kW",
+          "3.300 kW (89%)",
+          "2.91 hrs",
+          "~11.3 mi/hr",
+          "10.79 kWh",
+          "$1.83"
+        ],
+        [
+          "Public DC Fast Charger (CCS1 / NACS DC)",
+          "Not Supported",
+          "0 kW",
+          "Incompatible",
+          "0 mi/hr",
+          "N/A",
+          "N/A"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Why 85% vs. 89% Efficiency Saves Just $0.09 Per Charge",
+      "text": "Charging a full 9.6 kWh from empty draws **11.29 kWh** on 120V Level 1 (`9.6 ÷ 0.85`) versus **10.79 kWh** on 240V Level 2 (`9.6 ÷ 0.89`)—a gap of **0.50 kWh per full recharge**. At the **$0.17/kWh US residential average**, Level 2 saves **9 cents per charge ($1.83 vs. $1.92)**. Even if you drive 1,000 pure electric miles every month (346.0 kWh wall draw on L1 vs. 330.5 kWh on L2), Level 2 saves only **$2.64/month ($31.68/year)**."
+    },
+    {
+      "type": "h2",
+      "text": "Why Level 1 Loses 15% and Level 2 Loses 11% at the Meter"
+    },
+    {
+      "type": "p",
+      "text": "Every AC EV charger—whether a $150 portable 120V cord or a $600 wallbox—simply feeds AC voltage to the car's internal **onboard charger (OBC)**, which rectifies AC into DC to charge the lithium-ion pack. While charging runs, the vehicle's **battery management system (BMS), coolant pumps, and 12V DC-to-DC converter** stay awake, drawing roughly **200 to 300 watts** continuously."
+    },
+    {
+      "type": "p",
+      "text": "Because a **120V 12A session** lasts nearly **8 hours**, those auxiliary computers stay awake more than twice as long per kWh delivered as they do during a **3-hour 240V Level 2** session, pushing Level 1 losses to **15% (85% efficiency)** versus **11% (89% efficiency)** on Level 2. On extreme **15°F–25°F winter nights** (`1.28x` climate penalty), battery thermal preconditioning can stretch an 8-hour L1 draw slightly longer while dropping driving efficiency from **3.4 mi/kWh to 2.66 mi/kWh**."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Cost Impact Across Home TOU, Residential, and Apartment Rates"
+    },
+    {
+      "type": "p",
+      "text": "To see how voltage and utility tariffs interact over a full year, compare **1,000 electric miles per month** (or 12,000 EV miles annually) on Level 1 versus Level 2 against the Niro PHEV's **48 MPG gasoline baseline ($71.88/month at $3.45/gal)**."
+    },
+    {
+      "type": "table",
+      "caption": "Kia Niro PHEV Monthly & Annual Cost: Level 1 (85%) vs. Level 2 (89%) at 1,000 EV Miles/Month",
+      "headers": [
+        "Electricity Tier",
+        "Rate ($/kWh)",
+        "Level 1 Cost/Mi",
+        "Level 2 Cost/Mi",
+        "L1 Monthly (1,000 mi)",
+        "L2 Monthly (1,000 mi)",
+        "Annual L2 Savings vs. L1"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12",
+          "$0.0415/mi",
+          "$0.0397/mi",
+          "$41.52/mo",
+          "$39.66/mo",
+          "$22.32/yr"
+        ],
+        [
+          "US Residential Average",
+          "$0.17",
+          "$0.0588/mi",
+          "$0.0562/mi",
+          "$58.82/mo",
+          "$56.18/mo",
+          "$31.68/yr"
+        ],
+        [
+          "Apartment Shared L2 / High-Rate Utility",
+          "$0.29",
+          "$0.1003/mi",
+          "$0.0958/mi",
+          "$100.35/mo",
+          "$95.84/mo",
+          "$54.12/yr"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34",
+          "$0.1176/mi",
+          "$0.1124/mi",
+          "$117.65/mo",
+          "$112.36/mo",
+          "$63.48/yr"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When Paying for Level 2 Actually Makes Sense for a Niro PHEV"
+    },
+    {
+      "type": "p",
+      "text": "Because electrical efficiency alone only saves **$22 to $32 per year** at residential rates, installing a dedicated 240V circuit should be evaluated purely on **schedule compression and Time-of-Use (TOU) rate arbitrage** rather than conversion losses:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Midday double-commute turnarounds:** If you drive 30 miles in the morning, return home or to work for **2 to 3 hours**, and drive another 30 miles in the afternoon, 120V Level 1 adds only ~8–12 miles in two hours, whereas **3.3 kW Level 2** restores **20–30 electric miles**—doubling daily EV share and saving **$0.0157/mi** over 48 MPG gas.",
+        "**Strict 4-to-5-hour Super-Off-Peak TOU windows:** Utilities with ultra-cheap **$0.08–$0.12/kWh** windows running strictly from **12:00 AM to 5:00 AM** cannot fit a 7.84-hour 120V charge; 240V Level 2 finishes inside the cheap window every night.",
+        "**Existing 240V dryer or garage receptacle:** If your garage already has an accessible 240V outlet (such as a NEMA 6-20 or 14-50), using a dual-voltage portable cord captures the **3.3-hour speed** and **$31.68/yr savings** with zero electrician bill.",
+        "**Future full-BEV readiness:** If you plan to replace the Niro PHEV with a 65–80 kWh BEV within three years and have utility or federal EVSE tax-credit rebates available, wiring a 240V circuit once makes strategic sense."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Rule & Circuit Sizing",
+      "text": "Under **NEC Article 625**, continuous EV charging loads (>3 hours) cannot exceed **80% of circuit breaker capacity**: **12A max on a 15A 120V outlet (1.44 kW)**, **16A max on a 20A 120V or 240V NEMA 6-20 circuit (1.92 kW at 120V / 3.84 kW at 240V)**, and **40A max on a 50A 240V circuit**. Because the Niro PHEV draws at most ~14A–16A AC (`3.3 kW`), a modest **20A 240V NEMA 6-20 circuit** maxes out its onboard charger without needing an expensive panel upgrade."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Guide: Choosing the Right Cord for Your Niro PHEV"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match a 120V/240V 16A portable cord if you want flexibility",
+          "text": "An **ETL-listed Schumacher SC1455 (16A Max, 120V / 240V, SAE J1772)** with a **28-foot cable** handles standard 120V outlets today and steps straight up to 240V Level 2 speed if you gain a 240V outlet later."
+        },
+        {
+          "name": "Pick a dedicated 15A NEMA 5-15 cord for budget 120V daily commuting",
+          "text": "A **Lectron Level 1 EV Charger (12A–15A, 120V AC, SAE J1772, FCC / IP65)** gives you a lightweight 16–21 ft trunk cord calibrated for standard household and apartment outlets."
+        },
+        {
+          "name": "Add a UL 2251 Tesla-to-J1772 adapter for free 240V destination plugs",
+          "text": "When hotels, apartments, or offices offer Tesla Wall Connectors, a **Lectron Tesla to J1772 Adapter (48A Continuous, 250V AC, UL 2251 / IP65)** lets your Niro pull its full 3.3 kW AC rate cleanly."
+        },
+        {
+          "name": "Avoid household extension cords; use a rated J1772 extension if short",
+          "text": "If a garage outlet or shared pedestal is slightly out of reach, keep the AC wall connection direct and extend the vehicle side with a **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)**."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your exact daily mileage, 120V vs. 240V utility rate, and 240V installation payback inside our **EV Cost-Per-Mile Calculator** and [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does a Kia Niro Plug-In Hybrid take to charge on a regular 120V wall outlet?",
+      "a": "At the NEC-compliant 12A continuous setting on a standard 15A 120V outlet (1.44 kW from the wall, 1.224 kW net into the battery at 85% efficiency), the Kia Niro PHEV's 9.6 kWh usable pack charges from 0% to 100% in 7.84 hours. If your garage circuit forces you to step the car down to 8A (0.816 kW net) to prevent breaker trips, a full charge takes 11.76 hours."
+    },
+    {
+      "q": "Does a 48A Level 2 home charger charge a Kia Niro PHEV faster than a 16A Level 2 charger?",
+      "a": "No. The Kia Niro PHEV's onboard AC charger is capped at 3.3 kW (roughly 14–16 amps at 240V). Whether you plug into a modest 16A / 20A 240V NEMA 6-20 outlet or a 48A hardwired wallbox, the vehicle will still draw ~3.3 kW and take roughly 2.9 to 3.3 hours for a full 0% to 100% recharge."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 per month on a Niro PHEV?",
+      "a": "Because Level 2 is 89% efficient versus 85% for Level 1, a full 9.6 kWh charge draws 10.79 kWh on Level 2 versus 11.29 kWh on Level 1—saving just 0.50 kWh ($0.09 at $0.17/kWh). Driving 1,000 pure electric miles per month saves only $2.64/month ($31.68/year) at the US residential average."
+    },
+    {
+      "q": "Why should I never use an ordinary household extension cord for Level 1 charging?",
+      "a": "Charging a Niro PHEV on 120V pulls 12 amps continuously for nearly 8 hours straight, generating sustained heat at every plug and splice. Light-duty 16-gauge household cords lack thermal sensors and can melt or cause outlet fires. Always plug an ETL/UL-listed portable EVSE directly into the wall, or extend reach on the vehicle side with a 40A-rated UL-cable J1772 extension."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/kia-sorento-phev-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/kia-sorento-phev-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/hyundai-tucson-phev-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

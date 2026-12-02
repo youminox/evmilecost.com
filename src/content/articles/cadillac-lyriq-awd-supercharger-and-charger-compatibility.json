@@ -1,0 +1,296 @@
+{
+  "slug": "cadillac-lyriq-awd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/cadillac-lyriq-awd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "cadillac lyriq awd tesla supercharger and nacs compatibility",
+  "title": "Cadillac Lyriq AWD Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Cadillac Lyriq AWD Supercharger, NACS Adapter & 11.5 kW Guide",
+  "metaDescription": "Cadillac Lyriq AWD (CCS1, 102 kWh) Supercharger adapter, 11.5 kW AC & 190 kW DC compatibility: $0.047/mi TOU vs. $0.206/mi DCFC. Run our EV calculator.",
+  "excerpt": "Review exact CCS1 charging port specs, Tesla Supercharger adapter rules, and 11.5 kW AC versus 190 kW DC speeds for the 102.0 kWh Cadillac Lyriq AWD. Compare apartment 120V/208V outlet limits, 80% NEC safety caps, and real cost per mile.",
+  "quickAnswer": "The Cadillac Lyriq AWD features a native CCS1 port, supports 11.5 kW AC (48A at 240V) and up to 190 kW DC fast charging, and unlocks Tesla V3/V4 Superchargers using a UL 2252-compliant NACS-to-CCS1 adapter (500A / 1,000V DC). Rated at 2.9 mi/kWh (34.5 kWh/100 mi), it costs $0.047/mile on $0.12/kWh home off-peak TOU, $0.112/mile on $0.29/kWh apartment Level 2, and $0.206/mile on $0.56/kWh peak DC fast chargers.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic front three-quarter view of a silver metallic Cadillac Lyriq AWD luxury electric SUV parked in an upscale US apartment courtyard charging stall, CCS1 port open on the front left fender connected to a compact NACS-to-CCS1 fast charging adapter, soft morning sunlight, clean concrete surface, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Silver Cadillac Lyriq AWD charging at a public DC fast station using a NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Native CCS1 Port, 11.5 kW Onboard AC & 190 kW DC Specs"
+    },
+    {
+      "type": "p",
+      "text": "The **Cadillac Lyriq AWD** uses a North American **CCS1** charging port tucked beneath a motorized door on the **driver-side front fender**. Its upper **SAE J1772** section feeds an **11.5 kW onboard AC charger** (48 amps continuous at 240V on a hardwired 60-amp circuit), delivering **10.23 kW net** into the **102.0 kWh usable battery** after 11% Level 2 conversion losses—adding **29.7 miles per hour** in mild weather."
+    },
+    {
+      "type": "p",
+      "text": "For highway travel, the bottom CCS1 DC pins support up to **190 kW DC fast charging**. Because the Lyriq AWD rides on GM's **400V-class Ultium battery architecture**, it matches the output voltage of standard 400V dispensers directly without requiring an onboard DC-to-DC step-up converter—allowing consistent mid-curve power delivery across Electrify America, EVgo, IONNA, and Tesla Supercharger hardware."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger Access, V3 vs. V4 Stall Alignment & Adapter Rules"
+    },
+    {
+      "type": "p",
+      "text": "Cadillac Lyriq AWD drivers have official access to **Tesla V3 and V4 Superchargers** when carrying a **500A / 1,000V DC NACS-to-CCS1 adapter**. Legacy V2 Superchargers (150 kW, recognizable by a silver sleeve at the cord base) cannot handshake with CCS1 vehicles regardless of adapter brand, so always filter for NACS-partner-eligible stalls inside the Tesla app before routing."
+    },
+    {
+      "type": "p",
+      "text": "Having the charge port on the **driver-side front fender** is a major ergonomic plus at older **V3 Superchargers** with shorter cords: pulling nose-in places the Lyriq's port right next to the pedestal on the right side of the bay, or you can use an end/pull-through stall so you never block an adjacent spot. At newer **V4 Superchargers**, long pedestal-mounted cables reach either side effortlessly. Because the Lyriq runs natively at 400V, V3 stalls deliver strong speeds up to the cable's 500A thermal envelope without the voltage step-down penalty seen on 800V competitors."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 DC Adapter Safety & Separate AC Adapter Requirement",
+      "text": "High-power DC fast charging pushes up to 500 amps continuously through the adapter latch. Only use a **UL 2252-compliant NACS-to-CCS1 adapter** rated for **500A / 1,000V DC** with thermal cutoffs. Never attempt to use your DC NACS-to-CCS1 adapter at an apartment or hotel Tesla Destination Charger—it omits the upper J1772 AC pins. Carry a dedicated **48A / 250V AC Tesla-to-J1772 adapter** (UL 2251 / IP65) for Tesla Wall Connectors."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Receptacle & Apartment 208V Speed Matrix (80% NEC Limits)"
+    },
+    {
+      "type": "p",
+      "text": "NEC Article 625 requires all EV charging circuits to observe an **80% continuous load cap**. At the Lyriq AWD's **2.9 mi/kWh (34.5 kWh/100 mi)** rating, residential 240V circuits easily replenish daily commuting overnight, while apartment drivers need to factor in the **13.3% voltage drop** on commercial **208V three-phase garages** (`208V ÷ 240V = 0.867`)."
+    },
+    {
+      "type": "table",
+      "caption": "Cadillac Lyriq AWD Charging Speeds Across US Outlets & DC Networks (2.9 mi/kWh Mild)",
+      "headers": [
+        "Outlet / Station Type",
+        "Voltage & NEC 80% Amps",
+        "Wall Power (kW)",
+        "Net to Pack (kW)",
+        "Added Range (mi/hr)",
+        "20%–80% Time (61.2 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 Standard Outlet (L1, 85% eff.)",
+          "120V / 12A (15A breaker)",
+          "1.44 kW",
+          "1.22 kW",
+          "3.5 mi/hr",
+          "50.0 hrs (~35.5 mi / 10h)"
+        ],
+        [
+          "NEMA 5-20 T-Slot Outlet (L1, 85% eff.)",
+          "120V / 16A (20A breaker)",
+          "1.92 kW",
+          "1.63 kW",
+          "4.7 mi/hr",
+          "37.5 hrs (~47.3 mi / 10h)"
+        ],
+        [
+          "NEMA 6-20 Workshop Outlet (L2, 89% eff.)",
+          "240V / 16A (20A breaker)",
+          "3.84 kW",
+          "3.42 kW",
+          "9.9 mi/hr",
+          "17.9 hrs"
+        ],
+        [
+          "NEMA 14-30 Dryer Outlet (L2, 89% eff.)",
+          "240V / 24A (30A breaker)",
+          "5.76 kW",
+          "5.13 kW",
+          "14.9 mi/hr",
+          "11.9 hrs"
+        ],
+        [
+          "Apartment Shared L2 Pedestal (208V, 89% eff.)",
+          "208V / 40A (50A commercial)",
+          "8.32 kW",
+          "7.40 kW",
+          "21.5 mi/hr",
+          "8.3 hrs"
+        ],
+        [
+          "NEMA 14-50 Garage Outlet (L2, 89% eff.)",
+          "240V / 40A (50A breaker)",
+          "9.60 kW",
+          "8.54 kW",
+          "24.8 mi/hr",
+          "7.2 hrs"
+        ],
+        [
+          "Hardwired Max AC Wallbox (L2, 89% eff.)",
+          "240V / 48A (60A breaker)",
+          "11.50 kW",
+          "10.23 kW",
+          "29.7 mi/hr",
+          "6.0 hrs"
+        ],
+        [
+          "190 kW CCS1 / Tesla V3–V4 Supercharger (94% eff.)",
+          "400V DC / up to 190 kW",
+          "Up to 190 kW",
+          "Up to 179 kW",
+          "~260–340 mi/hr avg",
+          "~32–38 min"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Apartment Level 1 Reality Check: 35.5 Miles Overnight",
+      "text": "On a 120V / 15A NEMA 5-15 apartment outlet (12A continuous, 1.22 kW net after 15% loss), the Lyriq AWD adds **35.5 miles over a 10-hour overnight plug-in** in mild weather. That covers standard urban commutes under 30 miles/day, though freezing winter (+28% energy penalty) trims 10-hour recovery to ~27.7 miles—making a 240V NEMA 14-30/14-50 or shared 208V garage pedestal much better for higher-mileage renters."
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile & Seasonal Weather Spend Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Driving 100 miles in the Lyriq AWD (**34.5 kWh/100 mi** mild) draws **40.6 wall kWh on Level 1 (85%)**, **38.8 wall kWh on Level 2 (89%)**, and **36.7 wall kWh on DC fast charging (94%)**. A **20%–80% road-trip refill (61.2 kWh stored, 65.11 kWh billed at the dispenser)** restores **177.5 mild miles** for **$24.74** on Tesla Membership ($0.38/kWh), **$25.39** off-peak ($0.39/kWh), **$27.34** on Electrify America Pass+ ($0.42/kWh), **$33.86** at non-member Superchargers ($0.52/kWh), or **$36.46** at $0.56/kWh peak stations."
+    },
+    {
+      "type": "table",
+      "caption": "Cadillac Lyriq AWD Cost Per Mile & 1,000-Mile Monthly Spend by Climate",
+      "headers": [
+        "Charging Tier",
+        "Rate ($/kWh)",
+        "Eff. (%)",
+        "Mild $/mi (65°F–75°F)",
+        "Summer $/mi (95°F+, +13%)",
+        "Winter $/mi (15°F–25°F, +28%)",
+        "Mild Monthly (1,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (Level 2)",
+          "$0.12",
+          "89%",
+          "$0.047/mi",
+          "$0.053/mi",
+          "$0.060/mi",
+          "$46.52"
+        ],
+        [
+          "US Residential Average (Level 2)",
+          "$0.17",
+          "89%",
+          "$0.066/mi",
+          "$0.074/mi",
+          "$0.084/mi",
+          "$65.90"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.29",
+          "89%",
+          "$0.112/mi",
+          "$0.127/mi",
+          "$0.144/mi",
+          "$112.42"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.132/mi",
+          "$0.149/mi",
+          "$0.169/mi",
+          "$131.80"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.143/mi",
+          "$0.162/mi",
+          "$0.183/mi",
+          "$143.14"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56",
+          "94%",
+          "$0.206/mi",
+          "$0.232/mi",
+          "$0.263/mi",
+          "$205.53"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Benchmarked against a **28 MPG luxury gas SUV burning $4.15/gallon premium fuel ($0.148/mi)**, the Lyriq AWD saves money on every home and apartment Level 2 tier—plus off-peak DC fast charging ($0.143/mi) and **$0.38/kWh Tesla Member rates ($0.139/mi)**. Because a single 20%–80% fill pulls **65.11 wall kWh**, **EA Pass+ ($7.00/mo)** pays for itself in one stop ($9.12 saved), and **Tesla Membership ($12.99/mo)** breaks even in two stops ($9.12 saved per fill)."
+    },
+    {
+      "type": "h2",
+      "text": "Hardware Checklist & 4-Step Supercharger Routine"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 Adapter (500A / 1,000V DC):** Unlocks Tesla V3/V4 Superchargers safely up to full 400V Ultium DC amperage.",
+        "**48A / 250V AC Tesla-to-J1772 Adapter (UL 2251 / IP65):** Enables 9.6–11.5 kW AC charging at Tesla Wall Connectors and apartment Destination Chargers.",
+        "**Portable Level 1 & Level 2 J1772 Charger (16A–40A, 110V–240V, FCC & IP65):** Swappable NEMA 5-15 and 14-50 cords let renters match outlet breakers cleanly.",
+        "**20ft 40A Heavy-Duty J1772 Extension Cable (UL Cable / IP66):** Reaches the front-left port when an adjacent apartment L2 pedestal bay is iced or occupied.",
+        "**150 PSI Cordless Digital Tire Inflator (Auto Shutoff ±1 PSI):** Maintains cold PSI so heavy-EV rolling resistance does not rob 4%–8% of range."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Match Charger Amperage to Your Outlet Breaker",
+          "text": "Lock portable units to 12A on 15A 120V circuits, 24A on 30A NEMA 14-30 dryer outlets, or 40A on 50A NEMA 14-50 receptacles per NEC Article 625."
+        },
+        {
+          "name": "Start DCFC Sessions Through the Network App",
+          "text": "Initiate charging inside the Tesla or Electrify America app rather than relying on default auto-billing so your $0.38–$0.42/kWh member discount applies."
+        },
+        {
+          "name": "Precondition Battery Temperature Before Arrival",
+          "text": "Select your fast charger in Cadillac Google Built-In navigation 20–30 minutes ahead in winter to prevent cold-gate throttling below 60 kW."
+        },
+        {
+          "name": "Unplug at 80% to Protect Speed and Budget",
+          "text": "Avoid steep 80%–100% taper delays and $0.40–$1.00/minute idle fees once the Lyriq reaches 80% state of charge."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your Lyriq AWD utility rate, apartment 208V Level 2 speed, and fast-charging pass savings in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does the Cadillac Lyriq AWD work with Tesla Superchargers?",
+      "a": "Yes. The Cadillac Lyriq AWD has a native CCS1 port and can charge at compatible Tesla V3 and V4 Superchargers across the US using a UL 2252-compliant NACS-to-CCS1 DC adapter rated for 500A / 1,000V DC. Older V2 Superchargers are not compatible."
+    },
+    {
+      "q": "Why does the Cadillac Lyriq AWD charge well on 400V V3 Superchargers?",
+      "a": "Unlike 800V vehicles that must step 400V Supercharger voltage up via an onboard converter, the Lyriq AWD uses a 400V-class Ultium battery pack. It accepts 400V V3 Supercharger power natively without step-up conversion bottlenecks, up to the stall's 500A cable limit."
+    },
+    {
+      "q": "Will a NACS-to-CCS1 adapter work on a Tesla Wall Connector at my apartment?",
+      "a": "No. A DC NACS-to-CCS1 adapter connects only the lower DC pins and ignores the upper J1772 AC pins. To charge a Cadillac Lyriq AWD at an AC Tesla Wall Connector or Destination Charger, use an AC Tesla-to-J1772 adapter rated 48A / 250V AC."
+    },
+    {
+      "q": "Why does an apartment Level 2 charger charge my Lyriq slower than a house garage?",
+      "a": "Multi-family US apartment garages typically run 208V three-phase commercial power instead of 240V single-phase home power. At 40A continuous (NEC 80% of a 50A breaker), 208V supplies 8.32 kW wall power (21.5 mi/hr) versus 9.60 kW (24.8 mi/hr) at 240V—a 13.3% drop."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/ford-f150-lightning-er-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-ioniq-5-lr-rwd-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-ev6-wind-rwd-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

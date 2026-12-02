@@ -1,0 +1,199 @@
+{
+  "slug": "national-grid-ev-off-peak-charging-rebate",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/national-grid-ev-off-peak-charging-rebate/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "national grid ev off peak rebate",
+  "title": "National Grid NY/MA Off-Peak EV Charging Bill Credits",
+  "seoTitle": "National Grid NY/MA EV Off-Peak Rebate & Winter Charging Math",
+  "metaDescription": "National Grid NY & MA off-peak EV charging rebates ($0.03–$0.05/kWh credits + MA wiring rebates) cut winter costs by up to $280/yr. Run your exact rate.",
+  "excerpt": "Compare National Grid's Charge Smart NY program in Upstate New York against its Massachusetts Off-Peak Charging Rebate and up to $700 residential wiring incentives. See exact 15°F–25°F winter cost-per-mile math with $0/year state EV fees in both states.",
+  "quickAnswer": "National Grid's off-peak EV charging programs pay $0.03–$0.05/kWh in recurring overnight bill credits (via Charge Smart NY in Buffalo, Albany, and Syracuse, or the MA Off-Peak Charging Rebate in Worcester and MetroWest) plus up to $700 in Massachusetts residential EVSE wiring rebates. In a 3.6 mi/kWh EV driving 1,000 miles/month, NY $0.12/kWh TOU costs $37.45/mo mild ($47.94/mo in 15°F–25°F winter), while MA $0.21/kWh off-peak costs $65.54/mo mild ($83.89/mo winter)—keeping EVs $40 to $79/mo below local gasoline even in freezing winters.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic medium winter exterior photograph of an Upstate New York and Massachusetts colonial clapboard garage driveway with fresh light snow along the curb, an electric crossover plugged into a cold-weather smart Level 2 wall charger under a warm porch sconce at dusk, crisp twilight light, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Cold-weather smart Level 2 EV charger charging an electric crossover in a snowy Northeast driveway"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "National Grid Off-Peak EV Rebates: Upstate New York vs. Massachusetts"
+    },
+    {
+      "type": "p",
+      "text": "Applying for a **national grid ev off peak rebate** works differently depending on which side of the state line you live on—**Upstate New York** (Buffalo, Albany, Syracuse, Utica) versus **Massachusetts** (Worcester, Lowell, MetroWest, South Shore). Yet both programs solve the same Northeast headache: high baseline residential delivery and supply tariffs combined with **15°F–25°F freezing winters (+28% energy draw)**."
+    },
+    {
+      "type": "p",
+      "text": "In **Massachusetts**, where standard residential rates sit near **$0.29/kWh**, National Grid's **Residential EV Charging Program** delivers up to **$700 toward 240V EVSE wiring/installation** (higher for income-eligible homes, plus Make-Ready funding for multifamily properties) alongside a **$0.03–$0.05/kWh Off-Peak Charging Rebate** for charging overnight (9:00 PM–1:00 PM or weekday overnight windows) verified via an enrolled smart charger or vehicle telematics. In **Upstate New York**, **Charge Smart NY** pays recurring **$0.02–$0.03/kWh** off-peak bill credits (or smart-charging enrollment bonuses) on top of **~$0.12/kWh** off-peak rates, while NY's **EV Make-Ready** fund covers up to **50%–100%** of apartment and commercial installation costs."
+    },
+    {
+      "type": "h2",
+      "text": "NY vs. MA Monthly Cost Math: Mild Weather vs. 15°F–25°F Freezing Winters"
+    },
+    {
+      "type": "p",
+      "text": "Using a **3.6 mi/kWh (27.8 kWh/100 mi)** EV driven **1,000 miles/month**—requiring **312.11 wall kWh/month** at **89% Level 2 efficiency** or **295.51 billed kWh/month** at **94% DCFC efficiency**—freezing **15°F–25°F** Northeast winters increase consumption by **+28%** (`1.28x`) for cabin heat and battery preconditioning. Compare Upstate NY (`$3.55/gal` gas = `$126.79/mo` @ 28 MPG) and Massachusetts (`$3.48/gal` gas = `$124.29/mo` @ 28 MPG):"
+    },
+    {
+      "type": "table",
+      "caption": "National Grid NY & MA EV Cost per 1,000 Miles/Month (3.6 mi/kWh EV, 89% L2 / 94% DCFC)",
+      "headers": [
+        "National Grid Territory & Tier",
+        "Effective Rate",
+        "Mild Month (65°F–75°F)",
+        "15°F–25°F Winter (+28%)",
+        "Winter Cost/Mi",
+        "Winter Savings vs. Local Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Upstate NY Off-Peak / Charge Smart (L2)",
+          "$0.12/kWh",
+          "$37.45/mo",
+          "$47.94/mo",
+          "$0.048/mi",
+          "Saves $78.85/mo (vs. $3.55/gal)"
+        ],
+        [
+          "Upstate NY Standard Residential (L2)",
+          "$0.20/kWh",
+          "$62.42/mo",
+          "$79.90/mo",
+          "$0.080/mi",
+          "Saves $46.89/mo (vs. $3.55/gal)"
+        ],
+        [
+          "Upstate NY Apartment Shared L2",
+          "$0.33/kWh",
+          "$103.00/mo",
+          "$131.84/mo",
+          "$0.132/mi",
+          "Costs $5.05/mo MORE than gas"
+        ],
+        [
+          "Massachusetts Off-Peak Rebate Net (L2)",
+          "$0.21/kWh",
+          "$65.54/mo",
+          "$83.89/mo",
+          "$0.084/mi",
+          "Saves $40.40/mo (vs. $3.48/gal)"
+        ],
+        [
+          "Massachusetts Standard Residential (L2)",
+          "$0.29/kWh",
+          "$90.51/mo",
+          "$115.85/mo",
+          "$0.116/mi",
+          "Saves $8.44/mo (vs. $3.48/gal)"
+        ],
+        [
+          "Massachusetts Public DCFC (Worcester)",
+          "$0.57/kWh",
+          "$168.44/mo",
+          "$215.60/mo",
+          "$0.216/mi",
+          "Costs $91.31/mo MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at Massachusetts in January: without National Grid's off-peak rebate, standard **$0.29/kWh** power climbs to **$115.85/month** in winter—barely **$8.44/month** under **$3.48/gal** gas (`$124.29/mo`). Capturing the **$0.03–$0.05/kWh** off-peak credit drops winter fueling to **$83.89/month** (saving **$31.96/month** in winter alone, or **~$280–$320/year** across mixed seasons), while avoiding **$0.57/kWh** public DC fast chargers (`$215.60/month` in winter!) saves over **$131/month**."
+    },
+    {
+      "type": "h2",
+      "text": "Telematics vs. Smart Wallbox: How National Grid Tracks Off-Peak kWh"
+    },
+    {
+      "type": "p",
+      "text": "Unlike utilities that force you onto a whole-home Time-of-Use tariff (which can penalize daytime electric heat or cooking), National Grid's off-peak rebate programs isolate your **vehicle's charging kWh** through two mechanisms:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ENERGY STAR Smart Charger Telemetry:** Connecting an approved Wi-Fi EVSE reports exact plug-in session kWh directly to National Grid, rewarding you even if you own an older EV or PHEV without built-in cellular telematics.",
+        "**Direct Vehicle Telematics Enrollment:** Supported automakers can report charging timestamps from your car's onboard modem—handy for apartment renters using a shared or basic non-Wi-Fi Level 2 outlet, though smart wallboxes remain mandatory for upfront MA **$700** wiring rebates.",
+        "**$0/Year State EV Registration Fees in NY & MA:** Neither New York nor Massachusetts currently charges a flat annual EV registration penalty, meaning 100% of your National Grid off-peak credits stay in your pocket."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Cold-Weather Cable Flexibility & NY Condo Right-to-Charge",
+      "text": "In Buffalo, Albany, and Worcester winters, cheap PVC charger cords stiffen like rebar below **15°F**. Pick a cold-rated **UL-listed** cable (such as **ChargePoint Home Flex's** 23-ft cold-flexible cord) and remember that **New York Real Property Law § 339-ll** protects condo owners' Right-to-Charge while **NY EV Make-Ready** grants subsidize shared apartment stalls."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Cold-Weather ENERGY STAR Chargers for National Grid"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A):** **16A–50A** on **240V AC**, **SAE J1772** connector, **UL Listed / ENERGY STAR**, featuring a **23-ft cold-flexible cable** designed to stay pliable below **0°F** plus automatic National Grid rebate reporting.",
+        "**Emporia Smart Level 2 EV Charger (NEMA 14-50, 40A/48A, J1772):** **6A–48A** adjustable amperage on **240V AC**, **UL 2594 / ENERGY STAR** certified, watertight **NEMA 4** housing for Northeast snow and sleet, and granular session cost logging."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step: Enrolling in National Grid's NY or MA Off-Peak Rebate"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Select the NY (Charge Smart) or MA (Off-Peak & Wiring) portal",
+          "text": "Confirm your National Grid account state before installing—Massachusetts residents can pre-qualify for up to **$700** in residential wiring rebates alongside off-peak kWh credits."
+        },
+        {
+          "name": "Install a qualifying ENERGY STAR smart wallbox under NEC 80% rules",
+          "text": "Cap a plug-in **NEMA 14-50** unit at **40A continuous** on a 50A breaker (or hardwire onto a 60A breaker for 48A) and verify reliable garage Wi-Fi signal."
+        },
+        {
+          "name": "Link your charger or vehicle account and lock in overnight timers",
+          "text": "Authorize session data sharing with National Grid and set your charging start time after **9:00 PM** (MA) or **11:00 PM** (NY) so 90%+ of monthly kWh qualifies for bill credits."
+        },
+        {
+          "name": "Precondition your cabin while plugged in before winter commutes",
+          "text": "Draw morning cabin heat from the **240V wall outlet** during off-peak hours rather than draining your battery pack at **-28% winter efficiency** on the highway."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test how National Grid's **NY $0.12/kWh** and **MA $0.21/kWh** off-peak rates perform during **15°F–25°F** Northeast winters in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does National Grid's Off-Peak EV Charging Rebate save per kWh?",
+      "a": "National Grid typically credits $0.03–$0.05/kWh in Massachusetts (depending on season) and $0.02–$0.03/kWh in Upstate New York under Charge Smart NY for qualifying overnight charging sessions, saving roughly $100–$320/year for a 12,000-mile/year driver."
+    },
+    {
+      "q": "Can I get National Grid's off-peak credit without replacing my whole-home electric rate?",
+      "a": "Yes. Both National Grid's MA Off-Peak Charging Rebate and Charge Smart NY calculate credits directly from your smart charger or vehicle telematics timestamps, letting you keep your existing residential supply tariff while earning quarterly or monthly bill credits."
+    },
+    {
+      "q": "Does National Grid cover apartment EV charger installations in NY and MA?",
+      "a": "Yes. In New York, National Grid administers EV Make-Ready incentives covering 50%–100% of qualifying apartment and commercial make-ready costs; in Massachusetts, National Grid's Phase III EV Make-Ready program funds multifamily electrical upgrades and smart Level 2 hardware."
+    },
+    {
+      "q": "Why does 15°F–25°F winter weather raise National Grid EV bills by 28%?",
+      "a": "Cold lithium-ion packs have higher internal resistance and require resistive or heat-pump energy to warm both the battery and cabin. Across 1,000 winter miles in a 3.6 mi/kWh EV, wall energy rises from 312.11 kWh to ~399.50 kWh at 89% L2 efficiency, making off-peak enrollment vital in high-rate Massachusetts."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/sdge-power-your-drive-apartments/",
+    "/ev-charging-rebates-and-incentives/how-state-kwh-public-charging-excise-taxes-work/",
+    "/ev-charging-rebates-and-incentives/energy-star-requirement-for-utility-ev-rebates/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

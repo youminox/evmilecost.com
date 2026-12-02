@@ -1,0 +1,265 @@
+{
+  "slug": "miami-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/miami-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost miami fl",
+  "title": "EV Charging Cost in Miami, FL: FPL Home Rates vs. Condo & Public",
+  "seoTitle": "Miami, FL EV Charging Cost: FPL TOU vs. Public DCFC",
+  "metaDescription": "Miami, FL EV charging costs $0.034/mi ($34.33/mo) on FPL TOU vs. $0.148/mi on DCFC and $3.25/gal gas. Compare condo rates in our Cost-Per-Mile Calculator.",
+  "excerpt": "Break down real wall-to-wheel EV and PHEV charging costs in Miami, FL across Florida Power & Light (FPL) tariffs, high-rise condo garages, and public DC fast chargers. Learn how Florida Stat. § 718.113 condo protections and tropical summer heat shape your cost per mile.",
+  "quickAnswer": "In Miami, FL, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.034/mi ($34.33/mo) on Florida Power & Light (FPL) $0.11/kWh off-peak Time-of-Use rates, $0.047/mi ($46.82/mo) on $0.15/kWh residential Level 2, and $0.084/mi ($84.27/mo) on $0.27/kWh apartment or condo shared Level 2 after 11% AC losses. Compared with $3.25/gal regular gasoline ($116.07/mo at 28 MPG), home and condo Level 2 save $31 to $81/mo, while $0.50/kWh public DCFC ($147.75/mo mild, or $166.96/mo in 95°F+ summer traffic) costs more than gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide-angle tropical dusk photograph of a pearl white electric SUV parked inside a breezy open-air Miami condominium garage lined with royal palm silhouettes and concrete columns, plugged into a wall-mounted Level 2 charger, warm twilight sky reflecting on smooth garage floor, realistic photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "White electric SUV charging inside a palm-lined Miami condominium parking garage at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Miami EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Miami's electric grid—served by **Florida Power & Light (FPL)**—delivers moderate residential tariffs of **$0.15/kWh** standard and **$0.11/kWh** on off-peak Time-of-Use (**TOU**) schedules. For South Florida's vast population of high-rise condo owners and apartment renters from Brickell to Coral Gables and Kendall, shared garage Level 2 pedestals average **$0.27/kWh**, while public DC fast chargers (**DCFC**) typically bill **$0.50/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Because utility meters and charging pedestals bill wall power rather than energy stored inside battery cells, real budgets must account for **wall-to-wheel conversion losses**. Standard **120V Level 1 outlets** run at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DCFC** hits **94% efficiency** (6% loss). Across 1,000 mild miles in a **3.6 mi/kWh** SUV (27.78 kWh/100 mi), wall draw equals **326.80 kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Condo, and Public Charging Costs in Miami, FL"
+    },
+    {
+      "type": "p",
+      "text": "Against **$3.25/gal Miami gasoline** (**$116.07/mo** at 28 MPG), securing home or condo Level 2 access keeps monthly fueling far cheaper than gas—even under heavy tropical air conditioning. The matrix below compares **1,000 miles per month** in mild weather versus **95°F+ South Florida summer traffic** (`1.13x` A/C cooling multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Miami, FL EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Miami Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "95°F+ Summer (1.13x)",
+        "vs. 28 MPG Gas ($116.07/mo)"
+      ],
+      "rows": [
+        [
+          "FPL Off-Peak TOU (Level 2)",
+          "$0.11",
+          "89%",
+          "$0.034/mi",
+          "$34.33",
+          "$38.80",
+          "Saves $81.74/mo mild"
+        ],
+        [
+          "FPL Residential Standard (Level 2)",
+          "$0.15",
+          "89%",
+          "$0.047/mi",
+          "$46.82",
+          "$52.90",
+          "Saves $69.25/mo mild"
+        ],
+        [
+          "FPL Residential 120V Outlet (Level 1)",
+          "$0.15",
+          "85%",
+          "$0.049/mi",
+          "$49.02",
+          "$55.39",
+          "Saves $67.05/mo mild"
+        ],
+        [
+          "Apartment / Condo Shared Pedestal (L2)",
+          "$0.27",
+          "89%",
+          "$0.084/mi",
+          "$84.27",
+          "$95.22",
+          "Saves $31.80/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.50",
+          "94%",
+          "$0.148/mi",
+          "$147.75",
+          "$166.96",
+          "Costs $31.68/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($3.25/gal)",
+          "N/A",
+          "ICE",
+          "$0.068/mi",
+          "$67.71",
+          "$67.71",
+          "Saves $48.36/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Miami $0.372/kWh Gas Break-Even Ceiling",
+      "text": "With **$3.25/gal regular gasoline** costing **$116.07/mo** (`$0.116/mi`) in a 28 MPG car, a 3.6 mi/kWh EV breaks even at **$0.372/kWh** on mild Level 2 (`$0.329/kWh` in 95°F+ summer traffic) and **$0.393/kWh** on mild DCFC (`$0.348/kWh` in summer). Condo or apartment **$0.27/kWh** Level 2 saves **$20.85 to $31.80/month** over gas, whereas **$0.50/kWh** public DCFC runs **$31.68 to $50.89/mo more** than gas."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Miami"
+    },
+    {
+      "type": "p",
+      "text": "Stop-and-go driving on I-95, US-1, and the Palmetto Expressway rewards efficient electric drivetrains—while plug-in hybrid (**PHEV**) owners in Brickell or Miami Beach condos must watch shared Level 2 pricing closely against $3.25/gal gasoline."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Miami (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "FPL TOU ($0.11 L2)",
+        "Condo / Apt L2 ($0.27 L2)",
+        "Public DCFC ($0.50 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$28.74/mo ($0.029/mi)",
+          "$70.55/mo ($0.071/mi)",
+          "$123.70/mo ($0.124/mi)",
+          "L2 beats $3.25 gas <$0.444/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$34.33/mo ($0.034/mi)",
+          "$84.27/mo ($0.084/mi)",
+          "$147.75/mo ($0.148/mi)",
+          "L2 beats $3.25 gas <$0.372/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$49.44/mo ($0.049/mi)",
+          "$121.35/mo ($0.121/mi)",
+          "$212.77/mo ($0.213/mi)",
+          "Beats 20 MPG gas ($162.50) <$0.362/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$42.62/mo ($0.043/mi)",
+          "$104.61/mo ($0.105/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $85.53/mo; L2 BE = $0.221/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid), **$3.25/gal gasoline** costs **$85.53/month** (`$0.086/mi`). Accounting for 11% Level 2 conversion losses, electric charging breaks even at **$0.221/kWh** in mild weather (`$0.195/kWh` in 95°F+ summer traffic). FPL home rates ($0.11–$0.15/kWh = $42.62–$58.12/mo) save **$27 to $43/month**, whereas **$0.27/kWh** shared condo/apartment pedestals (**$104.61/mo**) cost $19.08/month more than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Condo Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "**Florida Stat. § 718.113** guarantees condominium unit owners the legal right to install an EV charger inside their assigned limited-common-element parking space, preventing condo boards from blocking installations when the owner pays electrical, meter, and insurance costs. Apartment renters without statutory condo ownership can still leverage **120V** garage outlets or shared **$0.27/kWh** pedestals—see sample condo and landlord templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Garage Outlet Overnight Math:** Under National Electrical Code (**NEC Article 625**) 80% continuous-load caps, a 15A 120V **NEMA 5-15** receptacle delivers **12A max (1.44 kW wall, ~1.22 kW net)**—adding **4.4 miles/hour** (44–53 miles overnight) at **$49.02/month** on FPL's $0.15/kWh rate, saving **$98.73/month** vs. DCFC.",
+        "**Humidity-Sealed Dual-Voltage Portable EVSE:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** pairs swappable NEMA 5-15 and NEMA 14-50 plugs with IP65 moisture protection built for coastal South Florida garages.",
+        "**South Florida Supercharger Access for CCS1 EVs:** CCS1 drivers (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) unlock dense I-95 and Turnpike V3/V4 Superchargers using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Public J1772 Lock Protection for NACS Cars:** When plugging a NACS vehicle into municipal garage or shared condo J1772 pedestals, a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring stops strangers from unplugging your cord."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Florida Stat. § 718.113 Condo Approval & NEC 80% Limits",
+      "text": "Condo associations reviewing **§ 718.113** applications routinely verify **NEC 80% continuous-load compliance** (**12A on 15A 120V**, **16A on 20A 240V**, **40A on 50A NEMA 14-50**) and **UL/FCC/IP65 safety ratings** alongside coastal surge/GFCI protection. Where condo panels have limited headroom, installing a 20A 240V circuit (3.84 kW) avoids expensive service upgrades."
+    },
+    {
+      "type": "h2",
+      "text": "Tropical Summer A/C Load & How to Cut Your Miami Charging Bill"
+    },
+    {
+      "type": "p",
+      "text": "Miami's warm winters preserve full EPA driving efficiency all winter, while sustained **95°F+ tropical summer heat** adds **10% to 14%** (`1.13x` benchmark) to consumption for cabin cooling and pack thermal conditioning. That pushes FPL TOU from **$34.33 to $38.80/month**, whereas **$0.50/kWh** public DCFC climbs to **$166.96/month** ($50.89/mo above 28 MPG gasoline). Follow these five steps to protect your Miami EV budget:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Use FPL's off-peak Time-of-Use tariff where metered",
+          "text": "Shifting overnight charging onto **$0.11/kWh** TOU trims 1,000-mile fueling from **$46.82 to $34.33/month** ($38.80/mo in peak summer)."
+        },
+        {
+          "name": "Pre-cool cabins on garage AC before afternoon I-95 traffic",
+          "text": "Running climate control while plugged in prevents heavy initial compressor draw on your battery when pulling out onto sunlit streets."
+        },
+        {
+          "name": "Invoke Florida Stat. § 718.113 in condominium garages",
+          "text": "Condo owners can submit licensed electrician plans for a dedicated sub-metered outlet or FPL Evolution integration at their assigned space."
+        },
+        {
+          "name": "Pair DCFC memberships if you fast-charge regularly",
+          "text": "**Electrify America Pass+** ($7.00/mo, cutting $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), while **Tesla Supercharger Membership** ($12.99/mo, cutting $0.52 to $0.38/kWh) breaks even at **92.8 kWh/month**."
+        },
+        {
+          "name": "Compare Miami rates inside our calculators",
+          "text": "Model FPL TOU, condo Level 2, and public DCFC blends in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your FPL electricity tariff, EV or PHEV efficiency, and South Florida mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare condo L2 vs. DCFC inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does EV charging cost per month in Miami, FL?",
+      "a": "Driving 1,000 mild miles in a 3.6 mi/kWh SUV costs $34.33/mo ($0.034/mi) on FPL's $0.11/kWh off-peak TOU rate, $46.82/mo ($0.047/mi) on $0.15/kWh residential Level 2, $84.27/mo ($0.084/mi) on $0.27/kWh condo or apartment shared Level 2, and $147.75/mo ($0.148/mi) on $0.50/kWh public DCFC after 11% AC or 6% DC conversion losses."
+    },
+    {
+      "q": "How does Florida Stat. § 718.113 help Miami condo EV owners?",
+      "a": "Florida Stat. § 718.113 prohibits condominium associations from blocking unit owners from installing EV chargers in their assigned parking spaces, provided the owner covers installation, licensed electrical work, safety compliance (such as NEC 80% continuous-load breakers), liability insurance, and electricity metering."
+    },
+    {
+      "q": "Is a PHEV cheaper on electricity or $3.25/gal gasoline in Miami?",
+      "a": "A 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime burns $0.086/mi ($85.53/mo) on $3.25/gal regular gasoline. After 11% Level 2 losses, electric charging breaks even at $0.221/kWh in mild weather and $0.195/kWh in 95°F+ summer traffic—so FPL home rates ($0.11–$0.15/kWh) save $27 to $43/mo, whereas $0.27/kWh shared condo pedestals ($104.61/mo) cost more than hybrid driving."
+    },
+    {
+      "q": "How can Miami apartment renters cut $0.50/kWh public DC fast-charging bills?",
+      "a": "Apartment renters without home plugs can pair workplace or retail Level 2 with an off-peak DCFC membership. Electrify America Pass+ ($7.00/mo, cutting $0.56 to $0.42/kWh) breaks even at 50 kWh/mo (~1.1 sessions), while Tesla's $12.99/mo Supercharger Membership (cutting $0.52 to $0.38/kWh) breaks even at 92.8 kWh/mo for CCS1 EVs using a UL 2252 NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/minneapolis-ev-charging-cost/",
+    "/city-ev-charging-costs/tulsa-ev-charging-cost/",
+    "/city-ev-charging-costs/tampa-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

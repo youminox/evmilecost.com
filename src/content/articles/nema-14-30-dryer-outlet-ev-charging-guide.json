@@ -1,0 +1,176 @@
+{
+  "slug": "nema-14-30-dryer-outlet-ev-charging-guide",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/nema-14-30-dryer-outlet-ev-charging-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "nema 14-30 dryer outlet ev charging",
+  "title": "NEMA 14-30 (4-Prong Dryer) EV Charging: Strict 24A NEC Safety, Speed & Splitters",
+  "seoTitle": "NEMA 14-30 Dryer Outlet EV Charging: 24A NEC Rule & 5.76 kW Math",
+  "metaDescription": "NEMA 14-30 dryer outlet EV charging guide: strict 24A NEC limit (5.76 kW, 17.1 mi/hr), smart splitters, 89% L2 efficiency & $0.057/mi. Run our calculator.",
+  "excerpt": "Use an apartment or townhome 4-prong NEMA 14-30 clothes dryer outlet safely for Level 2 EV charging without overloading your 30A circuit. Learn why NEC limits continuous draw to 24A (5.76 kW / 17.1 mi/hr) and how UL-listed smart splitters protect worn receptacles.",
+  "quickAnswer": "A 240V 30A NEMA 14-30 4-prong dryer outlet is strictly limited to 24A continuous under the 80% NEC rule, delivering 5.76 kW from the wall and 5.13 kW into the battery at 89% Level 2 efficiency (~17.1 miles per hour, or 171 miles in 10 hours on a 30 kWh/100 mi EV). Never plug a 32A or 40A charger into a 14-30 outlet with a dumb adapter—use a dedicated 24A EVSE or a UL-listed auto-switching dryer splitter to protect 10 AWG wiring and get $0.057/mi charging at $0.17/kWh.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial photograph of a clean residential townhome laundry alcove beside a garage door showing a 4-prong NEMA 14-30 dryer outlet connected to a compact wall-mounted automatic smart power splitter with heavy black EV charging cord leading toward an electric SUV parked inside the garage, soft natural daylight, photorealistic, zero text, zero words, zero logos, zero watermarks",
+    "alt": "4-prong NEMA 14-30 dryer outlet with an automatic EV charging splitter in a townhome garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Understanding the 4-Prong NEMA 14-30 Pinout & Strict 24A Rule"
+    },
+    {
+      "type": "p",
+      "text": "Every US home, condo, or townhome built or rewired after 1996 uses a four-prong **NEMA 14-30R** receptacle for electric clothes dryers. Visually, you can spot it by two straight hot slots (120V each, 240V across them), a round ground pin at the bottom, and an **L-shaped neutral slot** at the top. That dedicated ground wire makes NEMA 14-30 dramatically safer for EV charging than legacy three-prong 10-30 outlets."
+    },
+    {
+      "type": "p",
+      "text": "However, a NEMA 14-30 dryer circuit runs on a **30-amp double-pole breaker** and **10 AWG copper conductors**. Under **NEC Article 625**, continuous EV loads lasting three hours or longer cannot exceed **80% of the circuit rating**—capping you strictly at **24 amps continuous** (30A × 0.80). Pulling 24A at 240V yields **5.76 kW** wall power, or **5.13 kW stored** after 11% Level 2 conversion loss (89% efficiency). On **208V** multi-family apartment wiring, 24A drops 13.3% to **4.99 kW** wall power (**4.44 kW** stored)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why 32A Portable Chargers on a 30A Dryer Outlet Create Fire Risk",
+      "text": "Many mobile chargers ship with a 32A NEMA 14-50 plug. Connecting a 32A EVSE to a 30A NEMA 14-30 outlet through a passive pigtail adapter without locking current to 24A pushes 107% of breaker capacity continuously. Because resistive heat scales with current squared, jumping from 24A to 32A increases heating inside 10 AWG wire and outlet blades by 78%—often scorching outlets before a sluggish breaker trips."
+    },
+    {
+      "type": "h2",
+      "text": "Charging Speed, Battery Refill Times & Cost-Per-Mile Math"
+    },
+    {
+      "type": "p",
+      "text": "At **24A / 5.76 kW**, a NEMA 14-30 dryer outlet transforms EV ownership for renters who previously relied on 120V trickle charging or expensive public DC fast chargers. On a **30 kWh/100 mi** crossover, 5.13 kW stored recovers **~17.1 miles per hour**—adding **171 miles in 10 hours** overnight. Even a large 75 kWh EV recharges from **20% to 80% (45 kWh)** in **~8.8 hours**, easily fitting inside a single night's sleep."
+    },
+    {
+      "type": "table",
+      "caption": "NEMA 14-30 (24A Max) Charging Speed, Heat Safety & Cost Comparison (30 kWh/100 mi EV)",
+      "headers": [
+        "Configuration & Voltage",
+        "Continuous Current",
+        "Wall kW / Battery kW (89% Eff.)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (75 kWh EV)",
+        "Cost/Mile @ $0.17/kWh"
+      ],
+      "rows": [
+        [
+          "NEMA 14-30 Safe 24A (240V Home)",
+          "24A (80% NEC)",
+          "5.76 kW / 5.13 kW",
+          "17.1 mi/hr",
+          "~8.8 hours",
+          "$0.057/mi"
+        ],
+        [
+          "NEMA 14-30 Safe 24A (208V Apt.)",
+          "24A (80% NEC)",
+          "4.99 kW / 4.44 kW",
+          "14.8 mi/hr",
+          "~10.1 hours",
+          "$0.057/mi"
+        ],
+        [
+          "NEMA 14-30 Reduced 16A (Older Outlet)",
+          "16A (53% load)",
+          "3.84 kW / 3.42 kW",
+          "11.4 mi/hr",
+          "~13.2 hours",
+          "$0.057/mi"
+        ],
+        [
+          "UNSAFE 32A Overload via Dumb Adapter",
+          "32A (107% — VIOLATION)",
+          "7.68 kW (unsafe)",
+          "+78% more I²R heat",
+          "Trips breaker / melts plug",
+          "Code & fire hazard"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Unplugging Problem: Why Smart Dryer Splitters Beat Repeated Plug Swaps"
+    },
+    {
+      "type": "p",
+      "text": "If your NEMA 14-30 outlet sits in an attached garage or laundry closet actively serving an electric clothes dryer, unplugging the heavy dryer cord every evening and plugging in your EV charger every night wears out the receptacle's internal brass spring tension within months. Standard residential dryer outlets are built to survive perhaps a few dozen insertion cycles over their lifetime—not 365 cycles a year. Loose spring clips raise contact resistance and cause terminal overheating even at a legal 24A."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Option 1 — UL-Listed Auto-Switching Smart Splitter:** Plugs once into the NEMA 14-30 wall outlet and provides two 240V sockets (one primary for the dryer, one secondary for the EVSE). When someone turns on the clothes dryer, an internal relay automatically pauses EV charging and resumes it seamlessly once the dryer cycle ends—zero daily unplugging and zero 30A breaker overloads.",
+        "**Option 2 — Dedicated 24A Fixed NEMA 14-30 EVSE:** Best if you have a spare 14-30 outlet or use a gas dryer; a cETLus/UL 2594 24A fixed cordset cannot accidentally revert to 32A or 40A after a car software update.",
+        "**Option 3 — Tesla Mobile Connector + Gen 2 NEMA 14-30 Adapter:** Automatically communicates a strict 24A limit via the adapter's internal sensing chip. Non-Tesla J1772 drivers using a Tesla Mobile Connector or Wall Connector at a rental can pair it with a UL 2251 48A **Lectron Tesla to J1772 AC Adapter** (and carry a UL 2252 **Lectron Vortex NACS-to-CCS1 DC Adapter** for highway V3/V4 Superchargers)."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Utility Savings & Winter Climate Adjustments on a 30A Circuit"
+    },
+    {
+      "type": "p",
+      "text": "Switching from public fast charging to a **24A NEMA 14-30 dryer outlet** cuts your monthly fueling cost dramatically. At **$0.12/kWh** off-peak TOU, 1,000 miles of driving costs just **$40.45** (**$0.040/mi**). At the **$0.17/kWh** US residential average, it costs **$57.30** (**$0.057/mi**)—saving **$65.90 per 1,000 miles** versus a 28 MPG gas vehicle ($123.20) and **$121.42 per 1,000 miles** versus peak **$0.56/kWh** DC fast charging ($178.72). Even in **15°F–25°F freezing winter weather** (+28% consumption = 38.4 kWh/100 mi), 5.13 kW stored easily handles pack heating and still adds **~13.4 miles per hour** overnight."
+    },
+    {
+      "type": "h2",
+      "text": "Safe Setup Steps for Renters Using a NEMA 14-30 Outlet"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify the 4-prong shape and 30A breaker",
+          "text": "Confirm your outlet is a grounded 4-prong NEMA 14-30 (with L-shaped neutral and round ground) rather than a legacy 3-prong NEMA 10-30."
+        },
+        {
+          "name": "Eliminate daily unplugging with a smart splitter",
+          "text": "If sharing the outlet with an electric dryer, install a UL-listed auto-switching splitter so the wall receptacle stays untouched."
+        },
+        {
+          "name": "Enforce a hardware 24A limit",
+          "text": "Use either a dedicated 24A NEMA 14-30 charger, a smart resistor-coded 14-30 adapter tail, or DIP-switch locked 24A EVSE—never an unrestricted 40A plug."
+        },
+        {
+          "name": "Protect garage door seals if routing into a driveway",
+          "text": "Use a rubber under-door cord protector rather than crushing a 240V charging cable beneath a heavy steel garage door, and perform a 30-minute warmth check on your first session."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your NEMA 14-30 dryer outlet cost per mile against local public Level 2 and fast-charging networks using our EV Cost-Per-Mile Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I run both my electric dryer and EV charger at the same time on a NEMA 14-30 splitter?",
+      "a": "Not safely on a passive Y-splitter, because a dryer alone pulls 20A–24A and running both simultaneously draws 44A–48A on a 30A breaker. Always use an active UL-listed smart dryer splitter that automatically pauses EV charging whenever the dryer runs."
+    },
+    {
+      "q": "How many miles per hour does a NEMA 14-30 outlet add to an EV?",
+      "a": "At the NEC 80% ceiling of 24A (5.76 kW wall / 5.13 kW stored at 89% efficiency), a 30 kWh/100 mi EV adds roughly 17.1 miles per hour on 240V residential power, or ~14.8 miles per hour on 208V commercial apartment wiring."
+    },
+    {
+      "q": "Is it safe to use a heavy-duty extension cord from an indoor laundry NEMA 14-30 outlet to a garage?",
+      "a": "Keep cord runs as short as possible and avoid routing high-amperage cords through interior doorways or beneath pinched garage doors. If an EVSE cord reaches directly from a nearby laundry alcove to the garage bay, use a proper threshold cable guard and ensure the 10 AWG plug runs cool."
+    },
+    {
+      "q": "Can a PHEV use a NEMA 14-30 EV charger safely?",
+      "a": "Yes. Even though a 24A NEMA 14-30 EVSE offers up to 5.76 kW, a PHEV's onboard charger safely draws only what it can accept (typically 3.3 kW to 7.2 kW), fully recharging a 14.5 kWh usable battery in roughly 2.8 to 4.5 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/nema-tt-30-rv-outlet-ev-wiring-warning/",
+    "/ev-connector-standards-and-compatibility/can-you-use-tesla-destination-charger-on-non-tesla/",
+    "/ev-connector-standards-and-compatibility/v2-vs-v3-vs-v4-tesla-supercharger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

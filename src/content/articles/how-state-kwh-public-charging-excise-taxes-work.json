@@ -1,0 +1,195 @@
+{
+  "slug": "how-state-kwh-public-charging-excise-taxes-work",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/how-state-kwh-public-charging-excise-taxes-work/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "state public ev charging kwh excise tax",
+  "title": "New State Public kWh Excise Taxes: What $0.03/kWh Adds to DCFC",
+  "seoTitle": "State Public EV Charging kWh Excise Taxes: Real Cost Per Mile",
+  "metaDescription": "State public EV charging excise taxes ($0.026–$0.04/kWh) add ~1¢/mi to $0.39–$0.56/kWh DCFC—and double-charge renters without home L2. Calculate yours.",
+  "excerpt": "See how state per-kWh public EV charging excise taxes ($0.026 to $0.04/kWh) are collected on commercial stations while exempting home meters. Calculate the exact monthly and annual cost-per-mile surcharge on Public Level 2 and DCFC—and why flat EV fees plus kWh taxes double-charge apartment renters.",
+  "quickAnswer": "A $0.03/kWh state public EV charging excise tax adds +$0.009 to +$0.010 per mile (0.89¢–1.01¢/mi) onto commercial Level 2 and DC fast-charging rates, increasing 12,000-mile annual fueling bills by $106.38 to $121.35/year for a 3.33–3.6 mi/kWh EV—while home charging pays $0.00/kWh in excise tax. Because most excise-tax states still charge a $100–$223/year flat EV registration fee, apartment renters reliant on public stations end up paying double road taxes compared to homeowners.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-to-medium shot of a US public highway DC fast-charging pedestal illuminated at dusk beside a modern electric crossover parked inside a clean striped retail charging stall, subtle warm amber streetlamp reflections on wet pavement, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Public DC fast-charging dispenser at a US commercial charging plaza at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How State Per-kWh Public Charging Excise Taxes Work"
+    },
+    {
+      "type": "p",
+      "text": "A **state public ev charging kwh excise tax** is a motor-fuel-style levy billed per kilowatt-hour dispensed at commercial and public EV charging stations—most commonly enacted in the **$0.026 to $0.04/kWh** range (such as **$0.026/kWh** in Iowa, **~$0.0298/kWh** in Pennsylvania, and **$0.03/kWh** in states including Kentucky, Montana, and Oklahoma, with similar metered frameworks in Georgia, Utah, and Wisconsin). Rather than taxing residential electric bills, state revenue departments collect the tax directly from public Level 2 and DC fast-charging network operators based on metered output."
+    },
+    {
+      "type": "p",
+      "text": "Policy makers designed kWh excise taxes to capture road revenue from out-of-state road-trippers passing through highway corridors. In practice, however, **commercial station receipts pass the $0.03/kWh tax straight to local apartment renters** who have no home outlet—and because those states rarely refund flat annual EV registration fees (`$100–$223/yr`), renters end up paying **both** road taxes simultaneously."
+    },
+    {
+      "type": "h2",
+      "text": "Exact Math: What $0.03/kWh Adds Across US Charging Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Using US national benchmark charging tiers (`$0.12/kWh` Home Off-Peak, `$0.17/kWh` Residential Avg, `$0.34/kWh` Public L2 at **89% efficiency**, `$0.39/kWh` DCFC Off-Peak and `$0.56/kWh` DCFC Peak at **94% efficiency**) for a **30 kWh/100 mi (`3.33 mi/kWh`) EV** driving **1,000 miles/month** (`337.08 wall kWh/mo` on L2, `319.15 billed kWh/mo` on DCFC), look at what a **$0.03/kWh** public excise tax adds in mild **65°F–75°F** weather:"
+    },
+    {
+      "type": "table",
+      "caption": "Impact of $0.03/kWh Public Excise Tax per 1,000 Miles/Month (30 kWh/100 mi EV, 89% L2 / 94% DCFC)",
+      "headers": [
+        "Charging Tier",
+        "Base Rate ($/kWh)",
+        "Excise Tax Added",
+        "All-In Rate",
+        "Monthly Bill (Before / After)",
+        "Annual Tax Added (12,000 mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (L2)",
+          "$0.12/kWh",
+          "$0.000/kWh (Exempt)",
+          "$0.120/kWh",
+          "$40.45 / $40.45",
+          "$0.00/yr"
+        ],
+        [
+          "US Residential Average (L2)",
+          "$0.17/kWh",
+          "$0.000/kWh (Exempt)",
+          "$0.170/kWh",
+          "$57.30 / $57.30",
+          "$0.00/yr"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh",
+          "+$0.030/kWh",
+          "$0.370/kWh",
+          "$114.61 / $124.72",
+          "+$121.35/yr (+1.01¢/mi)"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh",
+          "+$0.030/kWh",
+          "$0.420/kWh",
+          "$124.47 / $134.04",
+          "+$114.89/yr (+0.96¢/mi)"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh",
+          "+$0.030/kWh",
+          "$0.590/kWh",
+          "$178.72 / $188.30",
+          "+$114.89/yr (+0.96¢/mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For a slightly more efficient **3.6 mi/kWh (`27.8 kWh/100 mi`)** crossover like a Tesla Model Y Long Range AWD (`312.11 wall kWh/mo` L2 or `295.51 billed kWh/mo` DCFC), a **$0.03/kWh** excise tax adds **+$9.36/month (+$112.36/year, +0.94¢/mi)** on Public L2 and **+$8.87/month (+$106.38/year, +0.89¢/mi)** on Public DCFC. Notice the irony: on `$0.34/kWh` Public L2, pushing the effective price to `$0.37/kWh` (`$124.72/mo` for 30 kWh/100 mi) pushes Public Level 2 **above** a 28 MPG gas car at `$3.45/gal` (`$123.21/mo`)!"
+    },
+    {
+      "type": "h2",
+      "text": "The Apartment Renter Double-Tax Trap (Flat EV Fee + Public kWh Tax)"
+    },
+    {
+      "type": "p",
+      "text": "To understand why **state public kWh excise taxes** hit urban renters disproportionately, compare total annual state road taxes across three 12,000-mile/year drivers in a typical state charging a **$0.35/gal gas tax**, a **$150–$200/year flat EV fee**, and a **$0.03/kWh public charging tax**:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28 MPG Gasoline Driver:** Burns **428.6 gallons/year** × `$0.35/gal` = **$150.00/year** in state road tax.",
+        "**Single-Family Homeowner EV Driver:** Charges 100% at home (**$0.00/kWh** excise tax) + pays **$150–$200/year** flat EV registration fee = **$150–$200/year** total state road tax.",
+        "**Apartment Renter (100% Public DCFC):** Pays **$150–$200/year** flat registration fee **PLUS** **$114.89/year** in `$0.03/kWh` DCFC excise taxes = **$264.89–$314.89/year**—paying **77% to 110% MORE** state road tax than a 28 MPG gasoline car!"
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Sales Tax Stacking & Pre-Tax vs. Post-Tax Station Receipts",
+      "text": "Depending on state statute, some networks embed the **$0.03/kWh** excise tax inside the advertised per-kWh dispenser price while others add it as a separate **line-item tax at checkout**—and in states that do not exempt motor-fuel-taxed electricity from state/local **6%–8% sales tax**, a `$0.56/kWh` station plus `$0.03/kWh` excise plus `7%` sales tax quietly climbs to **`$0.631/kWh`** (`$201.48/mo` for 30 kWh/100 mi!)."
+    },
+    {
+      "type": "h2",
+      "text": "How Apartment & Condo Residents Escape Public kWh Excise Taxes"
+    },
+    {
+      "type": "p",
+      "text": "Because state kWh excise statutes target **commercial public dispensers** rather than residential or tenant-metered circuits, shifting even 60%–80% of your charging to residentially billed power eliminates most of the surcharge:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A):** **16A–50A** on **240V AC** (**40A max continuous** on a 50A breaker under NEC 80% rules), **SAE J1772**, **UL Listed / ENERGY STAR**—lets townhome and rental-house drivers pull **$0.12–$0.17/kWh** excise-free home power and track exact utility TOU savings.",
+        "**Emporia Smart Level 2 EV Charger (NEMA 14-50, 40A/48A, J1772):** **6A–48A** adjustable current on **240V AC**, **UL 2594 / ENERGY STAR** compliant—logs exact kWh delivered so condo owners or tenants reimbursing a landlord can verify exact residential kWh costs without commercial public-station taxes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "4 Steps to Minimize Public Charging Tax Drag"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check whether your state levies a public kWh excise tax + sales tax",
+          "text": "Inspect the tax breakdown on your Electrify America, EVgo, or Tesla Supercharger receipt—if excise plus sales taxes add **+$0.04 to +$0.07/kWh**, public charging becomes significantly pricier than advertised."
+        },
+        {
+          "name": "Enroll in DCFC memberships or off-peak windows when you must fast-charge",
+          "text": "Dropping base energy from **$0.56/kWh** peak to **$0.39/kWh** off-peak (or discounted membership tiers) saves **$54.26/month**—more than five times the **$9.57/month** `$0.03/kWh` excise tax."
+        },
+        {
+          "name": "Check whether employer or residential submeter L2 avoids the tax",
+          "text": "Many state statutes exempt non-commercial workplace outlets and private residential tenant meters—check local utility rules before defaulting to retail plazas."
+        },
+        {
+          "name": "Add your state's flat EV registration fee into your true cost per mile",
+          "text": "Always combine flat annual registration surcharges (`Fee ÷ Annual Miles`) with public excise taxes (`+$0.01/mi`) to judge your true break-even against a 48 MPG hybrid."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Add **$0.03/kWh** public charging excise taxes and your state's annual EV registration fee onto **DCFC ($0.39–$0.56/kWh)** vs. **Home TOU ($0.12/kWh)** in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do state EV kWh excise taxes apply to home EV charging?",
+      "a": "No. State public EV charging excise taxes ($0.026–$0.04/kWh) apply to electricity dispensed at commercial public charging stations, not standard residential utility bills."
+    },
+    {
+      "q": "How much does a $0.03/kWh excise tax add to my annual EV charging bill?",
+      "a": "For a 30 kWh/100 mi EV driving 12,000 miles/year exclusively on public DC fast chargers (3,830 billed kWh at 94% efficiency), $0.03/kWh adds $114.89/year (+0.96¢/mi)—or $121.35/year (+1.01¢/mi) on public Level 2 (4,045 billed kWh at 89% efficiency)."
+    },
+    {
+      "q": "Why do apartment renters pay more road tax than homeowners in excise-tax states?",
+      "a": "Because most states with public kWh excise taxes still collect full $100–$223/year flat EV registration fees at renewal. Homeowners pay only the flat fee, whereas renters using public stations pay both the flat fee and ~$106–$121/year in per-kWh excise taxes."
+    },
+    {
+      "q": "Do states also charge sales tax on top of the public charging excise tax?",
+      "a": "Some states do unless statutory fuel-tax exemptions explicitly exclude EV charging electricity from state and local sales tax. When both apply, a $0.56/kWh DCFC session with $0.03/kWh excise and 7% sales tax costs ~$0.631/kWh."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/energy-star-requirement-for-utility-ev-rebates/",
+    "/ev-charging-rebates-and-incentives/managed-charging-telematics-vs-smart-wallbox/",
+    "/ev-charging-rebates-and-incentives/used-ev-tax-credit-savings-vs-charging-costs/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

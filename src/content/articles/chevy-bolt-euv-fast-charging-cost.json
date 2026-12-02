@@ -1,0 +1,256 @@
+{
+  "slug": "chevy-bolt-euv-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/chevy-bolt-euv-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chevrolet bolt euv fast charging cost",
+  "title": "Chevrolet Bolt EUV 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Chevrolet Bolt EUV Fast Charging Cost: 20%–80% DCFC Session Breakdown",
+  "metaDescription": "Chevrolet Bolt EUV 20%–80% fast charging adds 39.0 kWh (41.49 kWh billed) for $16.18–$23.23 at 55 kW peak. Compare plans in our Membership Break-Even Tool.",
+  "excerpt": "Break down exact 20%–80% DC fast charging costs for the Chevrolet Bolt EUV across Electrify America, Tesla Superchargers, EVgo, and IONNA. Learn why its 55 kW peak rate affects session timing, winter cost per mile, and subscription break-even thresholds.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Chevrolet Bolt EUV adds 39.0 kWh to the battery and draws 41.49 kWh from the dispenser after 6% DCFC conversion losses. At standard US rates, that session costs $16.18 off-peak ($0.39/kWh) or $23.23 at peak ($0.56/kWh), adding 136.5 miles in mild weather ($0.119–$0.170/mi) or 106.6 miles in freezing winter ($0.152–$0.218/mi)—and an Electrify America Pass+ membership ($7/mo) pays for itself in just 2 sessions per month.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic side-rear view of a blue Chevrolet compact electric crossover SUV plugged into a sleek public DC fast charger stall at a sunny US suburban shopping plaza, NACS-to-CCS1 adapter visible in the charge port, clean concrete lot, natural daylight, zero text, zero logos, zero watermarks",
+    "alt": "Electric crossover SUV connected to a US public DC fast charging dispenser during daytime"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Why the Bolt EUV's 55 kW Peak Shapes DC Fast Charging Economics"
+    },
+    {
+      "type": "p",
+      "text": "The Chevrolet Bolt EUV carries a **65.0 kWh usable battery** and caps DC fast charging at **55 kW peak** via its native **CCS1 port** (with Tesla V3/V4 Supercharger access enabled by a UL 2252 NACS-to-CCS1 adapter). While newer 800V EVs finish a 20%–80% stop in 20 minutes, the Bolt EUV's charge curve tapers smoothly after roughly 50% state of charge, meaning a **20%–80% refill (+39.0 kWh stored)** takes roughly **48 to 55 minutes** in mild weather."
+    },
+    {
+      "type": "p",
+      "text": "From a cost standpoint, the good news is that major US networks bill **per kWh delivered**, not per minute—except when idle fees kick in after charging finishes or when legacy state tariffs charge by time. Accounting for **94% DCFC conversion efficiency** (6% thermal and cooling loss between dispenser and pack), delivering **39.0 kWh** into your Bolt EUV's battery requires **41.49 wall kWh** at the meter."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 Adapter Safety for Supercharger Access",
+      "text": "Because the Bolt EUV uses a native CCS1 inlet, connecting to Tesla V3 or V4 Superchargers requires a **500A / 1000V UL 2252 compliant NACS-to-CCS1 adapter** with thermal interlocks. Never use uncertified third-party couplers on high-amperage DC dispensers."
+    },
+    {
+      "type": "h2",
+      "text": "20%–80% Bolt EUV Session Cost Across US Fast Charging Networks"
+    },
+    {
+      "type": "p",
+      "text": "Because 41.49 billed kWh is a modest energy draw compared with 170–200 kWh electric trucks, your per-session savings from a monthly charging subscription are smaller in raw dollars—typically **$5.81 to $7.63 per 20%–80% fill**. That makes checking the exact **break-even session count** essential before paying for a monthly pass."
+    },
+    {
+      "type": "table",
+      "caption": "Chevrolet Bolt EUV 20%–80% DCFC Cost by Network (39.0 kWh Stored / 41.49 kWh Wall Billed @ 94% Eff.)",
+      "headers": [
+        "Network / Plan",
+        "Monthly Fee",
+        "Standard Rate",
+        "Member Rate",
+        "20%–80% Non-Member",
+        "20%–80% Member",
+        "Break-Even Sessions/Mo"
+      ],
+      "rows": [
+        [
+          "Public DCFC Off-Peak Benchmark",
+          "$0.00",
+          "$0.39/kWh",
+          "—",
+          "$16.18",
+          "—",
+          "No fee"
+        ],
+        [
+          "Public DCFC Peak Benchmark",
+          "$0.00",
+          "$0.56/kWh",
+          "—",
+          "$23.23",
+          "—",
+          "No fee"
+        ],
+        [
+          "Electrify America Pass+",
+          "$7.00",
+          "$0.56/kWh",
+          "$0.42/kWh",
+          "$23.23",
+          "$17.43",
+          "2 sessions (50 kWh)"
+        ],
+        [
+          "Tesla Supercharger (Non-Tesla)",
+          "$12.99",
+          "$0.52/kWh",
+          "$0.38/kWh",
+          "$21.57",
+          "$15.77",
+          "3 sessions (93 kWh)"
+        ],
+        [
+          "EVgo PlusMAX (waives $0.99 fee)",
+          "$12.99",
+          "$0.55 + $0.99",
+          "$0.39/kWh",
+          "$23.81",
+          "$16.18",
+          "2 sessions (75 kWh)"
+        ],
+        [
+          "EVgo Plus (waives $0.99 fee)",
+          "$6.99",
+          "$0.55 + $0.99",
+          "$0.47/kWh",
+          "$23.81",
+          "$19.50",
+          "2 sessions (75 kWh)"
+        ],
+        [
+          "IONNA Rechargery (Standard)",
+          "$0.00",
+          "$0.44/kWh",
+          "$0.42/kWh",
+          "$18.26",
+          "$17.43",
+          "No fee"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice two subtle lessons in that table. First, **Electrify America Pass+ ($7/mo)** breaks even once you buy **50.0 kWh** in a billing cycle—meaning **just two 20%–80% Bolt EUV sessions** (82.98 wall kWh) already put you **$4.62 ahead** after paying the $7 fee. Second, **Tesla's Non-Tesla Supercharger Membership ($12.99/mo)** requires **92.8 kWh** of metered charging to break even, so you need **at least three 20%–80% Bolt EUV sessions** per month unless you also drive a second EV or commute exclusively on Superchargers."
+    },
+    {
+      "type": "h2",
+      "text": "Winter Range Loss & Cost-Per-Mile Impact on Fast Charging"
+    },
+    {
+      "type": "p",
+      "text": "In mild 65°F–75°F weather, a 39.0 kWh refill (20%–80%) restores **136.5 miles** at the Bolt EUV's **3.5 mi/kWh** rating. In **hot summer A/C weather (95°F+)**, a 13% climate penalty cuts effective range added to **120.8 miles**. In **freezing winter conditions (15°F–25°F)**, the 28% heater penalty shrinks that exact same 39.0 kWh session to just **106.6 miles**—and cold-soaking the battery can throttle initial DC intake well below 55 kW, stretching session time past 65 minutes."
+    },
+    {
+      "type": "table",
+      "caption": "Bolt EUV 20%–80% DCFC Range Added & Real-World Cost Per Mile by Climate",
+      "headers": [
+        "Climate Condition",
+        "Real Eff. (mi/kWh)",
+        "Range Added (39.0 kWh)",
+        "Off-Peak ($0.39, $16.18)",
+        "Peak ($0.56, $23.23)"
+      ],
+      "rows": [
+        [
+          "Mild (65°F–75°F, 1.00×)",
+          "3.50 mi/kWh",
+          "136.5 mi",
+          "$0.119/mi",
+          "$0.170/mi"
+        ],
+        [
+          "Hot Summer A/C (95°F+, 1.13×)",
+          "3.10 mi/kWh",
+          "120.8 mi",
+          "$0.134/mi",
+          "$0.192/mi"
+        ],
+        [
+          "Freezing Winter Heat (15°F–25°F, 1.28×)",
+          "2.73 mi/kWh",
+          "106.6 mi",
+          "$0.152/mi",
+          "$0.218/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Idle Fees & Per-Minute Trap on 55 kW EVs",
+      "text": "Tesla Superchargers charge up to **$1.00/minute** in congestion/idle fees once a session completes (and EA/EVgo charge $0.40–$0.50/min). Never leave your Bolt EUV unattended past 80%, and avoid the slow 80%–100% taper where output drops below 20 kW—if a rare legacy station bills per minute instead of per kWh, that top 20% costs more than gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "How Apartment Bolt EUV Owners Cut Fast-Charging Spend by 45%"
+    },
+    {
+      "type": "p",
+      "text": "If you rent an apartment with zero dedicated outlets, living exclusively on $0.56/kWh peak DCFC costs **$170.21/month** per 1,000 miles—and **$217.87/month** in winter. Blending off-peak Supercharger or EA Pass+ windows with occasional **public retail/curbside Level 2 ($0.34/kWh)** or workplace L2 cuts that bill dramatically."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Target Late-Night Off-Peak Windows:** Tesla's non-Tesla off-peak (typically 10 PM–8 AM) and EVgo Early Bird windows (12 AM–8 AM) drop per-session cost from ~$23 to ~$16—saving **$7/session** without changing driving habits.",
+        "**Use Tesla V3/V4 Stalls with a Certified Adapter:** Keeping the Lectron Vortex Plug NACS to CCS1 Adapter (500A / 1000V DC, UL 2252 compliant) in your trunk adds thousands of reliable V3/V4 dispensers so you aren't stranded at a broken 50 kW CCS kiosk.",
+        "**Plug Into Destination Chargers While Dining or Working:** With a 48A / 250V AC Tesla-to-J1772 adapter, free hotel or retail Tesla Wall Connectors replenish at up to 11.5 kW—five times cheaper than peak DCFC.",
+        "**Verify Cold Tire PSI Before Highway Legs:** Keeping tires at door-jamb PSI with a compact digital inflator avoids 4%–8% rolling-resistance range loss on 70 mph interstate runs."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step-by-Step Bolt EUV Fast-Charging Cost Optimization Routine"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Arrive Warm at 15%–20% State of Charge",
+          "text": "Because the Bolt EUV lacks manual battery preconditioning, drive 20+ miles at highway speed before plugging in during winter so battery cell temperature rises naturally and accepts closer to 50–55 kW."
+        },
+        {
+          "name": "Match Your Membership to Monthly kWh",
+          "text": "Activate EA Pass+ ($7/mo) if you plan 2+ sessions (83+ kWh) in a month; wait until 3+ sessions (124+ kWh) before paying $12.99/mo for Tesla's non-Tesla plan."
+        },
+        {
+          "name": "Stop at 75%–80% on Road Trips",
+          "text": "Above 80%, Bolt EUV charging speed falls under 22 kW. Unplugging at 80% avoids wasting 25 minutes for 13 kWh and clears the stall before idle timers start."
+        },
+        {
+          "name": "Use Off-Peak App Filters Before Leaving Home",
+          "text": "Check PlugShare and network apps for off-peak kWh tiers ($0.38–$0.44/kWh) and IONNA stations ($0.44/kWh flat) rather than defaulting to $0.56/kWh peak plazas."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Electrify America Pass+, Tesla Supercharger Membership, EVgo PlusMAX, and ChargePoint side by side for your Bolt EUV's 39.0 kWh sessions in our Membership Break-Even Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does a 20% to 80% DC fast charge take on a Chevrolet Bolt EUV?",
+      "a": "Adding 39.0 kWh (20% to 80%) on a 55 kW-capable Bolt EUV typically takes 48 to 55 minutes in mild 65°F–75°F temperatures because the charge curve tapers below 40 kW once the pack crosses 55% state of charge. In freezing weather below 25°F, a cold battery can extend that stop to 65 minutes or longer."
+    },
+    {
+      "q": "Does using a NACS-to-CCS1 adapter slow down the Bolt EUV at Tesla Superchargers?",
+      "a": "No. The Bolt EUV caps DC fast charging at 55 kW (roughly 150 amps at pack voltage), whereas a UL 2252 compliant NACS-to-CCS1 adapter like the Lectron Vortex Plug is rated for 500A and 1000V DC. Your vehicle's battery management system—not the adapter—sets the 55 kW ceiling."
+    },
+    {
+      "q": "Why did Electrify America bill me for 41.5 kWh when my Bolt EUV only added 39 kWh?",
+      "a": "Public DC fast chargers meter electricity at the dispenser cabinet before the 6% thermal, cable, and battery-conditioning losses inside the station and car. At 94% DCFC efficiency, storing 39.0 kWh inside the pack draws 41.49 kWh from the dispenser meter."
+    },
+    {
+      "q": "How many monthly sessions make Tesla's $12.99 Supercharger membership worth it for a Bolt EUV?",
+      "a": "At Tesla's benchmark rates ($0.52/kWh non-member vs. $0.38/kWh member, saving $0.14/kWh), you need 92.8 kWh per month to recover the $12.99 fee. Since one 20%–80% Bolt EUV stop draws 41.49 wall kWh (saving $5.81), the membership pays off starting on your third session each month."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "fanttik-x8-apex-tire-inflator",
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/gmc-sierra-ev-denali-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/gmc-sierra-ev-denali-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/cadillac-lyriq-awd-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

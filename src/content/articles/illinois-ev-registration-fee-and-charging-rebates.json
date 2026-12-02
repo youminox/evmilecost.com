@@ -1,0 +1,176 @@
+{
+  "slug": "illinois-ev-registration-fee-and-charging-rebates",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/illinois-ev-registration-fee-and-charging-rebates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "illinois ev registration fee and charging rebates",
+  "title": "Illinois EV Registration Fee ($100/Yr) & ComEd Charging Rebates Analyzed",
+  "seoTitle": "Illinois EV Registration Fee ($100/Yr) & ComEd Charger Rebates",
+  "metaDescription": "Illinois's $100/yr EV fee ($0 PHEV) adds 0.83¢/mi at 12,000 mi/yr. Stack ComEd EV rebates and $0.08/kWh TOU vs. $3.65/gal gas & winter losses. Run our tool.",
+  "excerpt": "Illinois levies a $100 annual EV registration surcharge ($0 for PHEVs) alongside generous ComEd smart-charger rebates, $0.08/kWh off-peak TOU pricing, and the 2024 Illinois EV Charging Act for renters and condo owners. Run the exact cents-per-mile math across Chicago winters and apartment charging tiers.",
+  "quickAnswer": "Illinois's $100/year supplemental EV fee adds $0.008/mi (0.83¢/mi) at 12,000 miles/year—or $0.017/mi (1.67¢/mi) at 6,000 miles/year, equal to +$0.025/kWh at 30 kWh/100 mi and 89% Level 2 efficiency, while plug-in hybrids pay $0 extra. Switching from ComEd's $0.16/kWh residential rate to $0.08/kWh off-peak TOU / Hourly Pricing saves $323.60/year—wiping out the $100 state fee three times over and totaling just $423.60/year all-in versus $1,564.29/year for a 28 MPG gas car on $3.65/gal fuel.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic late-afternoon photograph of a Chicago brick multi-flat rear garage and alley parking pad with a smart Level 2 EV wallbox wired beside a utility meter, a midsize electric SUV plugged in during crisp autumn twilight, warm interior garage light, three-quarter camera angle, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric SUV charging outside a Chicago brick multi-flat garage equipped with a smart Level 2 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Illinois $100 EV Surcharge (and $0 PHEV Rule) in Cents per Mile"
+    },
+    {
+      "type": "p",
+      "text": "Illinois imposes a flat **$100 annual EV registration surcharge** on top of the standard passenger license plate fee ($151/year base, bringing annual BEV plate renewal to $251). Crucially, **plug-in hybrid electric vehicles (PHEVs) pay $0 in EV registration surcharges** in Illinois, continuing to pay standard registration plus motor fuel taxes on gasoline gallons burned."
+    },
+    {
+      "type": "table",
+      "caption": "Illinois $100/Yr EV Surcharge Amortized by Mileage (30 kWh/100 mi, 89% L2 Efficiency)",
+      "headers": [
+        "Annual Miles Driven",
+        "BEV Surcharge ($100/Yr)",
+        "Fee Penalty (¢/mi)",
+        "Equivalent $/kWh Surcharge",
+        "PHEV Surcharge"
+      ],
+      "rows": [
+        ["6,000 mi/yr (City Apartment Renter)", "$100.00", "1.67¢/mi ($0.017/mi)", "+$0.049/kWh", "$0.00 ($0.000/mi)"],
+        ["9,000 mi/yr (Suburban Commuter)", "$100.00", "1.11¢/mi ($0.011/mi)", "+$0.033/kWh", "$0.00 ($0.000/mi)"],
+        ["12,000 mi/yr (US Baseline)", "$100.00", "0.83¢/mi ($0.008/mi)", "+$0.025/kWh", "$0.00 ($0.000/mi)"],
+        ["15,000 mi/yr (Chicagoland Commute)", "$100.00", "0.67¢/mi ($0.007/mi)", "+$0.020/kWh", "$0.00 ($0.000/mi)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At 12,000 miles per year (3,600 battery kWh requiring **4,045 wall kWh** at 89% Level 2 efficiency), Illinois's $100 EV fee adds **0.83¢/mi** (+$0.025/kWh). For a Chicago city renter logging just 6,000 miles/year, that flat fee jumps to **1.67¢/mi**—making utility Time-of-Use selection and multifamily Level 2 access critical."
+    },
+    {
+      "type": "h2",
+      "text": "ComEd & Naperville Electricity Rates vs. $3.65/Gal Illinois Gas"
+    },
+    {
+      "type": "p",
+      "text": "Across northern Illinois, **ComEd** residential supply and delivery averages **$0.16/kWh**, while ComEd TOU / Hourly Pricing off-peak overnight windows drop effective charging near **$0.08/kWh** (and **Naperville Electric Utility** averages $0.15/kWh residential / $0.07/kWh TOU). Meanwhile, apartment shared garages typically bill **$0.28/kWh**, and Chicagoland DC fast chargers average **$0.51/kWh**—measured against **$3.65/gal regular gasoline**."
+    },
+    {
+      "type": "table",
+      "caption": "Illinois Annual Fuel + $100 EV Fee vs. $3.65/Gal Gas & Hybrid (12,000 mi/yr, 30 kWh/100 mi)",
+      "headers": [
+        "Charging Tier (Illinois / ComEd Benchmark)",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Annual Fuel Bill",
+        "Total w/ $100 Fee",
+        "All-In Cost/Mile"
+      ],
+      "rows": [
+        ["ComEd Off-Peak TOU / Hourly (L2)", "$0.08", "89% (4,045 kWh)", "$323.60", "$423.60", "$0.035/mi"],
+        ["ComEd Flat Residential (L2)", "$0.16", "89% (4,045 kWh)", "$647.19", "$747.19", "$0.062/mi"],
+        ["Home 120V Outlet (L1, 15% Loss)", "$0.16", "85% (4,235 kWh)", "$677.65", "$777.65", "$0.065/mi"],
+        ["Apartment Shared Garage (L2)", "$0.28", "89% (4,045 kWh)", "$1,132.58", "$1,232.58", "$0.103/mi"],
+        ["Illinois Public DC Fast Charging (DCFC)", "$0.51", "94% (3,830 kWh)", "$1,953.19", "$2,053.19", "$0.171/mi"],
+        ["28 MPG Gas Car ($3.65/gal)", "Gas", "428.6 gal", "$1,564.29", "$1,564.29", "$0.130/mi"],
+        ["48 MPG Non-Plug-In Hybrid ($3.65/gal)", "Gas", "250.0 gal", "$912.50", "$912.50", "$0.076/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The savings gap is stark: moving from **$0.16/kWh flat residential** ($747.19/yr all-in) onto **$0.08/kWh ComEd TOU** ($423.60/yr all-in) saves **$323.60 every year**, wiping out the $100 EV fee more than three times over and beating a 48 MPG hybrid ($912.50/yr) by **$488.90/year**. Conversely, relying 100% on **$0.51/kWh DCFC** ($2,053.19/yr all-in) costs **$488.90/year more** than a 28 MPG gas car—and freezing Midwest winters (**15°F–25°F, 1.28x penalty**) push residential fuel from $647.19/yr to **$828.40/yr** ($0.069/mi before fees) and winterized DCFC to **$2,500.09/yr**. Dive deeper into Chicagoland tariffs in our [Chicago EV charging cost guide](/city-ev-charging-costs/chicago-ev-charging-cost/)."
+    },
+    {
+      "type": "h2",
+      "text": "ComEd EV Charger Rebates, Ameren Rates & Federal 30C Stacking"
+    },
+    {
+      "type": "p",
+      "text": "Illinois utilities provide some of the Midwest's strongest Level 2 incentives. **ComEd's Residential EV Charger & Installation Rebate** rewards customers who install an approved Wi-Fi-enabled **ENERGY STAR smart charger** using a ComEd-certified installer and enroll in a **ComEd Time-of-Use or Hourly Pricing rate**—with standard residential rebates offering up to **$750+ in recent program cycles** and **income-eligible or Equity Investment Eligible Community (EIC) households qualifying for up to $2,500** toward hardware and panel/wiring costs. Downstate **Ameren Illinois** also offers off-peak Power Smart Pricing options to cut overnight charging rates."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Stacking ComEd Rebates + Federal 30C + Illinois EV Charging Act",
+      "text": "In eligible non-urban or low-income Illinois census tracts, homeowners can pair ComEd's EVSE rebate with the **Federal Section 30C tax credit (30% up to $1,000 on IRS Form 8911)**—while condo associations and apartment landlords installing shared Level 2 pedestals can tap commercial 30C credits (up to 30% / $100,000 per unit under prevailing-wage rules) alongside ComEd multi-unit make-ready incentives. Browse our [EV charging rebates overview](/ev-charging-rebates-and-incentives/) for full stacking rules."
+    },
+    {
+      "type": "h2",
+      "text": "2024 Illinois EV Charging Act (Right-to-Charge) & Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "Effective January 1, 2024, the **Illinois Electric Vehicle Charging Act** gives condo unit owners and many apartment tenants statutory **Right-to-Charge protections**—barring HOAs and many landlords from unreasonably prohibiting tenant-funded Level 1 or Level 2 charger installations in assigned parking spaces (subject to safety, insurance, and lease conditions, and newly constructed multifamily EV-capable wiring rules). Review tenant procedures in our [Chicago Right-to-Charge law guide](/apartment-ev-charging-guides/illinois-chicago-right-to-charge-law/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**ComEd Utility-Approved Smart Scheduling:** The **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 plug-in, 16A–50A on 240V AC, SAE J1772, UL Listed / ENERGY STAR)** syncs directly with ComEd Hourly Pricing / TOU windows and stays pliable in sub-zero Chicago winters with a 23-ft cold-flexible cable.",
+        "**Rental Portability & Exact kWh Logs:** The **Emporia Smart Level 2 EV Charger (NEMA 14-50, 6A–48A on 240V AC, SAE J1772, UL 2594 / ENERGY STAR)** carries a **NEMA 4 watertight enclosure** for alley garages or open carports and records exact session kWh for landlord submeter reimbursement.",
+        "**NEC Article 625 80% Continuous-Load Limits:** Set any plug-in charger on a **50A/240V NEMA 14-50 outlet to 40A max** (or 32A on 40A circuits, and 12A on 15A/120V garage outlets), reserving 48A exclusively for hardwired 60A installations."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Playbook for Illinois EV & PHEV Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in ComEd Hourly Pricing or TOU before plugging in",
+          "text": "Shifting from $0.16/kWh to $0.08/kWh overnight saves $323.60/yr—covering the $100 EV registration fee more than three times over."
+        },
+        {
+          "name": "Apply for the ComEd EV Charger & Installation Rebate",
+          "text": "Verify whether your address sits in an Equity Investment Eligible Community (up to $2,500) or standard tier and select a qualifying ENERGY STAR Wi-Fi EVSE."
+        },
+        {
+          "name": "Use the Illinois EV Charging Act if renting or in a condo",
+          "text": "Present written installation plans, UL/NEC 80% specs, and liability coverage to your HOA or landlord to secure dedicated parking charging."
+        },
+        {
+          "name": "Avoid 100% public DC fast charging in winter",
+          "text": "Even with $3.65/gal gas, $0.51/kWh DCFC ($2,053.19/yr all-in) exceeds 28 MPG gas costs—especially when 15°F–25°F weather adds a 28% consumption penalty."
+        },
+        {
+          "name": "Evaluate a PHEV if you drive low annual miles without home L2",
+          "text": "Because Illinois charges $0 supplemental EV registration fees on PHEVs, plug-in hybrids avoid the $100 BEV surcharge completely."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your exact ComEd rate, winter driving factor, and Illinois's $100 BEV or $0 PHEV fee in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test home vs. DCFC splits in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do plug-in hybrids (PHEVs) pay the $100 Illinois EV registration fee?",
+      "a": "No. Illinois charges the $100 annual supplemental EV fee only on all-electric vehicles (battery electric vehicles). PHEVs pay standard passenger registration plus state fuel taxes when buying gasoline, saving $100/year in registration surcharges."
+    },
+    {
+      "q": "What does ComEd require to qualify for its home EV charger rebate?",
+      "a": "ComEd requires residential applicants to install an approved Wi-Fi-enabled ENERGY STAR smart Level 2 charger (such as ChargePoint Home Flex or Emporia Smart 48A), use an approved electrical contractor when claiming installation costs, and enroll in a ComEd Time-of-Use or Hourly Pricing tariff."
+    },
+    {
+      "q": "Does the 2024 Illinois EV Charging Act let apartment renters install a charger?",
+      "a": "Yes, for many tenants and all condo owners. The law restricts landlords and condo associations from unreasonably blocking tenant-funded EV charger installations in assigned spaces when the resident pays electrical, metering, and safety-compliance costs, though specific lease and building-type conditions apply."
+    },
+    {
+      "q": "How does Chicago winter weather affect Illinois EV cost per mile?",
+      "a": "Freezing 15°F–25°F winters add roughly 28% to EV kWh/100 mi consumption (1.28x multiplier). On $0.16/kWh flat ComEd power, winterized annual fuel pace climbs from $647.19/yr to $828.40/yr—whereas staying on $0.08/kWh off-peak TOU holds winterized fuel at $414.20/yr."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/kansas-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/kentucky-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/maryland-ev-registration-fee-and-charging-rebates/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

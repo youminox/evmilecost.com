@@ -1,0 +1,209 @@
+{
+  "slug": "shell-recharge-cost-per-kwh-and-fees",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/shell-recharge-cost-per-kwh-and-fees/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "shell recharge / volta cost per kwh",
+  "title": "Shell Recharge / Volta: Cost Per kWh, Session & Idle Fees",
+  "seoTitle": "Shell Recharge / Volta Cost Per kWh: Standard, Member & Idle Fees",
+  "metaDescription": "Shell Recharge / Volta bills $0.44–$0.48/kWh ($0.130–$0.142/mi DCFC) plus $0.40/min idle fees, with select 1–2 hr grocery L2 discounts. Compare in our tool.",
+  "excerpt": "Break down Shell Recharge and Volta pricing across highway CCS1 fast chargers and grocery plaza Level 2 kiosks: $0.44/kWh member versus $0.48/kWh standard, plus $0.40/minute idle fees. Compare 94% DCFC and 89% L2 wall-to-wheel math against $3.45/gal regular gasoline.",
+  "quickAnswer": "Shell Recharge / Volta charges a $0/month account fee with benchmark pricing of $0.44/kWh for signed-in app members and $0.48/kWh standard, $0.00 session fees, and $0.40/minute ($24.00/hour) idle fees across J1772 and CCS1 stations. At 94% DC fast-charging efficiency, a 3.6 mi/kWh SUV pays $0.130/mile ($130.02 per 1,000 miles) as a member or $0.142/mile ($141.84 per 1,000 miles) standard—costing more than $3.45/gal gas at 28 MPG ($123.21 per 1,000 miles) unless you leverage discounted 1–2 hour grocery Volta L2 sessions.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic daytime US suburban grocery shopping plaza parking lot showing a modern digital-screen roadside Level 2 charging kiosk beside a white electric crossover plugged in with a J1772 connector, sunlit storefronts and parked cars softly blurred behind, 35mm wide shot, crisp daylight, zero text, zero screen words, zero logos, zero watermarks.",
+    "alt": "White electric crossover charging at a suburban US grocery plaza Level 2 kiosk in bright daylight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Shell Recharge & Volta Pricing Structure Explained"
+    },
+    {
+      "type": "p",
+      "text": "Following Shell's acquisition and integration of the Volta ad-supported retail charging network, **Shell Recharge / Volta** spans two very different US charging experiences under one J1772 and CCS1 umbrella: **retail-plaza Level 2 pedestals** positioned in front of grocery stores, pharmacies, and shopping centers, plus **higher-power Shell Recharge DC fast chargers** along urban and highway travel corridors."
+    },
+    {
+      "type": "p",
+      "text": "On the standard Shell Recharge rate card, creating a driver account costs **$0/month**, lowering the benchmark energy rate from **$0.48/kWh standard** (credit-card tap or guest session) to **$0.44/kWh member** with **$0.00 session start fees** and a **$0.40/minute ($24.00/hour)** post-charge idle penalty. Meanwhile, select former Volta grocery L2 stations still offer **discounted or ad-sponsored pricing for the first 1 to 2 hours** during retail shopping hours before transitioning to full paid tiers."
+    },
+    {
+      "type": "h2",
+      "text": "94% DCFC vs. 89% L2 Cost Per Mile & 1,000-Mile Math"
+    },
+    {
+      "type": "p",
+      "text": "Because **DC fast charging runs at 94% wall-to-wheel efficiency (6% conversion loss)** while **Level 2 AC runs at 89% efficiency (11% loss)**, paying $0.44–$0.48/kWh on a Level 2 plug is noticeably pricier per mile than paying the exact same $0.44–$0.48/kWh on a fast charger. In mild **65°F–75°F** weather, driving 1,000 miles in a **3.6 mi/kWh midsize electric SUV** bills **295.51 kWh** on DCFC versus **312.11 kWh** on Level 2."
+    },
+    {
+      "type": "table",
+      "caption": "Shell Recharge / Volta Cost Per Mile & 1,000-Mile Spend vs. $3.45/Gal Regular Gas ($123.21)",
+      "headers": [
+        "Vehicle & Charging Tier (1,000 Mi)",
+        "Billed kWh",
+        "Member ($0.44/kWh)",
+        "Standard ($0.48/kWh)",
+        "Cost / Mile (Mem / Std)",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "4.1 mi/kWh Sedan (Mild, DCFC 94%)",
+          "259.47 kWh",
+          "$114.17",
+          "$124.55",
+          "$0.114 / $0.125",
+          "Saves $9.04 / Costs $1.34 more"
+        ],
+        [
+          "3.6 mi/kWh SUV (Mild, DCFC 94%)",
+          "295.51 kWh",
+          "$130.02",
+          "$141.84",
+          "$0.130 / $0.142",
+          "Costs $6.81 / $18.63 more"
+        ],
+        [
+          "2.5 mi/kWh Truck (Mild, DCFC 94%)",
+          "425.53 kWh",
+          "$187.23",
+          "$204.26",
+          "$0.187 / $0.204",
+          "Costs $64.02 / $81.05 more"
+        ],
+        [
+          "3.6 mi/kWh SUV (Hot 95°F+ +13%, DCFC)",
+          "333.92 kWh",
+          "$146.93",
+          "$160.28",
+          "$0.147 / $0.160",
+          "Costs $23.72 / $37.07 more"
+        ],
+        [
+          "3.6 mi/kWh SUV (Winter +28%, DCFC)",
+          "378.25 kWh",
+          "$166.43",
+          "$181.56",
+          "$0.166 / $0.182",
+          "Costs $43.22 / $58.35 more"
+        ],
+        [
+          "3.6 mi/kWh SUV (Paid Retail L2 89%)",
+          "312.11 kWh",
+          "$137.33",
+          "$149.81",
+          "$0.137 / $0.150",
+          "Costs $14.12 / $26.60 more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Gas Parity Alert: $0.44–$0.48/kWh Exceeds $3.45/Gal Gasoline for Most SUVs",
+      "text": "At **$3.45/gallon**, a 28 MPG gasoline SUV spends **$0.123/mile ($123.21 per 1,000 miles)**. Paying Shell Recharge's **$0.44/kWh member rate** on DCFC leaves a 3.6 mi/kWh electric SUV at **$0.130/mile ($130.02)**—and a 2.5 mi/kWh electric pickup at **$0.187/mile ($187.23)**. Only efficient **4.1+ mi/kWh sedans ($0.114/mi)** or drivers capturing **1–2 hour discounted grocery Volta L2 blocks** come out ahead of gasoline on Shell Recharge."
+    },
+    {
+      "type": "h2",
+      "text": "Idle Fees, Session Rules & Connector Limits (J1772 / CCS1)"
+    },
+    {
+      "type": "p",
+      "text": "Shell Recharge / Volta hardware overwhelmingly relies on **J1772** (Level 2) and **CCS1** (DC fast charging) cables, meaning native NACS vehicles (Tesla and newer 2025–2026 NACS models) require an adapter to plug in. Three fee mechanics determine whether a quick stop stays affordable:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**$0.40/Minute Idle Fees ($24.00/Hour):** Staying plugged in past the grace period while finishing errands or dining costs $0.40 every 60 seconds—an extra 25 minutes adds **$10.00** to your receipt.",
+        "**Retail L2 Overstay Transitions:** Grocery Volta kiosks that discount or sponsor your first 60 to 120 minutes frequently jump to standard **$0.44–$0.48/kWh** pricing or per-minute overstay fees the moment the complimentary window ends.",
+        "**Pre-Authorization Holds on Tap-to-Pay:** Paying directly with a physical credit card rather than an authenticated Shell Recharge app wallet can trigger temporary $40–$75 bank authorization holds and bills the **$0.48/kWh** guest tier."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Strategy to Cut Shell Recharge / Volta Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Authenticate inside the free Shell Recharge app every time",
+          "text": "Signing in costs $0/month and immediately cuts $0.04/kWh ($0.48 down to $0.44/kWh), saving $1.91 on every 47.87 kWh DCFC fill in a 75 kWh SUV."
+        },
+        {
+          "name": "Reserve Shell Recharge L2 strictly for 1–2 hour grocery runs",
+          "text": "Check the app before plugging into a storefront Volta kiosk; unplug right before any 60- or 120-minute promotional discount expires so you never drift into $0.48/kWh L2 billing."
+        },
+        {
+          "name": "Stop highway Shell DCFC sessions at 80% SoC",
+          "text": "Charging speed tapers sharply above 80% state of charge, stretching your time in the bay and risking a $0.40/minute idle penalty while adding expensive $0.44/kWh highway miles."
+        },
+        {
+          "name": "Avoid Shell Recharge DCFC for plug-in hybrids",
+          "text": "Almost no PHEV accepts DCFC, and paying $0.44–$0.48/kWh on paid Shell L2 ($0.147–$0.180/mi in a 3.0 mi/kWh PHEV) costs roughly double burning $3.45/gal regular gasoline."
+        },
+        {
+          "name": "Cross-shop cheaper nearby networks with multi-standard adapters",
+          "text": "If Shell Recharge is your closest plaza at $0.44–$0.48/kWh, carrying a UL 2252 NACS-to-CCS1 or J1772-to-NACS adapter lets you route regular weekly fills to $0.25–$0.38/kWh competitors."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Adapter Hardware for Shell Recharge & Neighboring Networks"
+    },
+    {
+      "type": "p",
+      "text": "Because Shell Recharge / Volta dispensers use **J1772 and CCS1** plugs while many urban and highway alternatives run NACS, keeping two certified adapters in the cargo floor gives you full pricing leverage:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Compliant):** Allows CCS1 EVs to bypass $0.48/kWh Shell Recharge highway stations in favor of lower off-peak Tesla V3/V4 Superchargers along the same interstate exit.",
+        "**J1772 to NACS Adapter with Public Charger Security Lock Ring (80A Continuous / 250V AC, J1772 to NACS, UL / IP54):** Enables native NACS drivers to plug into discounted 1–2 hour grocery Volta J1772 pedestals (plus ChargePoint and FLO poles) while locking the cable against mid-shopping unplugging."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Checking UL 2252 & Thermal Specs Before High-Power DCFC",
+      "text": "Never use uncertified adapters on 150–350 kW CCS1 or NACS stalls. Confirm **UL 2252 compliance** on DC fast-charging couplers and inspect J1772 lock-ring tolerances so public handles seat flush without thermal resistance."
+    },
+    {
+      "type": "cta",
+      "text": "Compare Shell Recharge's $0.44–$0.48/kWh rates against $3.45/gal gas and lower-cost charging networks in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are Volta chargers inside Shell Recharge still free at grocery stores?",
+      "a": "Most former Volta Level 2 stations have transitioned to paid Shell Recharge billing, though many retail hosts still discount or sponsor the first 1 to 2 hours during store operating hours. Always check the live Shell Recharge app rate card for that specific pedestal before plugging in."
+    },
+    {
+      "q": "Why does Shell Recharge at $0.44/kWh cost more per mile than gas for some SUVs?",
+      "a": "Accounting for 94% DCFC efficiency, a 3.6 mi/kWh SUV requires 295.51 billed kWh per 1,000 miles—costing $130.02 ($0.130/mi) at $0.44/kWh. A 28 MPG gasoline car at $3.45/gallon spends $123.21 ($0.123/mi), making $0.44/kWh DCFC slightly pricier unless your EV exceeds 3.8 mi/kWh."
+    },
+    {
+      "q": "How high are Shell Recharge idle fees and when do they start?",
+      "a": "Shell Recharge benchmark idle fees run $0.40/minute ($24.00/hour) once your vehicle finishes charging and any station-specific grace period expires. Because $0.40/min adds $12.00 in just 30 minutes, move your vehicle promptly or set app finish alerts."
+    },
+    {
+      "q": "Can a Tesla or 2025–2026 NACS vehicle charge at Shell Recharge / Volta stations?",
+      "a": "Yes, with the appropriate adapter. Shell Recharge / Volta stations predominantly deploy J1772 (AC) and CCS1 (DC) connectors, so NACS drivers need a J1772-to-NACS adapter for grocery L2 stalls or a CCS1-to-NACS adapter for Shell Recharge DC fast chargers."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/shell-recharge-apartment-driver-cost-review/",
+    "/public-charging-networks-and-memberships/flo-charging-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/flo-charging-apartment-driver-cost-review/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

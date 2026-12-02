@@ -1,0 +1,296 @@
+{
+  "slug": "mini-cooper-se-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/mini-cooper-se-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mini cooper electric se tesla supercharger and nacs compatibility",
+  "title": "MINI Cooper Electric SE Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "MINI Cooper SE Supercharger, CCS1 Port & Adapter Guide (7.4 kW)",
+  "metaDescription": "MINI Cooper Electric SE uses CCS1 (7.4 kW AC, 50 kW DC) with destination-only Tesla access; costs $0.037–$0.165/mi. Test our EV Calculator.",
+  "excerpt": "Learn which Tesla chargers accept the CCS1-equipped MINI Cooper Electric SE, why standard V3/V4 Superchargers remain locked out, and which NEMA wall outlets match its 7.4 kW AC ceiling. Includes 80% NEC amp caps, 208V apartment voltage drops, and exact $/mile math.",
+  "quickAnswer": "The MINI Cooper Electric SE uses a native CCS1 port (7.4 kW max AC, 50 kW max DC) with destination-only Tesla Supercharger access: standard V3/V4 NACS stalls will not authorize MINI VINs even with a DC adapter, though Tesla Magic Dock CCS1 stalls and AC Tesla Wall Connectors (with a UL 2251 Tesla-to-J1772 adapter) work smoothly. Because its 28.9 kWh usable battery accepts at most 7.4 kW AC (~32A), a 40A NEMA 14-50 outlet fills 20%–80% (17.3 kWh) in 2.63 hours ($2.33 on $0.12/kWh TOU), while a standard 120V NEMA 5-15 apartment outlet adds 4.4 miles/hr ($0.056/mi at $0.17/kWh).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear-right angle of a British racing green compact two-door electric hatchback parked in a US apartment covered carport beside a wall-mounted Tesla Wall Connector with a compact black NACS-to-J1772 adapter latched into the open rear-quarter charging port, natural late afternoon sunlight filtering across clean concrete, crisp 35mm photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "MINI Cooper Electric SE hatchback connected to a Level 2 wall charger with a NACS-to-J1772 adapter in a US apartment carport"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "MINI Cooper Electric SE Port Specs & Destination-Only Tesla Access"
+    },
+    {
+      "type": "p",
+      "text": "For urban drivers and apartment renters evaluating **mini cooper electric se tesla supercharger and nacs compatibility**, the critical distinction is **hardware port versus software authorization**. On the passenger-side rear quarter panel, the MINI Cooper Electric SE carries a North American **CCS1 (Combo 1)** inlet: the upper **SAE J1772** ring accepts alternating current up to **7.4 kW AC** (~32A at 240V), and the two lower DC pins accept direct current up to **50 kW DC** across its **28.9 kWh usable battery** (rated at **3.6 mi/kWh**, or **27.8 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Under Tesla's current US network rules, MINI sits in the **destination-only** access tier. That creates three distinct charging realities when you pull up to Tesla-branded hardware:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Standard Tesla V3 & V4 Superchargers (Blocked):** Even if you buy a third-party UL 2252 NACS-to-CCS1 DC adapter, Tesla's server-side VIN handshake rejects MINI Cooper SE authentication at standard V3/V4 Supercharger stalls.",
+        "**Tesla Magic Dock Superchargers (Compatible):** Open-access Magic Dock stations house a built-in CCS1 adapter inside the pedestal and activate via the Tesla app, charging the Cooper SE at up to its **50 kW DC** ceiling.",
+        "**Tesla Wall Connectors & Destination Chargers (Compatible with AC Adapter):** Apartment garages, hotels, and workplace NACS AC units charge the Cooper SE seamlessly up to **7.4 kW AC** when paired with a **UL 2251 Tesla-to-J1772 AC adapter**."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Never Use a DC NACS-to-CCS1 Adapter on AC Destination Chargers",
+      "text": "A DC NACS-to-CCS1 adapter bridges only the bottom two high-voltage DC pins and leaves the top J1772 AC pins dead. Plugging a DC adapter into an apartment Tesla Wall Connector will fail to initiate charging—always keep a dedicated **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251) in the Cooper SE's rear hatch."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Compatibility, 80% NEC Rules & 208V Apartment Drops"
+    },
+    {
+      "type": "p",
+      "text": "Because the MINI Cooper Electric SE caps AC intake at **7.4 kW**, renters and homeowners do not need an expensive 60A hardwired circuit. Under **NEC Article 625**, EV chargers are continuous loads limited to **80% of breaker ampacity**—meaning a **50A NEMA 14-50** receptacle maxes out at **40A (9.60 kW)**, which already exceeds the Cooper SE's 7.4 kW onboard inverter."
+    },
+    {
+      "type": "p",
+      "text": "Applying canonical US charging efficiency (**85% on 120V Level 1**, **89% on 240V/208V Level 2**), the table below shows real battery power, range recovery per hour, and full versus **20%–80% (17.3 kWh)** recharge times across every common US outlet."
+    },
+    {
+      "type": "table",
+      "caption": "MINI Cooper Electric SE (28.9 kWh Usable) Charging Speed & Time by US Outlet",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "20%–80% Time (17.3 kWh)",
+        "0%–100% Time (28.9 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "4.4 mi/hr",
+          "14.13 hrs",
+          "23.61 hrs"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "5.9 mi/hr",
+          "10.60 hrs",
+          "17.71 hrs"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "18.5 mi/hr",
+          "3.37 hrs",
+          "5.64 hrs"
+        ],
+        [
+          "Apartment 208V Pedestal (32A / 208V)",
+          "6.66 kW",
+          "5.92 kW (89% eff.)",
+          "21.3 mi/hr",
+          "2.92 hrs",
+          "4.88 hrs"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "7.40 kW (car cap)",
+          "6.59 kW (89% eff.)",
+          "23.7 mi/hr",
+          "2.63 hrs",
+          "4.39 hrs"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "7.40 kW (car cap)",
+          "6.59 kW (89% eff.)",
+          "23.7 mi/hr",
+          "2.63 hrs",
+          "4.39 hrs"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice two critical takeaways for apartment residents. First, **120V NEMA 5-15 charging actually works for a MINI Cooper SE** if your daily drive stays under **35–45 miles**: overnight for 10 to 12 hours restores **44 to 53 miles** on a 12A circuit. Second, multi-family garages run **208V three-phase power** rather than 240V split-phase; because the Cooper SE draws roughly **32A**, 208V drops peak wall speed by **10%–13.3%** to **~6.66 kW**, extending a 20%–80% fill by just 17 minutes (2.92 hours vs. 2.63 hours)."
+    },
+    {
+      "type": "h2",
+      "text": "50 kW CCS1 Fast Charging Strategy & Public Cost Per Mile"
+    },
+    {
+      "type": "p",
+      "text": "Away from home, the Cooper SE connects natively to **Electrify America, EVgo, ChargePoint, Ionna, and Tesla Magic Dock** CCS1 pedestals—no DC adapter required. Because its battery tops out at **50 kW DC**, plugging into a 350 kW dispenser delivers zero extra speed over a 50 kW or 100 kW unit, so leave 350 kW stalls open for 800V vehicles when stations are busy. A 20%–80% DC session delivers **17.3 kWh** (roughly **18.40 kWh billed** at **94% DCFC efficiency**) in about **25–30 minutes**."
+    },
+    {
+      "type": "table",
+      "caption": "MINI Cooper Electric SE Cost Per Mile & Session Spend Across US Charging Tiers",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / 100 mi",
+        "Cost / Mile (Mild)",
+        "20%–80% Fill (17.3 kWh)",
+        "1,000 mi/mo (Mild / Winter 1.28x)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "31.21 kWh",
+          "$0.0375/mi",
+          "$2.33",
+          "$37.45 / $47.94"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "32.68 kWh",
+          "$0.0556/mi",
+          "$3.46",
+          "$55.56 / $71.11"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "31.21 kWh",
+          "$0.0531/mi",
+          "$3.30",
+          "$53.06 / $67.91"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "31.21 kWh",
+          "$0.0905/mi",
+          "$5.64",
+          "$90.51 / $115.85"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "31.21 kWh",
+          "$0.1061/mi",
+          "$6.61",
+          "$106.12 / $135.83"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh · 94%",
+          "29.55 kWh",
+          "$0.1152/mi",
+          "$7.18",
+          "$115.25 / $147.51"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh · 94%",
+          "29.55 kWh",
+          "$0.1655/mi",
+          "$10.31",
+          "$165.48 / $211.82"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even at **$0.39/kWh off-peak DCFC ($0.1152/mi)**, the nimble Cooper SE undercuts a **28 MPG regular-gas hatchback at $3.45/gallon ($0.1232/mi)**. However, **$0.56/kWh peak DCFC ($0.1655/mi, or $0.2118/mi in 15°F–25°F freezing winters)** flips more than twice as expensive as a **48 MPG hybrid ($0.0719/mi)**—and because a single 20%–80% refill only draws **18.40 billed kWh**, you need **3 to 4 fast-charge sessions per month** (50+ kWh) to break even on a **$7/month** network pass that saves $0.14/kWh."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Apartment Right-to-Charge & 120V Outlet Safety Checklist",
+      "text": "In Right-to-Charge states such as California, Colorado, Florida, New York, and Oregon, landlords generally cannot unreasonably block tenant-funded charger installs in deeded or assigned spots. If you rely on a shared 120V garage outlet instead, inspect the receptacle for heat discoloration, avoid household extension cords, and drop your portable EVSE to 8A–10A if another load shares the breaker."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging Gear & Adapters for the MINI Cooper SE"
+    },
+    {
+      "type": "p",
+      "text": "Outfitting a MINI Cooper Electric SE for apartment garages, home NEMA receptacles, and mixed AC/DC public trips requires matching connector ratings to its **7.4 kW AC** ceiling:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Dual-Voltage Portable EVSE:** The **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** lets you dial amperage down for 120V outlets or run 32A–40A on a NEMA 14-50 plug to max out the Cooper SE's 7.4 kW onboard charger.",
+        "**Tesla Destination & Wall Connector Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks thousands of apartment and hotel Tesla Wall Connectors at full 7.4 kW AC speed.",
+        "**Apartment Pedestal Reach Extender:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66)** solves the Cooper SE's rear-quarter port placement when a shared pedestal sits at the front of an adjacent bay.",
+        "**Winter 12V & Tire Maintenance:** Pack a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (12V Lithium, UL 2743)** in case cold weather drains the 12V auxiliary battery that closes the high-voltage contactors, plus a **Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, Auto Shutoff ±1 PSI)** to preserve 3.6 mi/kWh efficiency."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step MINI Cooper SE Charging & Adapter Action Plan"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip DC NACS-to-CCS1 adapters for now",
+          "text": "Because MINI lacks standard V3/V4 Supercharger authorization, a DC adapter will not work; filter the Tesla app for Magic Dock CCS1 locations instead."
+        },
+        {
+          "name": "Carry a UL 2251 Tesla-to-J1772 AC adapter",
+          "text": "Unlock apartment, hotel, and workplace Tesla Wall Connectors at up to 7.4 kW AC without relying on public DCFC."
+        },
+        {
+          "name": "Match your NEMA breaker using the 80% rule",
+          "text": "Run 12A max on 15A 120V NEMA 5-15 outlets, 24A on 30A NEMA 14-30 dryer plugs, and 32A–40A on 50A NEMA 14-50 receptacles."
+        },
+        {
+          "name": "Stick to 50–150 kW CCS1 stalls on road trips",
+          "text": "The Cooper SE peaks at 50 kW DC, so avoid hogging 350 kW bays and unplug before 80% as charging tapers sharply."
+        },
+        {
+          "name": "Avoid $0.56/kWh peak DCFC whenever AC L2 is available",
+          "text": "Shifting 1,000 miles/month from peak DCFC ($165.48) to apartment L2 ($90.51) or home TOU ($37.45) saves $75 to $128 monthly."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Dial in your MINI Cooper Electric SE electricity bill across 120V outlets, 208V apartment pedestals, and CCS1 fast chargers using our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test network pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a MINI Cooper Electric SE charge at a Tesla Supercharger with a NACS-to-CCS1 adapter?",
+      "a": "Not at standard V3 or V4 Tesla Superchargers. Although the Cooper SE uses a CCS1 port, MINI currently has destination-only Tesla access, meaning Tesla's software rejects MINI VINs at standard Superchargers even with a UL 2252 adapter. You can only DC fast charge at Tesla Magic Dock stations that have built-in CCS1 adapters enabled for all EVs."
+    },
+    {
+      "q": "What adapter lets a MINI Cooper SE use a Tesla Wall Connector at my apartment?",
+      "a": "You need an AC Tesla-to-J1772 adapter (such as a UL 2251-rated 48A / 250V AC model). It plugs onto the NACS handle of a Tesla Wall Connector or Destination Charger and connects into the top J1772 section of the Cooper SE's CCS1 inlet at up to its full 7.4 kW AC speed."
+    },
+    {
+      "q": "Is a 48A or 60A hardwired wall charger worth buying for a MINI Cooper Electric SE?",
+      "a": "No for speed, unless you plan to buy a larger EV later. The Cooper SE's onboard AC charger caps out at 7.4 kW (~32A at 240V), so a 40A portable EVSE on a 50A NEMA 14-50 outlet (or even a 32A unit on a 40A breaker) already hits maximum charging speed—filling 20%–80% in 2.63 hours."
+    },
+    {
+      "q": "How many miles does a 120V apartment outlet add overnight to a MINI Cooper SE?",
+      "a": "At the NEC 80% limit of 12A on a 15A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net after 15% Level 1 conversion loss), the 3.6 mi/kWh Cooper SE gains 4.4 miles per hour—adding 44 to 53 miles over a 10- to 12-hour overnight window."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-wagoneer-s-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/vinfast-vf8-plus-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-wrangler-4xe-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

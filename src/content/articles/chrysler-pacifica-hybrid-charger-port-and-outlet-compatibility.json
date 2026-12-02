@@ -1,0 +1,280 @@
+{
+  "slug": "chrysler-pacifica-hybrid-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/chrysler-pacifica-hybrid-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "chrysler pacifica plug-in hybrid charger port and supercharger compatibility",
+  "title": "Chrysler Pacifica Plug-In Hybrid J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "Chrysler Pacifica PHEV J1772 Port, 6.6 kW & Tesla L2 Guide",
+  "metaDescription": "Chrysler Pacifica Plug-In Hybrid uses AC-only J1772 (6.6 kW, 0 kW DC): 2.35 hrs L2, no DC Supercharging, $0.246/kWh vs. gas. Run EV Calculator.",
+  "excerpt": "Learn why the Chrysler Pacifica Plug-In Hybrid's AC-only J1772 port locks out all DC Superchargers, how fast its 13.8 kWh pack charges on 120V vs. 6.6 kW 240V/208V outlets, and the exact $/kWh ceiling vs. 30 MPG gasoline. Includes 80% NEC rules and cord-length tips.",
+  "quickAnswer": "The Chrysler Pacifica Plug-In Hybrid uses an AC-only SAE J1772 port (6.6 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. Pairing a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at 6.6 kW, refilling its 13.8 kWh usable battery (32 electric miles) in 2.35 hours ($2.64 at $0.17/kWh) versus 11.27 hours on 120V ($2.76). Above $0.246/kWh on L2, $3.45/gal regular gas (30 MPG, $0.1150/mi) is cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a pearl-white family plug-in hybrid minivan parked in a US suburban apartment garage bay plugged into a Level 2 J1772 charging cable entering the driver-side front fender port with a neat black extension cable reaching the wall pedestal, warm garage LED lighting mixed with natural daylight, clean concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Chrysler Pacifica Plug-In Hybrid minivan charging via its front-fender J1772 port in a US apartment garage"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Chrysler Pacifica Plug-In Hybrid J1772 Port & Supercharger Limits"
+    },
+    {
+      "type": "p",
+      "text": "Families researching **chrysler pacifica plug-in hybrid charger port and supercharger compatibility** should confirm its AC-only electrical hardware before buying road-trip adapters. Behind the driver-side front fender door sits a 5-pin **SAE J1772** inlet connected to a **6.6 kW max AC** onboard charger (~27.5A–30A at 240V) and **0 kW DC** circuitry feeding a **13.8 kWh usable battery** (**32 EPA electric miles** at **2.4 mi/kWh**, or **41.7 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Because the Pacifica Hybrid lacks bottom DC fast-charging pins and DC contactor bypasses, compatibility across Tesla and public US networks splits sharply between AC and DC stations:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals supply direct current only. Neither connector fits J1772, and a DC NACS-to-CCS1 adapter will not plug into a Pacifica Hybrid.",
+        "**Electrify America / EVgo CCS1 Fast Chargers (Incompatible):** The two heavy bottom DC pins on a CCS1 handle prevent physical insertion into the minivan's J1772 port.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 6.6 kW AC):** Using a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC), the Pacifica Hybrid charges smoothly at hotel, resort, and apartment Tesla Wall Connectors."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Skip DC NACS-to-CCS1 Adapters—Buy Only AC Tesla-to-J1772",
+      "text": "A DC NACS-to-CCS1 adapter cannot convert DC Supercharger current into AC and will not fit a J1772 inlet. To unlock Tesla Wall Connectors at hotels, theme parks, or apartments, choose a dedicated **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Caps & Minivan Cord-Reach Realities"
+    },
+    {
+      "type": "p",
+      "text": "Because the Pacifica Hybrid accepts up to **6.6 kW AC**, stepping from 120V up to 240V Level 2 cuts recharge time by nearly 5×—ideal for families doing school drop-offs, errands, and evening activities on the same day. Under **NEC Article 625**, continuous EV loads cap at **80% of breaker ampacity** (**12A** on 15A 120V, **16A** on 20A 120V, **24A** on 30A NEMA 14-30, and **40A** on 50A NEMA 14-50, which hits the Pacifica's **6.60 kW** ceiling)."
+    },
+    {
+      "type": "table",
+      "caption": "Chrysler Pacifica Plug-In Hybrid (13.8 kWh Usable) Charge Speed & Time by US Outlet",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (13.8 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.9 mi/hr",
+          "11.27 hrs",
+          "+5.9 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "3.9 mi/hr",
+          "8.46 hrs",
+          "+7.8 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "12.3 mi/hr",
+          "2.69 hrs",
+          "+24.6 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "6.24 kW",
+          "5.55 kW (89% eff.)",
+          "13.3 mi/hr",
+          "2.48 hrs",
+          "+26.7 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "6.60 kW (car cap)",
+          "5.87 kW (89% eff.)",
+          "14.1 mi/hr",
+          "2.35 hrs",
+          "+28.2 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "6.60 kW (car cap)",
+          "5.87 kW (89% eff.)",
+          "14.1 mi/hr",
+          "2.35 hrs",
+          "+28.2 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two practical takeaways stand out for Pacifica Hybrid households. First, a **120V NEMA 5-15** outlet (**11.27 hrs** 0%–100%, **2.9 mi/hr**) handles single overnight refills easily, while **240V Level 2 at 6.6 kW (2.35 hrs; 2.48 hrs on a 208V 30A apartment pedestal)** enables two full 32-mile electric cycles per day. Second, because a 204-inch minivan backed into a tight apartment bay puts the front-fender port far from rear wall outlets, extra cord reach (20–28 feet) avoids needing risky household extension cords."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 30 MPG Hybrid Gas: Exact $/kWh Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Because the Pacifica Plug-In Hybrid averages **30 MPG** in hybrid mode, **$3.45/gallon regular gas costs $0.1150/mile ($115.00 per 1,000 miles)**. Applying canonical **85% Level 1** and **89% Level 2** conversion efficiencies against its **2.4 mi/kWh (41.7 kWh/100 mi)** electric consumption reveals exactly where charging wins or loses against gas:"
+    },
+    {
+      "type": "table",
+      "caption": "Chrysler Pacifica Hybrid Electric Cost Per Mile vs. 30 MPG Gasoline ($3.45/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (32 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 30 MPG Gas ($0.1150/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "15.51 kWh",
+          "$1.86",
+          "$0.0562/mi",
+          "Saves $0.0588/mi (51% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "16.24 kWh",
+          "$2.76",
+          "$0.0833/mi",
+          "Saves $0.0317/mi (28% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "15.51 kWh",
+          "$2.64",
+          "$0.0796/mi",
+          "Saves $0.0354/mi (31% less)"
+        ],
+        [
+          "Break-Even L2 Rate Ceiling",
+          "$0.246/kWh · 89%",
+          "15.51 kWh",
+          "$3.81",
+          "$0.1150/mi",
+          "Tie with $3.45/gal regular"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "15.51 kWh",
+          "$4.50",
+          "$0.1358/mi",
+          "Costs +$0.0208/mi MORE than gas"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "15.51 kWh",
+          "$5.27",
+          "$0.1592/mi",
+          "Costs +$0.0442/mi MORE than gas"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff., 46.82 wall kWh/100 mi)**, plugging in beats **$3.45/gal regular gasoline** whenever electricity costs **under $0.246/kWh** (**$0.234/kWh** on 85% 120V Level 1). Home TOU (**$0.0562/mi**) cuts fuel bills in half, whereas **$0.29/kWh apartment L2 ($0.1358/mi)** and **$0.34/kWh public L2 ($0.1592/mi)** cost more than burning gasoline—rising to **$0.1738–$0.2037/mi** in **15°F–25°F winters (1.28x penalty)** unless local gas exceeds $4.05/gallon."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Long-Cord Safety & NEC 80% Continuous Load Rules for Minivans",
+      "text": "Never use household orange extension cords on a 120V portable charger over 11-hour overnight cycles; choose an extra-long 28ft UL/ETL-listed portable EVSE or a dedicated 40A J1772 extension cable on Level 2. Always keep 120V continuous draw at 12A max on 15A breakers per NEC Article 625."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cords & Adapters for Pacifica Hybrid"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Long-Reach Dual-Voltage Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** spans the length of a full minivan in apartment carports or narrow garages without sketchy household extensions.",
+        "**Budget 120V Wall Outlet Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** handles 11.27-hour overnight fills from standard 15A household plugs.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary family-hotel and resort Tesla Wall Connectors at full 6.6 kW speed.",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges distant front-fender ports to shared apartment pedestals, while a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** prevents cold-weather 12V lockouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Chrysler Pacifica Plug-In Hybrid Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip DC Superchargers and CCS1 fast-charging bays",
+          "text": "The Pacifica Hybrid has an AC-only J1772 port (0 kW DC); rely on its 30 MPG hybrid system for highway travel."
+        },
+        {
+          "name": "Pack a UL 2251 Tesla-to-J1772 adapter for free Destination L2",
+          "text": "Complimentary hotel and workplace Tesla Wall Connectors refill all 32 electric miles in 2.35 hours."
+        },
+        {
+          "name": "Avoid paid Level 2 stations above $0.246/kWh",
+          "text": "At $3.45/gal regular gas ($0.1150/mi), driving in hybrid mode costs less than paying $0.29–$0.34/kWh at public stations."
+        },
+        {
+          "name": "Measure minivan port distance before choosing hardware",
+          "text": "Use a 28ft portable cord or a 20ft UL-rated J1772 extension cable rather than household extension cords."
+        },
+        {
+          "name": "Match 120V and 240V circuits to the 80% NEC cap",
+          "text": "Cap draw at 12A on 15A 120V outlets or 24A on 30A NEMA 14-30 dryer circuits."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your family's Chrysler Pacifica Plug-In Hybrid electricity vs. gas numbers in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare home 120V vs. apartment L2 costs in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a Chrysler Pacifica Plug-In Hybrid charge at a Tesla Supercharger?",
+      "a": "No. The Pacifica Hybrid uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware, so it physically cannot plug into V3/V4 Superchargers, Magic Dock stalls, or CCS1 DC chargers—even with an adapter."
+    },
+    {
+      "q": "Can a Pacifica Plug-In Hybrid use Tesla Destination Chargers?",
+      "a": "Yes. Pairing an AC Tesla-to-J1772 adapter (48A / 250V AC, UL 2251) lets the Pacifica Hybrid charge at Tesla Wall Connectors and Destination Chargers at up to its full 6.6 kW AC ceiling (2.35 hours 0%–100%)."
+    },
+    {
+      "q": "How long does a Chrysler Pacifica Hybrid take to charge on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), a full 13.8 kWh charge takes 11.27 hours. On 240V Level 2 at 6.6 kW (5.87 kW net at 89% efficiency), it finishes in 2.35 hours."
+    },
+    {
+      "q": "At what rate is public charging more expensive than gas for a Pacifica Hybrid?",
+      "a": "Against $3.45/gal regular gas (30 MPG, $0.1150/mi), Level 2 electricity breaks even at $0.246/kWh (89% efficiency). Paying $0.29/kWh ($0.1358/mi) or $0.34/kWh ($0.1592/mi) costs more per mile than running in hybrid mode."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/kia-sorento-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/hyundai-tucson-phev-charger-port-and-outlet-compatibility/",
+    "/ev-connector-standards-and-compatibility/volvo-xc60-recharge-charger-port-and-outlet-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

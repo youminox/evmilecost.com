@@ -1,0 +1,247 @@
+{
+  "slug": "baltimore-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/baltimore-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost baltimore md",
+  "title": "EV Charging Cost in Baltimore, MD: Home vs. Public",
+  "seoTitle": "Baltimore, MD EV Charging Cost: BGE Rates, Apartment L2 & DCFC",
+  "metaDescription": "Baltimore EV charging averages $0.037/mi ($37.45/mo) on BGE TOU vs. $0.094/mi apartment L2, $0.154/mi DCFC, and $3.42/gal gas. Compare in our calculator.",
+  "excerpt": "Baltimore Gas and Electric (BGE) rates sit near the US average, yet a $0.40/kWh gap separates overnight home TOU from public DC fast plazas. Discover how Maryland's condo Right-to-Charge statute, BGE EVsmart rebates, and $3.42/gal gas shape local EV budgets.",
+  "quickAnswer": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month in Baltimore costs $37.45/mo ($0.037/mi) on BGE's $0.12/kWh Time-of-Use schedule or $56.18/mo ($0.056/mi) on standard $0.18/kWh residential power—saving $65.96 to $84.69/mo versus $3.42/gal gasoline ($122.14/mo at 28 MPG). Apartment shared Level 2 ($0.30/kWh) runs $93.63/mo ($0.094/mi), whereas $0.52/kWh public DC fast charging reaches $153.66/mo ($0.154/mi), exceeding gas by $31.52/mo.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Street-level late-afternoon photograph of a white electric crossover sedan parked along a historic brick rowhouse block in Baltimore, Maryland, plugged into a municipal curbside Level 2 charging pedestal with warm sunlight reflecting off damp pavement, realistic urban photography, no text, no street signs with words, no logos, no watermarks.",
+    "alt": "Electric crossover charging at a curbside Level 2 station beside Baltimore brick rowhouses"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "BGE Electricity Rates vs. $3.42/gal Baltimore Gas Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Across Baltimore City and County, **Baltimore Gas and Electric (BGE)** bills standard residential electricity near **$0.18/kWh**, while BGE's EV Time-of-Use (TOU) schedule lowers overnight charging to **$0.12/kWh**. Against **$3.42/gal regular gasoline**—which costs **$0.122/mi** (**$122.14 per 1,000 miles**) in a 28 MPG gas car and **$0.071/mi** (**$71.25/mo**) in a 48 MPG hybrid—Baltimore home charging delivers strong monthly savings, while un-discounted public fast charging sits well above gasoline."
+    },
+    {
+      "type": "p",
+      "text": "Factoring true **wall-to-wheel losses** (**15% loss** on 120V Level 1 at `85%` efficiency, **11% loss** on 240V Level 2 at `89%` efficiency, and **6% loss** on DCFC at `94%` efficiency), a **Tesla Model Y Long Range AWD** (`3.6 mi/kWh`, `277.8 battery kWh` per 1,000 miles) draws **326.8 wall kWh** on Level 1, **312.1 wall kWh** on Level 2, and **295.5 wall kWh** on DCFC. Shifting from **$0.52/kWh** DC fast stations onto **$0.12/kWh** BGE TOU slashes monthly fuel spend by **$116.21/mo**."
+    },
+    {
+      "type": "h2",
+      "text": "Baltimore EV Charging Cost by Tier and Summer A/C Load"
+    },
+    {
+      "type": "p",
+      "text": "Humid Chesapeake Bay summers push peak afternoon temperatures past **95°F**, adding **10% to 14%** (`1.13x` Hot Summer A/C benchmark) to kWh/100 mi consumption for cabin cooling and pack thermal conditioning, while milder mid-Atlantic winters generally preserve most EPA range."
+    },
+    {
+      "type": "table",
+      "caption": "Baltimore 1,000-Mile Monthly & Per-Mile EV Cost (Model Y Long Range, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier (BGE / Local)",
+        "Rate & Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild Savings vs. $3.42/gal (28 MPG)"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet (Res)",
+          "$0.18/kWh (85%)",
+          "326.8 kWh",
+          "$0.059/mi | $58.82/mo",
+          "$0.066/mi | $66.47/mo",
+          "Saves $63.32/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU",
+          "$0.12/kWh (89%)",
+          "312.1 kWh",
+          "$0.037/mi | $37.45/mo",
+          "$0.042/mi | $42.32/mo",
+          "Saves $84.69/mo"
+        ],
+        [
+          "Home L2 Standard Res",
+          "$0.18/kWh (89%)",
+          "312.1 kWh",
+          "$0.056/mi | $56.18/mo",
+          "$0.063/mi | $63.48/mo",
+          "Saves $65.96/mo"
+        ],
+        [
+          "Apartment Shared L2",
+          "$0.30/kWh (89%)",
+          "312.1 kWh",
+          "$0.094/mi | $93.63/mo",
+          "$0.106/mi | $105.81/mo",
+          "Saves $28.51/mo"
+        ],
+        [
+          "Public DC Fast Charging",
+          "$0.52/kWh (94%)",
+          "295.5 kWh",
+          "$0.154/mi | $153.66/mo",
+          "$0.174/mi | $173.64/mo",
+          "Costs $31.52/mo more"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.39/kWh on Level 2 and $0.41/kWh on DCFC",
+      "text": "Against **$3.42/gal** gas ($122.14/mo at 28 MPG), a 3.6 mi/kWh Model Y breaks even at **$0.39/kWh** on Level 2 and **$0.41/kWh** on DCFC. That means **$0.30/kWh** apartment shared Level 2 (`$93.63/mo` mild) still beats 28 MPG gasoline by **$28.51/mo**, whereas **$0.52/kWh** public DCFC (`$153.66/mo` mild, **$173.64/mo** in 95°F+ summer traffic) runs **$31.52 to $51.50/mo higher** than gas."
+    },
+    {
+      "type": "h2",
+      "text": "BEV & PHEV Fueling Comparison Across Baltimore Vehicles"
+    },
+    {
+      "type": "p",
+      "text": "High-efficiency sedans like the **Tesla Model 3 Long Range AWD** (`4.1 mi/kWh`) stay under `$50/mo` on flat `$0.18/kWh` BGE residential power (`$49.33/mo`), whereas a **Ford F-150 Lightning Extended Range** (`2.2 mi/kWh`) hits **$251.45/mo** on `$0.52/kWh` DCFC versus **$61.29/mo** on BGE TOU. For Baltimore PHEVs, `$3.42/gal` gas sets a Level 2 break-even of **$0.23/kWh** (`$0.22/kWh` on Level 1) for both a **Toyota RAV4 Prime** (`2.9 mi/kWh`, `38 MPG` = `$0.090/mi` gas) and a **Toyota Prius Prime** (`4.0 mi/kWh`, `52 MPG` = `$0.066/mi` gas). Home BGE rates win easily (`$0.034–$0.070/mi`), while `$0.30/kWh` apartment Level 2 costs more per mile than running on gas."
+    },
+    {
+      "type": "table",
+      "caption": "Monthly 1,000-Mile Cost Across Popular US EVs & PHEVs in Baltimore (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "BGE TOU ($0.12)",
+        "Residential ($0.18)",
+        "Apartment L2 ($0.30)",
+        "Public DCFC ($0.52)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$32.89/mo ($0.033/mi)",
+          "$49.33/mo ($0.049/mi)",
+          "$82.21/mo ($0.082/mi)",
+          "$134.92/mo ($0.135/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$37.45/mo ($0.037/mi)",
+          "$56.18/mo ($0.056/mi)",
+          "$93.63/mo ($0.094/mi)",
+          "$153.66/mo ($0.154/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$39.66/mo ($0.040/mi)",
+          "$59.48/mo ($0.059/mi)",
+          "$99.14/mo ($0.099/mi)",
+          "$162.70/mo ($0.163/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$61.29/mo ($0.061/mi)",
+          "$91.93/mo ($0.092/mi)",
+          "$153.22/mo ($0.153/mi)",
+          "$251.45/mo ($0.251/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.090/mi)",
+          "$0.046/mi EV",
+          "$0.070/mi EV",
+          "$0.116/mi EV (gas cheaper)",
+          "Gas ($0.090/mi) cheaper above $0.23/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.066/mi)",
+          "$0.034/mi EV",
+          "$0.051/mi EV",
+          "$0.084/mi EV (gas cheaper)",
+          "Gas ($0.066/mi) cheaper above $0.23/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Maryland Right-to-Charge (§ 11-111.4), BGE EVsmart Rebates & Hardware Specs"
+    },
+    {
+      "type": "p",
+      "text": "Baltimore condo and townhouse association residents enjoy clear legal backing under **Maryland Real Property § 11-111.4**, which prevents condo boards from prohibiting reasonable EV charger installations in deeded parking spaces when the owner covers equipment and electricity costs. For apartment renters, **BGE EVsmart rebates** actively subsidize multifamily Level 2 installations—making it worth asking property management in Harbor East, Canton, or Towson to apply before settling for `$0.52/kWh` DCFC. Check state and utility incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Rules & Certified Hardware for Baltimore Condos and Garages",
+      "text": "Condo boards and landlords routinely enforce **NEC 80% continuous load limits** (**12A max** on 15A 120V circuits, **24A max** on 30A dryer plugs, **40A max** on 50A circuits). A dual-voltage **16A–40A adjustable SAE J1772 portable charger** (**110V–240V**) with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** weatherproofing keeps rowhouse or garage charging safe. CCS1 EV drivers relying on I-95/I-695 Tesla V3/V4 Superchargers should carry a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)**, while NACS drivers using shared Baltimore ChargePoint, Blink, or FLO stalls benefit from an **80A continuous / 250V AC J1772-to-NACS adapter** (**UL / IP54**) paired with a **security lock ring**. See full setup guides in our [apartment EV charging guides](/apartment-ev-charging-guides/)."
+    },
+    {
+      "type": "h2",
+      "text": "How to Cut Baltimore EV Charging Costs Under $45/Month"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Enroll in BGE's $0.12/kWh TOU schedule:** Overnight charging cuts home costs from $56.18/mo to **$37.45/mo**—saving $18.73/mo for a 1,000-mile driver.",
+        "**Use a 25% DCFC membership pass:** A **$7/mo** pass cutting **$0.52/kWh** by 25% (to roughly **$0.39/kWh**) breaks even at just **53.8 wall kWh/mo**—barely **1.1 Model Y 20%–80% sessions** (47.9 wall kWh each)—and brings DCFC below the `$0.41/kWh` gas parity line.",
+        "**Target BGE public L2 & workplace stalls:** At $0.30/kWh or lower, Level 2 saves $60/mo compared to full-price $0.52/kWh DC fast plazas.",
+        "**Benchmark Mid-Atlantic peers:** Compare Baltimore in our [city EV charging costs hub](/city-ev-charging-costs/) and [home vs. public charging comparisons](/home-vs-public-charging-comparisons/)."
+      ]
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Check condo Right-to-Charge eligibility or BGE EVsmart rebates",
+          "text": "Condo owners can cite Maryland Real Property § 11-111.4; apartment tenants can point landlords to BGE EVsmart multifamily hardware rebates."
+        },
+        {
+          "name": "Pair an off-peak timer with home 120V or 240V access",
+          "text": "Scheduling sessions inside BGE's $0.12/kWh overnight window immediately cuts per-mile spend to $0.037/mi."
+        },
+        {
+          "name": "Activate a DCFC pass before high-mileage months",
+          "text": "If you fast charge more than 54 wall kWh/month, a 25%-off pass drops rates below $3.42/gal gasoline."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Run Your Exact Baltimore Commute Numbers"
+    },
+    {
+      "type": "cta",
+      "text": "Model your BGE rate tier and commute mileage in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment Level 2 vs. public DCFC in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass savings in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does home EV charging cost with BGE in Baltimore?",
+      "a": "For 1,000 miles/month in a 3.6 mi/kWh Model Y Long Range (89% Level 2 efficiency), BGE's $0.12/kWh TOU rate costs $37.45/mo ($0.037/mi) and standard $0.18/kWh residential power costs $56.18/mo ($0.056/mi)—saving $65.96 to $84.69/mo versus $3.42/gal gas."
+    },
+    {
+      "q": "Does Maryland have a Right-to-Charge law for Baltimore residents?",
+      "a": "Yes for condominiums. Maryland Real Property § 11-111.4 protects condo owners' right to install EV chargers at their own expense subject to reasonable safety and aesthetic standards. Apartment renters without deeded spaces benefit from BGE EVsmart multifamily rebates and municipal curbside Level 2."
+    },
+    {
+      "q": "Is $0.30/kWh apartment Level 2 cheaper than gas in Baltimore?",
+      "a": "For a BEV like the Model Y Long Range, yes: $0.30/kWh apartment L2 runs $93.63/mo ($0.094/mi) mild, saving $28.51/mo against $3.42/gal gas ($122.14/mo at 28 MPG). However, for efficient PHEVs like a 38 MPG RAV4 Prime or 52 MPG Prius Prime, gas beats electricity above $0.23/kWh."
+    },
+    {
+      "q": "When does a DC fast charging membership pay off in Baltimore?",
+      "a": "At $0.52/kWh local DCFC, a $7/mo 25%-discount membership saves $0.13/kWh (dropping the effective rate near $0.39/kWh) and breaks even at 53.8 wall kWh per month—just 1.1 Model Y 20%–80% fast-charge sessions."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/tucson-ev-charging-cost/",
+    "/city-ev-charging-costs/fresno-ev-charging-cost/",
+    "/city-ev-charging-costs/kansas-city-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "slug": "birmingham-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/birmingham-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost birmingham al",
+  "title": "EV Charging Cost in Birmingham, AL: Alabama Power TOU vs. Public",
+  "seoTitle": "Birmingham, AL EV Charging Cost: Alabama Power TOU vs. DCFC",
+  "metaDescription": "Birmingham, AL EV charging costs $0.031/mi ($31.21/mo) on Alabama Power TOU vs. $0.136/mi DCFC & $2.95/gal gas. Run our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare true wall-to-wheel EV and PHEV charging costs in Birmingham, AL across Alabama Power's overnight EV discount, apartment Level 2 garages, and public DC fast chargers. See how $2.95/gal gasoline, humid summer traffic, and Alabama's $200+ annual EV registration fee affect your monthly budget.",
+  "quickAnswer": "In Birmingham, AL, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs $0.031/mi ($31.21/mo) on Alabama Power's $0.10/kWh overnight Time-of-Use discount, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential Level 2, and $0.078/mi ($78.03/mo) on $0.25/kWh apartment shared Level 2 after 11% AC losses. Against $2.95/gal local gasoline ($105.36/mo at 28 MPG), Alabama Power TOU saves $74.15/mo—covering Alabama's $200+ annual EV registration fee in under three months—whereas $0.46/kWh public DC fast charging ($135.93/mo mild, or $153.61/mo in 95°F+ summer heat) runs $31 to $48/mo costlier than gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Early evening photograph of a charcoal electric crossover parked at a residential Level 2 wall charger in Birmingham Alabama, red-brick neighborhood garage and green Red Mountain hillside trees in soft warm twilight, natural architectural photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Charcoal electric crossover charging at a residential Level 2 wall unit in Birmingham, Alabama at dusk"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Alabama Power Rates vs. Birmingham Gas: Wall-to-Wheel Baseline"
+    },
+    {
+      "type": "p",
+      "text": "**Alabama Power** offers Birmingham homeowners an overnight EV discount near **$0.10/kWh** alongside standard residential service averaging **$0.14/kWh**. Across downtown Loft District, Avondale, Homewood, and Hoover multifamily communities, shared **apartment Level 2** stations average **$0.25/kWh**, while **public DC fast chargers (DCFC)** along I-65, I-20, and I-459 average **$0.46/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Evaluating real cost per mile means factoring wall-to-wheel conversion losses into every kilowatt-hour purchased. **120V Level 1 outlets** run at **85% efficiency** (15% loss), **240V Level 2** averages **89% efficiency** (11% loss), and **public DCFC** reaches **94% efficiency** (6% loss). Driving **1,000 mild miles** in a **3.6 mi/kWh** SUV (`27.78 kWh/100 mi`) draws **326.80 wall kWh** on Level 1, **312.11 kWh** on Level 2, and **295.51 kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment & Public Charging Costs in Birmingham, AL"
+    },
+    {
+      "type": "p",
+      "text": "Because Birmingham regular gasoline averages just **$2.95/gal** (**$105.36/mo** at 28 MPG, or **$61.46/mo** in a 48 MPG hybrid), unsubsidized fast charging quickly loses to gasoline. Meanwhile, muggy **95°F+ Alabama summer traffic** adds **10%–14%** (`1.13x` benchmark) A/C compressor load, while mild winters keep range steady (a `1.28x` cold snap column is shown for rare freezes)."
+    },
+    {
+      "type": "table",
+      "caption": "Birmingham, AL EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Birmingham Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "95°F+ Summer (1.13x)",
+        "15°F–25°F Cold Snap (1.28x)",
+        "vs. 28 MPG Gas ($105.36/mo)"
+      ],
+      "rows": [
+        [
+          "Alabama Power EV TOU (Level 2)",
+          "$0.10",
+          "89%",
+          "$0.031/mi",
+          "$31.21",
+          "$35.27",
+          "$39.95",
+          "Saves $74.15/mo mild"
+        ],
+        [
+          "Alabama Power Res (Level 2)",
+          "$0.14",
+          "89%",
+          "$0.044/mi",
+          "$43.70",
+          "$49.38",
+          "$55.93",
+          "Saves $61.66/mo mild"
+        ],
+        [
+          "Alabama Power 120V (Level 1)",
+          "$0.14",
+          "85%",
+          "$0.046/mi",
+          "$45.75",
+          "$51.70",
+          "$58.56",
+          "Saves $59.61/mo mild"
+        ],
+        [
+          "Apartment Shared Garage (Level 2)",
+          "$0.25",
+          "89%",
+          "$0.078/mi",
+          "$78.03",
+          "$88.17",
+          "$99.88",
+          "Saves $27.33/mo mild"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34",
+          "89%",
+          "$0.106/mi",
+          "$106.12",
+          "$119.91",
+          "$135.83",
+          "Costs $0.76/mo more mild"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39",
+          "94%",
+          "$0.115/mi",
+          "$115.25",
+          "$130.23",
+          "$147.52",
+          "Costs $9.89/mo more mild"
+        ],
+        [
+          "Birmingham Public DCFC (Standard)",
+          "$0.46",
+          "94%",
+          "$0.136/mi",
+          "$135.93",
+          "$153.61",
+          "$174.00",
+          "Costs $30.58/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas ($2.95/gal)",
+          "N/A",
+          "ICE",
+          "$0.061/mi",
+          "$61.46",
+          "$61.46",
+          "$61.46",
+          "Saves $43.90/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Birmingham's $0.338/kWh Gas Ceiling & Alabama's $200+ EV Fee",
+      "text": "At **$2.95/gal gasoline** (`$0.105/mi` at 28 MPG), a 3.6 mi/kWh EV breaks even at **$0.338/kWh** on mild Level 2 (`$0.299/kWh` in 95°F+ summer traffic) and **$0.357/kWh** on mild DCFC (`$0.316/kWh` summer). Consequently, **$0.46/kWh public DCFC** runs **$30.58 to $48.25/mo more than gas**—whereas **Alabama Power's $0.10/kWh TOU ($31.21/mo)** saves **$74.15/mo**, easily offsetting Alabama's **$200+ annual EV registration fee** (`~$16.92+/mo`)."
+    },
+    {
+      "type": "h2",
+      "text": "Vehicle Efficiency & PHEV Break-Even in Birmingham"
+    },
+    {
+      "type": "p",
+      "text": "Daily commutes across Red Mountain Expressway, I-65, and US-280 magnify efficiency differences between sleek sedans, full-size electric SUVs, and plug-in hybrids (**PHEVs**). Here is how four US powertrains perform at **1,000 mild miles per month**."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even in Birmingham, AL (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "Alabama Power TOU ($0.10)",
+        "Residential L2 ($0.14)",
+        "Apartment L2 ($0.25)",
+        "Public DCFC ($0.46)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$26.13/mo ($0.026/mi)",
+          "$36.58/mo ($0.037/mi)",
+          "$65.33/mo ($0.065/mi)",
+          "$113.81/mo ($0.114/mi)",
+          "L2 beats $2.95 gas <$0.403/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$31.21/mo ($0.031/mi)",
+          "$43.70/mo ($0.044/mi)",
+          "$78.03/mo ($0.078/mi)",
+          "$135.93/mo ($0.136/mi)",
+          "L2 beats $2.95 gas <$0.338/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$44.94/mo ($0.045/mi)",
+          "$62.92/mo ($0.063/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$195.74/mo ($0.196/mi)",
+          "Beats 20 MPG gas ($147.50) <$0.328/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$38.74/mo ($0.039/mi)",
+          "$54.24/mo ($0.054/mi)",
+          "$96.86/mo ($0.097/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $77.63/mo; L2 BE = $0.200/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` EV, `38 MPG` hybrid) highlights how tight **$2.95/gal** gas makes apartment charging. Running in hybrid mode costs **$77.63/month** (`$0.078/mi`). After 11% Level 2 conversion losses, electric charging breaks even at **$0.200/kWh** mild (`$0.177/kWh` summer). Alabama Power's **$0.10/kWh TOU ($38.74/mo)** saves **$38.89/mo**, while **$0.25/kWh apartment L2 ($96.86/mo)** costs **$19.23/mo more** than driving on gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Birmingham Apartment Access, NEC 80% Rules & Hardware"
+    },
+    {
+      "type": "p",
+      "text": "Alabama has no statewide tenant Right-to-Charge statute, meaning Birmingham renters cannot legally require a landlord or HOA to add EV circuits. Still, apartments with **$0.25/kWh** shared pedestals or existing **120V** garage outlets let EV drivers stay well under gas costs—protecting the savings needed to offset Alabama's $200+ annual EV registration fee. Check our [apartment EV charging guides](/apartment-ev-charging-guides/) and compare Southern metros in the [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Outlet Trickle Math:** Under National Electrical Code (**NEC Article 625**) 80% continuous-load limits, a 15A 120V **NEMA 5-15** receptacle maxes out at **12A (1.44 kW wall, ~1.22 kW net after 15% L1 loss)**—delivering **4.4 miles/hour** (44–53 miles overnight) at **$45.75/month** on $0.14/kWh residential power, saving **$90.18/month** versus DCFC.",
+        "**Swappable Dual-Voltage Portable EVSE:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** supports both 120V apartment outlets (NEMA 5-15) and 240V garage receptacles (NEMA 14-50), letting you dial down amperage on shared residential panels.",
+        "**Unlocking I-65 / I-20 Superchargers for CCS1 EVs:** Non-Tesla CCS1 vehicles (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) gain access to Tesla V3/V4 Superchargers around Birmingham and across Alabama interstates using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Securing Public Level 2 Sessions:** NACS drivers plugging into UAB-area, Uptown, or office ChargePoint, Blink, and FLO stalls should pair a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring to block unauthorized unplugging."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Continuous Load Limits & Landlord Agreements",
+      "text": "When proposing outlet access to a Birmingham landlord or condo board, specify **FCC/UL-certified EVSE** capped at **80% of circuit rating** (`12A` on 15A 120V, `16A` on 20A 120V, `40A` on 50A 240V). At **$0.14/kWh**, 1,000 monthly miles on Level 1 consume **$45.75** of landlord power—making a **$50/month parking addendum** an attractive revenue-neutral arrangement."
+    },
+    {
+      "type": "h2",
+      "text": "Beating Alabama Summer Heat & Cutting Charging Spend"
+    },
+    {
+      "type": "p",
+      "text": "Mild Birmingham winters keep range high for most of the year, while **95°F+ July and August afternoon traffic** imposes a **10%–14%** (`1.13x`) cooling penalty—pushing `$0.46/kWh` DCFC from **$135.93/mo to $153.61/mo** (`$48.25/mo` above $2.95/gal gas). Follow these five steps to maximize Alabama Power savings:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in Alabama Power's overnight EV discount",
+          "text": "Scheduling charging during the overnight **$0.10/kWh** window cuts monthly 1,000-mile costs from **$43.70 to $31.21/mo** (`$35.27/mo` in peak summer), saving **$890/year** vs. 28 MPG gas."
+        },
+        {
+          "name": "Pre-cool cabins before unplugging from AC",
+          "text": "Cooling the interior while tethered to garage Level 2 keeps afternoon I-65 and US-280 congestion A/C draw off your battery."
+        },
+        {
+          "name": "Anchor weekday charging on office Level 2",
+          "text": "Using workplace ChargePoint pedestals in downtown Birmingham or Perimeter Park twice a week supplies 400–500 miles/month and avoids **$0.46/kWh** DCFC."
+        },
+        {
+          "name": "Use a DCFC pass for interstate travel",
+          "text": "When fast charging cannot be avoided, **Electrify America Pass+** (`$7.00/mo`, cutting `$0.56 to $0.42/kWh`) breaks even at **50 kWh/mo** (~1.1 sessions of 45 kWh), while **Tesla Supercharger Membership** (`$12.99/mo`, cutting `$0.52 to $0.38/kWh`) breaks even at **92.8 kWh/mo** (~2.1 sessions)."
+        },
+        {
+          "name": "Check your exact Alabama Power break-even",
+          "text": "Enter your EV model, Alabama Power tier, and annual EV registration fee in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your Alabama Power rate, Birmingham commute, and $200+ EV fee offset in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. DCFC inside the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV in Birmingham, AL per month?",
+      "a": "Driving 1,000 mild miles per month in a 3.6 mi/kWh SUV costs $31.21/mo ($0.031/mi) on Alabama Power's $0.10/kWh overnight EV discount, $43.70/mo ($0.044/mi) on $0.14/kWh residential Level 2, $78.03/mo ($0.078/mi) on $0.25/kWh apartment shared Level 2, and $135.93/mo ($0.136/mi) on $0.46/kWh public DC fast chargers after wall-to-wheel losses."
+    },
+    {
+      "q": "Do Birmingham home charging savings offset Alabama's $200+ EV registration fee?",
+      "a": "Yes. Against $2.95/gal gasoline in a 28 MPG car ($105.36/mo), Alabama Power's $0.10/kWh overnight rate saves $74.15/mo ($890/year) in mild weather—covering Alabama's $200+ annual EV fee in under three months. However, relying solely on $0.46/kWh public DCFC costs $30.58/mo more than gas before the fee."
+    },
+    {
+      "q": "Should Birmingham apartment PHEV drivers plug into $0.25/kWh shared Level 2 stations?",
+      "a": "No. A 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime costs $77.63/mo ($0.078/mi) on $2.95/gal gas. After 11% Level 2 conversion losses, electricity only beats gas below $0.200/kWh mild ($0.177/kWh summer)—making $0.25/kWh apartment L2 ($96.86/mo) $19.23/mo pricier than gas, whereas $0.10/kWh home TOU ($38.74/mo) saves $38.89/mo."
+    },
+    {
+      "q": "What outlets and adapters work best for Birmingham apartment and road-trip drivers?",
+      "a": "Because Alabama lacks a tenant Right-to-Charge law, renters often negotiate a $50/month stipend for a 120V NEMA 5-15 outlet limited to 12A continuous under NEC 80% rules (~4.4 mi/hr, $45.75/mo at $0.14/kWh) using an adjustable 16A–40A dual-voltage portable J1772 charger. CCS1 drivers along I-65 and I-20 can unlock Tesla V3/V4 Superchargers with a UL 2252 compliant 500A/1000V NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/fort-lauderdale-ev-charging-cost/",
+    "/city-ev-charging-costs/west-palm-beach-ev-charging-cost/",
+    "/city-ev-charging-costs/el-paso-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

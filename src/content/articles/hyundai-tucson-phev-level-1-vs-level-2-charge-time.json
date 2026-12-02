@@ -1,0 +1,232 @@
+{
+  "slug": "hyundai-tucson-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/hyundai-tucson-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "hyundai tucson plug-in hybrid level 1 vs level 2 charge time",
+  "title": "Hyundai Tucson Plug-In Hybrid Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Hyundai Tucson PHEV Level 1 vs. Level 2 Charge Time & Cost (11.6 kWh)",
+  "metaDescription": "Hyundai Tucson PHEV fills 11.6 kWh in 9.5 hrs on 120V L1 ($2.32) vs. 1.8 hrs on 7.2 kW L2 ($2.22). Compare wall losses in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare 120V wall outlet charging times and 15% conversion losses against 7.2 kW Level 2 charging speed and 11% losses for the Hyundai Tucson Plug-In Hybrid. See why skipping a $1,200 240V panel upgrade makes financial sense for most overnight commuters.",
+  "quickAnswer": "A Hyundai Tucson Plug-In Hybrid (11.6 kWh usable battery) charges from 0% to 100% in 9.48 hours on a standard 120V 12A Level 1 outlet (13.65 kWh wall draw at 85% efficiency) versus 1.81 hours on a 32A/240V Level 2 station at its 7.2 kW AC limit (13.03 kWh wall draw at 89% efficiency). At $0.17/kWh residential electricity, a full charge costs $2.32 on Level 1 versus $2.22 on Level 2—so Level 2 saves just $3.21 per 1,000 electric miles.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US residential garage photograph showing a dark gray plug-in hybrid SUV parked beside a painted drywall interior wall with a portable J1772 cable plugged into a standard 120V duplex receptacle next to a 240V garage electrical subpanel, bright clean LED garage lighting, realistic concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Hyundai Tucson Plug-In Hybrid charging in a US residential garage comparing 120V and 240V power"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Tucson PHEV Onboard Charger Cap and Wall-to-Wheel Conversion Losses"
+    },
+    {
+      "type": "p",
+      "text": "Before calling an electrician for a 240V garage circuit quote, check the charging hardware built into the Hyundai Tucson Plug-In Hybrid. The SUV carries an **11.6 kWh usable lithium-ion pack** (`33 miles` EPA electric range) paired with an onboard AC-to-DC inverter capped at **7.2 kW maximum AC acceptance** (`~30A` at `240V`) and **zero DC fast-charging capability** (`maxDcKw: 0`). Installing an oversized 48A (`11.5 kW`) or 80A (`19.2 kW`) home wallbox will never push power into a Tucson PHEV faster than `7.2 kW`."
+    },
+    {
+      "type": "p",
+      "text": "Voltage also governs how much electricity is lost as heat and standby power before reaching the battery cells. Under US efficiency benchmarks, **120V Level 1 averages 85% efficiency** (15% loss, or `2.05 kWh` lost per empty-to-full recharge), while **240V Level 2 averages 89% efficiency** (11% loss, or `1.43 kWh` lost). Refilling all `11.6 kWh` pulls **13.65 kWh from a 120V wall outlet** versus **13.03 kWh from a 240V Level 2 circuit**."
+    },
+    {
+      "type": "h2",
+      "text": "0%–100% Charge Time and Miles Per Hour Across Five Circuit Ratings"
+    },
+    {
+      "type": "p",
+      "text": "Under National Electrical Code (NEC Article 625) continuous-load limits, an EV charger may pull no more than **80% of a circuit breaker's amperage rating**. On a standard `15A / 120V` NEMA 5-15 garage outlet, continuous wall power caps at **12A** (`1.44 kW` from the wall, `1.22 kW` net into the battery). Stepping up to a `20A / 120V` NEMA 5-20 receptacle, a portable `16A / 240V` NEMA 6-20 cord, or a `40A`-breaker (`32A` continuous) 240V wallbox shrinks recharge times from overnight to under two hours."
+    },
+    {
+      "type": "table",
+      "caption": "Hyundai Tucson PHEV (11.6 kWh Usable) 0%–100% Charge Time, Wall Energy & Cost Comparison",
+      "headers": [
+        "Circuit & Charger Amperage",
+        "Wall Power / Net Battery kW",
+        "Eff. & Wall kWh",
+        "0%–100% Time",
+        "Miles Added / Hr",
+        "Full Fill ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "120V Level 1 · 12A Continuous (15A NEMA 5-15)",
+          "1.44 kW / 1.22 kW",
+          "85% · 13.65 kWh",
+          "9.48 hrs (~9h 29m)",
+          "3.5 mi/hr",
+          "$2.32"
+        ],
+        [
+          "120V Level 1 · 16A Continuous (20A NEMA 5-20)",
+          "1.92 kW / 1.63 kW",
+          "85% · 13.65 kWh",
+          "7.11 hrs (~7h 07m)",
+          "4.6 mi/hr",
+          "$2.32"
+        ],
+        [
+          "240V Level 2 · 16A Continuous (20A NEMA 6-20)",
+          "3.84 kW / 3.42 kW",
+          "89% · 13.03 kWh",
+          "3.39 hrs (~3h 24m)",
+          "9.7 mi/hr",
+          "$2.22"
+        ],
+        [
+          "240V Level 2 · 30A–32A (40A Breaker, 7.2 kW Cap)",
+          "7.20 kW / 6.41 kW",
+          "89% · 13.03 kWh",
+          "1.81 hrs (~1h 49m)",
+          "18.2 mi/hr",
+          "$2.22"
+        ],
+        [
+          "240V Level 2 · 48A Wallbox (Capped by Vehicle)",
+          "7.20 kW / 6.41 kW",
+          "89% · 13.03 kWh",
+          "1.81 hrs (~1h 49m)",
+          "18.2 mi/hr",
+          "$2.22"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In daily garage operation, cell-balancing taper during the final 10% adds roughly 10 to 20 minutes to the mathematical bulk-rate figures above (`~1.9–2.0 hours` on 7.2 kW Level 2 and `~9.8–10.2 hours` on 12A Level 1). Even with taper included, any commuter plugging in at 8:00 PM and unplugging at 7:00 AM (`11 hours`) wakes up to a 100% charged Tucson on standard 120V power."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Electricity Spend: Level 1 vs. Level 2 at 1,000 Electric Miles"
+    },
+    {
+      "type": "p",
+      "text": "Although `89%` Level 2 beats `85%` Level 1 by four percentage points in conversion efficiency, an `11.6 kWh` plug-in hybrid draws modest total energy. Across **1,000 electric miles per month** (`357.1 kWh` battery energy at `2.8 mi/kWh`), Level 1 pulls `420.2 kWh` from the wall while Level 2 pulls `401.3 kWh`—a tiny gap of **18.9 kWh per month**."
+    },
+    {
+      "type": "table",
+      "caption": "Tucson PHEV Monthly Electricity Cost: Level 1 (85%) vs. Level 2 (89%) at 1,000 EV Miles",
+      "headers": [
+        "Electricity Rate Tier",
+        "Level 1 Monthly (420.2 kWh)",
+        "Level 2 Monthly (401.3 kWh)",
+        "L2 Monthly Savings",
+        "L2 Annual Savings"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh)",
+          "$50.42/mo ($0.050/mi)",
+          "$48.15/mo ($0.048/mi)",
+          "$2.27/mo",
+          "$27.24/yr"
+        ],
+        [
+          "US Residential Average ($0.17/kWh)",
+          "$71.43/mo ($0.071/mi)",
+          "$68.22/mo ($0.068/mi)",
+          "$3.21/mo",
+          "$38.52/yr"
+        ],
+        [
+          "Higher-Rate Residential ($0.24/kWh)",
+          "$100.84/mo ($0.101/mi)",
+          "$96.31/mo ($0.096/mi)",
+          "$4.53/mo",
+          "$54.36/yr"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "N/A (Usually 120V metered)",
+          "$116.37/mo ($0.116/mi)",
+          "Loses vs. $98.57 gas",
+          "Skip Paid L2"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "The 31-Year Electrical Upgrade Payback Reality",
+      "text": "At `$0.17/kWh` residential electricity, switching from an existing `120V` garage outlet to a `240V` Level 2 wallbox saves just **$3.21 per month** (`$38.52/year`) in conversion losses. If an electrician charges `$1,200` to run a 240V circuit and mount a wallbox, efficiency savings alone take **31.2 years** to pay back—so only install 240V for speed, midday top-ups, or narrow TOU rate windows."
+    },
+    {
+      "type": "h2",
+      "text": "When 240V Level 2 Actually Earns Its Keep for Tucson PHEV Drivers"
+    },
+    {
+      "type": "p",
+      "text": "Efficiency alone will not justify a 240V circuit, yet three real-world usage patterns make Level 2 genuinely valuable:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Short 5- to 7-hour super-off-peak utility windows:** If your utility offers `$0.08–$0.12/kWh` only from midnight to 6:00 AM and jumps to `$0.35/kWh` afterward, a `9.5-hour` Level 1 charge spills into expensive morning rates, while a `1.81-hour` (`7.2 kW`) or `3.39-hour` (`3.84 kW`) Level 2 session finishes completely inside the cheap window.",
+        "**Twice-daily errand or school-run schedules:** Drivers who return at noon with an empty battery can restore all 33 electric miles in under two hours on `7.2 kW` Level 2, replacing `$3.25` afternoon gasoline trips with `$1.56–$2.22` electric fills.",
+        "**Freezing winter cabin preheating (`15°F–25°F`):** Preconditioning the cabin on `1.44 kW` 120V power draws net energy out of the battery during peak heater demand, whereas `7.2 kW` Level 2 powers full preheating from the wall while keeping the pack at 100%.",
+        "**Flexible portable hardware:** An `ETL-listed` `16A Max` `120V / 240V` SAE J1772 portable charger with a **28-foot cord** runs on standard 120V outlets today (`~9.5 hrs`) and jumps to `3.84 kW` (`3.39 hrs`) on a `240V` NEMA 6-20 receptacle later—while a `12A–15A` `120V AC` cord (`FCC / IP65`) fits budget needs, and a `UL 2251` `48A` NACS-to-J1772 AC adapter plus `40A` `20ft` J1772 extension cable unlock shared Level 2 pedestals."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four-Step Checklist to Pick Between Level 1 and Level 2"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Track your overnight garage dwell time for 14 days",
+          "text": "If your Tucson PHEV stays plugged into a dedicated 15A 120V outlet for 9.5+ hours nightly, Level 1 delivers 100% electric range every morning."
+        },
+        {
+          "name": "Inspect your electric utility's TOU clock",
+          "text": "If super-off-peak hours last less than 8 hours, step up to 16A/240V (3.39 hrs) or 32A/240V (1.81 hrs) so every kWh bills at the lowest tier."
+        },
+        {
+          "name": "Cap any new PHEV-only 240V circuit at 40A breaker (32A continuous)",
+          "text": "Because the Tucson caps AC input at 7.2 kW, a 40A breaker (32A continuous under NEC 80% rule) hits maximum speed without paying for heavy 60A wiring."
+        },
+        {
+          "name": "Run your local rates in the Cost-Per-Mile Calculator",
+          "text": "Verify how many extra annual EV miles 240V midday turnarounds would unlock before approving any electrical work."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 120V Level 1 vs. 240V Level 2 monthly electricity spend, TOU window fit, and winter losses for your Hyundai Tucson Plug-In Hybrid in our **EV Cost-Per-Mile Calculator** or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Hyundai Tucson Plug-In Hybrid on a 120V outlet?",
+      "a": "On a standard 120V NEMA 5-15 outlet running at the NEC 80% continuous load limit of 12A (1.44 kW wall draw, ~1.22 kW net into the battery at 85% efficiency), the Tucson PHEV's 11.6 kWh usable pack charges from 0% to 100% in roughly 9.48 hours mathematically—or about 10 hours real-world including end-of-charge cell balancing."
+    },
+    {
+      "q": "How fast does a Hyundai Tucson Plug-In Hybrid charge on 240V Level 2?",
+      "a": "At its 7.2 kW maximum AC onboard charger rate (achieved on a 30A–32A Level 2 unit), the Tucson PHEV draws 13.03 kWh from the wall at 89% efficiency and reaches 100% in 1.81 hours mathematically (about 1 hour 50 minutes to 2 hours with taper). On a 16A/240V portable cord (3.84 kW), a full refill takes 3.39 hours."
+    },
+    {
+      "q": "Will a 48A Level 2 wall charger charge the Tucson PHEV faster than a 32A charger?",
+      "a": "No. The Tucson Plug-In Hybrid's onboard AC charger is capped at 7.2 kW (~30A at 240V). A 48A (11.5 kW) wallbox automatically limits output to 7.2 kW, giving the exact same 1.81-hour charge time as a 32A station—though a 40A/48A charger still future-proofs your garage for a future BEV."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 on a Tucson Plug-In Hybrid?",
+      "a": "Because Level 2 runs at 89% efficiency versus 85% on 120V Level 1, Level 2 pulls 4.5% less wall electricity (13.03 kWh vs. 13.65 kWh per full fill). At $0.17/kWh US average residential electricity, that saves $0.10 per full charge, or $3.21 per 1,000 electric miles ($38.52/year)."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/ford-escape-phev-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/ford-escape-phev-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/mazda-cx90-phev-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

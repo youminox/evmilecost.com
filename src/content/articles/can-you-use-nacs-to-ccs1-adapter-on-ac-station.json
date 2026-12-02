@@ -1,0 +1,179 @@
+{
+  "slug": "can-you-use-nacs-to-ccs1-adapter-on-ac-station",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "can nacs to ccs1 adapter work on ac level 2",
+  "title": "Why DC NACS-to-CCS1 Adapters Will NOT Work on AC Destination Chargers",
+  "seoTitle": "NACS-to-CCS1 Adapter on AC Level 2? Why DC Adapters Fail on AC",
+  "metaDescription": "DC NACS-to-CCS1 adapters leave top AC pins unwired and will not charge at Level 2 Tesla Wall Connectors ($0.29/kWh = 9.8¢/mi). Run our EV cost calculator.",
+  "excerpt": "A DC NACS-to-CCS1 Supercharger adapter will not charge your EV on an AC Level 2 Tesla Wall Connector, Destination Charger, or Mobile Connector. See the exact pinout difference between NACS and CCS1, why no passive all-in-one adapter exists, and how carrying the right two-adapter kit saves $81 per 1,000 miles.",
+  "quickAnswer": "No—you cannot use a DC NACS-to-CCS1 adapter on an AC Level 2 station, Tesla Destination Charger, or Tesla Mobile Connector. While NACS (SAE J3400) shares the same two heavy power pins for both AC and DC, CCS1 separates them: AC power enters through the top J1772 pins and DC fast charging enters through the two large bottom pins. A UL 2252 NACS-to-CCS1 adapter only wires the bottom DC pins, leaving the top AC pins open, so you need a separate 48A AC Tesla-to-J1772 adapter to access $0.17–$0.34/kWh Level 2 charging (5.7¢–11.5¢/mi) instead of paying $0.56/kWh peak DCFC (17.9¢/mi).",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Macro technical studio photograph showing a CCS1 electric vehicle charge port beside two clearly distinct adapters on a clean slate workbench, one large DC NACS-to-CCS1 fast-charge adapter and one compact cylindrical AC Tesla-to-J1772 adapter, crisp natural side lighting, shallow depth of field, photorealistic, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Comparison of a DC NACS-to-CCS1 fast charging adapter and a compact AC Tesla-to-J1772 adapter next to a CCS1 vehicle port"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Pinout Mismatch: Unified NACS vs. Split CCS1"
+    },
+    {
+      "type": "p",
+      "text": "The biggest source of adapter confusion for US EV drivers comes from how **NACS (SAE J3400)** and **CCS1 (Combined Charging System Type 1)** physically route electricity. On a NACS plug, the two largest copper pins carry 120V/240V alternating current when plugged into a Wall Connector and carry 400V–1,000V direct current when plugged into a V3 or V4 Supercharger. Inside a native NACS vehicle, high-voltage contactors isolate the AC onboard charger from the DC battery bus based on the station's digital handshake."
+    },
+    {
+      "type": "p",
+      "text": "A CCS1 inlet on a Ford, GM, Rivian, Hyundai, Kia, or Volkswagen EV works completely differently. It keeps two physically separate electrical circuits inside one housing: the upper five-pin **SAE J1772** circle carries AC Level 1 and Level 2 power (Line 1, Line 2 or Neutral, Protective Earth ground, Control Pilot, and Proximity Pilot), while the two oversized lower pins connect straight to the battery pack for DC fast charging."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Why a DC NACS-to-CCS1 Adapter Has Dead Upper AC Pins",
+      "text": "Inside a UL 2252-certified DC adapter like the Lectron Vortex Plug (rated 500A Max / 1000V DC), the two main NACS power pins are bus-barred exclusively to the two lower CCS1 DC pins. The upper J1772 AC pins are not wired at all—only the Control Pilot, Proximity, and Ground signal pins pass through. When you plug that adapter onto an AC Tesla Wall Connector, the AC pins never touch copper."
+    },
+    {
+      "type": "h2",
+      "text": "Why Automakers Do Not Sell a Passive All-in-One AC/DC Adapter"
+    },
+    {
+      "type": "p",
+      "text": "Drivers frequently ask why no manufacturer simply wires both the top AC pins and the bottom DC pins inside a single universal NACS-to-CCS1 adapter. Doing so in a passive plastic shell would create a lethal electrical bridge inside your vehicle port."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Backfeeding High-Voltage DC Into the Onboard AC Charger:** A V3 or V4 Supercharger pushes up to 500V–1,000V DC. If both upper and lower CCS1 pins were passively bridged, full battery-pack DC voltage would hit your car's 240V AC onboard charger whenever you fast charged.",
+        "**Sending 240V AC Into the High-Voltage DC Bus:** Conversely, plugging a bridged passive adapter into an apartment Tesla Destination Charger would apply 208V or 240V AC across the DC contactor terminals.",
+        "**Contactor & UL 2252 Thermal Interlock Requirements:** Under the **UL 2252** North American adapter safety standard, DC adapters must feature thermal cutoff or temperature-rise compliance at up to 500A continuous DC and mechanical dual-latches that block live disconnection. Adding active high-voltage relays inside a handheld adapter to auto-switch AC vs. DC would make it heavy, expensive, and failure-prone."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Side-by-Side Specs: DC NACS-to-CCS1 vs. AC Tesla-to-J1772"
+    },
+    {
+      "type": "p",
+      "text": "Carrying both adapters side by side in your frunk or sub-trunk solves every US charging scenario cleanly. Each unit handles a distinct current path, voltage ceiling, and utility-rate tier."
+    },
+    {
+      "type": "table",
+      "caption": "AC vs. DC NACS Adapter Specifications, Power Caps & US Charging Cost Math (30 kWh/100 mi EV)",
+      "headers": [
+        "Specification / Metric",
+        "DC NACS-to-CCS1 Adapter (Vortex Plug)",
+        "AC Tesla-to-J1772 Adapter (48A AC)"
+      ],
+      "rows": [
+        [
+          "Power Pins Wired on Car",
+          "Bottom 2 CCS1 DC pins only (DC+ / DC-)",
+          "Top J1772 AC pins only (L1 / L2)"
+        ],
+        [
+          "Verified Electrical Rating",
+          "500A Max / 1000V DC",
+          "48A Continuous / 250V AC"
+        ],
+        [
+          "Safety Certification",
+          "UL 2252 Compliant",
+          "UL 2251 / IP65 Weatherproof"
+        ],
+        [
+          "Compatible Tesla Stations",
+          "V3 & V4 Superchargers (authorized OEMs)",
+          "Gen 2/3 Wall Connectors, Destination & Mobile"
+        ],
+        [
+          "Real Delivered Battery Power",
+          "100–250+ kW (94% DCFC eff.)",
+          "Up to 10.25 kW @ 240V or 8.89 kW @ 208V (89% L2 eff.)"
+        ],
+        [
+          "Typical US Cost per Mile",
+          "12.4¢/mi ($0.39 off-peak) to 17.9¢/mi ($0.56 peak)",
+          "5.7¢/mi ($0.17 home) to 9.8¢/mi ($0.29 apt L2)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What Happens Cost-Wise When You Pack the Wrong Adapter"
+    },
+    {
+      "type": "p",
+      "text": "Packing only a DC NACS-to-CCS1 adapter on an apartment visit or hotel road trip does not just cause a minor inconvenience—it directly inflates your cost per mile. If you arrive at a hotel with complimentary Tesla Destination Chargers or an apartment garage billed at **$0.29/kWh**, failing to pack an AC Tesla-to-J1772 adapter forces you back onto commercial DC fast chargers."
+    },
+    {
+      "type": "p",
+      "text": "Compare the math for a 300-mile weekend trip in a 30 kWh/100 mi crossover (90 kWh of battery energy needed). On a complimentary $0/night hotel Tesla Wall Connector with a 48A AC adapter, those 300 miles cost **$0.00**. On an apartment $0.29/kWh Level 2 stall at 89% efficiency, you buy 101.1 kWh from the meter for **$29.33** (9.8¢/mile). Forced onto a peak $0.56/kWh public DC fast charger at 94% efficiency, you buy 95.7 kWh for **$53.62** (17.9¢/mile)—an extra $24.29 to $53.62 spent on one trip simply because the DC adapter cannot pass AC power."
+    },
+    {
+      "type": "h2",
+      "text": "How to Verify Station Current Type Before Reaching for an Adapter"
+    },
+    {
+      "type": "p",
+      "text": "Before grabbing an adapter out of your glovebox, inspect the charger cable and station nameplate so you match the current type on the first try. Reviewing [EV onboard AC charger limits](/ev-connector-standards-and-compatibility/ac-onboard-charger-limits-7kw-11kw-19kw/) and [J1772 vs. NEMA extension cable rules](/ev-connector-standards-and-compatibility/j1772-extension-cable-vs-nema-extension-cord/) also helps when your apartment stall sits several feet away from a wallbox."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Identify the pedestal type by cable and cabinet",
+          "text": "Wall-mounted boxes and compact Destination pedestals with 18-to-24-foot thin uncooled cables are always AC Level 2; tall white-and-red or V4 pedestals fed by large rectifier cabinets are DC Superchargers."
+        },
+        {
+          "name": "Select the matching AC or DC adapter",
+          "text": "Use your 48A Tesla-to-J1772 adapter on Wall Connectors and Destination Chargers, and reserve your 500A/1000V NACS-to-CCS1 adapter exclusively for V3 and V4 Superchargers."
+        },
+        {
+          "name": "Check whether the station is a Tesla Universal Wall Connector",
+          "text": "If the wallbox has a black button under the dock that releases an integrated J1772 collar attached to the NACS handle, you do not need any personal adapter at all."
+        },
+        {
+          "name": "Compare AC overnight vs. DC fast-charge billing",
+          "text": "Whenever an AC Destination stall costs $0.34/kWh or less (11.5¢/mile), it undercuts peak $0.56/kWh DCFC (17.9¢/mile) and even beats the $3.45/gal 28 MPG gas benchmark (12.3¢/mile)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare overnight Level 2 AC charging ($0.17–$0.34/kWh) against public DC fast charging ($0.39–$0.56/kWh) for your exact EV efficiency in our EV Cost-Per-Mile Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a NACS-to-CCS1 adapter damage my car if I accidentally plug it into a Tesla Destination Charger?",
+      "a": "No—it simply will not charge. Because the DC adapter leaves the top J1772 AC power pins disconnected and the vehicle detects an AC pilot signal without valid DC voltage, the EV safely aborts the handshake without energizing the pins."
+    },
+    {
+      "q": "Can I plug an AC Tesla-to-J1772 adapter into the top half of my CCS1 port?",
+      "a": "Yes. The upper circular portion of every North American CCS1 port is an identical SAE J1772 socket. An AC Tesla-to-J1772 adapter plugs straight into the top half while leaving the bottom two DC pins covered by your port's lower dust flap."
+    },
+    {
+      "q": "Why does a Tesla-to-J1772 adapter say 48A while a NACS-to-CCS1 adapter says 500A?",
+      "a": "Tesla Wall Connectors deliver up to 48A of 240V AC (11.52 kW), which travels through your car's onboard AC charger. By contrast, V3 and V4 Superchargers push up to 500A of direct current straight to the battery pack for 150–250+ kW speeds, requiring heavy silver-plated copper DC bus bars and UL 2252 thermal compliance."
+    },
+    {
+      "q": "What if my 2025 or 2026 EV came with a native NACS port from the factory?",
+      "a": "A native NACS EV needs no adapter at either Tesla Destination Chargers or V3/V4 Superchargers because the vehicle's internal contactors handle both AC and DC on the same two NACS pins. You only need J1772-to-NACS (for public AC) and CCS1-to-NACS (for non-Tesla DC) adapters."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/plug-and-charge-iso-15118-explained/",
+    "/ev-connector-standards-and-compatibility/ac-onboard-charger-limits-7kw-11kw-19kw/",
+    "/ev-connector-standards-and-compatibility/j1772-extension-cable-vs-nema-extension-cord/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

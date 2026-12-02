@@ -1,0 +1,205 @@
+{
+  "slug": "shell-recharge-off-peak-hours-guide",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/shell-recharge-off-peak-hours-guide/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "shell recharge off peak charging hours",
+  "title": "Shell Recharge Off-Peak Hours & Overnight Discount Strategy",
+  "seoTitle": "Shell Recharge & Volta Off-Peak Hours: Grocery 1–2 Hr Discount Guide",
+  "metaDescription": "Stretch Shell Recharge & Volta grocery 1–2 hour retail L2 windows to dodge $0.48/kWh DCFC rates and $0.40/min idle fees. Check costs in our EV Calculator.",
+  "excerpt": "Learn how Shell Recharge / Volta structures retail-hours grocery Level 2 discounts versus highway DC fast-charging rates of $0.44–$0.48/kWh. Time errands inside 1–2 hour promotional windows and route overnight fast charges to lower-cost networks with multi-standard adapters.",
+  "quickAnswer": "Unlike utility-TOU fast chargers that discount late at night, Shell Recharge / Volta's best pricing window occurs during retail grocery hours—where many former Volta L2 kiosks still discount or sponsor the first 1 to 2 hours (~7–14 kWh added). Outside those retail promotions, Shell Recharge DCFC runs $0.44/kWh member ($0.130/mi) to $0.48/kWh standard ($0.142/mi) in a 3.6 mi/kWh SUV at 94% efficiency, making overnight off-peak rivals ($0.25–$0.39/kWh) far cheaper for big fills.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic early evening US retail shopping center parking row showing a dark green electric SUV connected to a glowing curbside Level 2 charging kiosk near a supermarket entrance, soft amber parking lot lights reflecting on clean asphalt, 35mm lens, natural twilight sky, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Dark green electric SUV charging at a retail shopping center Level 2 kiosk at twilight"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How Shell Recharge / Volta Off-Peak Windows Differ from Utility TOU Networks"
+    },
+    {
+      "type": "p",
+      "text": "Most DC fast-charging networks—such as Tesla Superchargers (10 PM–8 AM) and EVgo Early Bird (12 AM–8 AM)—set off-peak discounts overnight to match cheap wholesale grid electricity. **Shell Recharge / Volta works differently** because half of its urban footprint consists of former Volta ad-supported Level 2 pedestals installed outside supermarkets, pharmacies, and suburban lifestyle plazas."
+    },
+    {
+      "type": "p",
+      "text": "At these retail hosts, your cheapest charging window is **during active store hours**, where many grocery plazas subsidize or discount the **first 1 to 2 hours** on J1772 Level 2 hardware to encourage shopper dwell time. By contrast, Shell Recharge's highway **CCS1 DC fast chargers** typically run flat **$0.44/kWh member / $0.48/kWh standard** pricing around the clock, plus a steep **$0.40/minute ($24.00/hour) idle penalty** once charging ends."
+    },
+    {
+      "type": "table",
+      "caption": "Shell Recharge / Volta Window Strategy vs. Off-Peak Alternatives (3.6 mi/kWh SUV, 1,000 Miles/Mo)",
+      "headers": [
+        "Charging Window & Hardware",
+        "Effective Rate",
+        "Efficiency Tier",
+        "Billed kWh (1,000 Mi)",
+        "Monthly Cost",
+        "Cost / Mile"
+      ],
+      "rows": [
+        [
+          "Grocery Volta L2 (Sponsored 1–2 Hr Window)",
+          "$0.00 – $0.18/kWh",
+          "89% L2 AC",
+          "312.11 kWh",
+          "$0.00 – $56.18",
+          "$0.000 – $0.056"
+        ],
+        [
+          "Grocery Volta L2 (Post-Promo Member Rate)",
+          "$0.44/kWh",
+          "89% L2 AC",
+          "312.11 kWh",
+          "$137.33",
+          "$0.137/mi"
+        ],
+        [
+          "Shell Recharge DCFC (Member App)",
+          "$0.44/kWh",
+          "94% DCFC",
+          "295.51 kWh",
+          "$130.02",
+          "$0.130/mi"
+        ],
+        [
+          "Shell Recharge DCFC (Standard Guest Tap)",
+          "$0.48/kWh",
+          "94% DCFC",
+          "295.51 kWh",
+          "$141.84",
+          "$0.142/mi"
+        ],
+        [
+          "Off-Peak DCFC Benchmark (12 AM–6 AM Alt.)",
+          "$0.39/kWh",
+          "94% DCFC",
+          "295.51 kWh",
+          "$115.25",
+          "$0.115/mi"
+        ],
+        [
+          "Overnight Curbside L2 Benchmark (9 PM–7 AM)",
+          "$0.25/kWh",
+          "89% L2 AC",
+          "312.11 kWh",
+          "$78.03",
+          "$0.078/mi"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Grocery L2 Timing Math: Capturing the 1–2 Hour Sweet Spot"
+    },
+    {
+      "type": "p",
+      "text": "Most retail Volta L2 kiosks operate on **30A to 32A (6.6–7.2 kW)** circuits—though some dual-kiosk plazas share power down to **3.3 kW** if two stalls sit on one feeder. At 7.2 kW (89% L2 efficiency), a **90-minute weekly grocery trip** delivers roughly **9.6 usable kWh** (about **35 miles** in a 3.6 mi/kWh SUV), while a 2-hour dinner-and-errands stop adds **12.8 usable kWh (~46 miles)**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Watch the Hour-2 Cliff on Retail Volta Pedestals",
+      "text": "Retail hosts increasingly program a **hard rate jump at minute 61 or minute 121**—shifting from free or $0.15/kWh promotional power straight to **$0.44–$0.48/kWh** or an overstay surcharge. Set a phone timer for **5 minutes before the promotional window closes** so you never drift into $0.150/mile Level 2 billing or $0.40/min idle penalties."
+    },
+    {
+      "type": "h2",
+      "text": "Climate Impacts: Why Winter & Summer Heat Punish $0.48/kWh Sessions"
+    },
+    {
+      "type": "p",
+      "text": "When your Shell Recharge session falls outside a retail promo window, seasonal climate penalties hit your wallet hard. In **95°F+ summer heat (+13%)**, 1,000 miles of 94% DCFC energy in a 3.6 mi/kWh SUV rises from **295.51 kWh ($130.02)** to **333.92 kWh ($146.93 member / $160.28 standard)**. In **15°F–25°F freezing winter weather (+28%)**, billed DCFC energy reaches **378.25 kWh ($166.43 member / $181.56 standard)**—**$43.22 to $58.35 higher** than driving 1,000 miles on $3.45/gal regular gasoline ($123.21 at 28 MPG)."
+    },
+    {
+      "type": "p",
+      "text": "During winter months, skip paid **$0.44–$0.48/kWh** Shell Recharge DCFC whenever possible and shift major weekly energy loads to overnight **9 PM–7 AM curbside L2 ($0.25/kWh = $99.88 winter)** or late-night **10 PM–8 AM off-peak DCFC ($0.38–$0.39/kWh = $143.74–$147.52 winter)**."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Off-Peak Arbitrage Routine Around Shell Recharge Plazas"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Stack grocery shopping with 1–2 hour Volta L2 kiosks",
+          "text": "Filter the Shell Recharge app for retail L2 sites showing promotional first-hour or two-hour pricing; aim for two 90-minute errands weekly to harvest ~70 free or discounted miles."
+        },
+        {
+          "name": "Verify whether the plaza enforces retail-hour shutdowns",
+          "text": "Some shopping center pedestals turn off or switch to full $0.48/kWh security-patrol rates after 10:00 PM when stores lock up; never count on a grocery Volta stall for overnight charging."
+        },
+        {
+          "name": "Cap highway Shell Recharge DCFC stops at 15–20% added buffer",
+          "text": "When forced onto a $0.44–$0.48/kWh Shell Recharge highway fast charger, add just enough range to reach a lower-rate overnight network rather than filling all the way to 80% or 90%."
+        },
+        {
+          "name": "Unplug immediately before the $0.40/minute idle clock triggers",
+          "text": "Enable Shell Recharge push notifications and step back to the bay at 78% SoC so you never pay $0.40/min ($24.00/hr) while standing in a checkout line."
+        },
+        {
+          "name": "Carry dual-standard DC adapters to unlock 10 PM–8 AM Superchargers and CCS1 corridors",
+          "text": "Having both NACS-to-CCS1 and CCS1-to-NACS adapters in your trunk lets you skip $0.48/kWh Shell Recharge stalls in favor of late-night $0.31–$0.39/kWh fast chargers."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Certified Adapters to Route Around Peak Shell Recharge Rates"
+    },
+    {
+      "type": "p",
+      "text": "Because Shell Recharge's best value lives strictly inside short retail shopping windows while overnight DCFC bargains often live on rival NACS or CCS1 networks, carrying two high-amperage DC adapters gives every EV driver full off-peak access:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Tested):** Single-button release and dual temperature cutoff sensors let CCS1 EVs shift late-night 10 PM–8 AM charging to cheaper Tesla V3/V4 Superchargers instead of paying $0.44–$0.48/kWh at Shell Recharge.",
+        "**Lectron CCS1 to Tesla/NACS Adapter (500A Max / 1000V DC, CCS1 to NACS, CE / FCC / IP55):** Lets NACS owners tap off-peak Electrify America, EVgo Early Bird, IONNA, and regional CCS1 DCFC stations up to 250 kW when nearby Superchargers are congested."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Check Screen-Side Idle & Parking Rules on Mall Garages",
+      "text": "When a Shell Recharge / Volta stall sits inside a paid downtown mall garage, check whether the garage validates parking for EV drivers. Paying **$4.00/hour** for garage entry turns a \"free\" 1-hour 6.6 kW Volta charge into **$0.61/kWh**—far worse than curbside overnight charging."
+    },
+    {
+      "type": "cta",
+      "text": "Test whether grocery 1–2 hour L2 windows plus occasional fast charges beat a full-time DCFC plan in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Shell Recharge have overnight off-peak charging discounts like Tesla or EVgo?",
+      "a": "Most Shell Recharge highway DC fast chargers keep flat pricing ($0.44/kWh member, $0.48/kWh standard) rather than steep overnight 12 AM–6 AM discounts. Instead, Shell Recharge's primary discount window happens during daytime retail hours on former Volta grocery L2 stations that subsidize the first 1 to 2 hours."
+    },
+    {
+      "q": "Can I leave my car overnight at a grocery store Shell Recharge / Volta charger?",
+      "a": "Generally no. Many retail plazas shut down or enforce towing after store hours, and stations that stay active often jump to $0.44–$0.48/kWh after the first 1–2 hours and charge $0.40/minute ($24/hour) idle fees once your battery stops drawing power."
+    },
+    {
+      "q": "How many miles can I add during a 2-hour grocery Shell Recharge L2 window?",
+      "a": "On a 7.2 kW Level 2 pedestal at 89% efficiency, 2 hours delivers roughly 12.8 usable kWh into the battery—adding about 46 miles in a 3.6 mi/kWh midsize SUV or 52 miles in a 4.1 mi/kWh sedan. If the station shares a circuit at 3.3 kW, expect roughly half that range."
+    },
+    {
+      "q": "What is the cheapest alternative when no discounted Volta grocery stalls are open?",
+      "a": "Target overnight municipal FLO curbside L2 poles ($0.25/kWh from 9 PM–7 AM), host-priced ChargePoint L2 ($0.28/kWh), or late-night off-peak DCFC windows at Tesla Superchargers or EVgo Early Bird ($0.38–$0.39/kWh) using a UL 2252 adapter if needed."
+    }
+  ],
+  "amazonProductIds": [
+    "a2z-typhoon-pro-nacs-to-ccs1",
+    "tesla-ccs1-to-nacs-adapter"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/flo-charging-cost-per-kwh-and-fees/",
+    "/public-charging-networks-and-memberships/flo-charging-off-peak-hours-guide/",
+    "/public-charging-networks-and-memberships/ionna-rechargery-cost-per-kwh-and-fees/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

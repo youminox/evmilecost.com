@@ -1,0 +1,232 @@
+{
+  "slug": "mazda-cx90-phev-level-1-vs-level-2-charge-time",
+  "pillar": "phev-electric-vs-gas-costs",
+  "path": "/phev-electric-vs-gas-costs/mazda-cx90-phev-level-1-vs-level-2-charge-time/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "mazda cx-90 plug-in hybrid level 1 vs level 2 charge time",
+  "title": "Mazda CX-90 Plug-In Hybrid Level 1 (120V) vs. Level 2 (240V) Time & Cost",
+  "seoTitle": "Mazda CX-90 PHEV Level 1 vs. Level 2 Charge Time & Cost (14.5 kWh)",
+  "metaDescription": "Mazda CX-90 PHEV takes 11.85 hrs on 120V Level 1 ($2.90) vs. 2.26 hrs on 7.2 kW Level 2 ($2.77)—a $4.99/mo energy gap. Compare losses in our EV Calculator.",
+  "excerpt": "Compare 120V wall outlet charging times and 15% conversion losses against 7.2 kW Level 2 speed and 11% losses for the Mazda CX-90 Plug-In Hybrid. Learn why its larger 14.5 kWh pack and 7.2 kW inverter make 240V charging far more impactful for daily turnaround and Time-of-Use windows than slower PHEVs.",
+  "quickAnswer": "A Mazda CX-90 Plug-In Hybrid (14.5 kWh usable battery) takes 11.85 hours to charge from 0% to 100% on a standard 120V 12A Level 1 outlet (17.06 kWh wall energy at 85% efficiency) compared with just 2.26 hours on a 32A/240V Level 2 station at its 7.2 kW AC limit (16.29 kWh wall energy at 89% efficiency). At $0.17/kWh US residential power, a full charge costs $2.90 on Level 1 versus $2.77 on Level 2—saving $4.99 per 1,000 electric miles while cutting recharge duration by nearly 9.6 hours.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic US two-car residential garage interior showing a dark gray Mazda CX-90 size three-row plug-in hybrid SUV plugged into a 240V Level 2 J1772 wallbox beside a standard 120V garage wall receptacle, bright natural daylight from side garage window, realistic concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Mazda CX-90 Plug-In Hybrid charging inside a US residential garage next to 120V and 240V outlets"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mazda CX-90 PHEV Onboard Charger Limits and Wall-to-Wheel Losses"
+    },
+    {
+      "type": "p",
+      "text": "Unlike compact plug-in hybrids limited to 3.3 kW or 3.6 kW AC charging, the **Mazda CX-90 Plug-In Hybrid** pairs a **14.5 kWh usable battery pack** (26 miles EPA electric range at **1.8 mi/kWh**, or **55.6 kWh/100 mi**) with a **7.2 kW onboard AC charger** (30A at 240V) and **zero DC fast-charging pins**. That higher 7.2 kW ceiling transforms how fast a 240V circuit refills the SUV—though buying a 48A (11.5 kW) or 80A (19.2 kW) wallbox still caps out at 7.2 kW."
+    },
+    {
+      "type": "p",
+      "text": "Voltage also changes how much electricity disappears during AC-to-DC inversion and battery thermal management. Under US charging benchmarks, **120V Level 1 operates at 85% efficiency** (15% loss, or **2.56 kWh** lost per full 14.5 kWh recharge), whereas **240V Level 2 averages 89% efficiency** (11% loss, or **1.79 kWh** lost). Refilling from 0% to 100% pulls **17.06 kWh from a 120V outlet** versus **16.29 kWh from a 240V Level 2 unit**."
+    },
+    {
+      "type": "h2",
+      "text": "0%–100% Charge Time & Range Recovery Across Circuit Amperages"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging draw cannot exceed **80% of a circuit breaker's amperage rating**. On a standard 15A / 120V NEMA 5-15 garage outlet, continuous load caps at **12A** (**1.44 kW** wall draw, **1.224 kW** net into the cells at 85% efficiency)—pushing a full charge close to 12 hours. Stepping up to a 16A / 240V NEMA 6-20 cord or a 40A-breaker (32A continuous) wallbox slashes charge time by 64% to 81%."
+    },
+    {
+      "type": "table",
+      "caption": "Mazda CX-90 PHEV (14.5 kWh Usable) 0%–100% Charge Time, Wall Energy & Cost Comparison",
+      "headers": [
+        "Circuit & Charger Amperage",
+        "Wall Power / Net Battery kW",
+        "Eff. & Wall kWh",
+        "0%–100% Time",
+        "Miles Added / Hr",
+        "Full Fill ($0.17/kWh)"
+      ],
+      "rows": [
+        [
+          "120V Level 1 · 12A Continuous (15A NEMA 5-15)",
+          "1.44 kW / 1.22 kW",
+          "85% · 17.06 kWh",
+          "11.85 hrs (~11h 51m)",
+          "2.2 mi/hr",
+          "$2.90"
+        ],
+        [
+          "120V Level 1 · 16A Continuous (20A NEMA 5-20)",
+          "1.92 kW / 1.63 kW",
+          "85% · 17.06 kWh",
+          "8.88 hrs (~8h 53m)",
+          "2.9 mi/hr",
+          "$2.90"
+        ],
+        [
+          "240V Level 2 · 16A Continuous (20A NEMA 6-20)",
+          "3.84 kW / 3.42 kW",
+          "89% · 16.29 kWh",
+          "4.24 hrs (~4h 15m)",
+          "6.1 mi/hr",
+          "$2.77"
+        ],
+        [
+          "240V Level 2 · 30A–32A (40A Breaker, 7.2 kW Cap)",
+          "7.20 kW / 6.41 kW",
+          "89% · 16.29 kWh",
+          "2.26 hrs (~2h 16m)",
+          "11.5 mi/hr",
+          "$2.77"
+        ],
+        [
+          "240V Level 2 · 48A Wallbox (60A Breaker, Capped)",
+          "7.20 kW / 6.41 kW",
+          "89% · 16.29 kWh",
+          "2.26 hrs (~2h 16m)",
+          "11.5 mi/hr",
+          "$2.77"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Including end-of-charge cell balancing during the final 10%, real-world wall-clock times run closer to **12.2–12.5 hours on 12A 120V Level 1** and **2.4–2.5 hours on 7.2 kW Level 2**. Unlike smaller 11 kWh PHEVs that finish effortlessly overnight on 120V, a CX-90 owner who parks at 9:00 PM and leaves at 6:30 AM (9.5 hours) wakes up with **only ~80% battery (~21 electric miles)** on 120V—whereas Level 2 delivers 100% before midnight."
+    },
+    {
+      "type": "h2",
+      "text": "Monthly Electricity Cost: Level 1 vs. Level 2 Across 1,000 Electric Miles"
+    },
+    {
+      "type": "p",
+      "text": "Because the three-row CX-90 PHEV uses **555.56 kWh of battery energy per 1,000 electric miles** (at 1.8 mi/kWh), the 4-percentage-point efficiency gap saves more electricity than on compact hybrids. Level 1 draws **653.59 kWh** from the wall per 1,000 electric miles compared with **624.22 kWh** on Level 2—a **29.37 kWh/month** difference."
+    },
+    {
+      "type": "table",
+      "caption": "Mazda CX-90 PHEV Monthly Spend: Level 1 (85%) vs. Level 2 (89%) at 1,000 EV Miles",
+      "headers": [
+        "Electricity Rate Tier",
+        "Level 1 Monthly (653.6 kWh)",
+        "Level 2 Monthly (624.2 kWh)",
+        "L2 Monthly Savings",
+        "L2 Annual Savings"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU ($0.12/kWh)",
+          "$78.43/mo ($0.078/mi)",
+          "$74.91/mo ($0.075/mi)",
+          "$3.53/mo",
+          "$42.30/yr"
+        ],
+        [
+          "US Residential Average ($0.17/kWh)",
+          "$111.11/mo ($0.111/mi)",
+          "$106.12/mo ($0.106/mi)",
+          "$4.99/mo",
+          "$59.93/yr"
+        ],
+        [
+          "Higher-Rate Residential ($0.24/kWh)",
+          "$156.86/mo ($0.157/mi)",
+          "$149.81/mo ($0.150/mi)",
+          "$7.05/mo",
+          "$84.60/yr"
+        ],
+        [
+          "Apartment Shared L2 ($0.29/kWh)",
+          "N/A (Usually 120V metered)",
+          "$181.02/mo ($0.181/mi)",
+          "Loses vs. $138.00 gas",
+          "Skip Paid L2"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Efficiency Savings Take 20 Years—Speed and TOU Windows Pay Faster",
+      "text": "On $0.17/kWh flat residential power, Level 2's 4% efficiency advantage saves **$4.99 per month** ($59.93/yr), meaning a **$1,200** electrician quote would take **20 years** to pay back on efficiency alone. However, if Level 2 lets you enroll in a **$0.12/kWh** 5-hour overnight TOU window instead of paying $0.17–$0.24/kWh, you save **$36 to $82 per month** ($432–$984/yr)—paying back a 40A circuit in roughly **15 to 33 months**."
+    },
+    {
+      "type": "h2",
+      "text": "Three High-Value Reasons CX-90 Owners Benefit From 240V Level 2"
+    },
+    {
+      "type": "p",
+      "text": "Compared with 3.3 kW PHEVs, the CX-90 PHEV gains far more practical value from 240V Level 2 charging:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Capturing narrow 4- to 6-hour super-off-peak utility windows:** An 11.85-hour 120V charge forces half of your electricity into peak daytime or shoulder utility tiers ($0.25–$0.40/kWh). A 7.2 kW Level 2 setup finishes all 16.29 kWh in **2.26 hours**, locking 100% of charging inside midnight–5:00 AM $0.08–$0.12/kWh rates.",
+        "**Twice-daily family carpool & errand turnarounds:** Because 7.2 kW restores 11.5 electric miles per hour, plugging in between morning school drop-off and afternoon sports practice adds all 26 miles in just over two hours—replacing $3.59 afternoon gas trips with $1.96–$2.77 electric runs.",
+        "**Freezing winter preconditioning (15°F–25°F):** Cabin heaters draw more than a 1.44 kW 120V cord can supply, pulling net charge from the battery before you back out. A 7.2 kW Level 2 unit powers full defrosting from the wall while leaving the pack at 100%.",
+        "**Flexible portable and adapter gear:** An **ETL-listed 16A Max 120V / 240V portable J1772 cord (28 ft)** handles 120V outlets today and runs at 3.84 kW (**4.24 hours**) on an existing 20A/240V NEMA 6-20 garage outlet without hardwiring; a **12A–15A 120V NEMA 5-15 cord (FCC / IP65)** covers overnight travel; a **UL 2251 48A NACS-to-J1772 adapter** taps hotel Tesla Wall Connectors at full 7.2 kW; and a **40A 20ft J1772 extension cable (UL Cable / IP66)** bridges tight shared bays."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four-Step Decision Plan for Your CX-90 Charging Setup"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Measure your true overnight garage dwell time",
+          "text": "If the CX-90 sits plugged in fewer than 12 hours nightly, 120V Level 1 will regularly leave 15%–25% of the battery unfilled by morning."
+        },
+        {
+          "name": "Check whether your utility offers an overnight EV TOU plan",
+          "text": "Dropping from $0.17–$0.24/kWh to $0.12/kWh inside a 5-hour window saves $36–$82/month per 1,000 EV miles and pays off 240V wiring within 2–3 years."
+        },
+        {
+          "name": "Size a dedicated 240V circuit to 40A breaker (32A continuous) max",
+          "text": "Because the CX-90 caps AC acceptance at 7.2 kW (30A), a 40A circuit meets NEC 80% continuous limits at full speed without paying for 60A wiring unless future-proofing for a BEV."
+        },
+        {
+          "name": "Never use paid Level 2 above $0.221/kWh at $3.45/gal gas",
+          "text": "Verify local electricity and fuel rates inside the EV Cost-Per-Mile Calculator before paying for public or apartment Level 2 power."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare 120V Level 1 vs. 7.2 kW Level 2 monthly electricity bills, utility TOU savings, and winter penalties for your Mazda CX-90 Plug-In Hybrid inside our **EV Cost-Per-Mile Calculator** or [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to charge a Mazda CX-90 Plug-In Hybrid on a regular 120V outlet?",
+      "a": "On a standard 120V NEMA 5-15 outlet running at the NEC 80% continuous load limit of 12A (1.44 kW wall draw, or 1.224 kW net into the battery at 85% efficiency), the CX-90 PHEV's 14.5 kWh usable battery takes 11.85 hours mathematically—roughly 12 to 12.5 hours real-world including end-of-charge cell balancing."
+    },
+    {
+      "q": "How fast does a Mazda CX-90 Plug-In Hybrid charge on Level 2 (240V)?",
+      "a": "At its 7.2 kW maximum AC onboard charger rate (6.408 kW net into the pack at 89% efficiency on a 30A–32A station), the CX-90 PHEV pulls 16.29 kWh from the wall and finishes a 0%–100% charge in 2.26 hours (roughly 2 hours 15 minutes to 2 hours 30 minutes real-world). On a 16A/240V portable cord (3.84 kW), it finishes in 4.24 hours."
+    },
+    {
+      "q": "Will a 48A Level 2 wall charger charge a Mazda CX-90 PHEV faster than a 32A charger?",
+      "a": "No. The CX-90 PHEV's onboard AC-to-DC inverter is capped at 7.2 kW (30A at 240V). A 48A (11.5 kW) wallbox automatically throttles down to 7.2 kW and finishes in the same 2.26 hours as a 32A unit on a 40A circuit."
+    },
+    {
+      "q": "How much money does Level 2 save over Level 1 on a Mazda CX-90 Plug-In Hybrid?",
+      "a": "Because Level 2 is 89% efficient versus 85% for 120V Level 1, Level 2 uses 0.77 kWh less wall power per full charge (16.29 kWh vs. 17.06 kWh), saving $4.99 per 1,000 electric miles ($59.93/year) at $0.17/kWh—plus an extra $36–$82/month if 2.26-hour speed lets you capture an overnight Time-of-Use utility rate."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft"
+  ],
+  "related": [
+    "/phev-electric-vs-gas-costs/",
+    "/phev-electric-vs-gas-costs/volvo-xc60-recharge-public-charging-worth-it/",
+    "/phev-electric-vs-gas-costs/volvo-xc60-recharge-apartment-charging-cost/",
+    "/phev-electric-vs-gas-costs/volvo-xc90-recharge-electric-vs-gas-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

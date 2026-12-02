@@ -1,0 +1,288 @@
+{
+  "slug": "bmw-x5-xdrive50e-charger-port-and-outlet-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/bmw-x5-xdrive50e-charger-port-and-outlet-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "bmw x5 xdrive50e phev charger port and supercharger compatibility",
+  "title": "BMW X5 xDrive50e PHEV J1772 Port, AC Speed & Destination Charger Guide",
+  "seoTitle": "BMW X5 xDrive50e PHEV J1772 Port, 7.4 kW & Tesla L2 Guide",
+  "metaDescription": "BMW X5 xDrive50e PHEV uses AC-only J1772 (7.4 kW, 0 kW DC): 3.90 hrs L2, 21.00 hrs 120V, and $0.269/kWh vs. gas. Run EV Cost Calculator.",
+  "excerpt": "Learn why the BMW X5 xDrive50e PHEV uses an AC-only J1772 port locked out of DC Superchargers, why its 25.7 kWh battery needs 21.00 hours on 120V vs. 3.90 hours on 7.4 kW Level 2, and the exact $0.269/kWh ceiling vs. 22 MPG premium gas. Includes 208V apartment and NEC 80% math.",
+  "quickAnswer": "The BMW X5 xDrive50e PHEV uses an AC-only SAE J1772 port (7.4 kW max AC, 0 kW DC), so it physically cannot plug into DC Tesla V3/V4 Superchargers, Magic Dock DC stalls, or CCS1 fast chargers with any adapter. Pairing a UL 2251 Tesla-to-J1772 AC adapter unlocks Tesla Destination Chargers at full 7.4 kW speed, filling its massive 25.7 kWh usable pack (39 EPA electric miles) in 3.90 hours ($4.91 at $0.17/kWh) versus an impractical 21.00 hours on 120V ($5.14). Above $0.269/kWh on Level 2, $4.15/gal premium gas (22 MPG, $0.1886/mi) is cheaper.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a dark sapphire-blue luxury midsize plug-in hybrid SUV parked in a US apartment garage bay plugged into a sleek black Level 2 J1772 cable at the driver-side front fender inlet, balanced overhead LED garage lighting mixing with natural afternoon light, clean epoxy concrete floor, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "BMW X5 xDrive50e PHEV luxury SUV charging via its front-fender J1772 port on Level 2 power"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "BMW X5 xDrive50e PHEV J1772 Port & Supercharger Limits"
+    },
+    {
+      "type": "p",
+      "text": "Drivers checking **bmw x5 xdrive50e phev charger port and supercharger compatibility** should separate BMW's all-electric iX and i5 models from its plug-in hybrid X5. Behind the driver-side front fender door sits a 5-pin **SAE J1772 AC-only inlet** connected to a **7.4 kW max AC** onboard inverter (~31A–32A at 240V) and **0 kW DC** hardware feeding an unusually large **25.7 kWh usable battery** (**39 EPA electric miles** at **1.6 mi/kWh**, or **62.5 kWh/100 mi**)."
+    },
+    {
+      "type": "p",
+      "text": "Even though its 25.7 kWh battery rivals early city EVs in size, the X5 xDrive50e has zero DC fast-charging pins or DC contactors, splitting public charging access cleanly:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Tesla V3/V4 Superchargers & Magic Dock (Incompatible):** DC Superchargers and Magic Dock CCS1 pedestals supply direct current only. Neither connector fits J1772, and a DC NACS-to-CCS1 adapter for BMW EVs will not latch onto an X5 xDrive50e.",
+        "**Electrify America, EVgo & CCS1 Fast Chargers (Incompatible):** The heavy lower DC pins on a CCS1 connector physically block insertion into the X5's 5-pin J1772 port.",
+        "**Tesla Wall Connectors & Destination Chargers (Works up to 7.4 kW AC):** Using a **UL 2251 Tesla-to-J1772 AC adapter** (48A / 250V AC), the X5 xDrive50e charges smoothly at hotel, apartment, and workplace Tesla Wall Connectors at its full **7.4 kW** AC speed."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Skip DC NACS-to-CCS1 Adapters—Use Only AC Tesla-to-J1772",
+      "text": "Do not buy a DC NACS-to-CCS1 Supercharger adapter for a BMW X5 xDrive50e. Only BMW's CCS1 battery-electric models accept DC fast charging; your PHEV requires an **AC Tesla-to-J1772 adapter** (48A / 250V AC, UL 2251) strictly for AC Tesla Destination L2 stations."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Wall Outlets, NEC 80% Caps & Why 120V Falls Short on 25.7 kWh"
+    },
+    {
+      "type": "p",
+      "text": "Unlike smaller 10–14 kWh plug-in hybrids that recover fully overnight on a wall plug, the X5 xDrive50e's **25.7 kWh usable battery** makes **240V Level 2** practically essential for daily electric commuting. Under **NEC Article 625**, continuous EV charging loads cap at **80% of breaker ampacity**—limiting a 15A 120V NEMA 5-15 outlet to **12A (1.44 kW)**, a 20A 120V NEMA 5-20 to **16A (1.92 kW)**, a 20A 240V NEMA 6-20 to **16A (3.84 kW)**, and a 30A NEMA 14-30 dryer outlet to **24A (5.76 kW)**. A 50A NEMA 14-50 circuit (**40A / 9.60 kW** ceiling) hits the BMW's **7.40 kW** peak effortlessly."
+    },
+    {
+      "type": "table",
+      "caption": "BMW X5 xDrive50e PHEV (25.7 kWh Usable) Charging Speed & Time Across US Outlets",
+      "headers": [
+        "Outlet / Circuit (80% NEC Cap)",
+        "Wall Power (kW)",
+        "Net to Battery (kW)",
+        "Miles Added / Hr",
+        "0%–100% Time (25.7 kWh)",
+        "2-Hr Daytime Top-Up"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (120V / 15A -> 12A)",
+          "1.44 kW",
+          "1.22 kW (85% eff.)",
+          "2.0 mi/hr",
+          "21.00 hrs",
+          "+3.9 miles"
+        ],
+        [
+          "NEMA 5-20 (120V / 20A -> 16A)",
+          "1.92 kW",
+          "1.63 kW (85% eff.)",
+          "2.6 mi/hr",
+          "15.75 hrs",
+          "+5.2 miles"
+        ],
+        [
+          "NEMA 6-20 (240V / 20A -> 16A)",
+          "3.84 kW",
+          "3.42 kW (89% eff.)",
+          "5.5 mi/hr",
+          "7.52 hrs",
+          "+10.9 miles"
+        ],
+        [
+          "NEMA 14-30 (240V / 30A -> 24A)",
+          "5.76 kW",
+          "5.13 kW (89% eff.)",
+          "8.2 mi/hr",
+          "5.01 hrs",
+          "+16.4 miles"
+        ],
+        [
+          "Apartment 208V Pedestal (30A cont.)",
+          "6.24 kW",
+          "5.55 kW (89% eff.)",
+          "8.9 mi/hr",
+          "4.63 hrs",
+          "+17.8 miles"
+        ],
+        [
+          "NEMA 14-50 (240V / 50A -> 40A)",
+          "7.40 kW (car cap)",
+          "6.59 kW (89% eff.)",
+          "10.5 mi/hr",
+          "3.90 hrs",
+          "+21.1 miles"
+        ],
+        [
+          "Hardwired Wallbox (240V / 60A -> 48A)",
+          "7.40 kW (car cap)",
+          "6.59 kW (89% eff.)",
+          "10.5 mi/hr",
+          "3.90 hrs",
+          "+21.1 miles"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The numbers tell the story: a **120V NEMA 5-15** outlet (**21.00 hours** 0%–100%, **2.0 mi/hr**) restores only ~20–24 miles in a typical 11-hour overnight park—meaning multi-day depletion if you use all **39 EV miles** daily. Moving to **NEMA 6-20 (7.52 hours)**, **NEMA 14-30 (5.01 hours)**, a **208V 30A apartment pedestal (4.63 hours)**, or **7.4 kW Level 2 (3.90 hours)** restores the entire 25.7 kWh pack well before morning."
+    },
+    {
+      "type": "h2",
+      "text": "Electric vs. 22 MPG Premium Gas: Exact $0.269/kWh Break-Even Math"
+    },
+    {
+      "type": "p",
+      "text": "Because the X5 xDrive50e pairs a heavy AWD chassis (**1.6 mi/kWh**, or **62.5 kWh/100 mi**) with a turbocharged inline-six rated at **22 MPG** on **91+ octane premium gasoline** (`$4.15/gal` US benchmark), hybrid fuel operation costs **$0.1886/mile** ($188.64 per 1,000 miles)—or **$0.1568/mile** if modeled on `$3.45/gal` regular. Applying **85% Level 1** (**30.24 wall kWh** per full fill) and **89% Level 2** (**28.88 wall kWh** per full fill) losses sets the exact tariff ceiling:"
+    },
+    {
+      "type": "table",
+      "caption": "BMW X5 xDrive50e Electric Cost Per Mile vs. 22 MPG Premium Gas ($4.15/gal)",
+      "headers": [
+        "Charging Tier",
+        "Rate & Eff.",
+        "Wall kWh / Full Fill",
+        "Cost / Full Fill (39 mi)",
+        "Cost / Mile (Mild)",
+        "vs. 22 MPG Prem. Gas ($0.1886/mi)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (240V L2)",
+          "$0.12/kWh · 89%",
+          "28.88 kWh",
+          "$3.47",
+          "$0.0843/mi",
+          "Saves $0.1043/mi (55% less)"
+        ],
+        [
+          "Home Level 1 Outlet (120V L1)",
+          "$0.17/kWh · 85%",
+          "30.24 kWh",
+          "$5.14",
+          "$0.1250/mi",
+          "Saves $0.0636/mi (34% less)"
+        ],
+        [
+          "US Residential Avg (240V L2)",
+          "$0.17/kWh · 89%",
+          "28.88 kWh",
+          "$4.91",
+          "$0.1194/mi",
+          "Saves $0.0692/mi (37% less)"
+        ],
+        [
+          "Break-Even L2 Rate (vs. Prem.)",
+          "$0.269/kWh · 89%",
+          "28.88 kWh",
+          "$7.76",
+          "$0.1886/mi",
+          "Tie with $4.15/gal premium"
+        ],
+        [
+          "Apartment Shared Garage (L2)",
+          "$0.29/kWh · 89%",
+          "28.88 kWh",
+          "$8.37",
+          "$0.2037/mi",
+          "Costs +$0.0151/mi MORE than prem"
+        ],
+        [
+          "Public Curbside / Retail (L2)",
+          "$0.34/kWh · 89%",
+          "28.88 kWh",
+          "$9.82",
+          "$0.2388/mi",
+          "Costs +$0.0502/mi MORE than prem"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On **240V Level 2 (89% eff.)**, the X5 xDrive50e breaks even at **$0.269/kWh** (**$0.257/kWh on 120V Level 1**) against `$4.15/gal` premium gas (**$0.223/kWh** vs. `$3.45/gal` regular). Even though 22 MPG premium gas is expensive, high **62.5 kWh/100 mi** energy draw pushes **$0.29/kWh apartment L2 ($0.2037/mi, $8.37/fill)** and **$0.34/kWh public L2 ($0.2388/mi, $9.82/fill)** above gasoline. Seasonal weather amplifies that gap: **95°F+ summer A/C (1.13x factor)** lifts `$0.17/kWh` L2 to **$0.1349/mi**, and **15°F–25°F freezing winters (1.28x factor)** push `$0.17/kWh` L2 to **$0.1528/mi** and `$0.29/kWh` apartment L2 to **$0.2607/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Right-to-Charge 240V Access & NEC 80% Continuous Rules",
+      "text": "Because 120V takes 21.00 hours for a full fill on the X5 xDrive50e, apartment commuters in Right-to-Charge states (CA, CO, NY, OR, FL, VA) benefit from requesting a dedicated 240V NEMA 6-20 (16A continuous) or NEMA 14-30/14-50 circuit—provided utility power stays under $0.269/kWh. Always enforce NEC Article 625's 80% continuous load cap and avoid household extension cords."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Chargers, Extension Cords & Adapters for BMW X5 xDrive50e"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**28ft Dual-Voltage Portable Cord:** The **Schumacher SC1455 Level 1 & Level 2 Portable EV Charger (16A Max, 120V / 240V, SAE J1772, ETL Listed)** cuts X5 recharge time from 21.00 hours on 120V down to **7.52 hours** overnight on a 240V NEMA 6-20 outlet.",
+        "**Portable 120V Top-Up Cord:** The **Lectron Level 1 EV Charger (12A–15A, 120V AC, 16–21 ft NEMA 5-15, SAE J1772, FCC / IP65)** serves as an emergency travel backup when visiting homes without 240V access.",
+        "**Tesla Destination Charger AC Adapter:** The **Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65)** unlocks complimentary hotel and resort Tesla Wall Connectors at the X5's full **7.4 kW** speed (3.90 hours 0%–100%).",
+        "**20ft Shared-Pedestal Extension & 12V Backup:** A **Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, UL Cable / IP66)** bridges blocked apartment Level 2 pedestals, while a **NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (UL 2743)** prevents cold-weather 12V lockouts."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step BMW X5 xDrive50e PHEV Charging Playbook"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Skip Tesla Superchargers and CCS1 DC fast chargers",
+          "text": "Your J1772 port accepts AC only (0 kW DC); rely on the 22 MPG hybrid drivetrain for highway travel."
+        },
+        {
+          "name": "Pack a UL 2251 Tesla-to-J1772 AC adapter for free Destination L2",
+          "text": "Complimentary hotel and office Tesla Wall Connectors refill all 39 EV miles in 3.90 hours at 7.4 kW."
+        },
+        {
+          "name": "Avoid paid Level 2 stations above $0.269/kWh",
+          "text": "At $4.15/gal premium gas ($0.1886/mi), $0.29–$0.34/kWh L2 costs $8.37–$9.82 per fill—more than gasoline."
+        },
+        {
+          "name": "Prioritize 240V Level 2 over 120V for daily 25.7 kWh refills",
+          "text": "Even a 16A NEMA 6-20 circuit (7.52 hrs) finishes overnight, whereas 12A 120V requires 21.00 hours."
+        },
+        {
+          "name": "Enforce NEC 80% continuous load limits on every circuit",
+          "text": "Cap draw at 12A on 15A 120V outlets, 16A on 20A NEMA 6-20 circuits, or 40A on 50A NEMA 14-50 outlets."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Model your BMW X5 xDrive50e electricity vs. premium gas costs in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or compare 120V vs. apartment L2 economics in the [Home vs. Public Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a BMW X5 xDrive50e PHEV charge at a Tesla Supercharger?",
+      "a": "No. The X5 xDrive50e uses an AC-only SAE J1772 port with 0 kW DC fast-charging hardware, so it cannot plug into V3/V4 Superchargers, Magic Dock stalls, or CCS1 DC dispensers with any adapter."
+    },
+    {
+      "q": "Can a BMW X5 xDrive50e use Tesla Destination Chargers?",
+      "a": "Yes. With a UL 2251 AC Tesla-to-J1772 adapter (48A / 250V AC), the X5 xDrive50e charges at Tesla Wall Connectors and Destination Chargers at up to its full 7.4 kW AC rate, completing 0%–100% in 3.90 hours."
+    },
+    {
+      "q": "How long does a BMW X5 xDrive50e take to charge on 120V vs. 240V?",
+      "a": "On a 12A 120V NEMA 5-15 outlet (1.44 kW wall / 1.22 kW net at 85% efficiency), refilling the 25.7 kWh battery takes 21.00 hours. On 240V Level 2 at 7.4 kW (6.59 kW net at 89% efficiency), it drops to 3.90 hours."
+    },
+    {
+      "q": "At what electricity rate is premium gas cheaper for an X5 xDrive50e?",
+      "a": "Against $4.15/gal premium gasoline (22 MPG, $0.1886/mi), Level 2 electricity (89% efficiency) breaks even at $0.269/kWh ($0.257/kWh on 120V). Paying $0.29/kWh apartment L2 ($0.2037/mi) or $0.34/kWh retail L2 ($0.2388/mi) costs more than gas."
+    }
+  ],
+  "amazonProductIds": [
+    "schumacher-sc1455-level1-2",
+    "lectron-15a-level1-j1772-budget",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/ul-2252-safety-standard-for-ev-adapters/",
+    "/ev-connector-standards-and-compatibility/80-percent-nec-continuous-load-rule-ev-charging/",
+    "/ev-connector-standards-and-compatibility/nema-6-20-outlet-ev-charging-speed/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "slug": "polestar-2-lr-rwd-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/polestar-2-lr-rwd-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "polestar 2 long range single motor tesla supercharger and nacs compatibility",
+  "title": "Polestar 2 Long Range Single Motor Port, Supercharger & NACS Adapter Guide",
+  "seoTitle": "Polestar 2 Long Range RWD Port, Supercharger & NACS Adapter",
+  "metaDescription": "Polestar 2 Long Range Single Motor accesses V3/V4 Superchargers via UL 2252 NACS-to-CCS1 adapter (205 kW DC). Costs $0.036–$0.161/mi. Run our tool.",
+  "excerpt": "Verify CCS1 charging specs (11.0 kW AC, 205 kW DC) and UL 2252 NACS-to-CCS1 Tesla Supercharger compatibility for the 79.0 kWh Polestar 2 Long Range Single Motor. Compare apartment 208V Level 2 refill speeds and 3.7 mi/kWh cost per mile.",
+  "quickAnswer": "The Polestar 2 Long Range Single Motor uses a driver-side rear CCS1 port (11.0 kW AC max, 205 kW DC max) with adapter-based Tesla Supercharger access—unlocking V3 and V4 Superchargers via a UL 2252-compliant 500A/1000V NACS-to-CCS1 DC adapter and Tesla AC Wall Connectors via a UL 2251 Tesla-to-J1772 AC adapter. Thanks to 3.7 mi/kWh EPA efficiency, a 20%–80% fill (47.4 kWh stored, 53.26 kWh L2 wall-metered) adds 175.4 mild miles in 5.5 hours on a 240V NEMA 14-50 outlet and costs $0.036/mi at $0.12/kWh home off-peak, $0.088/mi at $0.29/kWh apartment L2, or $0.161/mi at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter rear photograph of a matte dark gray electric fastback sedan parked beside a modern concrete apartment garage Level 2 charging pedestal at dusk, charging cable plugged into the driver-side rear fender CCS1 port with compact adapter case visible in open trunk corner, crisp lighting, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Polestar 2 Long Range Single Motor fastback sedan charging at a Level 2 apartment garage pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Polestar 2 Long Range Single Motor Port Specs & Efficiency Edge"
+    },
+    {
+      "type": "p",
+      "text": "Updated Rear-Wheel Drive **Polestar 2 Long Range Single Motor** models pair a **79.0 kWh** usable lithium-ion pack with a driver-side rear **CCS1** port rated for **11.0 kW** AC (~46A at 240V) and **205 kW** DC fast charging. On a 500A CCS1 dispenser or V3/V4 Tesla Supercharger, a preconditioned 20%–80% stop (**47.4 kWh** stored) finishes in roughly 28 minutes."
+    },
+    {
+      "type": "p",
+      "text": "Where this rear-drive fastback stands out for apartment renters is highway-to-cost efficiency: rated at **3.7 mi/kWh** EPA (**27.0 kWh/100 mi**), every 20%–80% charge delivers **175.4 mild miles** (or **137.0 freezing-winter miles**). Even expensive public charging delivers far lower cents-per-mile than heavier dual-motor crossovers sharing the same battery size."
+    },
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger & NACS Adapter Compatibility"
+    },
+    {
+      "type": "p",
+      "text": "With **adapter-based Tesla Supercharger access**, the Polestar 2 Long Range Single Motor connects seamlessly to V3 and V4 Tesla Superchargers using an approved **UL 2252 NACS-to-CCS1 DC adapter**. Because Polestar positioned the CCS1 port on the **driver-side rear quarter panel**, backing into a V3 stall places your port directly alongside the dispenser's short NACS cord—avoiding awkward cross-stall parking."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Carry Separate UL 2252 DC & UL 2251 AC Adapters",
+      "text": "Keep two dedicated adapters in the frunk: 1) **UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC)** for V3/V4 Tesla Superchargers (older 150 kW **V2 Superchargers** with silver cable collars remain incompatible—see our [V2 vs. V3 vs. V4 Supercharger guide](/ev-connector-standards-and-compatibility/v2-vs-v3-vs-v4-tesla-supercharger-compatibility/)). 2) **UL 2251 / IP65 Tesla-to-J1772 AC Adapter (48A / 250V AC)** for apartment and hotel Tesla Wall Connectors, as [DC NACS-to-CCS1 adapters omit J1772 AC pins](/ev-connector-standards-and-compatibility/can-you-use-nacs-to-ccs1-adapter-on-ac-station/)."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet & Apartment 208V Charging Math (80% NEC Rule)"
+    },
+    {
+      "type": "p",
+      "text": "Using the **NEC Article 625 80% continuous load rule**, conversion efficiencies (`85%` on 120V Level 1, `89%` on 240V/208V Level 2), and the **13.3% commercial 208V voltage drop** typical in multi-family garages, the table below details exact hourly range recovery and 20%–80% durations (`47.4 kWh` stored) across US outlets:"
+    },
+    {
+      "type": "table",
+      "caption": "Polestar 2 Long Range Single Motor Charging Speeds by NEMA Outlet & Circuit",
+      "headers": [
+        "Outlet / Circuit Type",
+        "Breaker & 80% NEC Amps",
+        "Wall Power (kW)",
+        "Stored to Pack (kW)",
+        "Range Added (mi/hr)",
+        "20%–80% Time (47.4 kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "15A breaker / 12A max",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "4.5 mi/hr",
+          "38.7 hours"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "20A breaker / 16A max",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "6.0 mi/hr",
+          "29.0 hours"
+        ],
+        [
+          "NEMA 6-20 (Workshop 240V)",
+          "20A breaker / 16A max",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "12.6 mi/hr",
+          "13.9 hours"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "30A breaker / 24A max",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "19.0 mi/hr",
+          "9.2 hours"
+        ],
+        [
+          "NEMA 14-50 (Apartment 208V)",
+          "50A breaker / 40A max",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "27.4 mi/hr",
+          "6.4 hours"
+        ],
+        [
+          "NEMA 14-50 (Home 240V)",
+          "50A breaker / 40A max",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "31.6 mi/hr",
+          "5.5 hours"
+        ],
+        [
+          "Hardwired EVSE (Max 11.0 kW)",
+          "60A breaker / 48A max (capped 45.8A)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "36.2 mi/hr",
+          "4.8 hours"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At `3.7 mi/kWh`, even a standard 120V **NEMA 5-15** apartment outlet recovers **4.5 mi/hr** (**45–54 miles** in 10–12 overnight hours), making Level 1 viable for short daily commutes. A 24A **NEMA 14-30** dryer plug restores **19.0 mi/hr** (**9.2 hours** 20%–80%), while a 40A **NEMA 14-50** circuit replenishes **31.6 mi/hr** at home or **27.4 mi/hr** on [208V commercial apartment power](/ev-connector-standards-and-compatibility/208v-commercial-apartment-l2-voltage-drop/)."
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile Across Home, Apartment & Supercharger Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Factoring in **89% Level 2 efficiency** (**53.26 kWh** wall-metered) and **94% DCFC efficiency** (**50.43 kWh** metered at the fast charger), plus the **28% freezing winter climate penalty** (`3.70 mi/kWh` mild vs. `2.89 mi/kWh` in 15°F–25°F cold), the Polestar 2 LR Single Motor posts standout per-mile economics:"
+    },
+    {
+      "type": "table",
+      "caption": "Polestar 2 Long Range Single Motor Wall-to-Wheel Cost Per Mile & Session Cost",
+      "headers": [
+        "Charging Tier",
+        "Rate & Efficiency",
+        "Wall kWh (20%–80%)",
+        "Session Cost",
+        "Mild $/mi (65°F–75°F)",
+        "Winter $/mi (15°F–25°F)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU",
+          "$0.12/kWh (89% L2)",
+          "53.26 kWh",
+          "$6.39",
+          "$0.036/mi",
+          "$0.047/mi"
+        ],
+        [
+          "US Residential Average",
+          "$0.17/kWh (89% L2)",
+          "53.26 kWh",
+          "$9.05",
+          "$0.052/mi",
+          "$0.066/mi"
+        ],
+        [
+          "Apartment Shared Garage L2",
+          "$0.29/kWh (89% L2)",
+          "53.26 kWh",
+          "$15.44",
+          "$0.088/mi",
+          "$0.113/mi"
+        ],
+        [
+          "Public Curbside / Retail L2",
+          "$0.34/kWh (89% L2)",
+          "53.26 kWh",
+          "$18.11",
+          "$0.103/mi",
+          "$0.132/mi"
+        ],
+        [
+          "Public DC Fast Off-Peak",
+          "$0.39/kWh (94% DCFC)",
+          "50.43 kWh",
+          "$19.67",
+          "$0.112/mi",
+          "$0.144/mi"
+        ],
+        [
+          "Public DC Fast Peak",
+          "$0.56/kWh (94% DCFC)",
+          "50.43 kWh",
+          "$28.24",
+          "$0.161/mi",
+          "$0.206/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Break-Even & Membership Payoff",
+      "text": "At `3.7 mi/kWh`, the Polestar 2 Long Range Single Motor beats a 28 MPG gas sedan on **$3.45/gal regular ($0.123/mi)** all the way up to **$0.406/kWh** on Level 2 and **$0.429/kWh** on DCFC in mild weather—and beats **$4.15/gal premium ($0.148/mi)** up to **$0.488/kWh** L2 and **$0.515/kWh** DCFC! With **50.43 kWh** metered per 20%–80% DCFC stop, one monthly fill pays off EA Pass+ (`$7/mo`), and two fills pay off Tesla's **$12.99/mo** Supercharger membership (`92.8 kWh` break-even)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Adapters, Portable Chargers & Trunk Gear"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**UL 2252 NACS-to-CCS1 DC Adapter (500A / 1,000V DC):** Handles 205 kW peak speeds safely at V3 and V4 Tesla Superchargers.",
+        "**UL 2251 Tesla-to-J1772 AC Adapter (48A / 250V AC, IP65):** Opens apartment and hotel Tesla Wall Connectors up to 11.0 kW AC.",
+        "**16A–40A Portable Level 1/Level 2 EVSE (NEMA 5-15 & 14-50, FCC & IP65):** Adapts effortlessly between 12A 120V outlets and 40A 240V garage receptacles.",
+        "**20ft 40A J1772 Extension Cable (UL Cable / IP66) & 150 PSI Cordless Tire Inflator:** Solves blocked apartment Level 2 bays and preserves `3.7 mi/kWh` efficiency by preventing 4%–8% underinflation drag."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Setup for Polestar 2 LR Single Motor Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair your UL 2252 DC adapter with the Tesla app",
+          "text": "Add your Polestar 2 with NACS adapter access enabled so the Tesla app routes exclusively to compatible V3/V4 Superchargers."
+        },
+        {
+          "name": "Back into V3 Superchargers for effortless cable reach",
+          "text": "Use the driver-side rear port alignment to plug in cleanly without occupying two stalls."
+        },
+        {
+          "name": "Stow an AC Tesla-to-J1772 adapter for overnight stays",
+          "text": "Convert complimentary or $0.29–$0.34/kWh hotel and apartment Tesla Wall Connectors into full 11.0 kW Level 2 refills."
+        },
+        {
+          "name": "Respect NEC 80% limits on shared apartment plugs",
+          "text": "Set portable chargers to 12A on 15A 120V outlets, 24A on 30A dryer outlets, or 40A on 50A NEMA 14-50 outlets."
+        },
+        {
+          "name": "Toggle network memberships before road trips",
+          "text": "One 50.43 kWh fill breaks even on EA Pass+ and two break even on Tesla membership—see our [Polestar 2 LR RWD fast charging guide](/ev-cost-per-mile-by-model/polestar-2-lr-rwd-fast-charging-cost/) and [Polestar 2 cost per mile](/ev-cost-per-mile-by-model/polestar-2-lr-rwd-cost-per-mile/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your Polestar 2 Long Range Single Motor cost per mile, 208V apartment charging times, and Supercharger membership break-even in our EV Cost-Per-Mile Calculator, Home vs. Public Comparator, and Membership Calculator."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Polestar 2 Long Range Single Motor charge at Tesla Superchargers?",
+      "a": "Yes. With adapter-based Tesla access, the Polestar 2 Long Range Single Motor charges at V3 and V4 Superchargers using a UL 2252-compliant 500A / 1,000V NACS-to-CCS1 DC adapter. Older 150 kW V2 Superchargers remain incompatible."
+    },
+    {
+      "q": "Do I need a separate adapter for Tesla Destination Chargers at apartments or hotels?",
+      "a": "Yes. DC NACS-to-CCS1 adapters omit the top J1772 AC pins and do not work on Level 2 Wall Connectors. Carry a dedicated UL 2251 Tesla-to-J1772 AC adapter (48A / 250V) for Tesla Destination Chargers."
+    },
+    {
+      "q": "How many miles does a 120V apartment outlet add overnight to the Polestar 2 LR Single Motor?",
+      "a": "On a 120V 15A NEMA 5-15 outlet capped at 12A continuous (1.44 kW wall draw, 1.22 kW stored at 85% efficiency), the Polestar 2's 3.7 mi/kWh efficiency yields 4.5 miles per hour—adding 45 to 54 miles over a 10–12 hour overnight plug-in."
+    },
+    {
+      "q": "Why does peak $0.56/kWh public DC fast charging still stay close to premium gas in a Polestar 2 LR RWD?",
+      "a": "Because the Polestar 2 LR Single Motor averages 3.7 mi/kWh, even $0.56/kWh peak DCFC (94% efficiency) costs $0.161/mi in mild weather—only $0.013/mi above a 28 MPG sedan on $4.15/gal premium gas ($0.148/mi), while off-peak $0.39/kWh DCFC ($0.112/mi) easily beats both regular and premium gasoline."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/fiat-500e-us-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/mini-cooper-se-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/jeep-wagoneer-s-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

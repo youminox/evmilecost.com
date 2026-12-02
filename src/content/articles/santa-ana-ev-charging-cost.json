@@ -1,0 +1,261 @@
+{
+  "slug": "santa-ana-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/santa-ana-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost santa ana ca",
+  "title": "EV Charging Cost in Santa Ana, CA: Home vs. Public",
+  "seoTitle": "Santa Ana, CA EV Charging Cost: SCE Rates vs. Gas (2026)",
+  "metaDescription": "Santa Ana EV charging costs $0.066/mi ($65.54/mo) on SCE TOU vs. $0.122/mi apartment L2 and $4.75/gal gas. Run our EV cost-per-mile calculator.",
+  "excerpt": "Southern California Edison's standard $0.34/kWh rate makes unscheduled home charging pricey in Santa Ana, CA—turning Time-of-Use enrollment into a $40+/month swing against $4.75/gal gasoline. Compare SCE TOU, apartment Level 2, public DCFC, and California Right-to-Charge rules.",
+  "quickAnswer": "In Santa Ana, CA, powering a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month costs $65.54/mo ($0.066/mi) on Southern California Edison's $0.21/kWh off-peak Time-of-Use rate versus $106.12/mo ($0.106/mi) on SCE's $0.34/kWh standard residential tier—still saving $63.53 to $104.10/mo over $4.75/gal gasoline ($169.64/mo at 28 MPG). Apartment shared Level 2 at $0.39/kWh runs $121.72/mo, whereas un-discounted $0.58/kWh public DC fast charging climbs to $171.39/mo mild ($193.68/mo in 95°F+ summer traffic), $1.75 to $24.04/mo above gas.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Bright late-morning architectural photograph of a white electric hatchback sedan plugged into a wall-mounted Level 2 charger inside a sun-dappled Santa Ana California courtyard apartment carport, stucco walls, bougainvillea blossoms, and blue coastal-basin sky, realistic editorial photo, no text, no license plates with legible letters, no logos, no watermarks.",
+    "alt": "White electric car plugged into a Level 2 charger in a Santa Ana California apartment carport"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Southern California Edison Tariffs vs. $4.75/gal Santa Ana Gas"
+    },
+    {
+      "type": "p",
+      "text": "Unlike neighboring [Anaheim, CA](/city-ev-charging-costs/anaheim-ev-charging-cost/)—which runs a lower-cost municipal utility—Santa Ana sits inside **Southern California Edison (SCE)** territory. SCE's baseline residential electricity averages **$0.34/kWh**, while switching to an off-peak EV Time-of-Use (TOU) schedule brings overnight kWh down to **$0.21/kWh**. That `$0.13/kWh` gap means skipping TOU enrollment costs a typical 1,000-mile driver **$40.58 every month**."
+    },
+    {
+      "type": "p",
+      "text": "Fortunately for Orange County drivers, **$4.75/gal** regular gasoline sets a high **$169.64/mo** (`$0.170/mi`) ceiling for a 28 MPG gas car and **$98.96/mo** (`$0.099/mi`) for a 48 MPG hybrid. Factoring in **85% Level 1** (`326.8` wall kWh), **89% Level 2** (`312.1` wall kWh), and **94% DCFC** (`295.5` wall kWh) wall-to-wheel conversion efficiency, home TOU and apartment Level 2 stay solidly cheaper than gas—while **$0.58/kWh** un-discounted public DC fast charging tips slightly over gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "2026 Santa Ana Charging Costs by Tier and Summer Heat"
+    },
+    {
+      "type": "p",
+      "text": "Santa Ana enjoys mild winters that preserve EPA range, while inland **95°F+ summer afternoons** along I-5, SR-55, and SR-22 add **10% to 14%** (`1.13x` Hot Summer A/C benchmark) to energy consumption for cabin cooling."
+    },
+    {
+      "type": "table",
+      "caption": "Santa Ana, CA Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Wall kWh / 1,000 mi",
+        "Mild Cost ($/mi | $/mo)",
+        "95°F+ Summer 1.13x ($/mi | $/mo)",
+        "Mild Savings vs. $4.75/gal Gas"
+      ],
+      "rows": [
+        [
+          "Home L1 120V Outlet ($0.34/kWh Res)",
+          "85% (L1)",
+          "326.8 kWh",
+          "$0.111/mi | $111.11/mo",
+          "$0.126/mi | $125.56/mo",
+          "Saves $58.53/mo"
+        ],
+        [
+          "Home L2 Off-Peak TOU ($0.21/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.066/mi | $65.54/mo",
+          "$0.074/mi | $74.06/mo",
+          "Saves $104.10/mo"
+        ],
+        [
+          "Home L2 Standard Res ($0.34/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.120/mi | $119.91/mo",
+          "Saves $63.53/mo"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.39/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.122/mi | $121.72/mo",
+          "$0.138/mi | $137.55/mo",
+          "Saves $47.92/mo"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "312.1 kWh",
+          "$0.106/mi | $106.12/mo",
+          "$0.120/mi | $119.91/mo",
+          "Saves $63.53/mo"
+        ],
+        [
+          "Public DC Fast Charging ($0.58/kWh)",
+          "94% (DCFC)",
+          "295.5 kWh",
+          "$0.171/mi | $171.39/mo",
+          "$0.194/mi | $193.68/mo",
+          "Costs $1.75/mo more (+$24.04 summer)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gas Parity Ceiling: $0.544/kWh Level 2 vs. $0.574/kWh DCFC",
+      "text": "Because **$4.75/gal** Santa Ana gas equals **$169.64/mo** at 28 MPG, a `3.6 mi/kWh` Model Y hits exact parity at **$0.544/kWh** on Level 2 and **$0.574/kWh** on DCFC. At **$0.58/kWh**, un-discounted public fast charging (`$171.39/mo` mild, **$193.68/mo** in 95°F+ summer traffic) crosses above gasoline—making SCE **$0.21/kWh TOU** (`$65.54/mo`) worth **$105.85/mo** in monthly savings over DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "BEV and PHEV Economics Under SCE Rates"
+    },
+    {
+      "type": "p",
+      "text": "Higher SCE per-kWh rates make vehicle efficiency and smart scheduling far more impactful in Santa Ana than in cheap-hydro metros. Notice how a **$4.75/gal** gas price sets plug-in hybrid break-even at **$0.323/kWh** (`$0.308/kWh` L1) for a 38 MPG **Toyota RAV4 Prime** and **$0.325/kWh** (`$0.311/kWh` L1) for a 52 MPG **Toyota Prius Prime**—meaning SCE TOU (`$0.21/kWh`) beats gas cleanly, whereas flat **$0.34/kWh** residential and **$0.39/kWh** apartment L2 make hybrid gasoline cheaper per mile for PHEVs."
+    },
+    {
+      "type": "table",
+      "caption": "Santa Ana 1,000-Mile Monthly Cost by Vehicle & Powertrain (Mild Weather)",
+      "headers": [
+        "Vehicle (EPA Efficiency)",
+        "SCE TOU ($0.21)",
+        "SCE Res ($0.34)",
+        "Apartment L2 ($0.39)",
+        "Public DCFC ($0.58)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 LR AWD (4.1 mi/kWh)",
+          "$57.55/mo ($0.058/mi)",
+          "$93.18/mo ($0.093/mi)",
+          "$106.88/mo ($0.107/mi)",
+          "$150.49/mo ($0.150/mi)"
+        ],
+        [
+          "Tesla Model Y LR AWD (3.6 mi/kWh)",
+          "$65.54/mo ($0.066/mi)",
+          "$106.12/mo ($0.106/mi)",
+          "$121.72/mo ($0.122/mi)",
+          "$171.39/mo ($0.171/mi)"
+        ],
+        [
+          "Chevy Equinox EV FWD (3.4 mi/kWh)",
+          "$69.40/mo ($0.069/mi)",
+          "$112.36/mo ($0.112/mi)",
+          "$128.88/mo ($0.129/mi)",
+          "$181.48/mo ($0.181/mi)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$76.11/mo ($0.076/mi)",
+          "$123.23/mo ($0.123/mi)",
+          "$141.36/mo ($0.141/mi)",
+          "$199.04/mo ($0.199/mi)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$107.25/mo ($0.107/mi)",
+          "$173.65/mo ($0.174/mi)",
+          "$199.18/mo ($0.199/mi)",
+          "$280.46/mo ($0.280/mi)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG = $0.125/mi)",
+          "$0.081/mi EV",
+          "$0.132/mi EV (gas cheaper)",
+          "$0.151/mi EV (gas cheaper)",
+          "L2 parity: $0.323/kWh | L1: $0.308/kWh"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG = $0.091/mi)",
+          "$0.059/mi EV",
+          "$0.096/mi EV (gas cheaper)",
+          "$0.110/mi EV (gas cheaper)",
+          "L2 parity: $0.325/kWh | L1: $0.311/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Santa Ana Apartment Right-to-Charge, NEC Limits & Gear"
+    },
+    {
+      "type": "p",
+      "text": "Santa Ana apartment dwellers and condo owners are protected by **California Civil Code § 1947.6 and § 4745**, which establish clear Right-to-Charge pathways for dedicated Level 2 stations at the resident's expense. Moving off **$0.58/kWh** fast chargers onto a `$0.39/kWh` apartment Level 2 pedestal saves `$49.67/mo`—and connecting to an individually metered `$0.21/kWh` SCE TOU plug saves **$105.85/mo**."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Avoid Standard $0.34/kWh L1/L2 Unscheduled Charging:** On SCE, simply setting your vehicle's departure timer to skip 4 p.m.–9 p.m. peak windows on a TOU plan saves **$40.58/mo** for a Model Y.",
+        "**NEC 80% Outlet Safety Rule:** Cap continuous charging draw at **12A** on 15A 120V garage plugs, **24A** on 30A 240V dryer circuits, and **40A** on 50A NEMA 14-50 outlets.",
+        "**Apartment & Rebate Resources:** Review landlord approval templates in our [apartment EV charging guides](/apartment-ev-charging-guides/) and check Southern California incentives in our [EV charging rebates and incentives guide](/ev-charging-rebates-and-incentives/)."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Recommended Charging Specs for Santa Ana Renters & Commuters",
+      "text": "A **16A–40A adjustable dual-voltage (110V–240V) SAE J1772 portable charger** with swappable **NEMA 5-15 and 14-50 plugs** and **FCC & IP65** enclosure protection lets Santa Ana renters dial down amperage on older garage wiring without breaker trips. For road trips on I-5 or I-405, CCS1 EVs benefit from a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** for Tesla V3/V4 Superchargers, while NACS drivers using civic or retail ChargePoint, Blink, and FLO stalls should pair an **80A continuous / 250V AC J1772-to-NACS adapter (UL / IP54) with a public charger security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "How Santa Ana Drivers Lower Monthly Charging Bills"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in an SCE off-peak EV Time-of-Use plan immediately",
+          "text": "Dropping from $0.34/kWh flat residential to $0.21/kWh overnight TOU trims a Model Y's 1,000-mile bill from $106.12/mo to $65.54/mo."
+        },
+        {
+          "name": "Pair a $7/mo 25%-off DCFC pass if fast charging monthly",
+          "text": "A 25% pass cuts $0.58/kWh DCFC to $0.435/kWh—back under the $0.574/kWh gas ceiling—and breaks even at just 48.3 wall kWh/mo (~1.01 Model Y 20%–80% sessions)."
+        },
+        {
+          "name": "Run PHEVs on gas if stuck on $0.39/kWh apartment L2",
+          "text": "When your apartment pedestal charges $0.39/kWh, both RAV4 Prime and Prius Prime cost less per mile in hybrid mode until you find free retail or workplace L2."
+        },
+        {
+          "name": "Compare regional utilities and model your commute",
+          "text": "See how Santa Ana compares to nearby [Riverside, CA](/city-ev-charging-costs/riverside-ev-charging-cost/) or our [US city EV charging costs hub](/city-ev-charging-costs/) and test your exact rates below."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact SCE TOU tier and vehicle mi/kWh in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), weigh apartment Level 2 against DC fast chargers in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why is home EV charging more expensive in Santa Ana than in Anaheim?",
+      "a": "Santa Ana is served by Southern California Edison ($0.34/kWh residential, $0.21/kWh TOU), whereas Anaheim operates a municipal utility ($0.24/kWh residential, $0.16/kWh TOU). On 1,000 miles/month in a Model Y, SCE TOU costs $65.54/mo compared to $49.94/mo in Anaheim."
+    },
+    {
+      "q": "Does public DC fast charging beat $4.75/gal gas in Santa Ana?",
+      "a": "Not without a discount pass. At $0.58/kWh, un-discounted DCFC costs $171.39/mo mild and $193.68/mo in 95°F+ summer traffic, exceeding $4.75/gal gas at 28 MPG ($169.64/mo). Adding a $7/mo 25%-off pass drops DCFC to $0.435/kWh and breaks even after 48.3 wall kWh/mo (~1.01 sessions)."
+    },
+    {
+      "q": "Can Santa Ana renters install a Level 2 charger at their apartment?",
+      "a": "Yes, subject to statutory rules under California Civil Code § 1947.6, which grants tenants the right to request a dedicated EV charging installation at their own expense. Condo and HOA owners hold parallel protections under Civil Code § 4745."
+    },
+    {
+      "q": "Is a plug-in hybrid cheaper on electricity or gas in Santa Ana?",
+      "a": "On SCE's $0.21/kWh TOU rate, a 38 MPG RAV4 Prime ($0.081/mi) and 52 MPG Prius Prime ($0.059/mi) beat $4.75/gal gas ($0.125/mi and $0.091/mi). Above the $0.323–$0.325/kWh L2 parity line—such as $0.34/kWh flat residential or $0.39/kWh apartment L2—hybrid gas mode is cheaper per mile."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/corpus-christi-ev-charging-cost/",
+    "/city-ev-charging-costs/riverside-ev-charging-cost/",
+    "/city-ev-charging-costs/anchorage-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

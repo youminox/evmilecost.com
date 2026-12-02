@@ -1,0 +1,199 @@
+{
+  "slug": "motorcycle-and-phev-level-1-apartment-cost",
+  "pillar": "home-vs-public-charging-comparisons",
+  "path": "/home-vs-public-charging-comparisons/motorcycle-and-phev-level-1-apartment-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "level 1 120v charging cost at 12 amps",
+  "title": "12-Amp 120V Outlet Monthly Cost: Exact kWh Draw Over 10 Hours/Night",
+  "seoTitle": "12-Amp 120V Level 1 Charging Cost: 10 Hours/Night Math",
+  "metaDescription": "A 12A 120V outlet pulls 14.40 billed kWh ($2.45/night at $0.17/kWh) and stores 12.24 kWh at 85% eff.—ideal for apartment PHEVs and e-motos. Check your math.",
+  "excerpt": "Calculate the exact kWh draw, NEC 80% continuous load limit, and monthly electricity bill of charging an electric motorcycle or PHEV on a 12-amp 120V apartment outlet for 10 hours per night. Compare Level 1 costs against hybrid gasoline and public Level 2 pedestals.",
+  "quickAnswer": "Under the NEC 80% continuous load rule, a standard 15A/120V apartment outlet runs safely at 12 amps (1.44 kW wall draw), pulling exactly 14.40 billed kWh over a 10-hour night—costing $2.45/night ($73.44/month max) at the $0.17/kWh US residential average or $1.73/night at $0.12/kWh off-peak. After 85% Level 1 efficiency (15% loss), 12.24 kWh reaches the battery each night—enough to fully recharge most 10–14 kWh electric motorcycles or 36–43 miles of PHEV EV range.",
+  "readingMinutes": 7,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic evening scene inside a covered US apartment carport showing a plug-in hybrid crossover and a commuter electric motorcycle parked near a standard 120V GFCI wall receptacle with a portable Level 1 charging cord coiled neatly on concrete, warm overhead fixture light, eye-level shot, zero text, zero words, zero brand logos, zero watermarks.",
+    "alt": "Plug-in hybrid SUV and electric motorcycle parked beside a 120V GFCI outlet in a US apartment carport"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "The Exact Electrical Math of 12 Amps at 120 Volts"
+    },
+    {
+      "type": "p",
+      "text": "While full-size electric trucks struggle on a household wall outlet, **electric motorcycles** and **plug-in hybrid electric vehicles (PHEVs)** are tailor-made for **level 1 120v charging cost at 12 amps**. Every standard US residential or apartment garage **NEMA 5-15** receptacle sits on a **15-amp, 120-volt** branch circuit. Under the **National Electrical Code (NEC) 80% continuous load rule** (for any load running 3+ hours), maximum safe sustained draw is **12 amps** (`15A × 0.80`)."
+    },
+    {
+      "type": "p",
+      "text": "Multiplying **120 volts × 12 amps** gives **1,440 watts (1.44 kW)** at the wall meter—versus **0.96 kW** if your vehicle defaults to a cautious **8-amp** limit. Over **10 hours overnight** (for example, 9 PM to 7 AM), a 12-amp Level 1 charger bills **14.40 kWh** on your electric meter. Accounting for **85% Level 1 charging efficiency (15% rectifier and standby loss)**, exactly **12.24 kWh** enters the battery pack per 10-hour night."
+    },
+    {
+      "type": "h2",
+      "text": "10-Hour Overnight 120V Cost Table: Electric Motorcycle vs. PHEV"
+    },
+    {
+      "type": "p",
+      "text": "Because electric motorcycles (typically **10–14 kWh** packs averaging **9.0 mi/kWh** in urban commuting) and PHEVs (typically **14–18 kWh** packs averaging **3.2 mi/kWh** in EV mode and **40 MPG** on gas) rarely drain all 12.24 kWh every single night, the table below compares both the **maximum 10-hour continuous draw** and realistic **monthly commuter budgets**."
+    },
+    {
+      "type": "table",
+      "caption": "12-Amp 120V Level 1 Charging Math (85% Efficiency) Across US Rate Tiers",
+      "headers": [
+        "Use Case & Utility Tier",
+        "Rate ($/kWh)",
+        "Stored kWh Needed",
+        "Billed kWh (85% L1 Eff.)",
+        "Cost Per 10-Hr Night / Cycle",
+        "Monthly Cost",
+        "Cost Per Electric Mile"
+      ],
+      "rows": [
+        [
+          "Max 10-Hr Night Draw (12A @ Home TOU)",
+          "$0.12/kWh",
+          "12.24 kWh/night",
+          "14.40 kWh/night (432/mo)",
+          "$1.73/night",
+          "$51.84/mo (30 nights)",
+          "$0.044/mi (at 3.2 mi/kWh)"
+        ],
+        [
+          "Max 10-Hr Night Draw (12A @ US Avg)",
+          "$0.17/kWh",
+          "12.24 kWh/night",
+          "14.40 kWh/night (432/mo)",
+          "$2.45/night",
+          "$73.44/mo (30 nights)",
+          "$0.062/mi (at 3.2 mi/kWh)"
+        ],
+        [
+          "Electric Motorcycle (400 mi/mo @ 9.0 mi/kWh)",
+          "$0.17/kWh",
+          "44.4 kWh/mo",
+          "52.3 kWh/mo",
+          "$2.45 (full 12.2 kWh charge)",
+          "$8.89/mo",
+          "$0.022/mi"
+        ],
+        [
+          "PHEV Commuter (900 EV mi/mo @ 3.2 mi/kWh)",
+          "$0.17/kWh",
+          "281.3 kWh/mo",
+          "330.9 kWh/mo",
+          "$1.87/night (11.0 billed kWh)",
+          "$56.25/mo",
+          "$0.063/mi (vs. $0.086/mi gas)"
+        ],
+        [
+          "PHEV on Shared Apt Circuit ($0.29/kWh L2)",
+          "$0.29/kWh (89% L2)",
+          "281.3 kWh/mo",
+          "316.0 kWh/mo",
+          "$3.05/night (10.5 billed kWh)",
+          "$91.64/mo",
+          "$0.102/mi (more than gas!)"
+        ],
+        [
+          "8-Amp Safety Fallback (10 Hrs @ US Avg)",
+          "$0.17/kWh",
+          "8.16 kWh/night",
+          "9.60 kWh/night (288/mo)",
+          "$1.63/night",
+          "$48.96/mo",
+          "$0.062/mi (adds ~26 PHEV mi)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at how cleanly **12 amps at 120V** serves small-battery vehicles. An **electric motorcycle** ridden 400 miles per month costs just **$8.89/month ($0.022/mi)** on a standard US **$0.17/kWh** wall outlet—roughly the price of two gallons of premium fuel. Meanwhile, a **3.2 mi/kWh PHEV** recovers **39.2 EV miles** per 10-hour night (**12.24 kWh × 3.2 mi/kWh**) for **$2.45**, costing **$0.063/mile** versus **$0.086/mile** burning **$3.45/gal** gasoline at 40 MPG."
+    },
+    {
+      "type": "h2",
+      "text": "The PHEV Break-Even Trap on Apartment Pedestals"
+    },
+    {
+      "type": "p",
+      "text": "While a **120V apartment wall outlet** billed at **$0.12–$0.17/kWh** saves PHEV drivers money every single night, paying **shared apartment Level 2 rates ($0.29/kWh)** or **public retail L2 ($0.34/kWh)** flips the math backward. Using the exact break-even equation—`(Gas $/gal ÷ Hybrid MPG) × PHEV mi/kWh × Charging Efficiency`—a **3.2 mi/kWh, 40 MPG PHEV** running on **$3.45/gal** regular gas hits parity at **$0.235/kWh** on 85% Level 1 or **$0.246/kWh** on 89% Level 2."
+    },
+    {
+      "type": "p",
+      "text": "Once a property manager bills **$0.29/kWh** (plus any $0.99 session or parking fee), plugging in your PHEV costs **$0.102/mile**, which is **18% more expensive** than simply driving in hybrid gasoline mode (**$0.086/mile**)—and far worse than a **48 MPG** hybrid (**$0.072/mile**). And in **15°F–25°F freezing winter** weather (**1.28x energy penalty**), that PHEV break-even drops to **$0.183/kWh on L1**, making free or residential-rate outlets essential."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "NEC 80% Rule & Shared Garage Circuit Breaker Check",
+      "text": "Never force **12 amps (1,440W)** onto a shared apartment garage circuit that also powers a **700W garage door opener**, overhead lights, or a neighbor's freezer—tripping a **15A breaker** interrupts overnight charging for everyone. Drop your EVSE to **8 amps (960W)** if sharing a circuit, inspect the receptacle for loose prongs or heat buildup, and never daisy-chain lightweight household extension cords."
+    },
+    {
+      "type": "h2",
+      "text": "8A Default vs. 12A Manual Mode: And When to Upgrade to 240V"
+    },
+    {
+      "type": "p",
+      "text": "Many factory EV and PHEV cords default to **8 amps** until you override the setting inside the vehicle dashboard, delivering **8.16 kWh stored** over 10 hours (~26 PHEV miles) instead of **12.24 kWh** (~39 miles). If your dedicated garage outlet passes a visual inspection (tight NEMA 5-15 blades, GFCI intact, no shared appliances), switching up to **12 amps** boosts overnight range recovery by **50%** without changing your **$0.062–$0.063/mile** rate."
+    },
+    {
+      "type": "p",
+      "text": "For renters who split time between a 120V apartment plug and a 240V outlet at a family home or shop, a **Lectron Portable Level 1 & Level 2 EV Charger (110V/240V, 40A J1772)** (`16A–40A Adjustable`, `110V–240V Dual`, `SAE J1772`, `FCC & IP65`) handles both 120V outlets and 240V NEMA 14-50 sockets cleanly. And if you later move into a townhouse or install a dedicated garage circuit to capture overnight TOU pricing, stepping up to a **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 Plug-In, 50A)** (`16A–50A`, `240V AC`, `SAE J1772`, `UL Listed / ENERGY STAR`) trims charging losses from **15% down to 11%** and adds mid-day PHEV turnaround speed."
+    },
+    {
+      "type": "h2",
+      "text": "3-Step Apartment 120V Setup Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verify Outlet Ownership and Marginal kWh Cost",
+          "text": "Confirm whether your garage 120V outlet ties to your metered unit (**$0.12–$0.17/kWh**) or a landlord common-area panel requiring written approval; also review [prepaying utility credits vs. public passes](/home-vs-public-charging-comparisons/prepaying-utility-off-peak-credit-vs-public-pass/)."
+        },
+        {
+          "name": "Test at 8 Amps First, Then 12 Amps",
+          "text": "Run one 2-hour test at **8A** and feel the NEMA 5-15 plug for warmth before enabling **12A** in your vehicle settings—never exceed 12A on a 15A breaker."
+        },
+        {
+          "name": "Compare Against Your PHEV's Winter Gas Parity",
+          "text": "If your apartment electricity sits above **$0.23/kWh** (or **$0.18/kWh** in winter), use hybrid gas mode on cold mornings and save Level 1 charging for free workplace plugs or residential-rate outlets—just like strategies covered in our [weekly EV rental cost guide](/home-vs-public-charging-comparisons/renting-an-ev-for-a-week-charging-cost-guide/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Enter your PHEV or electric motorcycle mi/kWh, hybrid MPG, and 120V outlet rate in our **EV Cost-Per-Mile Calculator** to pinpoint your exact $/kWh gas break-even."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many kWh does a 12-amp 120V charger use in 10 hours?",
+      "a": "At 120V and 12 amps (1.44 kW), a Level 1 charger draws exactly 14.40 billed kWh from the wall over 10 hours. Accounting for 85% Level 1 charging efficiency (15% conversion loss), 12.24 kWh is stored in the battery."
+    },
+    {
+      "q": "How much does it cost per month to charge a PHEV on a 120V outlet?",
+      "a": "At the $0.17/kWh US residential average, pulling 14.40 billed kWh per night costs $2.45 per 10-hour session—or $56.25/month for 900 electric miles in a 3.2 mi/kWh PHEV (330.9 billed kWh/month), saving roughly $21/month over 40 MPG gasoline."
+    },
+    {
+      "q": "Is it safe to run a 12-amp Level 1 charger every night in an apartment garage?",
+      "a": "Yes, provided the outlet is a dedicated or lightly loaded 15-amp (or 20-amp) grounded GFCI circuit in good mechanical condition. Under the NEC 80% continuous load rule, 12A is the maximum safe continuous current on a 15A breaker; drop to 8A if lights or garage openers share the circuit."
+    },
+    {
+      "q": "Why does an electric motorcycle cost so little per mile on Level 1?",
+      "a": "Light electric motorcycles typically average 8–10 mi/kWh in city commuting. At 9.0 mi/kWh and 85% Level 1 efficiency on a $0.17/kWh outlet, 400 monthly miles draw just 52.3 billed kWh—costing $8.89/month or $0.022/mile."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "lectron-level-1-2-portable-j1772-40a"
+  ],
+  "related": [
+    "/home-vs-public-charging-comparisons/",
+    "/home-vs-public-charging-comparisons/prepaying-utility-off-peak-credit-vs-public-pass/",
+    "/home-vs-public-charging-comparisons/renting-an-ev-for-a-week-charging-cost-guide/",
+    "/home-vs-public-charging-comparisons/how-to-keep-public-ev-charging-under-10-cents-mile/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

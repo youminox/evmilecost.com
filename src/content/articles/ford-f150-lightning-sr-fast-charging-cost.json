@@ -1,0 +1,186 @@
+{
+  "slug": "ford-f150-lightning-sr-fast-charging-cost",
+  "pillar": "ev-cost-per-mile-by-model",
+  "path": "/ev-cost-per-mile-by-model/ford-f150-lightning-sr-fast-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ford f-150 lightning standard range fast charging cost",
+  "title": "Ford F-150 Lightning Standard Range 20%–80% Public Fast Charging Cost",
+  "seoTitle": "Ford F-150 Lightning SR Fast Charging Cost: 20%–80% DCFC Breakdown",
+  "metaDescription": "Ford F-150 Lightning SR 20%–80% fast charging adds 58.8 kWh (~62.6 kWh drawn) for $23.77–$35.03 across Supercharger and EA networks. Check winter impacts.",
+  "excerpt": "See exact 20%–80% DC fast charging costs for the 98.0 kWh Ford F-150 Lightning Standard Range across Tesla Supercharger, Electrify America, and EVgo networks. Compare membership break-even thresholds, winter range compression, and UL 2252 adapter requirements for CCS1 pickup drivers.",
+  "quickAnswer": "A 20%–80% DC fast charge on the Ford F-150 Lightning Standard Range adds 58.8 kWh to the pack (drawing 62.55 kWh from the station at 94% DCFC efficiency) and restores 135.2 miles of mild-weather range. That stop costs $23.77 on a Tesla Supercharger membership ($0.38/kWh), $26.27 on Electrify America Pass+ ($0.42/kWh), $32.53 at non-member Supercharger pricing ($0.52/kWh), or $35.03 at $0.56/kWh peak DCFC.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic front-side angle of a silver electric full-size pickup truck charging at a sunlit US interstate rest-stop DC fast charging plaza, heavy black fast-charging cable plugged into the driver-side front fender port via NACS-to-CCS1 adapter, clean paved bay, clear afternoon sky, zero text or logos",
+    "alt": "Silver electric pickup truck connected to an interstate DC fast charger in afternoon sun"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "20%–80% Session Breakdown for the 98.0 kWh Standard Range Pack"
+    },
+    {
+      "type": "p",
+      "text": "Because the **Ford F-150 Lightning Standard Range** pairs a **98.0 kWh** usable pack with **2.3 mi/kWh** EPA economy, road trips and apartment DCFC top-offs rely heavily on the **20%–80% fast-charge window** (**58.8 kWh** stored in the battery). Under our **94% DCFC efficiency model** (accounting for 6% thermal management and cable conversion losses), delivering 58.8 kWh to the cells draws **62.55 kWh** from the dispenser."
+    },
+    {
+      "type": "p",
+      "text": "Peak DC charging power tops out at **150 kW**, allowing a warm 20%–80% session to finish in roughly **34 to 40 minutes** on any 150+ kW cabinet. In mild **65°F–75°F** weather, that 58.8 kWh fill restores **135.2 miles** of driving range—making per-kWh network choice critical because Standard Range drivers stop more frequently than Extended Range owners."
+    },
+    {
+      "type": "table",
+      "caption": "Lightning SR 20%–80% Fast Charging Cost Across US Networks (58.8 kWh Added / 62.55 kWh Drawn)",
+      "headers": [
+        "US Network / Plan",
+        "Rate ($/kWh)",
+        "Session Cost (94% Eff.)",
+        "Pack-Only Cost",
+        "Mild $/mi (135.2 mi)",
+        "Winter $/mi (105.7 mi)"
+      ],
+      "rows": [
+        ["Tesla Supercharger (Member)", "$0.38", "$23.77", "$22.34", "$0.176/mi", "$0.225/mi"],
+        ["Public DCFC Off-Peak", "$0.39", "$24.40", "$22.93", "$0.180/mi", "$0.231/mi"],
+        ["EVgo PlusMAX", "$0.39", "$24.40", "$22.93", "$0.180/mi", "$0.231/mi"],
+        ["Electrify America Pass+", "$0.42", "$26.27", "$24.70", "$0.194/mi", "$0.249/mi"],
+        ["Tesla Supercharger (Non-Member)", "$0.52", "$32.53", "$30.58", "$0.241/mi", "$0.308/mi"],
+        ["EVgo Standard (+$0.99 fee)", "$0.55 + $0.99", "$35.39", "$33.33", "$0.262/mi", "$0.335/mi"],
+        ["Electrify America / Peak DCFC", "$0.56", "$35.03", "$32.93", "$0.259/mi", "$0.332/mi"]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Peak DCFC Hurts Compact-Pack Pickup Drivers",
+      "text": "Paying **$0.56/kWh** peak DCFC puts the Lightning SR at **$0.259/mi** in mild weather and **$0.332/mi** in freezing winter—more than double a **28 MPG** gas sedan (**$0.123/mi** at $3.45/gal). Because a 20%–80% stop adds 135 miles (105.7 miles in winter), apartment drivers without Level 2 access make frequent stops where $0.14–$0.18/kWh in rate spread determines monthly affordability."
+    },
+    {
+      "type": "h2",
+      "text": "When Do Network Memberships Break Even on 58.8 kWh Fills?"
+    },
+    {
+      "type": "p",
+      "text": "Even with the smaller 98.0 kWh pack, a **58.8 kWh** (62.55 kWh metered) stop clears Electrify America Pass+ break-even in **less than one full session** and pays back Tesla or EVgo PlusMAX plans by your **second stop** each month."
+    },
+    {
+      "type": "table",
+      "caption": "DCFC Membership Break-Even Thresholds (Ford F-150 Lightning Standard Range)",
+      "headers": [
+        "Network Plan",
+        "Monthly Fee",
+        "Savings vs. Standard",
+        "Break-Even kWh / mo",
+        "20%–80% Sessions to Break Even"
+      ],
+      "rows": [
+        ["Electrify America Pass+", "$7.00/mo", "$0.14/kWh ($0.56 → $0.42)", "50.0 kWh", "0.80–0.85 sessions (1 stop/mo)"],
+        ["EVgo Plus", "$6.99/mo", "$0.08/kWh + $0.99/sess", "87.4 kWh (less w/ fee)", "1.17–1.23 sessions (2 stops/mo)"],
+        ["EVgo PlusMAX", "$12.99/mo", "$0.16/kWh + $0.99/sess", "81.2 kWh (less w/ fee)", "1.18–1.25 sessions (2 stops/mo)"],
+        ["Tesla Supercharger (Non-Tesla)", "$12.99/mo", "$0.14/kWh ($0.52 → $0.38)", "92.8 kWh", "1.48–1.58 sessions (2 stops/mo)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For an apartment renter taking 4 fast charges per month (about 540 miles of mild-weather driving), **EA Pass+** drops the 4-session cost from **$140.12** to **$112.08** (including the $7 fee)—a net savings of **$28.04/month**. Over 4 Supercharger stops, **Tesla's $12.99 plan** trims **$130.12** down to **$108.07**, saving **$22.05/month**. Run custom splits in our [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    },
+    {
+      "type": "h2",
+      "text": "Supercharger Access, Adapter Specs & 150 kW Thermal Reality"
+    },
+    {
+      "type": "p",
+      "text": "The Lightning Standard Range uses a **CCS1** port and connects to V3/V4 **Tesla Superchargers** via a **NACS-to-CCS1 DC adapter**. Even though the SR truck caps DC power at **150 kW** rather than 180 kW, it still pulls roughly 380A–420A at 400V-class pack voltages—making a **UL 2252 compliant (500A / 1000V DC)** adapter critical to prevent latch overheating."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Never share 150 kW split cabinets:** Older dual-cable CCS1 stations sometimes split power when a second EV plugs in. Choose standalone 150 kW or 350 kW stalls so you hold your full 150 kW plateau.",
+        "**Keep an AC adapter separate:** A **48A / 250V AC (UL 2251) Tesla-to-J1772 adapter** covers apartment/hotel Tesla Wall Connectors; DC NACS-to-CCS1 adapters will not pass AC power.",
+        "**Check cold tire PSI before highway runs:** Keeping pickup tires inflated to factory spec with a **150 PSI digital cordless inflator** avoids 4%–8% rolling-resistance range loss that shrinks your 135-mile 20%–80% buffer.",
+        "**Portable L1/L2 emergency backup:** Carrying a dual-voltage **16A–40A J1772 portable charger** lets you top off overnight on a 240V NEMA 14-50 outlet at relatives' houses or RV parks instead of paying peak DCFC."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Winter Cold (15°F–25°F) & Summer Heat (95°F+) Range Penalties"
+    },
+    {
+      "type": "p",
+      "text": "In **95°F+ summer heat** (**13% penalty**, 2.04 mi/kWh), a 58.8 kWh 20%–80% fill drops from 135.2 miles to **119.7 miles**, lifting a $26.27 EA Pass+ stop from **$0.194/mi** to **$0.219/mi**. In **15°F–25°F freezing winter** (**28% penalty**, 1.80 mi/kWh), that same 58.8 kWh delivers **105.7 miles**—making a $35.03 peak DCFC session cost **$0.332/mi**."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Idle Fees & Preconditioning Before You Plug In",
+      "text": "Because the Lightning SR slows sharply past **80% state of charge**, lingering on a public fast charger invites steep overstay charges: **Tesla bills $1.00/min**, **EVgo $0.50/min**, and **Electrify America $0.40/min** once charging stops. Always navigate to the station using Ford's built-in route planner in winter so the truck preconditions the 98 kWh pack en route and finishes within 40 minutes."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Highway & Apartment DCFC Cost-Reduction Checklist"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pick the cheapest network per kWh before arriving",
+          "text": "Check Tesla ($0.38 member / $0.52 non-member), EA Pass+ ($0.42), and EVgo off-peak ($0.39 PlusMAX) in your apps—never default blindly to $0.56/kWh peak stalls."
+        },
+        {
+          "name": "Subscribe if you will pull over 50–93 kWh/month",
+          "text": "One 20%–80% fill (58.8 kWh) clears EA Pass+ break-even immediately; two fills clear Tesla Supercharger and EVgo PlusMAX memberships."
+        },
+        {
+          "name": "Time urban fills for off-peak hours",
+          "text": "Charging early morning or late night drops public fast charging from $0.56/kWh to $0.38–$0.39/kWh—saving ~$10.63 per 20%–80% Lightning SR session."
+        },
+        {
+          "name": "Unplug strictly at 80% SOC",
+          "text": "Stop at 80% to avoid the slow 80%–100% taper and prevent $0.40–$1.00/min idle fees; finish the top 20% on apartment or workplace Level 2."
+        },
+        {
+          "name": "Preserve highway mi/kWh with PSI and speed discipline",
+          "text": "Hold 65–70 mph instead of 80 mph on interstates and keep tires at cold factory PSI—high aero drag on a full-size pickup costs far more than 2–3 minutes saved."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Run your exact monthly fast-charging stops in our **EV Charging Membership Break-Even Calculator** or compare DCFC costs against home Level 2 rates."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does a 20%–80% fast charge cost on a Ford F-150 Lightning Standard Range?",
+      "a": "Adding 58.8 kWh to the battery (drawing 62.55 kWh at 94% DCFC efficiency) costs $23.77 at a $0.38/kWh Tesla member rate, $24.40 at $0.39/kWh off-peak DCFC, $26.27 on EA Pass+ ($0.42/kWh), $32.53 for non-member Supercharging ($0.52/kWh), and $35.03 at $0.56/kWh peak rates."
+    },
+    {
+      "q": "How many miles does 20%–80% add to a Lightning Standard Range?",
+      "a": "At 2.3 mi/kWh EPA efficiency in mild 65°F–75°F conditions, 58.8 kWh restores about 135.2 miles. In hot 95°F+ weather that drops to 119.7 miles, and in freezing 15°F–25°F winter weather it drops to about 105.7 miles."
+    },
+    {
+      "q": "Is Electrify America Pass+ worth it for just one Lightning SR fast charge per month?",
+      "a": "Yes. Because EA Pass+ costs $7.00/month and saves $0.14/kWh ($0.56 down to $0.42), break-even occurs at 50.0 kWh. A single 20%–80% Lightning SR charge adds 58.8 kWh (62.55 kWh drawn), putting you ahead on the very first session."
+    },
+    {
+      "q": "Can a Lightning Standard Range fast charge faster on a 350 kW charger than a 150 kW charger?",
+      "a": "Only slightly if a 150 kW unit is current-limited below 375A; the Lightning Standard Range's onboard BMS caps peak DC intake at 150 kW regardless of whether the dispenser is rated for 150 kW or 350 kW."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-cost-per-mile-by-model/",
+    "/ev-cost-per-mile-by-model/hyundai-ioniq-5-awd-cost-per-mile/",
+    "/ev-cost-per-mile-by-model/hyundai-ioniq-5-awd-fast-charging-cost/",
+    "/ev-cost-per-mile-by-model/hyundai-kona-electric-cost-per-mile/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

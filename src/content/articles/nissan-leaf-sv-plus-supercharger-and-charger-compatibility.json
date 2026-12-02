@@ -1,0 +1,301 @@
+{
+  "slug": "nissan-leaf-sv-plus-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/nissan-leaf-sv-plus-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "nissan leaf sv plus tesla supercharger and nacs compatibility",
+  "title": "Nissan Leaf SV Plus Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "Nissan Leaf SV Plus Supercharger, CHAdeMO & Adapter Compatibility",
+  "metaDescription": "Nissan Leaf SV Plus uses J1772 (6.6 kW AC) and 100 kW CHAdeMO, with destination-only Tesla access. Check 20%–80% times, $0.096–$0.175/mi, and calculator.",
+  "excerpt": "Understand the Nissan Leaf SV Plus dual-port setup—6.6 kW SAE J1772 AC and 100 kW CHAdeMO DC—plus why Tesla Supercharger access remains destination-only. Calculate NEMA 80% NEC charge times, adapter hardware limits, and $0.040–$0.224/mile real-world charging costs.",
+  "quickAnswer": "The Nissan Leaf SV Plus uses a native SAE J1772 AC inlet (6.6 kW max) alongside a 100 kW CHAdeMO DC fast-charge port, leaving Tesla access strictly destination-only on AC Wall Connectors via a 48A/250V NACS-to-J1772 adapter. Neither standard Tesla V3/V4 Superchargers nor Magic Dock CCS1 pedestals work with CHAdeMO. A 20%–80% fill stores 36.0 kWh (40.45 kWh billed at 89% Level 2 efficiency, $11.73 at $0.29/kWh apartment L2 or $0.096/mi) to restore 122.4 mild miles.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic three-quarter front angle of a silver five-door electric hatchback parked in a shaded American apartment carport while plugged into a wall-mounted Level 2 J1772 EVSE via a heavy-duty black charging cable, crisp morning sunlight, concrete bay lines, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Nissan Leaf SV Plus electric hatchback plugged into an apartment carport Level 2 J1772 charger"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Nissan Leaf SV Plus Port Layout & Tesla Supercharger Status"
+    },
+    {
+      "type": "p",
+      "text": "Unlike newer CCS1 or NACS crossovers, the US-market **Nissan Leaf SV Plus** separates alternating current and direct current into two distinct nose-mounted inlets: a **native SAE J1772 AC port** capped at **6.6 kW** (~27.5A at 240V) and a legacy **CHAdeMO DC fast-charging port** capable of peaking at **100 kW** under ideal battery temperatures. Because the hatchback carries neither a CCS1 bottom-pin pair nor a NACS (SAE J3400) connector, its Tesla network status is strictly **destination-only**."
+    },
+    {
+      "type": "p",
+      "text": "In practical US driving, destination-only means two things. First, **Tesla V3 and V4 Superchargers are off-limits**, and even **Tesla Magic Dock** locations cannot help because Magic Dock pedestals deploy a CCS1 adapter rather than CHAdeMO. Second, you can unlock tens of thousands of **Tesla Wall Connectors, hotel Destination Chargers, and apartment Mobile Connectors** using a compact **NACS-to-J1772 AC adapter** rated up to 48A / 250V AC—where the Leaf safely pulls its full 6.6 kW AC ceiling."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Buy a Passive NACS-to-CCS1 Adapter for a Nissan Leaf SV Plus",
+      "text": "Passive NACS-to-CCS1 adapters (such as 500A/1000V DC fast-charging couplers) only route pins for CCS1 vehicles and cannot connect to a Leaf's J1772 or CHAdeMO inlets. For public DC fast charging, Leaf SV Plus drivers rely on **EVgo CHAdeMO**, municipal **ChargePoint DC** pedestals, and remaining legacy **Electrify America** single-CHAdeMO cabinets. Reserve NACS adapters strictly for **AC Destination Chargers** via a UL 2251 NACS-to-J1772 coupler."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlet Speeds Under the 80% NEC Continuous Load Rule"
+    },
+    {
+      "type": "p",
+      "text": "When charging at a townhouse, detached garage, or apartment parking space, the **National Electrical Code (NEC Article 625)** caps continuous EV charging at **80% of the circuit breaker rating**. However, the Leaf SV Plus's **6.6 kW onboard charger** (~27.5A continuous at 240V) creates an important ceiling: moving from a 40A NEMA 14-50 portable charger to a 48A hardwired wallbox adds zero extra charging speed at 240V."
+    },
+    {
+      "type": "p",
+      "text": "Conversely, apartment renters plugged into commercial **208V three-phase pedestals** experience a ~13.3% voltage drop. Because the onboard charger remains current-limited near 27.5A, wall draw dips from 6.6 kW (at 240V) to roughly **5.72 kW** at 208V—delivering **5.09 kW** to the 60.0 kWh pack after **11% Level 2 conversion loss** (**89% efficiency**)."
+    },
+    {
+      "type": "table",
+      "caption": "Nissan Leaf SV Plus Charging Speeds & 20%–80% Recovery Times (36.0 kWh Stored / 122.4 Mild Miles)",
+      "headers": [
+        "Outlet / Charger Setup",
+        "Circuit & 80% NEC Amps",
+        "Wall Power Drawn",
+        "Battery Power (Eff.)",
+        "20%–80% Time (36.0 kWh)",
+        "Miles Added / Hour (3.4 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "120V / 15A (12A max)",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "29.4 hours",
+          "~4.2 mi/hr"
+        ],
+        [
+          "NEMA 5-20 (T-Slot 120V)",
+          "120V / 20A (16A max)",
+          "1.92 kW",
+          "1.63 kW (85% L1)",
+          "22.1 hours",
+          "~5.5 mi/hr"
+        ],
+        [
+          "NEMA 6-20 (Garage 240V)",
+          "240V / 20A (16A max)",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "10.5 hours",
+          "~11.6 mi/hr"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "240V / 30A (24A max)",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "7.0 hours",
+          "~17.4 mi/hr"
+        ],
+        [
+          "Apartment Shared L2 (208V)",
+          "208V / 50A (27.5A car cap)",
+          "5.72 kW",
+          "5.09 kW (89% L2)",
+          "7.1 hours",
+          "~17.3 mi/hr"
+        ],
+        [
+          "NEMA 14-50 / Wall Connector (240V)",
+          "240V / 50A (27.5A car cap)",
+          "6.60 kW",
+          "5.87 kW (89% L2)",
+          "6.1 hours",
+          "~20.0 mi/hr"
+        ],
+        [
+          "CHAdeMO DC Fast (100 kW Peak)",
+          "500V DC / 200A",
+          "Up to 100 kW",
+          "Tapered curve (94%)",
+          "~35–42 minutes",
+          "~175–210 mi/hr avg"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Wall-to-Wheel Cost Per Mile: Home, Apartment & CHAdeMO DCFC"
+    },
+    {
+      "type": "p",
+      "text": "Every EV bill reflects metered electricity from the wall or pedestal rather than energy stored inside the 60.0 kWh lithium pack. On the Leaf SV Plus, a **20%–80% refill (36.0 kWh stored)** pulls **42.35 kWh** on 120V Level 1 (**85% efficiency**), **40.45 kWh** on 240V/208V Level 2 (**89% efficiency**), and **38.30 kWh** on CHAdeMO DCFC (**94% efficiency**)."
+    },
+    {
+      "type": "p",
+      "text": "Because the Leaf delivers **3.4 mi/kWh** (**29.4 kWh/100 mi**) in mild 65°F–75°F weather, apartment Level 2 at **$0.29/kWh** runs just **$0.096/mile** (**$11.73** per 20%–80% stop), beating a 28-MPG gasoline hatchback burning $3.45/gal regular fuel (**$0.123/mile**). Even **$0.39/kWh off-peak DCFC** (**$0.122/mile**) edges out gas, though **$0.56/kWh peak CHAdeMO** jumps to **$0.175/mile**—and hits **$0.224/mile** in freezing 15°F–25°F winters (+28% consumption penalty)."
+    },
+    {
+      "type": "table",
+      "caption": "Nissan Leaf SV Plus 20%–80% Session Cost & Seasonal $/Mile (3.4 mi/kWh EPA)",
+      "headers": [
+        "Charging Tier & Efficiency",
+        "Posted Rate",
+        "20%–80% Cost (36.0 kWh Stored)",
+        "Mild $/mi (3.40 mi/kWh)",
+        "Hot Summer +13% (3.01 mi/kWh)",
+        "Freezing Winter +28% (2.66 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (89% L2)",
+          "$0.12/kWh",
+          "$4.85 (40.45 kWh)",
+          "$0.040/mi",
+          "$0.045/mi",
+          "$0.051/mi"
+        ],
+        [
+          "US Residential Avg (89% L2)",
+          "$0.17/kWh",
+          "$6.88 (40.45 kWh)",
+          "$0.056/mi",
+          "$0.064/mi",
+          "$0.072/mi"
+        ],
+        [
+          "US Residential Avg (85% L1)",
+          "$0.17/kWh",
+          "$7.20 (42.35 kWh)",
+          "$0.059/mi",
+          "$0.066/mi",
+          "$0.075/mi"
+        ],
+        [
+          "Apartment Shared L2 (89% L2)",
+          "$0.29/kWh",
+          "$11.73 (40.45 kWh)",
+          "$0.096/mi",
+          "$0.108/mi",
+          "$0.123/mi"
+        ],
+        [
+          "Public Curbside L2 (89% L2)",
+          "$0.34/kWh",
+          "$13.75 (40.45 kWh)",
+          "$0.112/mi",
+          "$0.127/mi",
+          "$0.144/mi"
+        ],
+        [
+          "Public DCFC Off-Peak (94% DC)",
+          "$0.39/kWh",
+          "$14.94 (38.30 kWh)",
+          "$0.122/mi",
+          "$0.138/mi",
+          "$0.156/mi"
+        ],
+        [
+          "Public DCFC Peak (94% DC)",
+          "$0.56/kWh",
+          "$21.45 (38.30 kWh)",
+          "$0.175/mi",
+          "$0.198/mi",
+          "$0.224/mi"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "CHAdeMO Throttling & Apartment Level 2 Workarounds"
+    },
+    {
+      "type": "p",
+      "text": "Two hardware realities govern long-distance and apartment life in a Leaf SV Plus. First, Nissan uses passive air cooling rather than liquid battery conditioning, so consecutive **100 kW CHAdeMO** fast charges on 95°F+ summer highways push pack temperatures up and trigger thermal tapering (often throttling the second or third session below 45 kW). Relying on overnight **6.6 kW Level 2 AC** avoids heat buildup entirely while preserving cell longevity."
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "EVgo Membership Math for Public CHAdeMO Drivers",
+      "text": "For apartment renters who cannot install a wallbox and depend on EVgo CHAdeMO dispensers (38.30 kWh billed per 20%–80% fill), pay-as-you-go ($0.55/kWh + $0.99 fee) costs **$22.05** per session. **EVgo PlusMAX ($12.99/mo, $0.39/kWh)** drops that stop to **$14.94**—saving **$7.11 per stop** and breaking even at just **2 sessions per month**."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Charging & Emergency Hardware for the Leaf SV Plus"
+    },
+    {
+      "type": "p",
+      "text": "Because the Leaf SV Plus pairs a 6.6 kW J1772 inlet with CHAdeMO DCFC, your trunk kit should focus on dual-voltage AC flexibility, Tesla Destination Charger compatibility, and 12V cold-weather protection:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and NEMA 14-50 plugs let you trickle-charge at 12A on a standard apartment 120V outlet (~4.2 mi/hr) or dial in 32A–40A on a 240V garage receptacle to saturate the Leaf's 6.6 kW onboard charger.",
+        "**Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65):** Unlocks Tesla Wall Connectors, hotel Destination Chargers, and apartment Tesla pedestals at full 6.6 kW AC speed without needing a dedicated J1772 cord.",
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Extends shared apartment J1772 pedestal cords across adjacent blocked parking spaces.",
+        "**NOCO Boost Plus GB40 1000A 12V Lithium Jump Starter (1000A Peak, 12V Lithium, UL 2743):** Revives a depleted 12V auxiliary battery in freezing weather so high-voltage contactors can close and accept a charge.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI):** Keeps cold tire pressures exact to prevent 4%–8% rolling-resistance range loss."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Charging Setup for Leaf SV Plus Apartment Drivers"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Audit nearby 120V/240V apartment outlets and Right-to-Charge rights",
+          "text": "Even a dedicated 120V/15A NEMA 5-15 outlet at 12A restores ~42 miles over a 10-hour night—enough to eliminate 80% of public CHAdeMO stops for urban commuters."
+        },
+        {
+          "name": "Keep a 48A NACS-to-J1772 adapter in the glovebox",
+          "text": "If your apartment garage, workplace, or hotel only provides Tesla Wall Connectors, a UL 2251 AC adapter delivers the full 6.6 kW AC rate."
+        },
+        {
+          "name": "Filter charging apps specifically to CHAdeMO before departing",
+          "text": "Because Tesla Superchargers, Magic Dock stalls, and newer CCS1-only plazas lack CHAdeMO handles, pre-filter PlugShare and EVgo maps to active CHAdeMO sites."
+        },
+        {
+          "name": "Cap highway CHAdeMO sessions at 75%–80% SoC",
+          "text": "Stopping near 80% avoids steep late-curve tapering and limits battery heat buildup in summer 95°F+ travel."
+        },
+        {
+          "name": "Activate EVgo PlusMAX only in months with 2+ DCFC fills",
+          "text": "At 38.30 kWh metered per 20%–80% fill, two monthly EVgo stops pay back the $12.99 monthly subscription cleanly."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare your apartment Level 1, shared Level 2, and public CHAdeMO monthly bills side by side in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the Nissan Leaf SV Plus charge at Tesla Superchargers with a NACS adapter?",
+      "a": "No. The US Nissan Leaf SV Plus uses J1772 for AC and CHAdeMO for DC fast charging rather than CCS1, so NACS-to-CCS1 DC adapters and Tesla Magic Dock pedestals will not work. You can only use Tesla AC Wall Connectors and Destination Chargers with a 48A/250V NACS-to-J1772 AC adapter."
+    },
+    {
+      "q": "How fast does a Nissan Leaf SV Plus charge on a 240V NEMA 14-50 outlet?",
+      "a": "Even though a NEMA 14-50 receptacle supports 40A continuous (9.60 kW) under the 80% NEC rule, the Leaf SV Plus onboard AC charger caps draw at 6.6 kW (~27.5A at 240V), delivering 5.87 kW to the pack at 89% efficiency and completing a 20%–80% fill (36.0 kWh) in about 6.1 hours."
+    },
+    {
+      "q": "Why does a 20%–80% Leaf charge bill 40.45 kWh on Level 2 instead of 36.0 kWh?",
+      "a": "Utility meters and public pedestals bill wall-side kWh before onboard rectifier and thermal losses. At 89% Level 2 efficiency (11% loss), storing 36.0 kWh into the 60.0 kWh pack requires drawing 40.45 kWh from the wall—or 42.35 kWh on 85%-efficient 120V Level 1."
+    },
+    {
+      "q": "What happens when plugging a Leaf SV Plus into a 208V apartment garage Level 2 charger?",
+      "a": "Commercial apartment garages typically supply 208V rather than 240V residential power. Because the Leaf's AC charger is amperage-limited near 27.5A, wall power drops ~13.3% from 6.60 kW to roughly 5.72 kW, stretching a 20%–80% charge from 6.1 hours to 7.1 hours."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "noco-boost-gb40-jump-starter",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/lexus-rz-450e-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/bmw-i4-edrive40-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/mercedes-eqb-300-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

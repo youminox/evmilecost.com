@@ -1,0 +1,313 @@
+{
+  "slug": "bmw-i4-edrive40-supercharger-and-charger-compatibility",
+  "pillar": "ev-connector-standards-and-compatibility",
+  "path": "/ev-connector-standards-and-compatibility/bmw-i4-edrive40-supercharger-and-charger-compatibility/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "bmw i4 edrive40 tesla supercharger and nacs compatibility",
+  "title": "BMW i4 eDrive40 Charging Port, Supercharger & Adapter Guide",
+  "seoTitle": "BMW i4 eDrive40 Supercharger, CCS1 & Adapter Compatibility",
+  "metaDescription": "BMW i4 eDrive40 uses CCS1 (11.0 kW AC, 205 kW DC) and unlocks Tesla V3/V4 Superchargers via UL 2252 adapter. Check 20%–80% speeds and our EV calculator.",
+  "excerpt": "Master BMW i4 eDrive40 charging compatibility across CCS1 networks, Tesla V3/V4 Superchargers via a UL 2252 NACS-to-CCS1 adapter, and 11.0 kW Level 2 setups. Includes 80% NEC outlet charge times and $0.039–$0.218/mile cost benchmarks.",
+  "quickAnswer": "The BMW i4 eDrive40 features a native rear-right CCS1 port rated for 11.0 kW AC and up to 205 kW DC fast charging, and unlocks Tesla V3/V4 Superchargers using a UL 2252 compliant 500A/1000V NACS-to-CCS1 DC adapter (plus Tesla Wall Connectors via a separate 48A/250V NACS-to-J1772 AC adapter). A 20%–80% fill stores 48.9 kWh (52.02 kWh DC metered, $19.77 at $0.38/kWh Tesla Member or $0.116/mi) to recover 171.2 mild miles.",
+  "readingMinutes": 9,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic rear three-quarter angle of a dark metallic blue electric sport sedan parked at a modern US highway Supercharger stall in late afternoon sunlight, matte black NACS-to-CCS1 adapter seated cleanly into the rear-right fender port, clean concrete curb and stall markings, zero text, zero words, zero logos, zero watermarks",
+    "alt": "BMW i4 eDrive40 electric sport sedan charging at a US V3 Supercharger via NACS-to-CCS1 adapter"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "BMW i4 eDrive40 Connector Specs & Tesla Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "The **BMW i4 eDrive40** locates its native **CCS1 (Combo 1)** charging inlet on the rear passenger-side quarter panel. Its upper **SAE J1772** section supports up to **11.0 kW AC** (~46A–48A continuous at 240V), while its bottom DC pins accept up to **205 kW peak DC fast charging** on its **81.5 kWh** usable lithium-ion battery."
+    },
+    {
+      "type": "p",
+      "text": "Under its **adapter** Supercharger access status, the i4 eDrive40 operates across two distinct Tesla ecosystems—provided you carry the right coupler for each current type. On the highway, a **UL 2252 compliant NACS-to-CCS1 DC adapter (500A / 1,000V DC)** unlocks **Tesla V3 and V4 Superchargers** (and Magic Dock pedestals need no personal adapter). At apartments or hotels, a separate **48A / 250V NACS-to-J1772 AC adapter** lets the i4 pull its full **11.0 kW AC** rate from **Tesla Wall Connectors**."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "AC and DC Tesla Adapters Are Never Interchangeable",
+      "text": "Even though Tesla V3/V4 Superchargers and Tesla Wall Connectors share the same physical NACS handle, a **NACS-to-CCS1 DC adapter** leaves the top J1772 AC pins unpopulated and will fail on a hotel Destination Charger. Conversely, a **NACS-to-J1772 AC adapter** cannot latch or carry 500A DC at a Supercharger. Always pair DC-to-DC and AC-to-AC."
+    },
+    {
+      "type": "h2",
+      "text": "Why 500A Dispensers & V4 Cables Matter for the 400V-Class i4"
+    },
+    {
+      "type": "p",
+      "text": "Because the i4 eDrive40 runs on a **400V-class battery architecture**, reaching its **205 kW DC peak** requires roughly **500 amps** through the cable and adapter. Older 150 kW CCS1 cabinets capped at 350A–375A throttle the i4 to roughly **135–145 kW** even with a warm pack—so aim for 350 kW CCS1 dispensers or 250 kW Tesla V3/V4 Superchargers whenever open."
+    },
+    {
+      "type": "p",
+      "text": "Parking ergonomics also matter at Superchargers. Because the i4's port sits on the **rear-right fender** (opposite Tesla's rear-left placement), short ~6.5-foot **V3 Supercharger** cables often force you to pull slightly forward or select a right-hand end stall. Newer **V4 dispensers** feature ~10-foot cables that reach the i4's port comfortably from the center of any marked bay."
+    },
+    {
+      "type": "h2",
+      "text": "NEMA Outlets, 80% NEC Rules & 11.0 kW Home/Apartment Charging"
+    },
+    {
+      "type": "p",
+      "text": "Under **NEC Article 625**, continuous EV charging cannot exceed **80% of circuit breaker capacity**. On a **50A NEMA 14-50** receptacle (capped at 40A = **9.60 kW** wall draw), the i4 leaves 1.4 kW on the table, delivering **8.54 kW** to the pack (**89% Level 2 efficiency**) and finishing **20%–80% (48.9 kWh)** in **5.7 hours**. Reaching the full **11.0 kW AC** ceiling (**9.79 kW stored**, **5.0 hours** for 20%–80%) requires a **48A hardwired wallbox on a 60A circuit**—or a 48A Tesla Wall Connector paired with a 48A NACS-to-J1772 adapter."
+    },
+    {
+      "type": "table",
+      "caption": "BMW i4 eDrive40 Charging Speeds & 20%–80% Recovery Times (48.9 kWh Stored / 171.2 Mild Miles)",
+      "headers": [
+        "Outlet / Charger Setup",
+        "Circuit & 80% NEC Amps",
+        "Wall Power Drawn",
+        "Battery Power (Eff.)",
+        "20%–80% Time (48.9 kWh)",
+        "Miles Added / Hour (3.5 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "NEMA 5-15 (Standard 120V)",
+          "120V / 15A (12A max)",
+          "1.44 kW",
+          "1.22 kW (85% L1)",
+          "40.0 hours",
+          "~4.3 mi/hr"
+        ],
+        [
+          "NEMA 6-20 (Garage 240V)",
+          "240V / 20A (16A max)",
+          "3.84 kW",
+          "3.42 kW (89% L2)",
+          "14.3 hours",
+          "~12.0 mi/hr"
+        ],
+        [
+          "NEMA 14-30 (Dryer 240V)",
+          "240V / 30A (24A max)",
+          "5.76 kW",
+          "5.13 kW (89% L2)",
+          "9.5 hours",
+          "~17.9 mi/hr"
+        ],
+        [
+          "Apartment Shared L2 (208V)",
+          "208V / 50A (40A max)",
+          "8.32 kW",
+          "7.40 kW (89% L2)",
+          "6.6 hours",
+          "~25.9 mi/hr"
+        ],
+        [
+          "NEMA 14-50 Portable (240V)",
+          "240V / 50A (40A max)",
+          "9.60 kW",
+          "8.54 kW (89% L2)",
+          "5.7 hours",
+          "~29.9 mi/hr"
+        ],
+        [
+          "Hardwired 48A / Tesla WC (240V)",
+          "240V / 60A (46–48A car cap)",
+          "11.00 kW",
+          "9.79 kW (89% L2)",
+          "5.0 hours",
+          "~34.3 mi/hr"
+        ],
+        [
+          "V3/V4 Supercharger or 350 kW CCS1",
+          "400V DC / 500A",
+          "Up to 205 kW",
+          "Tapered curve (94%)",
+          "~28–33 minutes",
+          "~310–365 mi/hr avg"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cost-Per-Mile Math: Supercharger Member vs. Apartment L2 & Premium Gas"
+    },
+    {
+      "type": "p",
+      "text": "With **3.5 mi/kWh** EPA efficiency (**28.6 kWh/100 mi**), a **20%–80% refill (48.9 kWh stored)** recovers **171.2 mild miles**, **151.5 miles** in **95°F+ summer heat** (+13% penalty), and **133.7 miles** in **15°F–25°F winters** (+28% penalty). Accounting for **94% DCFC efficiency**, the dispenser bills **52.02 kWh** per 20%–80% fast charge (versus **54.94 kWh** on 89% Level 2)."
+    },
+    {
+      "type": "p",
+      "text": "On a **Tesla Non-Tesla Membership ($12.99/mo, $0.38/kWh)**, a 20%–80% session costs **$19.77** (**$0.116/mile**), saving **$7.28/stop** versus walk-up Supercharger rates (**$27.05** at $0.52/kWh) and clearing the 92.8 kWh break-even in **2 monthly stops**. On **Electrify America Pass+ ($7.00/mo, $0.42/kWh)**, a single 52.02 kWh session beats its 50.0 kWh break-even immediately (**$21.85** vs. **$29.13** standard). Even Tesla Member DCFC beats a 28-MPG sport sedan on **$4.15/gal premium gas ($0.148/mile)** year-round in mild and summer weather."
+    },
+    {
+      "type": "table",
+      "caption": "BMW i4 eDrive40 20%–80% Cost & Seasonal $/Mile (3.5 mi/kWh EPA)",
+      "headers": [
+        "Charging Tier / Network",
+        "Posted Rate",
+        "20%–80% Session Cost",
+        "Mild $/mi (3.50 mi/kWh)",
+        "Hot Summer +13% (3.10 mi/kWh)",
+        "Freezing Winter +28% (2.73 mi/kWh)"
+      ],
+      "rows": [
+        [
+          "Home Off-Peak TOU (89% L2)",
+          "$0.12/kWh",
+          "$6.59 (54.94 kWh)",
+          "$0.039/mi",
+          "$0.044/mi",
+          "$0.049/mi"
+        ],
+        [
+          "US Residential Avg (89% L2)",
+          "$0.17/kWh",
+          "$9.34 (54.94 kWh)",
+          "$0.055/mi",
+          "$0.062/mi",
+          "$0.070/mi"
+        ],
+        [
+          "Apartment Shared L2 (89% L2)",
+          "$0.29/kWh",
+          "$15.93 (54.94 kWh)",
+          "$0.093/mi",
+          "$0.105/mi",
+          "$0.119/mi"
+        ],
+        [
+          "Public Curbside L2 (89% L2)",
+          "$0.34/kWh",
+          "$18.68 (54.94 kWh)",
+          "$0.109/mi",
+          "$0.123/mi",
+          "$0.140/mi"
+        ],
+        [
+          "Tesla Member ($12.99/mo, 94% DC)",
+          "$0.38/kWh",
+          "$19.77 (52.02 kWh)",
+          "$0.116/mi",
+          "$0.131/mi",
+          "$0.148/mi"
+        ],
+        [
+          "Public DCFC Off-Peak (94% DC)",
+          "$0.39/kWh",
+          "$20.29 (52.02 kWh)",
+          "$0.119/mi",
+          "$0.134/mi",
+          "$0.152/mi"
+        ],
+        [
+          "EA Pass+ ($7.00/mo, 94% DC)",
+          "$0.42/kWh",
+          "$21.85 (52.02 kWh)",
+          "$0.128/mi",
+          "$0.144/mi",
+          "$0.163/mi"
+        ],
+        [
+          "Tesla Non-Member (94% DC)",
+          "$0.52/kWh",
+          "$27.05 (52.02 kWh)",
+          "$0.158/mi",
+          "$0.179/mi",
+          "$0.202/mi"
+        ],
+        [
+          "Public DCFC Peak (94% DC)",
+          "$0.56/kWh",
+          "$29.13 (52.02 kWh)",
+          "$0.170/mi",
+          "$0.192/mi",
+          "$0.218/mi"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Why 500A / UL 2252 Rating Is Mandatory for 205 kW DC Sessions",
+      "text": "Pushing **500 amps** at 400V DC into the i4's pack generates serious connector heat if contact pins fit loosely. Only use an OEM-approved or **UL 2252 compliant** NACS-to-CCS1 adapter rated for **500A Max / 1,000V DC** with dual-latch interlocks and thermal protection—review our [UL 2252 safety standard guide](/ev-connector-standards-and-compatibility/ul-2252-safety-standard-for-ev-adapters/)."
+    },
+    {
+      "type": "h2",
+      "text": "Recommended Adapters & Portable Hardware for the BMW i4 eDrive40"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, NACS to CCS1, UL 2252 Compliant):** Safely unlocks 250 kW Tesla V3 and V4 Superchargers for full-speed 205 kW-class fast-charging curves.",
+        "**Lectron Tesla to J1772 Charging Adapter (48A Continuous, 250V AC, NACS to J1772 AC, UL 2251 / IP65):** Pairs with 48A Tesla Wall Connectors to deliver the i4's full 11.0 kW AC onboard charging rate.",
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Delivers up to 9.60 kW on NEMA 14-50 outlets or safe 12A 120V trickle charging on NEMA 5-15 plugs.",
+        "**Lectron 20ft J1772 EV Extension Cable (40A Continuous, 240V AC, SAE J1772 Ext, UL Cable / IP66):** Helps clear tight apartment garage bays when shared Level 2 pedestals sit on the wrong side.",
+        "**Fanttik X8 Apex Portable Digital Tire Inflator (150 PSI Max, USB-C Cordless, Auto Shutoff ±1 PSI):** Maintains staggered sport-sedan cold tire pressures to preserve 3.5 mi/kWh range."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Supercharger & Apartment Charging Setup for BMW i4 Owners"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Pair your My BMW app with Tesla Supercharger access",
+          "text": "Enable Plug & Charge or start sessions in the Tesla app before pulling into V3/V4 Superchargers with your UL 2252 NACS-to-CCS1 adapter."
+        },
+        {
+          "name": "Target V4 pedestals or right-end V3 stalls",
+          "text": "With a rear-right fender port, V4 ~10-foot cables align effortlessly without straddling two bays."
+        },
+        {
+          "name": "Precondition the 81.5 kWh pack 20 minutes before DC stops",
+          "text": "In winter 15°F–25°F driving, trigger BMW navigation preconditioning so the car accepts 150–205 kW instead of throttling near 60 kW."
+        },
+        {
+          "name": "Carry both AC and DC NACS adapters separated in the subfloor",
+          "text": "Label your UL 2252 DC adapter strictly for Superchargers and your UL 2251 J1772 adapter strictly for Tesla Wall Connectors."
+        },
+        {
+          "name": "Switch memberships based on monthly mileage",
+          "text": "Activate EA Pass+ ($7/mo) for 1+ stop/month or Tesla Non-Tesla ($12.99/mo) for 2+ stops/month, then pause during pure Level 2 months."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare BMW i4 eDrive40 Supercharger costs against apartment Level 2 and $4.15/gal premium fuel in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can the BMW i4 eDrive40 use Tesla V3 and V4 Superchargers?",
+      "a": "Yes. With adapter Supercharger access enabled, the BMW i4 eDrive40 charges at Tesla V3 and V4 Superchargers using a UL 2252 compliant 500A/1000V NACS-to-CCS1 DC adapter (and at Magic Dock stalls with no personal adapter). Older V2 Superchargers are incompatible."
+    },
+    {
+      "q": "Why won't my NACS-to-CCS1 Supercharger adapter work on a Tesla Destination Charger?",
+      "a": "A DC NACS-to-CCS1 adapter connects only to the two lower CCS1 DC pins and leaves the top AC pins empty. To charge at an AC Tesla Wall Connector or Destination Charger, you need a separate 48A/250V NACS-to-J1772 AC adapter."
+    },
+    {
+      "q": "Do I need a 60A circuit to hit the BMW i4's full 11.0 kW AC charging speed?",
+      "a": "Yes. Under the 80% NEC continuous load rule, a 50A NEMA 14-50 outlet caps at 40A (9.60 kW wall, 5.7 hours for 20%–80%). Reaching the i4's 11.0 kW maximum (5.0 hours for 20%–80%) requires a hardwired 48A wallbox on a 60A breaker."
+    },
+    {
+      "q": "How many stops per month make Tesla Non-Tesla Membership worth it on a BMW i4?",
+      "a": "A 20%–80% fast charge meters 52.02 kWh at 94% DCFC efficiency. Paying $12.99/month drops the session from $27.05 ($0.52/kWh) to $19.77 ($0.38/kWh), saving $7.28 per stop and breaking even at 2 sessions per month (92.8 kWh threshold)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "lectron-tesla-to-j1772-48a",
+    "ev-j1772-extension-cable-20ft",
+    "fanttik-x8-apex-tire-inflator"
+  ],
+  "related": [
+    "/ev-connector-standards-and-compatibility/",
+    "/ev-connector-standards-and-compatibility/mercedes-eqb-300-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/mercedes-eqe-350-suv-supercharger-and-charger-compatibility/",
+    "/ev-connector-standards-and-compatibility/audi-q8-e-tron-supercharger-and-charger-compatibility/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

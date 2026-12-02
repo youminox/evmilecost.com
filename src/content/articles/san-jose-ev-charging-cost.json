@@ -1,0 +1,274 @@
+{
+  "slug": "san-jose-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/san-jose-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost san jose ca",
+  "title": "EV Charging Cost in San Jose, CA: PG&E Rates, Apartment L2 & Gas Math",
+  "seoTitle": "San Jose, CA EV Charging Cost: PG&E kWh, Apt L2 & DCFC vs. Gas",
+  "metaDescription": "San Jose, CA EV charging costs $0.23/kWh PG&E TOU ($72/mo) to $0.59/kWh DCFC vs. $4.75/gal gas, plus CA Right-to-Charge laws. Run our calculator.",
+  "excerpt": "High PG&E and San Jose Clean Energy electric rates collide with $4.75/gal Silicon Valley gasoline to create unique EV and PHEV break-even math. Compare TOU savings, apartment Level 2 tariffs, California Right-to-Charge protections, and DC fast charging.",
+  "quickAnswer": "In San Jose, CA, charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles per month costs $71.79/mo ($0.072/mi) on PG&E / San Jose Clean Energy $0.23/kWh off-peak Time-of-Use rates versus $118.60/mo ($0.119/mi) at the $0.38/kWh residential tier and $124.84/mo on $0.40/kWh apartment Level 2. Because local gasoline averages $4.75/gal ($169.64/mo at 28 MPG), even $0.40/kWh apartment charging saves $44.80/mo over gas—whereas $0.59/kWh public DC fast charging reaches $174.35/mo ($197.02/mo in 95°F+ summer heat), slightly exceeding gasoline.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Editorial late-afternoon photograph of a modern electric hatchback plugged into a curbside Level 2 charging station outside a contemporary stucco apartment complex in San Jose California, palm and eucalyptus trees in golden Silicon Valley sunlight, realistic street-level photography, no text, no street signs with words, no logos, no watermarks.",
+    "alt": "Electric car charging outside a San Jose, California apartment building in golden afternoon light"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "San Jose PG&E & Clean Energy Rates vs. $4.75/gal Gasoline"
+    },
+    {
+      "type": "p",
+      "text": "San Jose drivers navigate one of the highest electricity-and-gasoline pairings in the United States. Under **PG&E** delivery and **San Jose Clean Energy (SJCE)** generation, flat residential power averages **$0.38/kWh**, while dedicated EV Time-of-Use schedules drop overnight charging (midnight to 3 PM on typical EV2-A windows) down to **$0.23/kWh**. Apartment shared Level 2 garages commonly bill **$0.40/kWh**, and urban DC fast-charging plazas average **$0.59/kWh**."
+    },
+    {
+      "type": "p",
+      "text": "Even with coastal California electricity costing more than double the **$0.17/kWh** US residential average, **$4.75/gal regular gasoline** keeps home and apartment EV charging firmly ahead of conventional gas cars. A **28 MPG** ICE commuter along US-101 or I-280 burns **$169.64 per 1,000 miles** ($0.170/mi), giving San Jose EV drivers a wide margin before electricity ever approaches pump parity."
+    },
+    {
+      "type": "h2",
+      "text": "2026 San Jose EV Charging Cost Breakdown (Mild vs. Hot Summer)"
+    },
+    {
+      "type": "p",
+      "text": "Wall-to-wheel conversion efficiency matters intensely when every kilowatt-hour costs 23 to 59 cents. Level 1 120V cords operate at **85% efficiency** (`326.8` wall kWh per 1,000 mi for a `3.6 mi/kWh` Model Y Long Range AWD), Level 2 240V chargers reach **89% efficiency** (`312.1` wall kWh), and DC fast chargers hit **94% efficiency** (`295.5` wall kWh). During warm **95°F+ South Bay summer afternoons**, stop-and-go traffic A/C load adds roughly **13%** (`1.13x` multiplier), pushing Level 2 draw to `352.7 kWh/mo`."
+    },
+    {
+      "type": "table",
+      "caption": "San Jose, CA Monthly Charging Costs for 1,000 Miles (Tesla Model Y Long Range AWD, 3.6 mi/kWh)",
+      "headers": [
+        "Charging Tier & Local Rate",
+        "Wall Efficiency",
+        "Mild Weather $/mi",
+        "Mild 1,000 mi / mo",
+        "95°F+ Summer (+13%)",
+        "vs. $4.75/gal Gas (28 MPG)"
+      ],
+      "rows": [
+        [
+          "PG&E / SJCE Off-Peak TOU ($0.23/kWh)",
+          "89% (L2)",
+          "$0.0718/mi",
+          "$71.79/mo",
+          "$81.12/mo",
+          "Saves $97.85/mo (mild)"
+        ],
+        [
+          "San Jose Residential Avg L2 ($0.38/kWh)",
+          "89% (L2)",
+          "$0.1186/mi",
+          "$118.60/mo",
+          "$134.02/mo",
+          "Saves $51.04/mo (mild)"
+        ],
+        [
+          "Residential 120V Level 1 Outlet ($0.38/kWh)",
+          "85% (L1)",
+          "$0.1242/mi",
+          "$124.18/mo",
+          "$140.33/mo",
+          "Saves $45.46/mo (mild)"
+        ],
+        [
+          "Apartment Shared Garage L2 ($0.40/kWh)",
+          "89% (L2)",
+          "$0.1248/mi",
+          "$124.84/mo",
+          "$141.07/mo",
+          "Saves $44.80/mo (mild)"
+        ],
+        [
+          "Public Curbside / Retail L2 ($0.34/kWh)",
+          "89% (L2)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.92/mo",
+          "Saves $63.52/mo (mild)"
+        ],
+        [
+          "Public DC Fast Charging ($0.59/kWh)",
+          "94% (DCFC)",
+          "$0.1743/mi",
+          "$174.35/mo",
+          "$197.02/mo",
+          "+$4.71/mo vs. gas"
+        ],
+        [
+          "Gasoline Baseline (28 MPG @ $4.75/gal)",
+          "Pump",
+          "$0.1696/mi",
+          "$169.64/mo",
+          "$169.64/mo*",
+          "Benchmark ceiling"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Why Flat $0.38–$0.40/kWh Breaks PHEV Parity in San Jose",
+      "text": "While a full battery-electric SUV beats $4.75/gal 28 MPG gas up to **$0.544/kWh on Level 2** (`$0.574/kWh` on DCFC), efficient **plug-in hybrids (PHEVs)** have a much lower parity ceiling. A **Toyota RAV4 Prime** (38 MPG hybrid, `2.9 mi/kWh` EV) pays `$0.1250/mi` on gas (`$4.75 / 38`), giving it a Level 2 electric parity limit of **$0.323/kWh**. At PG&E's **$0.38/kWh** flat tier (`$0.1472/mi`) or **$0.40/kWh** apartment L2 (`$0.1550/mi`), plugging in a RAV4 Prime or Prius Prime actually costs **18% to 24% more per mile** than driving on gasoline unless you switch onto **$0.23/kWh TOU** (`$0.0891/mi`)."
+    },
+    {
+      "type": "h2",
+      "text": "Vehicle-by-Vehicle Cost Matrix Across Silicon Valley Tariffs"
+    },
+    {
+      "type": "p",
+      "text": "High PG&E rates amplify the dollar gap between aerodynamic sedans and heavier trucks—and show why moving from flat residential ($0.38/kWh) to off-peak TOU ($0.23/kWh) saves $39 to $77 every month:"
+    },
+    {
+      "type": "table",
+      "caption": "San Jose 1,000-Mile Monthly Fueling Cost by Vehicle (Mild Weather)",
+      "headers": [
+        "Vehicle & Efficiency",
+        "TOU L2 ($0.23/kWh)",
+        "Res L2 ($0.38/kWh)",
+        "Apt L2 ($0.40/kWh)",
+        "DCFC ($0.59/kWh)",
+        "PHEV Gas Mode ($4.75/gal)"
+      ],
+      "rows": [
+        [
+          "Tesla Model 3 RWD (4.3 mi/kWh)",
+          "$60.10/mo ($0.060/mi)",
+          "$99.29/mo ($0.099/mi)",
+          "$104.52/mo ($0.105/mi)",
+          "$145.97/mo ($0.146/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Chevrolet Equinox EV FWD (3.4 mi/kWh)",
+          "$76.01/mo ($0.076/mi)",
+          "$125.58/mo ($0.126/mi)",
+          "$132.19/mo ($0.132/mi)",
+          "$184.61/mo ($0.185/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Hyundai Ioniq 5 AWD (3.1 mi/kWh)",
+          "$83.36/mo ($0.083/mi)",
+          "$137.73/mo ($0.138/mi)",
+          "$144.98/mo ($0.145/mi)",
+          "$202.47/mo ($0.202/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Ford F-150 Lightning ER (2.2 mi/kWh)",
+          "$117.47/mo ($0.117/mi)",
+          "$194.08/mo ($0.194/mi)",
+          "$204.29/mo ($0.204/mi)",
+          "$285.30/mo ($0.285/mi)",
+          "N/A (BEV)"
+        ],
+        [
+          "Toyota RAV4 Prime PHEV (2.9 mi/kWh | 38 MPG)",
+          "$0.0891/mi EV",
+          "$0.1472/mi EV",
+          "$0.1550/mi EV",
+          "No DCFC port",
+          "$0.1250/mi gas ($0.323/kWh parity)"
+        ],
+        [
+          "Toyota Prius Prime PHEV (4.0 mi/kWh | 52 MPG)",
+          "$0.0646/mi EV",
+          "$0.1067/mi EV",
+          "$0.1124/mi EV",
+          "No DCFC port",
+          "$0.0913/mi gas ($0.325/kWh parity)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "California Right-to-Charge Laws for San Jose Renters & Condo Owners"
+    },
+    {
+      "type": "p",
+      "text": "Unlike most states, California gives San Jose apartment renters and HOA homeowners direct statutory leverage to secure lower-cost dedicated charging:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**California Civil Code § 1947.6 (Apartment Renters):** Landlords of properties with five or more units generally must approve a tenant's written request to install a charger at an assigned parking space if the tenant covers installation, metering, and electricity costs and carries required liability coverage.",
+        "**California Civil Code § 4745 (Condo & HOA Owners):** HOAs cannot prohibit or impose unreasonable restrictions on dedicated EV charger installations inside an owner's deeded parking stall.",
+        "**Why Dedicated Metering Matters:** Moving off a **$0.40/kWh** shared ChargePoint/Blink garage pedestal onto your own PG&E EV2-A TOU rate (**$0.23/kWh**) saves **$53.05/mo** ($636/year) on 1,000 miles—and also avoids the 4% higher wall loss of 120V Level 1 (`$124.18/mo` L1 vs `$71.79/mo` L2 TOU).",
+        "**Off-Peak DCFC Strategy:** If your complex falls under a statutory exemption, an **EA Pass+ ($7.00/mo)** or **Tesla Supercharger Membership ($12.99/mo)** paired with late-night off-peak windows drops San Jose fast-charging bills from **$0.59/kWh** down toward **$0.38–$0.42/kWh**, saving $50+ monthly."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "Code-Compliant Hardware for San Jose Garages & Superchargers",
+      "text": "When submitting a Civil Code § 1947.6 request or plugging into an assigned South Bay carport, a **dual-voltage portable EVSE (16A–40A adjustable, 110V–240V, swappable NEMA 5-15 and 14-50 plugs, FCC & IP65)** lets you respect **NEC 80% continuous-load limits** (12A max on a 15A 120V circuit, 32A–40A on a 40A–50A 240V receptacle). For CCS1 drivers avoiding congested retail DCFC hubs, a **UL 2252 compliant NACS-to-CCS1 adapter (500A max / 1000V DC)** opens dense Silicon Valley V3/V4 Tesla Superchargers. Meanwhile, NACS drivers tapping free or low-cost employer ChargePoint J1772 campuses should pack an **80A / 250V AC J1772-to-NACS adapter (UL / IP54) with a security lock ring**."
+    },
+    {
+      "type": "h2",
+      "text": "5 Steps to Slash Your San Jose EV Charging Bill"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enroll in PG&E / SJCE EV Time-of-Use pricing",
+          "text": "Verify your account is on an off-peak EV schedule ($0.23/kWh overnight) rather than flat residential tiered pricing ($0.38/kWh) to save nearly $47/mo."
+        },
+        {
+          "name": "Avoid 4 PM–9 PM PG&E peak charging windows",
+          "text": "Set strict in-car charge timers so you never pull Level 2 power during late-afternoon peak utility rates."
+        },
+        {
+          "name": "Use workplace Level 2 before $0.59/kWh DCFC",
+          "text": "Many Santa Clara and San Jose tech campuses subsidize J1772 workplace stations far below $0.40/kWh—every 31 kWh topped up at work saves $7 to $18 over public DC fast charging."
+        },
+        {
+          "name": "Run PHEV gas math above $0.32/kWh",
+          "text": "If you drive a RAV4 Prime or Prius Prime and only have $0.38–$0.40/kWh charging, save electricity for $0.23/kWh TOU or free workplace stalls."
+        },
+        {
+          "name": "Model blended charging in our calculators",
+          "text": "Combine home TOU, workplace Level 2, and weekend road-trip DCFC inside the Home vs. Public Charging Calculator and Membership Break-Even Calculator."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare PG&E Time-of-Use vs. apartment Level 2 inside our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), split workplace and public sessions in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or check pass payoff in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does it cost to charge an EV at home in San Jose, CA?",
+      "a": "Charging a 3.6 mi/kWh Tesla Model Y Long Range AWD for 1,000 miles costs $71.79/mo ($0.072/mi) on PG&E and San Jose Clean Energy's $0.23/kWh off-peak TOU tier, compared to $118.60/mo ($0.119/mi) at the $0.38/kWh flat residential tier using 89% Level 2 efficiency."
+    },
+    {
+      "q": "Is EV charging still cheaper than $4.75/gal gas in San Jose?",
+      "a": "For battery-electric vehicles, yes on every home and Level 2 tier: $71.79/mo TOU and $124.84/mo apartment Level 2 ($0.40/kWh) both beat a 28 MPG gas car spending $169.64/mo at $4.75/gal. Only unsubsidized $0.59/kWh public DC fast charging ($174.35/mo mild, $197.02/mo summer) crosses above gasoline."
+    },
+    {
+      "q": "Do San Jose apartment renters have a legal Right-to-Charge?",
+      "a": "Yes. California Civil Code § 1947.6 requires qualifying apartment landlords to approve reasonable tenant-funded EV charger installations in assigned parking spaces, while Civil Code § 4745 protects condo and HOA unit owners seeking dedicated Level 2 installations."
+    },
+    {
+      "q": "Why should San Jose PHEV drivers watch the $0.32/kWh threshold?",
+      "a": "Because a 38 MPG RAV4 Prime costs $0.125/mi on $4.75/gal gasoline while a 52 MPG Prius Prime costs $0.091/mi, their Level 2 electricity break-even sits at $0.323–$0.325/kWh. At $0.38/kWh residential or $0.40/kWh apartment L2, charging a PHEV costs more per mile than running on hybrid gas unless you charge on $0.23/kWh off-peak TOU."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/fort-worth-ev-charging-cost/",
+    "/city-ev-charging-costs/columbus-ev-charging-cost/",
+    "/city-ev-charging-costs/san-francisco-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

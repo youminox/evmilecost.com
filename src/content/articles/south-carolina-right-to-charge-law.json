@@ -1,0 +1,252 @@
+{
+  "slug": "south-carolina-right-to-charge-law",
+  "pillar": "apartment-ev-charging-guides",
+  "path": "/apartment-ev-charging-guides/south-carolina-right-to-charge-law/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "south carolina right to charge law ev",
+  "title": "South Carolina: Right-to-Charge Law for Apartment Renters & Condos",
+  "seoTitle": "South Carolina Right-to-Charge Law: Condo HOA, Lease & Cost Rules",
+  "metaDescription": "South Carolina has no Right-to-Charge law—learn HOA CC&R rules, $1,200–$2,800 install payback & $0.044/mi Dominion savings. Run our EV Cost Calculator.",
+  "excerpt": "Understand South Carolina's legal rules for apartment renters and condo owners requesting EV chargers, including CC&R authority, insurance expectations, and SC utility code limits. Compare resident-metered Level 2 payback against $0.46/kWh public fast charging and $2.98/gal gas.",
+  "quickAnswer": "South Carolina does not have a statewide Right-to-Charge law, so HOA boards and apartment landlords can legally deny or restrict EV charger installations based on CC&Rs and lease terms. When residents win voluntary approval on a $0.14/kWh Dominion Energy SC or Duke Energy residential circuit, 1,000-mile/month charging drops to $43.70/mo ($0.044/mi)—saving $92.23/mo over $0.46/kWh SC public DC fast charging ($135.93/mo mild, $153.61/mo in 95°F+ summers) and paying back a $1,200 NEMA 6-20 install in 13.0 months.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic morning architectural photograph of a coastal South Carolina brick-and-stucco condominium complex framed by palmetto palms, an electric crossover parked in an assigned shaded space beside a wall-mounted weatherproof steel EV charger lockbox and neat gray EMT conduit, soft daylight, eye-level perspective, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric crossover parked at an assigned South Carolina condominium stall with a steel charger lockbox and conduit"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Does South Carolina Have a Right-to-Charge Law?"
+    },
+    {
+      "type": "p",
+      "text": "**No.** Unlike California, Florida, Illinois, or Virginia, **South Carolina has no statewide Right-to-Charge statute** protecting condo owners, HOA homeowners, or apartment tenants from EV charger rejections. Neither the **South Carolina Homeowners Association Act (Title 27, Chapter 30)** nor the **Horizontal Property Act (Title 27, Chapter 31)** restricts an association's architectural control over common-element walls, parking decks, or exterior conduit runs."
+    },
+    {
+      "type": "p",
+      "text": "Drivers frequently misread **S.C. Code § 58-27-1060**, which exempts commercial EV charging providers and cooperatives reselling electricity from being regulated as public utilities. That statute governs public/commercial utility resale—it grants **zero legal entitlement** for a condo owner or apartment renter to alter shared parking infrastructure without written board or landlord consent, and imposes **no statutory response deadline** when an application sits in committee."
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "What Rules Actually Govern SC Condos, HOAs & Leases",
+      "text": "In Charleston, Columbia, Greenville, and Myrtle Beach, your rights rest entirely on your **Master Deed, Declaration of Covenants (CC&Rs), Architectural Review Guidelines, or residential lease**. Standard SC leases bar \"material alterations\" without written landlord sign-off, while condo boards typically require a licensed South Carolina electrical contractor, municipal electrical permit, **Certificate of Insurance (COI)** naming the association as additional insured, and a written agreement assigning all installation, maintenance, and electricity expenses to the unit owner."
+    },
+    {
+      "type": "h2",
+      "text": "SC Resident-Metered Level 2 vs. Public DCFC & $2.98/Gal Gas Math"
+    },
+    {
+      "type": "p",
+      "text": "Even without statutory leverage, presenting exact kilowatt-hour numbers turns skeptical landlords and condo boards into allies—especially when paired with **Dominion Energy SC** (**$0.14/kWh** residential, **$0.10/kWh** overnight TOU) or **Duke Energy** service. Factoring real **wall-to-wheel charging efficiency** (**85%** on 120V Level 1, **89%** on 240V Level 2, and **94%** on DCFC) plus South Carolina's **95°F+ summer humidity A/C penalty (+13%, or 1.13x)** shows why home access matters so much in a state with **$2.98/gal** gasoline:"
+    },
+    {
+      "type": "table",
+      "caption": "South Carolina EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "SC Charging Tier",
+        "Rate & Efficiency",
+        "Mild $/Mile",
+        "Mild 1,000 Mi/Mo",
+        "95°F+ Summer (1.13x)",
+        "vs. $2.98/gal Gas (28 MPG = $106.43)"
+      ],
+      "rows": [
+        [
+          "Dominion Energy SC Off-Peak TOU (L2)",
+          "$0.10/kWh (89%)",
+          "$0.0312/mi",
+          "$31.21/mo",
+          "$35.27/mo",
+          "Saves $75.22/mo mild"
+        ],
+        [
+          "Dominion / Duke Residential Avg (L2)",
+          "$0.14/kWh (89%)",
+          "$0.0437/mi",
+          "$43.70/mo",
+          "$49.38/mo",
+          "Saves $62.73/mo mild"
+        ],
+        [
+          "Residential 120V Outlet (L1)",
+          "$0.14/kWh (85%)",
+          "$0.0458/mi",
+          "$45.75/mo",
+          "$51.70/mo",
+          "Saves $60.68/mo mild"
+        ],
+        [
+          "SC Apartment Shared Garage L2",
+          "$0.25/kWh (89%)",
+          "$0.0780/mi",
+          "$78.03/mo",
+          "$88.17/mo",
+          "Saves $28.40/mo mild"
+        ],
+        [
+          "Public Curbside / Retail Level 2",
+          "$0.34/kWh (89%)",
+          "$0.1061/mi",
+          "$106.12/mo",
+          "$119.91/mo",
+          "Saves $0.31/mo mild"
+        ],
+        [
+          "Public DCFC Off-Peak Tier",
+          "$0.39/kWh (94%)",
+          "$0.1152/mi",
+          "$115.25/mo",
+          "$130.23/mo",
+          "+$8.82/mo vs. gas"
+        ],
+        [
+          "SC Public DC Fast Charging (Local Avg)",
+          "$0.46/kWh (94%)",
+          "$0.1359/mi",
+          "$135.93/mo",
+          "$153.61/mo",
+          "+$29.50/mo mild (+$47.18 summer)"
+        ],
+        [
+          "National Peak Public DCFC",
+          "$0.56/kWh (94%)",
+          "$0.1655/mi",
+          "$165.48/mo",
+          "$186.99/mo",
+          "+$59.05/mo mild (+$80.56 summer)"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notice how tight South Carolina's gas ceiling is: at **$2.98/gal** (28 MPG = `$106.43/mo`; 48 MPG hybrid = `$62.08/mo`), a 3.6 mi/kWh EV breaks even with regular gasoline at **$0.341/kWh on Level 2** and **$0.360/kWh on DCFC**. Paying **$0.46/kWh** walk-up DCFC in [Charleston](/city-ev-charging-costs/charleston-sc-ev-charging-cost/) or **$0.45/kWh** in [Columbia](/city-ev-charging-costs/columbia-ev-charging-cost/) costs **$26.55 to $47.18/mo more than gasoline**, on top of South Carolina's **$120 biennial ($60/year) BEV road-use fee** under **S.C. Code § 56-3-645** (`$60` biennial / `$30/year` for hybrids and PHEVs)."
+    },
+    {
+      "type": "h2",
+      "text": "Typical SC Installation Costs, Insurance & Payback Math"
+    },
+    {
+      "type": "p",
+      "text": "In a South Carolina townhome or condo where you pay **100%** of electrical work, upfront installation costs typically run **$1,200** for a 240V **NEMA 6-20 (16A continuous)** outlet near your unit meter, **$2,800** for a longer garage EMT conduit pull with a revenue-grade sub-meter, or **$4,200+** for an HOA-shared commercial pedestal. Meanwhile, properties in Duke Energy Carolinas or Duke Energy Progress territory should ask boards to check **Duke Energy's Charger Prep Credit** incentives, which can offset multi-family make-ready wiring."
+    },
+    {
+      "type": "table",
+      "caption": "South Carolina Resident-Funded Install Payback at $0.14/kWh (3.6 mi/kWh EV, 1,000 Mi/Mo Mild)",
+      "headers": [
+        "Installation Scope",
+        "Upfront Cost",
+        "Monthly Fuel ($0.14/kWh)",
+        "Savings vs. $0.46 DCFC",
+        "Payback vs. DCFC",
+        "Payback vs. $2.98 Gas"
+      ],
+      "rows": [
+        [
+          "NEMA 6-20 (240V/20A, 16A Cont.) Near Meter",
+          "$1,200",
+          "$43.70/mo",
+          "$92.23/mo",
+          "13.0 months",
+          "19.1 months"
+        ],
+        [
+          "Long EMT Conduit + ANSI Sub-Meter",
+          "$2,800",
+          "$43.70/mo",
+          "$92.23/mo",
+          "30.4 months",
+          "44.6 months"
+        ],
+        [
+          "Shared Condo Pedestal Allocation ($0.25/kWh)",
+          "$4,200",
+          "$78.03/mo",
+          "$57.90/mo",
+          "72.5 months",
+          "147.9 months"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How SC Renters & Condo Owners Win Voluntary Approval"
+    },
+    {
+      "type": "p",
+      "text": "Without a Right-to-Charge hammer, persuasion and risk elimination win approvals. Whether you are approaching a condo architectural committee or an apartment property manager, mirror the packet strategy in our [HOA condo request guide](/apartment-ev-charging-guides/hoa-condo-right-to-charge-request-guide/):"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lead with a low-amperage NEMA 6-20 or NEC 625.42 load-sharing spec",
+          "text": "Proposing a **16A continuous NEMA 6-20 (3.84 kW)** circuit—or an NEC 625.42 Energy Management System—cuts panel load to less than half of a 50A NEMA 14-50 and removes transformer-upgrade fears."
+        },
+        {
+          "name": "Eliminate HOA utility subsidies via unit-meter taps or submetering",
+          "text": "Show how a direct unit-meter tie-in bills your Dominion Energy SC or Duke account automatically, or propose an inline kWh meter / Wi-Fi EVSE export for transparent monthly reimbursement."
+        },
+        {
+          "name": "Attach contractor licensing, permits & $1M COI paperwork",
+          "text": "Provide a South Carolina licensed electrician's proposal, local permit commitment, and an HO-6 or renter's liability endorsement naming the HOA or landlord as additional insured."
+        },
+        {
+          "name": "Protect shared stalls with weatherproof lockboxes & cable ramps",
+          "text": "In humid coastal carports or uncovered lots, specify a **Weatherproof Steel EV Charger Lockbox (NEMA 3R, IP65)** and **Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack)** paired with a **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, FCC & IP65)**."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Backup Hardware & DCFC Membership Math When Landlords Say No"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65):** Swappable NEMA 5-15 and 14-50 plugs plus adjustable current let renters stay within NEC 80% limits on approved 120V or 240V outlets.",
+        "**Weatherproof Steel EV Charger Lockbox (Combination Key Lock, NEMA 3R, IP65):** Shields portable chargers from salt-air mist and unauthorized tampering in assigned SC carports.",
+        "**Heavy-Duty Rubber Sidewalk & Driveway EV Cable Protector Ramp (2-Pack, 11,000 lb Load, ADA Slope):** Keeps cords compliant across apartment sidewalks when temporary surface runs are permitted.",
+        "**Public DCFC Pass Break-Even:** If your landlord denies all wiring, **EA Pass+ ($7.00/mo, ~$0.14/kWh savings)** breaks even at **50 kWh/mo** and **Tesla Supercharger Membership ($12.99/mo)** breaks even at **93 kWh/mo** (using a **UL 2252** NACS-to-CCS1 adapter for CCS1 cars)—pulling highway fast charging closer to South Carolina's **$0.360/kWh** DCFC gas-parity threshold."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Test your South Carolina utility rate against local DCFC and install quotes in our [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), calculate vehicle-specific $/mile costs in the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), or check DCFC subscription break-evens in the [Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a South Carolina HOA or landlord legally deny my EV charger installation request?",
+      "a": "Yes. South Carolina has no statewide Right-to-Charge law, and neither the SC Homeowners Association Act nor the Horizontal Property Act overrides Master Deeds, CC&Rs, or residential leases. Boards and landlords can deny installations or require strict architectural, insurance, and submetering conditions."
+    },
+    {
+      "q": "Does S.C. Code § 58-27-1060 give condo owners the right to install and sell EV electricity?",
+      "a": "No. S.C. Code § 58-27-1060 exempts commercial and third-party public EV charging stations from public utility regulation when reselling electricity, but it does not force an HOA board or apartment landlord to approve private charger wiring in common or assigned parking spaces."
+    },
+    {
+      "q": "How much liability insurance do South Carolina condo HOAs typically ask for?",
+      "a": "Although South Carolina has no statutory insurance cap, condo boards that grant voluntary EV easements commonly ask unit owners to show $300,000 to $1,000,000 in personal liability coverage via an HO-6 umbrella endorsement naming the association as additional insured, plus the electrician's general liability COI."
+    },
+    {
+      "q": "How do South Carolina's EV road-use fees affect apartment charging savings?",
+      "a": "Under S.C. Code § 56-3-645, SCDMV collects a $120 biennial ($60/year) fee for BEVs and $60 biennial ($30/year) for hybrids/PHEVs. On $0.14/kWh residential Level 2 ($43.70/mo), saving $62.73/mo against $2.98/gal gas covers the $60 annual EV fee in less than one month of driving."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "ev-charger-lockbox-steel-outdoor",
+    "driveway-sidewalk-cable-ramp-2pk"
+  ],
+  "related": [
+    "/apartment-ev-charging-guides/",
+    "/apartment-ev-charging-guides/alabama-right-to-charge-law/",
+    "/apartment-ev-charging-guides/alabama-high-rise-condo-charging/",
+    "/apartment-ev-charging-guides/weekly-public-charging-routine-for-renters/",
+    "/home-vs-public-charging-calculator/"
+  ]
+}

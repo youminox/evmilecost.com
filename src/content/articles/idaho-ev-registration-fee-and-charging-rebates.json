@@ -1,0 +1,175 @@
+{
+  "slug": "idaho-ev-registration-fee-and-charging-rebates",
+  "pillar": "ev-charging-rebates-and-incentives",
+  "path": "/ev-charging-rebates-and-incentives/idaho-ev-registration-fee-and-charging-rebates/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "idaho ev registration fee and charging rebates",
+  "title": "Idaho EV Registration Fee ($140/Yr) & Charging Rebates: Cost-Per-Mile Breakdown",
+  "seoTitle": "Idaho EV Registration Fee ($140/Yr) & Idaho Power Charging Rebates",
+  "metaDescription": "Idaho's $140/yr EV fee ($75 PHEV) adds 1.17¢/mi at 12,000 mi/yr. Compare $0.09/kWh Idaho Power TOU, winter losses & 30C credits vs. $3.55/gal gas. Run tool.",
+  "excerpt": "Idaho pairs a $140 annual EV registration fee ($75 for PHEVs) with some of the cheapest hydro-backed electricity in the US ($0.09–$0.11/kWh in Boise). See how mileage amortization, winter range penalties, Federal 30C tracts, and apartment charging tiers reshape your true cost per mile.",
+  "quickAnswer": "Idaho's $140/year EV registration surcharge adds $0.012/mi (1.17¢/mi) at 12,000 miles/year—or $0.023/mi (2.33¢/mi) at 6,000 miles/year, equivalent to +$0.035/kWh at 30 kWh/100 mi and 89% Level 2 efficiency. Even after paying the $140 fee, charging on Idaho Power's $0.09/kWh Time-of-Use plan totals just $504.04/year ($0.042/mi), beating a 28 MPG gas car on $3.55/gal fuel ($1,521.43/yr) by $1,017.39/year and a 48 MPG hybrid ($887.50/yr) by $383.46/year.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp winter morning shot of a suburban Boise Idaho townhome garage driveway with a light dusting of snow, an electric crossover plugged into a wall-mounted smart Level 2 EV charger beside a residential utility meter, foothills glowing in soft golden sunrise light, wide three-quarter angle, zero text, zero words, zero logos, zero watermarks",
+    "alt": "Electric crossover plugged into a Level 2 charger on a snowy Boise Idaho driveway at sunrise"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Idaho's $140 EV Fee & $75 PHEV Fee Converted to Cents per Mile"
+    },
+    {
+      "type": "p",
+      "text": "To replace motor fuel tax revenue across long rural highway corridors, Idaho assesses an annual **$140 supplemental registration fee on battery electric vehicles (BEVs)** and a **$75 annual supplemental fee on plug-in hybrids (PHEVs)** on top of standard county and state registration charges. Unlike a per-gallon gas tax that scales automatically with distance, a flat $140 surcharge penalizes low-mileage urban apartment drivers at more than double the per-mile rate of high-mileage Treasure Valley commuters."
+    },
+    {
+      "type": "table",
+      "caption": "Idaho $140/Yr BEV & $75/Yr PHEV Fee Amortized by Annual Mileage (30 kWh/100 mi, 89% L2)",
+      "headers": [
+        "Annual Miles Driven",
+        "BEV Fee ($140/Yr) Impact",
+        "Equivalent $/kWh Surcharge (BEV)",
+        "PHEV Fee ($75/Yr) Impact (Electric Miles)"
+      ],
+      "rows": [
+        ["6,000 mi/yr (Low-Mileage Apartment)", "2.33¢/mi ($0.023/mi)", "+$0.069/kWh", "1.25¢/mi ($0.013/mi)"],
+        ["9,000 mi/yr (Light Commuter)", "1.56¢/mi ($0.016/mi)", "+$0.046/kWh", "0.83¢/mi ($0.008/mi)"],
+        ["12,000 mi/yr (US Baseline)", "1.17¢/mi ($0.012/mi)", "+$0.035/kWh", "0.63¢/mi ($0.006/mi)"],
+        ["15,000 mi/yr (Boise–Nampa Commute)", "0.93¢/mi ($0.009/mi)", "+$0.028/kWh", "0.50¢/mi ($0.005/mi)"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "At 12,000 miles per year (3,600 battery kWh at 30 kWh/100 mi, drawing **4,045 wall kWh** at 89% Level 2 efficiency), Idaho's $140 fee functions like adding **+$0.035/kWh** to your electric tariff. For a 6,000-mile renter, that effective surcharge doubles to **+$0.069/kWh**—making your choice between home power, apartment shared Level 2, and public DC fast charging crucial."
+    },
+    {
+      "type": "h2",
+      "text": "Idaho Power Rates, Freezing Winters & $3.55/Gal Gas Benchmarks"
+    },
+    {
+      "type": "p",
+      "text": "Idaho's saving grace is hydro-heavy baseline electricity. In Boise and across southern Idaho, **Idaho Power** residential electricity averages **$0.11/kWh**, while enrolling in a Time-of-Use (TOU) schedule lowers overnight charging to **$0.09/kWh**. By contrast, shared apartment garage Level 2 stations typically bill **$0.23/kWh**, and public DC fast chargers (DCFC) along I-84 average **$0.45/kWh**—all measured against **$3.55/gal Idaho regular gasoline**."
+    },
+    {
+      "type": "table",
+      "caption": "Idaho Annual EV Fuel + $140 Registration Fee vs. Gas & Hybrid (12,000 mi/yr, 30 kWh/100 mi)",
+      "headers": [
+        "Charging Tier (Idaho Benchmark)",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Annual Fuel Bill",
+        "Total w/ $140 Fee",
+        "All-In Cost/Mile"
+      ],
+      "rows": [
+        ["Idaho Power Off-Peak TOU (L2)", "$0.09", "89% (4,045 kWh)", "$364.04", "$504.04", "$0.042/mi"],
+        ["Idaho Power Standard Residential (L2)", "$0.11", "89% (4,045 kWh)", "$444.94", "$584.94", "$0.049/mi"],
+        ["Home 120V Outlet (L1, 15% Loss)", "$0.11", "85% (4,235 kWh)", "$465.88", "$605.88", "$0.050/mi"],
+        ["Apartment Shared Garage (L2)", "$0.23", "89% (4,045 kWh)", "$930.34", "$1,070.34", "$0.089/mi"],
+        ["Public DC Fast Charging (DCFC)", "$0.45", "94% (3,830 kWh)", "$1,723.40", "$1,863.40", "$0.155/mi"],
+        ["28 MPG Gas Car ($3.55/gal)", "Gas", "428.6 gal", "$1,521.43", "$1,521.43", "$0.127/mi"],
+        ["48 MPG Non-Plug-In Hybrid ($3.55/gal)", "Gas", "250.0 gal", "$887.50", "$887.50", "$0.074/mi"]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Even with the $140 annual fee baked in, **$0.09/kWh Idaho Power TOU** ($504.04/yr) and **$0.11/kWh standard residential** ($584.94/yr) crush both a 28 MPG gas car ($1,521.43/yr) and a 48 MPG hybrid ($887.50/yr). However, an Idaho apartment renter relying 100% on **$0.45/kWh public DCFC** pays **$1,863.40/year** all-in—**$341.97/year more** than driving a 28 MPG gas car. Moreover, freezing Idaho winters (**15°F–25°F, 1.28x consumption multiplier**) raise residential fuel demand to **$569.53/year** ($0.047/mi before the fee) and push winter-only DCFC driving to **$2,205.96/year** fuel alone. Check local Treasure Valley figures in our [Boise EV charging cost guide](/city-ev-charging-costs/boise-ev-charging-cost/)."
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "PHEV Double-Taxation Trap in Idaho",
+      "text": "Because Idaho charges PHEVs a **$75 annual supplemental fee** while also collecting state motor fuel taxes at the pump, low-electric-mile PHEV drivers who rarely plug in—or who charge on **$0.23/kWh apartment L2** ($0.089/mi electric fuel equivalent before fees)—can end up paying more combined road tax and energy cost per mile than a conventional 48 MPG hybrid ($0.074/mi)."
+    },
+    {
+      "type": "h2",
+      "text": "Idaho Utility Programs, 30C Non-Urban Tracts & Renter Strategy"
+    },
+    {
+      "type": "p",
+      "text": "Unlike coastal utilities that offer $500+ residential wallbox rebates, **Idaho Power**, **Avista**, and **Rocky Mountain Power** deliver most residential savings directly through low **$0.09–$0.11/kWh tariffs and Time-of-Day schedules** rather than large direct single-family EVSE cash rebates (while occasionally supporting commercial, workplace, and fleet make-ready pilots). That makes the **Federal Section 30C EV Charger Tax Credit (30% up to $1,000 via IRS Form 8911)** especially impactful in Idaho: large swaths of non-urban Idaho and qualifying urban census tracts meet the federal eligibility map for both residential installs and commercial/multifamily property credits. Read our [Federal 30C tax credit guide](/ev-charging-rebates-and-incentives/federal-30c-ev-charger-tax-credit-explained/) and [main rebates overview](/ev-charging-rebates-and-incentives/)."
+    },
+    {
+      "type": "h2",
+      "text": "Cold-Weather Charger Hardware & NEC 80% Rental Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Idaho lacks a statewide statutory tenant Right-to-Charge law, meaning apartment and townhome renters depend on landlord negotiation and portable plug-in hardware rather than permanent trenching. Choosing a UL-listed, cold-rated **NEMA 14-50 plug-in smart charger** lets renters take their equipment when moving while keeping **NEC Article 625 80% continuous-load safety limits** intact (40A max continuous draw on a 50A/240V receptacle, 32A on 40A, or 12A on a standard 15A/120V garage outlet)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cold-Flexible Cable & Auto-TOU Sync:** The **ChargePoint Home Flex Level 2 EV Charger (NEMA 14-50 plug-in, 16A–50A on 240V AC, SAE J1772, UL Listed / ENERGY STAR)** includes a 23-ft cable rated to stay flexible below 0°F during Boise and Coeur d'Alene winters while syncing automatically with utility TOU windows.",
+        "**Portable NEMA 4 Enclosure & Cost Tracking:** The **Emporia Smart Level 2 EV Charger (NEMA 14-50, 6A–48A on 240V AC, SAE J1772, UL 2594 / ENERGY STAR)** adds a **NEMA 4 watertight shell** for unheated carports and tracks exact $/kWh and monthly cost per mile in-app so renters can split submeter bills cleanly with landlords.",
+        "**Winter Preconditioning Payoff:** Pre-heating your cabin and battery while plugged into a 240V L2 wallbox on $0.09/kWh TOU power avoids losing 28% of battery capacity to cold-soak cabin heating on I-84 morning commutes."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Action Plan to Minimize Idaho EV Fuel & Registration Costs"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch to Idaho Power Time-of-Use pricing",
+          "text": "Dropping from $0.11/kWh to $0.09/kWh saves $80.90/year over 12,000 miles—cutting your $140 EV registration fee burden by more than half."
+        },
+        {
+          "name": "Avoid 100% public DC fast charging",
+          "text": "Even with low home power, $0.45/kWh DCFC plus the $140 fee costs $1,863.40/yr—$341.97/yr above a 28 MPG gas car. Secure apartment L2 ($0.23/kWh) or residential garage access."
+        },
+        {
+          "name": "Check IRS 30C census-tract eligibility before installing",
+          "text": "Many non-urban Idaho counties and Treasure Valley suburbs qualify for the 30% up-to-$1,000 federal residential credit on hardware and 240V NEMA 14-50 wiring."
+        },
+        {
+          "name": "Upgrade from 120V Level 1 to 240V Level 2 for winter efficiency",
+          "text": "Moving from 85% L1 efficiency to 89% L2 efficiency saves $20.94/yr in mild weather and delivers enough wattage to precondition packs at 15°F–25°F."
+        },
+        {
+          "name": "Audit your PHEV electric-mile ratio against the $75 fee",
+          "text": "Ensure at least 50%–65% of your annual miles run on $0.09–$0.11/kWh home power so your $75 PHEV fee doesn't erase gas savings."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Calculate your exact Idaho cents-per-mile with winter penalties and the $140 BEV or $75 PHEV fee in our [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) or test mixed charging splits in the [Home vs. Public Charging Comparator](/home-vs-public-charging-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Idaho's $140 EV registration fee add per mile?",
+      "a": "At 12,000 miles per year, Idaho's $140 annual BEV fee adds 1.17¢/mi ($0.012/mi)—equivalent to adding +$0.035/kWh onto your home electric rate (30 kWh/100 mi, 89% L2 efficiency). For an apartment renter driving 6,000 miles per year, that flat surcharge doubles to 2.33¢/mi ($0.023/mi)."
+    },
+    {
+      "q": "Does Idaho charge a different registration fee for plug-in hybrids (PHEVs)?",
+      "a": "Yes. Idaho charges a $75 annual supplemental fee for plug-in hybrid electric vehicles instead of the $140 all-electric fee. Because PHEV drivers also pay state fuel taxes at the gas pump, maximizing home $0.09–$0.11/kWh charging miles is essential to stay ahead of a conventional hybrid."
+    },
+    {
+      "q": "Are there utility rebates for home EV chargers in Idaho?",
+      "a": "Major Idaho utilities like Idaho Power emphasize low Time-of-Use rates ($0.09/kWh off-peak vs. $0.11/kWh standard) and commercial/workplace resources rather than large upfront single-family Level 2 hardware rebates. However, many non-urban Idaho addresses qualify for the Federal Section 30C tax credit (30% up to $1,000 on hardware and installation)."
+    },
+    {
+      "q": "How much do freezing Idaho winters increase EV charging costs?",
+      "a": "During 15°F–25°F winter driving, cabin and battery heating add roughly 28% more energy draw (1.28x multiplier). On $0.11/kWh Idaho Power residential electricity, that raises winterized annual fuel pace from $444.94/yr to $569.53/yr—still far cheaper than $3.55/gal gasoline—while keeping a cold-flexible 240V smart charger plugged in allows efficient preconditioning."
+    }
+  ],
+  "amazonProductIds": [
+    "chargepoint-home-flex-nema-14-50",
+    "emporia-level-2-ev-charger-48a"
+  ],
+  "related": [
+    "/ev-charging-rebates-and-incentives/",
+    "/ev-charging-rebates-and-incentives/iowa-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/kansas-ev-registration-fee-and-charging-rebates/",
+    "/ev-charging-rebates-and-incentives/maine-ev-registration-fee-and-charging-rebates/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

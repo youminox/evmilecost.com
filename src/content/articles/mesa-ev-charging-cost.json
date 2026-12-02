@@ -1,0 +1,265 @@
+{
+  "slug": "mesa-ev-charging-cost",
+  "pillar": "city-ev-charging-costs",
+  "path": "/city-ev-charging-costs/mesa-ev-charging-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging cost mesa az",
+  "title": "EV Charging Cost in Mesa, AZ: SRP Home TOU vs. Apartment & Public",
+  "seoTitle": "Mesa, AZ EV Charging Cost: SRP TOU vs. Public DCFC",
+  "metaDescription": "Mesa, AZ EV charging costs $0.025/mi ($24.97/mo) on SRP TOU vs. $0.142/mi on DCFC and $3.45/gal gas. Compare rates in our EV Cost-Per-Mile Calculator.",
+  "excerpt": "Compare real wall-to-wheel EV and PHEV charging costs in Mesa, AZ across SRP off-peak Time-of-Use plans, apartment Level 2 garages, and public DC fast chargers. Learn how Valley summer A/C penalties and Arizona HOA rules shape your true cost per mile versus $3.45/gal gasoline.",
+  "quickAnswer": "In Mesa, AZ, driving 1,000 miles per month in a benchmark 3.6 mi/kWh electric SUV costs just $0.025/mi ($24.97/mo) on Salt River Project (SRP) $0.08/kWh overnight off-peak Time-of-Use rates, $0.044/mi ($43.70/mo) on $0.14/kWh standard residential Level 2, and $0.084/mi ($84.27/mo) on $0.27/kWh apartment shared Level 2 after 11% AC conversion losses. By contrast, relying solely on $0.48/kWh public DC fast charging runs $0.142/mi ($141.84/mo mild, or $160.28/mo in 95°F+ summer heat)—costing more than a 28 MPG car on $3.45/gal gasoline ($123.21/mo).",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Wide-angle early-morning photograph of a metallic silver electric SUV parked beneath a modern stucco apartment carport in Mesa Arizona, plugged into a wall-mounted Level 2 charger with desert landscaping and palo verde trees in the background, warm sunrise sunlight across clean concrete, crisp editorial photography, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Silver electric SUV charging under a stucco apartment carport in Mesa, Arizona at sunrise"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Mesa EV Charging Rates & Wall-to-Wheel Math"
+    },
+    {
+      "type": "p",
+      "text": "Electricity pricing in Mesa—served primarily by Salt River Project (**SRP**), alongside neighboring Arizona Public Service (**APS**) pockets in the East Valley—creates a dramatic split between home overnight charging and public fast-charging plazas. Enrolling in SRP's overnight Time-of-Use (**TOU**) EV schedule drops charging power to **$0.08/kWh**, compared with **$0.14/kWh** on standard residential meters, **$0.27/kWh** on shared apartment Level 2 pedestals, and **$0.48/kWh** at commercial DC fast chargers."
+    },
+    {
+      "type": "p",
+      "text": "To translate utility kWh rates into real dollars per mile, you must account for **wall-to-wheel charging losses**. A **120V Level 1 outlet** operates at **85% efficiency** (15% loss), **240V Level 2 AC** averages **89% efficiency** (11% loss), and **public DC fast charging (DCFC)** delivers **94% efficiency** (6% loss). For a **3.6 mi/kWh** SUV (27.78 kWh/100 mi), 1,000 mild-weather miles pull **326.80 wall kWh** on Level 1, **312.11 wall kWh** on Level 2, and **295.51 wall kWh** on DCFC."
+    },
+    {
+      "type": "h2",
+      "text": "Home, Apartment, and Public Charging Costs in Mesa, AZ"
+    },
+    {
+      "type": "p",
+      "text": "Because Mesa pairs **$3.45/gal regular gasoline** with brutal East Valley summer temperatures, your charging tier dictates whether an EV saves nearly $100/month over gas or falls behind a 28 MPG sedan. The matrix below compares **1,000 miles per month** in mild winter/spring months against **95°F+ summer traffic** (`1.13x` A/C and battery-cooling multiplier)."
+    },
+    {
+      "type": "table",
+      "caption": "Mesa, AZ EV Charging Cost Matrix (3.6 mi/kWh SUV, 1,000 Miles/Month)",
+      "headers": [
+        "Mesa Charging Tier",
+        "Rate ($/kWh)",
+        "Efficiency",
+        "Mild $/Mile",
+        "Mild Monthly",
+        "95°F+ Summer (1.13x)",
+        "vs. 28 MPG Gas ($123.21/mo)"
+      ],
+      "rows": [
+        [
+          "SRP Off-Peak TOU (Level 2)",
+          "$0.08",
+          "89%",
+          "$0.025/mi",
+          "$24.97",
+          "$28.21",
+          "Saves $98.24/mo mild"
+        ],
+        [
+          "SRP Residential Standard (Level 2)",
+          "$0.14",
+          "89%",
+          "$0.044/mi",
+          "$43.70",
+          "$49.38",
+          "Saves $79.51/mo mild"
+        ],
+        [
+          "SRP Residential 120V Outlet (Level 1)",
+          "$0.14",
+          "85%",
+          "$0.046/mi",
+          "$45.75",
+          "$51.70",
+          "Saves $77.46/mo mild"
+        ],
+        [
+          "Apartment Shared Garage Pedestal (L2)",
+          "$0.27",
+          "89%",
+          "$0.084/mi",
+          "$84.27",
+          "$95.22",
+          "Saves $38.94/mo mild"
+        ],
+        [
+          "Public DC Fast Charging (Standard)",
+          "$0.48",
+          "94%",
+          "$0.142/mi",
+          "$141.84",
+          "$160.28",
+          "Costs $18.63/mo more mild"
+        ],
+        [
+          "48 MPG Hybrid Gas Benchmark ($3.45/gal)",
+          "N/A",
+          "ICE",
+          "$0.072/mi",
+          "$71.88",
+          "$71.88",
+          "Saves $51.33/mo vs 28 MPG"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Mesa $0.395/kWh Gas Break-Even Ceiling",
+      "text": "Against **$3.45/gal gasoline** in a **28 MPG car ($0.123/mi, $123.21/mo)**, a 3.6 mi/kWh EV breaks even at **$0.395/kWh** on mild Level 2 (`$0.349/kWh` in 95°F+ summer A/C) and **$0.417/kWh** on mild DCFC (`$0.369/kWh` in summer). While **$0.27/kWh** apartment L2 easily beats a 28 MPG gas car, **$0.48/kWh** unsubsidized DCFC runs **$18.63/mo more** in mild weather and **$37.07/mo more** during summer afternoons."
+    },
+    {
+      "type": "h2",
+      "text": "Cost Per Mile by Vehicle Class & PHEV Break-Even in Mesa"
+    },
+    {
+      "type": "p",
+      "text": "Efficiency varies sharply across East Valley commuters—from compact sedans running Loop 101 to three-row SUVs and plug-in hybrids (**PHEVs**). For PHEV drivers, the gap between SRP's **$0.08/kWh** overnight power and **$0.27/kWh** apartment garage sub-meters is decisive."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle Efficiency & PHEV Break-Even Comparison in Mesa (1,000 Miles/Month, Mild)",
+      "headers": [
+        "Vehicle Benchmark",
+        "EPA Efficiency",
+        "SRP TOU ($0.08 L2)",
+        "Apartment L2 ($0.27 L2)",
+        "Public DCFC ($0.48 DC)",
+        "Local Gas Break-Even"
+      ],
+      "rows": [
+        [
+          "Efficient Sedan (Tesla Model 3 RWD)",
+          "4.3 mi/kWh",
+          "$20.90/mo ($0.021/mi)",
+          "$70.55/mo ($0.071/mi)",
+          "$118.75/mo ($0.119/mi)",
+          "L2 beats $3.45 gas <$0.472/kWh"
+        ],
+        [
+          "Compact SUV (Tesla Model Y LR AWD)",
+          "3.6 mi/kWh",
+          "$24.97/mo ($0.025/mi)",
+          "$84.27/mo ($0.084/mi)",
+          "$141.84/mo ($0.142/mi)",
+          "L2 beats $3.45 gas <$0.395/kWh"
+        ],
+        [
+          "3-Row SUV / Truck (Rivian R1S Dual)",
+          "2.5 mi/kWh",
+          "$35.96/mo ($0.036/mi)",
+          "$121.35/mo ($0.121/mi)",
+          "$204.26/mo ($0.204/mi)",
+          "Beats 20 MPG gas ($172.50) <$0.384/kWh"
+        ],
+        [
+          "PHEV (Toyota RAV4 Prime, 38 MPG)",
+          "2.9 mi/kWh EV",
+          "$31.00/mo ($0.031/mi)",
+          "$104.61/mo ($0.105/mi)",
+          "AC Only (No DCFC)",
+          "Gas = $90.79/mo; L2 BE = $0.234/kWh"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On a **Toyota RAV4 Prime PHEV** (`2.9 mi/kWh` electric, `38 MPG` hybrid), **$3.45/gal gasoline** costs **$90.79/month** (`$0.091/mi`). Once you include 11% Level 2 efficiency losses, its mild-weather electricity break-even sits at **$0.234/kWh** (`$0.207/kWh` in Mesa summer heat). Charging on **$0.08/kWh SRP TOU ($31.00/mo)** cuts fueling costs by nearly two-thirds, whereas paying **$0.27/kWh** at a shared apartment pedestal (**$104.61/mo**) costs **$13.82/month more** than driving on gasoline."
+    },
+    {
+      "type": "h2",
+      "text": "Apartment Right-to-Charge Rules, 120V Outlets & Hardware Compliance"
+    },
+    {
+      "type": "p",
+      "text": "Unlike California or Colorado, **Arizona law protects solar and HOA installations only partially** and provides no comprehensive statewide Right-to-Charge mandate for apartment tenants. Mesa renters therefore lean heavily on covered-carport **120V outlets**, employer Level 2 stations, or negotiated SRP/APS EV Time-of-Use arrangements. See more rental negotiation tactics in our [apartment EV charging guides](/apartment-ev-charging-guides/) and [city EV charging costs hub](/city-ev-charging-costs/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**120V Carport Outlet Overnight Economics:** Under the National Electrical Code (**NEC Article 625**) 80% continuous-load limit, a 15A 120V **NEMA 5-15** receptacle runs at **12A max (1.44 kW wall, ~1.22 kW net)**—adding **4.4 miles/hour** (44–53 miles in 10–12 hours) for **$45.75/month** on $0.14/kWh residential power, saving **$96.09/month** over $0.48/kWh DCFC.",
+        "**Adjustable Portable EVSE for Older Carports:** A **Lectron Portable Level 1 & Level 2 EV Charger (16A–40A Adjustable, 110V–240V Dual, SAE J1772, FCC & IP65)** pairs swappable NEMA 5-15 and 14-50 plugs with IP65 dust/monsoon weatherproofing, letting renters step down amperage on shared sub-panels.",
+        "**Unlocking East Valley Tesla Superchargers for CCS1 EVs:** CCS1 drivers (Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, Volvo) can tap off-peak V3/V4 Superchargers along US-60 and Loop 202 using a **Lectron Vortex Plug NACS to CCS1 Adapter (500A Max, 1000V DC, UL 2252 Compliant)**.",
+        "**Security Lock Ring on Public Retail J1772 Pedestals:** Drivers with NACS ports using Mesa shopping center or apartment J1772 stalls should attach a **J1772 to NACS Adapter (80A Continuous, 250V AC, UL / IP54)** with a security lock ring so unattended charging sessions cannot be unplugged."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Do Not Exceed NEC 80% Limits in Summer Garage Heat",
+      "text": "High ambient temperatures in Mesa garages and carports reduce wire and breaker thermal headroom. Keep **15A/120V circuits at 12A**, **20A circuits at 16A**, and **50A NEMA 14-50 outlets at 40A continuous (9.6 kW)**, and avoid unrated household extension cords that can overheat during multi-hour summer charges."
+    },
+    {
+      "type": "h2",
+      "text": "Summer Desert A/C Impact & How to Cut Your Mesa Charging Bill"
+    },
+    {
+      "type": "p",
+      "text": "Mild Phoenix-metro winters protect full EPA efficiency from November through March, while **95°F–110°F+ summer afternoons** add **10% to 14%** (`1.13x` benchmark) for cabin cooling and active pack refrigeration. That seasonal bump adds just **$3.24/month** on SRP TOU ($24.97 to $28.21/mo), but pushes $0.48/kWh public DCFC to **$160.28/month**—$37.07/mo above 28 MPG gasoline. Follow these five steps to protect your budget:"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Switch to SRP's EV Time-of-Use tariff",
+          "text": "Program your car or charger strictly for SRP's overnight super-off-peak window (**$0.08/kWh**), dropping monthly 1,000-mile fueling from **$43.70** down to **$24.97**."
+        },
+        {
+          "name": "Pre-cool under shaded carports while plugged in",
+          "text": "Running cabin climate on wall power 15 minutes before afternoon commutes prevents heavy initial battery draw on the US-60 or Loop 101."
+        },
+        {
+          "name": "Propose a $45/month carport 120V outlet stipend",
+          "text": "Because Arizona lacks a tenant Right-to-Charge statute, offer landlords a **$45–$55/month** utility addendum backed by UL/FCC-rated portable EVSE hardware to unlock existing 120V carport plugs."
+        },
+        {
+          "name": "Pair off-peak DCFC memberships if home access is unavailable",
+          "text": "**Electrify America Pass+** ($7.00/mo, cutting $0.56 to $0.42/kWh) breaks even at **50 kWh/month** (~1.1 sessions of 45 kWh), and **EVgo PlusMAX** ($12.99/mo, waiving $0.99 session fees and dropping to $0.39/kWh) breaks even around two sessions per month."
+        },
+        {
+          "name": "Compare your Mesa commute in our calculators",
+          "text": "Run exact SRP vs. public fast-charging scenarios inside the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/) and [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/)."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Plug your Mesa utility tariff, EV or PHEV efficiency, and summer mileage into the [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/), compare apartment vs. DCFC costs in the [Home vs. Public Charging Calculator](/home-vs-public-charging-calculator/), or test pass break-even in the [EV Charging Membership Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the cheapest way to charge an EV in Mesa, AZ?",
+      "a": "Charging overnight on Salt River Project (SRP) Time-of-Use rates at $0.08/kWh is the cheapest option, costing $0.025/mi ($24.97/month for 1,000 miles in a 3.6 mi/kWh SUV) after 11% Level 2 losses. Standard $0.14/kWh residential Level 2 costs $43.70/mo and 120V Level 1 costs $45.75/mo, whereas $0.48/kWh public DC fast charging runs $141.84/mo mild and $160.28/mo in 95°F+ summer heat."
+    },
+    {
+      "q": "Can Mesa apartment renters force landlords to install an EV charger?",
+      "a": "No. Arizona law offers only partial protections for solar and HOA installations and does not provide a broad tenant Right-to-Charge mandate. Mesa apartment renters typically negotiate a flat $45–$55/month stipend for an existing 120V NEMA 5-15 carport outlet (capped at 12A continuous under NEC 80% rules), choose apartments with shared $0.27/kWh Level 2 pedestals, or combine workplace L2 with off-peak DCFC."
+    },
+    {
+      "q": "Does charging a PHEV at a Mesa apartment Level 2 station save money over $3.45/gal gas?",
+      "a": "Usually not. A 38 MPG / 2.9 mi/kWh Toyota RAV4 Prime PHEV runs on $3.45/gal regular gasoline for $0.091/mi ($90.79/mo per 1,000 miles). After 11% Level 2 conversion losses, its break-even electricity threshold is $0.234/kWh in mild weather and $0.207/kWh in summer—so $0.27/kWh shared apartment Level 2 ($104.61/mo) costs more than gas, whereas $0.08/kWh SRP TOU ($31.00/mo) delivers big savings."
+    },
+    {
+      "q": "How much does Arizona summer heat raise EV charging costs, and how do memberships help?",
+      "a": "Sustained 95°F+ Mesa summers add roughly 10% to 14% (1.13x) to energy consumption for A/C and battery cooling, raising a 3.6 mi/kWh SUV's monthly DCFC bill from $141.84 to $160.28 at $0.48/kWh. Renters without home charging can offset summer penalties using Electrify America Pass+ ($7.00/mo, breaking even at 50 kWh/mo) or Tesla's $12.99/mo Supercharger Membership (breaking even at 92.8 kWh/mo) with a UL 2252 NACS-to-CCS1 adapter."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-level-1-2-portable-j1772-40a",
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/city-ev-charging-costs/",
+    "/city-ev-charging-costs/omaha-ev-charging-cost/",
+    "/city-ev-charging-costs/colorado-springs-ev-charging-cost/",
+    "/city-ev-charging-costs/virginia-beach-ev-charging-cost/",
+    "/ev-cost-per-mile-calculator/"
+  ]
+}

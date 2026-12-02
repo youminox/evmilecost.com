@@ -1,0 +1,268 @@
+{
+  "slug": "tesla-supercharger-vs-evgo-cost",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/tesla-supercharger-vs-evgo-cost/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "tesla supercharger vs evgo cost",
+  "title": "Tesla Supercharger Membership vs. EVgo PlusMAX Comparison",
+  "seoTitle": "Tesla Supercharger vs. EVgo Cost: Membership & Session Fees",
+  "metaDescription": "Tesla Supercharger vs. EVgo cost: $0.38 Tesla ($12.99/mo) vs. $0.39 EVgo PlusMAX, $0.99 session fee traps, idle fines & break-even calculator.",
+  "excerpt": "Compare Tesla Supercharger Non-Tesla Membership ($12.99/mo, $0.38/kWh) against EVgo PlusMAX ($12.99/mo, $0.39/kWh) and EVgo Pay-As-You-Go ($0.55/kWh + $0.99 session fee). See exact per-mile costs, idle fee risks, 800V charging curve caveats, and when a UL 2252 NACS adapter pays off.",
+  "quickAnswer": "Both top subscriptions cost $12.99/month, so Tesla Supercharger Membership ($0.38/kWh, $125.28/mo per 1,000 miles in a 3.6 mi/kWh SUV) beats EVgo PlusMAX ($0.39/kWh, $128.24/mo) by $0.01/kWh ($2.96/month) at 94% DCFC efficiency. Without a membership, Tesla ($0.52/kWh, $0 session fee) also undercuts EVgo Pay-As-You-Go ($0.55/kWh + $0.99/session) by $12.83/month across 4 monthly charges.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic crisp morning scene at an urban US shopping center showing a navy blue electric hatchback parked at a sleek white and red V3 Supercharger post on one side of a driveway while an EVgo-style dark blue fast-charging stall sits across the lot, clean pavement shadows, 35mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Electric hatchback at a US public DC fast charging station comparing Supercharger and urban fast charger bays"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Tesla Supercharger vs. EVgo Rate Cards & Subscription Tiers"
+    },
+    {
+      "type": "p",
+      "text": "Urban apartment EV drivers frequently have both a **Tesla V3/V4 Supercharger** plaza and an **EVgo** retail grocery hub within five miles. Because both networks deliver public DC fast charging at roughly **94% wall-to-wheel efficiency (6% conversion loss)**, comparing them comes down to four line items: base per-kWh pricing, the **$12.99/month** membership match-up, EVgo's **$0.99 session fee**, and idle fines."
+    },
+    {
+      "type": "p",
+      "text": "On pure national benchmarks, **Tesla Superchargers** hold a slight edge in every tier. Pay-as-you-go non-Tesla drivers pay **$0.52/kWh with $0 session fee** at Tesla versus **$0.55/kWh plus a $0.99 connection fee** per plug-in on EVgo Pay-As-You-Go. At the top membership tier—where both **Tesla Non-Tesla Membership** and **EVgo PlusMAX** charge exactly **$12.99/month**—Tesla drops to **$0.38/kWh** while EVgo PlusMAX drops to **$0.39/kWh**."
+    },
+    {
+      "type": "table",
+      "caption": "Tesla Supercharger vs. EVgo: Rates, Session Fees & 1,000-Mile Monthly Totals (3.6 mi/kWh SUV, 4 Sessions)",
+      "headers": [
+        "Plan Tier",
+        "Monthly Fee",
+        "Rate ($/kWh)",
+        "Session Fee",
+        "Idle Fee",
+        "1,000 Mi Mild ($/Mo)",
+        "Cost / Mile"
+      ],
+      "rows": [
+        [
+          "Tesla Non-Tesla Standard",
+          "$0.00",
+          "$0.52/kWh",
+          "$0.00",
+          "$1.00/min",
+          "$153.66/mo",
+          "$0.154/mi"
+        ],
+        [
+          "Tesla Non-Tesla Membership",
+          "$12.99",
+          "$0.38/kWh",
+          "$0.00",
+          "$1.00/min",
+          "$125.28/mo",
+          "$0.125/mi"
+        ],
+        [
+          "Tesla Native Vehicle Rate",
+          "$0.00",
+          "$0.38/kWh",
+          "$0.00",
+          "$1.00/min",
+          "$112.29/mo",
+          "$0.112/mi"
+        ],
+        [
+          "EVgo Pay-As-You-Go",
+          "$0.00",
+          "$0.55/kWh",
+          "$0.99/sess",
+          "$0.50/min",
+          "$166.49/mo",
+          "$0.166/mi"
+        ],
+        [
+          "EVgo Plus",
+          "$6.99",
+          "$0.47/kWh",
+          "$0.00",
+          "$0.50/min",
+          "$145.88/mo",
+          "$0.146/mi"
+        ],
+        [
+          "EVgo PlusMAX",
+          "$12.99",
+          "$0.39/kWh",
+          "$0.00",
+          "$0.50/min",
+          "$128.24/mo",
+          "$0.128/mi"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Break-Even Math: Pay-As-You-Go vs. $12.99 Memberships"
+    },
+    {
+      "type": "p",
+      "text": "If you charge less than twice a month on public fast chargers, skip both $12.99 subscriptions and plug in at **Tesla Standard ($0.52/kWh)**: you save **$0.03/kWh** plus **$0.99 per stop** over EVgo Pay-As-You-Go. Note that **Tesla Membership ($12.99/mo)** breaks even against Tesla Standard at **92.8 billed kWh/month**, whereas **EVgo PlusMAX ($12.99/mo)** breaks even against EVgo PAYG at **81.2 billed kWh** (or even sooner—around **1.5–1.6 sessions** of 45 kWh—once waived $0.99 session fees are counted)."
+    },
+    {
+      "type": "p",
+      "text": "What about **EVgo Plus ($6.99/mo, $0.47/kWh)** versus **Tesla Membership ($12.99/mo, $0.38/kWh)**? Dividing the **$6.00/month** subscription gap by the **$0.09/kWh** energy savings produces a break-even of just **66.7 billed kWh/month** (~226 miles/month in a 3.6 mi/kWh EV). Above 67 kWh/month, Tesla Membership beats EVgo Plus cleanly—and above 75 kWh/month, even EVgo PlusMAX beats EVgo Plus."
+    },
+    {
+      "type": "table",
+      "caption": "Vehicle & Climate Impact on Tesla vs. EVgo PlusMAX (1,000 Miles/Month, 94% DCFC)",
+      "headers": [
+        "Vehicle / Weather Scenario",
+        "Billed DCFC kWh",
+        "Tesla Mem ($12.99 + $0.38)",
+        "EVgo PlusMAX ($12.99 + $0.39)",
+        "Tesla Native ($0 + $0.38)",
+        "vs. 28 MPG Gas ($123.21)"
+      ],
+      "rows": [
+        [
+          "Model 3 RWD / Sedan (4.3 mi/kWh, Mild)",
+          "247.40 kWh",
+          "$107.00/mo",
+          "$109.48/mo",
+          "$94.01/mo",
+          "Both save $13.73–$29.20"
+        ],
+        [
+          "Midsize EV SUV (3.6 mi/kWh, Mild)",
+          "295.51 kWh",
+          "$125.28/mo",
+          "$128.24/mo",
+          "$112.29/mo",
+          "Native saves $10.92; Mem +$2.07"
+        ],
+        [
+          "Midsize EV SUV (Hot Summer +13%)",
+          "333.92 kWh",
+          "$139.88/mo",
+          "$143.22/mo",
+          "$126.89/mo",
+          "All exceed 28 MPG gas"
+        ],
+        [
+          "Midsize EV SUV (Freezing Winter +28%)",
+          "378.25 kWh",
+          "$156.73/mo",
+          "$160.51/mo",
+          "$143.74/mo",
+          "All exceed 28 MPG gas"
+        ],
+        [
+          "Large EV SUV (2.5 mi/kWh, Mild)",
+          "425.53 kWh",
+          "$174.69/mo",
+          "$178.95/mo",
+          "$161.70/mo",
+          "All exceed 28 MPG gas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When EVgo PlusMAX Wins Despite Tesla's $0.01/kWh Lead"
+    },
+    {
+      "type": "p",
+      "text": "National averages mask three real-world situations where **EVgo PlusMAX** beats Tesla for non-Tesla drivers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Early Bird & Off-Peak Metro Rates:** EVgo segments urban stations into **Early Bird (12:00 AM–8:00 AM)** and **Off-Peak (8:00 AM–4:00 PM)** windows, where PlusMAX discounts frequently undercut congested afternoon Tesla stations. Compare Tesla's late-night **10:00 PM–8:00 AM** window against your local EVgo off-peak rate before subscribing.",
+        "**800V Battery Architecture Speed:** Hyundai Ioniq 5, Kia EV6, Genesis GV60, and Porsche Taycan owners charge up to 2x faster on **350 kW CCS1 EVgo** dispensers than on 400V Tesla V3 Superchargers, cutting wait time in half.",
+        "**Half the Idle Penalty ($0.50/min vs. $1.00/min):** Tesla's **$1.00/minute ($60.00/hour)** congestion idle fine is double EVgo's **$0.50/minute ($30.00/hour)** fee. If you routinely plug in during grocery errands, one delayed checkout costs twice as much at Tesla."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware EVgo Reservation Fees & Short-Cord Tesla V3 Stalls",
+      "text": "EVgo PlusMAX does not waive **stall reservation surcharges** at busy retail hubs. On the Tesla side, older **V3 cabinets** have short cables designed for rear-left ports—meaning non-Tesla vehicles with front-left or passenger-side ports may occupy two spaces unless you select end-stall or longer-cord **V4 dispensers**."
+    },
+    {
+      "type": "h2",
+      "text": "UL 2252 NACS-to-CCS1 Adapters for Supercharger Access"
+    },
+    {
+      "type": "p",
+      "text": "Because EVgo stations supply native CCS1 (plus NACS and CHAdeMO at select sites), non-Tesla CCS1 vehicles need no hardware at EVgo—whereas unlocking **Tesla V3/V4 Superchargers** requires a **UL 2252** certified NACS-to-CCS1 DC adapter rated for 500A continuous thermal safety:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Compliant):** Built for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs using Tesla V3/V4 Superchargers.",
+        "**A2Z Typhoon Pro NACS to CCS1 Adapter (500A Max / 1000V DC, UL 2252 Tested):** Integrates a single-button release latch and dual internal temperature cutoff sensors to guard against handle overheating."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Does buying a NACS-to-CCS1 adapter pay for itself against EVgo? If your local Tesla V3/V4 site charges **$0.38/kWh** with Membership versus **$0.55/kWh + $0.99** on EVgo PAYG, you save roughly **$53/month** at 1,000 miles—recovering the adapter cost in roughly three to four months while also adding thousands of corridor stalls. See also how [IONNA Rechargery](/public-charging-networks-and-memberships/ionna-vs-electrify-america-pricing/) and [Rivian Adventure Network](/public-charging-networks-and-memberships/rivian-adventure-network-vs-tesla-supercharger/) stack up with $0/month pricing."
+    },
+    {
+      "type": "h2",
+      "text": "4-Step Checklist Before Choosing Tesla vs. EVgo"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Compare live station rates at your exact charging hour",
+          "text": "Check both the Tesla app and EVgo app at the time you normally charge (commute morning vs. 5 PM evening vs. overnight) because TOU swings exceed the $0.01/kWh national gap."
+        },
+        {
+          "name": "Drop EVgo Plus in favor of PlusMAX above 75 kWh/month",
+          "text": "If you use EVgo for more than two small charges per month, **EVgo PlusMAX ($12.99)** beats EVgo Plus ($6.99) everywhere above **75.0 billed kWh**."
+        },
+        {
+          "name": "Verify V3/V4 compatibility for CCS1 vehicles",
+          "text": "Confirm partner automaker access in the Tesla app and pack a **UL 2252** NACS-to-CCS1 adapter; never use an AC destination adapter on a DC Supercharger."
+        },
+        {
+          "name": "Leave by 80% SoC to dodge $0.50–$1.00/min idle fees",
+          "text": "Fast-charging speeds drop sharply past 80%, and lingering at a full Supercharger triggers **$1.00/minute** idle charges."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compare Tesla Supercharger Membership against EVgo PlusMAX and EVgo Plus for your monthly driving volume in our [EV Charging Membership Break-Even Calculator](/ev-charging-membership-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Tesla Supercharger Membership or EVgo PlusMAX cheaper per kWh?",
+      "a": "Both plans cost $12.99/month, and Tesla Supercharger Membership averages $0.38/kWh compared to $0.39/kWh on EVgo PlusMAX—making Tesla $2.96/month cheaper per 1,000 miles (295.51 billed kWh) in mild weather. However, EVgo Early Bird (12 AM–8 AM) urban stations can flip that locally."
+    },
+    {
+      "q": "How much does EVgo's $0.99 session fee affect Pay-As-You-Go drivers?",
+      "a": "Across 4 monthly charges (191.5–295.5 kWh), EVgo's $0.99 per-session fee adds $3.96/month—pushing 1,000-mile PAYG spend to $166.49/month versus $153.66/month on Tesla Standard ($0.52/kWh, $0 session fee)."
+    },
+    {
+      "q": "Can Nissan Leaf or CHAdeMO drivers use Tesla Superchargers?",
+      "a": "No. Tesla Superchargers support NACS and CCS1 (on enabled V3/V4 and Magic Dock sites) only. CHAdeMO drivers—such as older Nissan Leaf owners—must rely on EVgo stations equipped with CHAdeMO plugs unless they purchase a specialized active CHAdeMO-to-CCS1 adapter."
+    },
+    {
+      "q": "How does 28 MPG gasoline compare to Tesla Membership and EVgo PlusMAX?",
+      "a": "At $3.45/gallon and 28 MPG, gasoline costs $0.123/mile ($123.21 per 1,000 miles). A 4.3 mi/kWh sedan beats gas on both Tesla Membership ($107.00/mo) and EVgo PlusMAX ($109.48/mo), while a 3.6 mi/kWh SUV runs virtually at parity ($125.28–$128.24/mo) in mild weather and costs more in winter (+28%)."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "a2z-typhoon-pro-nacs-to-ccs1"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/ionna-vs-electrify-america-pricing/",
+    "/public-charging-networks-and-memberships/rivian-adventure-network-vs-tesla-supercharger/",
+    "/public-charging-networks-and-memberships/electrify-america-free-charging-promo-value/",
+    "/ev-charging-membership-calculator/"
+  ]
+}

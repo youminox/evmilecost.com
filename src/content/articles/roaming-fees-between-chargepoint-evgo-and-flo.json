@@ -1,0 +1,200 @@
+{
+  "slug": "roaming-fees-between-chargepoint-evgo-and-flo",
+  "pillar": "public-charging-networks-and-memberships",
+  "path": "/public-charging-networks-and-memberships/roaming-fees-between-chargepoint-evgo-and-flo/",
+  "isPillar": false,
+  "isTransactional": false,
+  "primaryKeyword": "ev charging network roaming fees",
+  "title": "Network Roaming Surcharges: Why Native Apps Beat Cross-Network Tap",
+  "seoTitle": "ChargePoint, EVgo & FLO Roaming Fees: Native App vs. Tap Math",
+  "metaDescription": "Cross-network roaming between ChargePoint, EVgo, and FLO forfeits $0.25–$0.39/kWh member rates and adds $0.99 fees. Compare true costs in our calculator.",
+  "excerpt": "See how cross-network OCPI roaming between ChargePoint, EVgo, and FLO quietly strips away $0.25–$0.39/kWh member rates, drops apartment Connection Codes, and injects $0.99 session fees. Compare native-app vs. roaming monthly spend and learn the RFID card setup that eliminates double charges.",
+  "quickAnswer": "Starting a ChargePoint, EVgo, or FLO station through a partner roaming app instead of the station's native app adds $19.26 to $44.23 per month (for 1,000 miles in a 3.6 mi/kWh SUV) by forfeiting member pricing, apartment Connection Codes, and $0 session-fee rules. Roaming an EVgo fast charger via ChargePoint costs $169.46/month ($0.55/kWh + $0.99 session fees) versus $128.24/month natively on EVgo PlusMAX ($0.39/kWh, $0 fees)—while starting FLO curbside poles via EVgo Pay-As-You-Go spikes short 15 kWh top-ups by 38%.",
+  "readingMinutes": 8,
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "image": {
+    "prompt": "Photorealistic close-up street photo of a driver tapping a physical RFID charging card onto an outdoor urban Level 2 pedestal beside a parked electric hatchback on a sunlit US city street, crisp pavement and brick sidewalk, 50mm lens, zero text, zero words, zero logos, zero watermarks.",
+    "alt": "Driver tapping a physical RFID card onto a sunlit US curbside Level 2 charging pedestal"
+  },
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "How US EV Roaming Works Between ChargePoint, EVgo & FLO"
+    },
+    {
+      "type": "p",
+      "text": "Across North America, **ChargePoint, EVgo, and FLO** maintain bilateral **OCPI (Open Charge Point Interface) roaming agreements**. On paper, roaming sounds convenient for apartment drivers: you can open a single EVgo or ChargePoint app and tap to start a neighboring partner station without registering another login."
+    },
+    {
+      "type": "p",
+      "text": "In real-world billing, however, cross-network roaming operates like an out-of-network ATM. Every time you initiate a station through a partner app instead of the operator's **native app or native RFID card**, your session passes through a clearinghouse layer that routinely drops **member discounts**, strips **property-specific pricing codes**, adds **$0.99 roaming session fees**, and delays end-of-charge push alerts."
+    },
+    {
+      "type": "h2",
+      "text": "Native App vs. Cross-Network Roaming Cost Table (1,000 Miles/Mo)"
+    },
+    {
+      "type": "p",
+      "text": "Applying **89% Level 2 efficiency (11% conversion loss)** for ChargePoint/FLO pedestals and **94% DCFC efficiency (6% loss)** for EVgo fast chargers, look at how much cross-network roaming inflates monthly bills for a **3.6 mi/kWh midsize SUV** driving **1,000 miles/month** in mild **65°F–75°F** weather:"
+    },
+    {
+      "type": "table",
+      "caption": "Monthly Spend: Native App/RFID vs. Cross-Network Roaming (3.6 mi/kWh SUV, 1,000 Mi/Mo)",
+      "headers": [
+        "Charging Scenario & Billed kWh",
+        "Native App / Plan Rate",
+        "Native Monthly Total",
+        "Cross-Network Roaming Rate",
+        "Roaming Monthly Total",
+        "Monthly Penalty (% Increase)"
+      ],
+      "rows": [
+        [
+          "EVgo DCFC (295.51 kWh, 7 sessions @ 94%)",
+          "EVgo PlusMAX ($12.99 + $0.39/kWh, $0 fee)",
+          "$128.24/mo ($0.128/mi)",
+          "ChargePoint Roaming ($0.55 + $0.99/sess)",
+          "$169.46/mo ($0.169/mi)",
+          "+$41.22/mo (+32%, +$495/yr)"
+        ],
+        [
+          "FLO Curbside L2 (312.11 kWh, 10 sess @ 89%)",
+          "FLO Native App/RFID ($0.25/kWh, $0 fee)",
+          "$78.03/mo ($0.078/mi)",
+          "EVgo PAYG Roaming ($0.28 + $0.99/sess)",
+          "$97.29/mo ($0.097/mi)",
+          "+$19.26/mo (+25%, +$231/yr)"
+        ],
+        [
+          "FLO Short Top-Ups (150 kWh, 10 × 15 kWh @ 89%)",
+          "FLO Native App/RFID ($0.25/kWh, $0 fee)",
+          "$37.50/mo ($0.250/eff. kWh)",
+          "EVgo PAYG Roaming ($0.28 + $0.99/sess)",
+          "$51.90/mo ($0.346/eff. kWh)",
+          "+$14.40/mo (+38%)"
+        ],
+        [
+          "ChargePoint Apt Code (312.11 kWh, 10 sess @ 89%)",
+          "CP Connection Code ($0.25/kWh, $0 fee)",
+          "$78.03/mo ($0.078/mi)",
+          "Partner Roaming ($0.36 guest + $0.99/sess)",
+          "$122.26/mo ($0.122/mi)",
+          "+$44.23/mo (+57%, +$531/yr)"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "benchmark",
+      "title": "Gasoline Comparison: Roaming Flips FLO & ChargePoint From Cheaper Than Gas to Parity",
+      "text": "On native **ChargePoint ($0.25–$0.28/kWh)** or **FLO ($0.25/kWh)**, a 3.6 mi/kWh SUV pays **$0.078–$0.087/mile**—beating a **28 MPG regular gas car at $3.45/gal ($0.123/mi)** by **$35.82 to $45.18 per 1,000 miles**. Roaming via a partner app pushes ChargePoint apartment costs to **$0.122/mi ($122.26/mo)** and EVgo to **$0.169/mi ($169.46/mo)**—wiping out your entire EV fuel advantage."
+    },
+    {
+      "type": "h2",
+      "text": "4 Hidden Mechanisms Behind Cross-Network Roaming Markups"
+    },
+    {
+      "type": "p",
+      "text": "Understanding why roaming receipts spike helps you catch billing leaks before leaving the parking lot:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Loss of Paid Subscription Rates (EVgo PlusMAX):** Your **$12.99/month EVgo PlusMAX ($0.39/kWh)** or **$6.99/month EVgo Plus ($0.47/kWh)** tariff applies strictly when sessions are initiated inside the **EVgo app, EVgo RFID card, or linked Autocharge+**. Starting that identical EVgo pedestal from the ChargePoint app bills walk-up **$0.55/kWh** plus **$0.99**.",
+        "**Forfeiture of Resident & Employee Connection Codes (ChargePoint):** Apartment buildings and workplaces issue custom **ChargePoint Connection Codes** unlocking **$0.00–$0.25/kWh** resident/staff rates. Because EVgo and FLO roaming apps do not read ChargePoint Driver Group permissions, roaming bills the higher public guest rate (**$0.32–$0.45/kWh**).",
+        "**Injected $0.99 Session Initiation Fees:** FLO and standard ChargePoint stations carry **$0.00 session fees** natively. Initiating them through an EVgo Pay-As-You-Go roaming session can inject EVgo's **$0.99 plug-in fee**—making a short 10 kWh **PHEV top-up** jump from **$0.250/kWh to $0.349/kWh** (costlier than **$3.45/gal gas** in a 48 MPG hybrid at **$0.072/mi**).",
+        "**OCPI Alert Delays Triggering $0.25–$0.50/Min Idle Fines:** Cross-network status packets often lag **3 to 8 minutes** behind real-time charger completion. If a busy ChargePoint ($0.25/min idle) or EVgo ($0.50/min idle) stall stops charging and your roaming app notifies you 12 minutes late, you eat immediate idle penalties."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "warning",
+      "title": "Beware Double $40–$50 Pre-Authorization Holds on Roaming Taps",
+      "text": "When a roaming handshake fails halfway through authorization—common in concrete apartment basements with weak LTE—the partner app may place a **$40–$50 pending hold** on your debit card while the station never starts. Switching to a **physical $0 native RFID card** or **Apple/Google Wallet NFC** skips flaky cellular handshakes completely."
+    },
+    {
+      "type": "h2",
+      "text": "5-Step Native-App Setup That Eliminates Roaming Fees Forever"
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Install all three native apps ($0/mo) before you need them",
+          "text": "Create free accounts on **ChargePoint ($0.28/kWh benchmark)**, **FLO ($0.25/kWh)**, and **EVgo** so you never rely on cross-network roaming in a pinch."
+        },
+        {
+          "name": "Order free physical RFID tap cards for ChargePoint, FLO & EVgo",
+          "text": "Keep all three RFID cards in your sun visor. Physical cards tap-authorize in 2 seconds inside zero-signal apartment garages and always route through your native member rate."
+        },
+        {
+          "name": "Enter apartment or workplace Connection Codes inside ChargePoint",
+          "text": "Ask your property manager or HR team for the building's Driver Group code and verify the station drawer updates to your resident/employee tariff before charging."
+        },
+        {
+          "name": "Verify native EVgo Autocharge+ before abandoning the EVgo app",
+          "text": "If you subscribe to **EVgo PlusMAX ($12.99/mo)**, confirm your vehicle VIN is bound inside the EVgo app so you never pay **$0.55/kWh + $0.99** via ChargePoint roaming."
+        },
+        {
+          "name": "Add NACS/J1772 adapters to expand native options nearby",
+          "text": "Instead of roaming onto an expensive partner stall, carry compact adapters so you can pivot to native **$0.38/kWh Tesla V3/V4 Superchargers** or **$0.25/kWh FLO** street poles."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Adapters That Replace Expensive Roaming Detours"
+    },
+    {
+      "type": "p",
+      "text": "Rather than paying roaming markups just because a ChargePoint or EVgo stall is the only cable matching your car's port, two adapters let you pull cleanly into cheaper native networks:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Lectron Vortex Plug NACS to CCS1 Adapter (500A Max / 1000V DC, NACS to CCS1, UL 2252 Compliant):** Unlocks Tesla V3/V4 Superchargers (**$0.38/kWh** member / **$0.00** session fee) for Ford, GM, Rivian, Hyundai, Kia, Genesis, Mercedes, and Volvo CCS1 EVs when local roaming stalls charge $0.55/kWh + $0.99.",
+        "**J1772 to NACS Adapter (80A Continuous / 250V AC, J1772 to NACS, UL / IP54) with Public Charger Security Lock Ring:** Connects NACS drivers directly to native **$0.25/kWh FLO** and **$0.28/kWh ChargePoint** Level 2 poles while blocking passersby from pulling the handle mid-session."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "compliance",
+      "title": "UL 2252 & Native Hardware Integrity",
+      "text": "Whether using a physical RFID card on a **250V AC** street pole or plugging a **500A / 1000V DC UL 2252-compliant NACS-to-CCS1 adapter** into a Supercharger, match the adapter strictly to AC or DC duty and inspect the lock latch before authorizing power."
+    },
+    {
+      "type": "cta",
+      "text": "Compare native ChargePoint, FLO, and EVgo PlusMAX monthly totals against cross-network roaming surcharges inside our [Membership Break-Even Calculator](/ev-charging-membership-calculator/) or [EV Cost-Per-Mile Calculator](/ev-cost-per-mile-calculator/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does ChargePoint charge extra fees to roam onto EVgo or FLO stations?",
+      "a": "Even when ChargePoint does not display a separate line item labeled 'roaming fee,' starting an EVgo station via the ChargePoint app forfeits EVgo PlusMAX ($0.39/kWh) pricing and bills standard $0.55/kWh rates plus EVgo's $0.99 session fee—costing $41.22/month more per 1,000 miles."
+    },
+    {
+      "q": "Will my apartment ChargePoint resident rate work if I start the station from the EVgo app?",
+      "a": "No. Apartment and workplace ChargePoint Connection Codes only apply when you initiate the session inside your native ChargePoint app, ChargePoint Apple/Google Wallet pass, or physical ChargePoint RFID card. Roaming apps bill the public guest tariff instead."
+    },
+    {
+      "q": "How do I avoid roaming fees inside concrete apartment garages with no cell signal?",
+      "a": "Order the free physical RFID tap cards from ChargePoint, FLO, and EVgo (or enable ChargePoint Wallet NFC on your phone). Tapping an RFID card authenticates locally via the charger's wired/cellular link at your native member rate without needing phone reception."
+    },
+    {
+      "q": "Why do roaming sessions cause more idle fee fines on public chargers?",
+      "a": "Cross-network OCPI servers often relay session-complete notifications 3 to 8 minutes later than native operator apps, cutting into 5-to-10-minute grace windows and triggering $0.25/min (ChargePoint) or $0.50/min (EVgo) idle charges before you reach your car."
+    }
+  ],
+  "amazonProductIds": [
+    "lectron-vortex-nacs-to-ccs1",
+    "j1772-to-nacs-lock-combo"
+  ],
+  "related": [
+    "/public-charging-networks-and-memberships/",
+    "/public-charging-networks-and-memberships/public-chademo-charging-costs-and-availability/",
+    "/public-charging-networks-and-memberships/workplace-chargepoint-waitlist-and-cost-management/",
+    "/public-charging-networks-and-memberships/electrify-america-pass-plus-membership-break-even/",
+    "/ev-charging-membership-calculator/"
+  ]
+}
